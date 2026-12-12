@@ -1,4 +1,4 @@
-# topic	char	pinyin	example	example pinyin	English (in brackets: shown, not spoken)	emoji, or pic:NAME (optional)	say: "ex" reads only the example (characters with more than one reading)
+# topic	char	pinyin	example	example pinyin	English (shown in English menus, never spoken)	emoji, or pic:NAME (optional)	say: "ex" reads only the example (characters with more than one reading)
 hz-numbers	一	yī	一个	yí gè	one	1️⃣	
 hz-numbers	二	èr	二月	èr yuè	two	2️⃣	
 hz-numbers	三	sān	三岁	sān suì	three	3️⃣	

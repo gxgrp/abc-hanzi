@@ -113,6 +113,9 @@ class QuizActivity : LangActivity() {
         zoomOnFocus()
     }
 
+    // Chinese characters are studied in Chinese only, whatever the menu language.
+    private val zhPrompts: Boolean get() = zh || topic.kind == Content.KIND_HANZI
+
     private fun current(): Round = rounds[round.coerceAtMost(rounds.size - 1)]
 
     private fun start() {
@@ -157,7 +160,7 @@ class QuizActivity : LangActivity() {
         }
         options.first().focusFirst()
         val ask = topic.items[r.target].ask
-        player.play(if (intro) content.sfx("find", zh) + ask else ask)
+        player.play(if (intro) content.sfx("find", zhPrompts) + ask else ask)
     }
 
     private fun choose(i: Int) {
@@ -171,7 +174,7 @@ class QuizActivity : LangActivity() {
             stars.text = "⭐".repeat(score)
             view.setBackgroundResource(R.drawable.tile_right)
             pendingNext = true
-            player.play(content.sfx("great", zh) + topic.items[idx].say) {
+            player.play(content.sfx("great", zhPrompts) + topic.items[idx].say) {
                 pendingNext = false
                 if (!isFinishing) next()
             }
@@ -186,7 +189,7 @@ class QuizActivity : LangActivity() {
                     view.animate().translationX(0f).setDuration(60).start()
                 }.start()
             }.start()
-            player.play(content.sfx("again", zh) + topic.items[r.target].ask)
+            player.play(content.sfx("again", zhPrompts) + topic.items[r.target].ask)
         }
     }
 
@@ -206,7 +209,7 @@ class QuizActivity : LangActivity() {
         result.visibility = View.VISIBLE
         resultText.text = getString(R.string.result, score, rounds.size)
         again.focusFirst()
-        player.play(content.sfx("done", zh))
+        player.play(content.sfx("done", zhPrompts))
     }
 
     override fun onKeyDown(keyCode: Int, event: KeyEvent): Boolean {

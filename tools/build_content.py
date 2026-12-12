@@ -176,11 +176,10 @@ def build(pics, voices):
 
     for tid, ch, py, ex, ex_py, en, emoji, mode in rows("hanzi.tsv"):
         zh = voices.get("zh", ex if mode == "ex" else f"{ch}，{ex}")
-        say_en = [zh] if en.startswith("(") else [zh, voices.get("en", en)]
         # What the game says, as pinyin: 他/她 and 什/么 sound the same and are never offered together.
         sound = ex_py if mode == "ex" else f"{py}|{ex_py}"
         add(tid, {"img": pics.get(emoji), "text": ch, "sub": py, "note": f"{ex}  {ex_py}", "face": "text",
-                  "sound": sound, "say": [zh], "ask": [zh], "en": {"note": f"{ex}  {ex_py}  ·  {en}", "say": say_en}})
+                  "sound": sound, "say": [zh], "ask": [zh], "en": {"note": f"{ex}  {ex_py}  ·  {en}"}})
 
     for t, lang in [(t, lang) for t in topics for lang in ("zh", "en")]:
         items = [{**i, **i.get(lang, {})} for i in t["items"]]
