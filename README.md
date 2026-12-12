@@ -36,7 +36,7 @@ python3 -I tools/build_content.py --openmoji DIR --openmoji-json FILE
 
 ## Status
 
-- [~] First version: built, lint clean, unit tests pass; reviewed by Antigravity and its findings fixed; tried on the arm64 Android 14 test device (a phone screen) with remote key presses. Not yet tried on a real Android TV, so the layout at TV size and the sound on a TV box are unchecked. The voice clips haven't been listened to one by one.
+- [~] First version: built, lint clean, unit tests pass; reviewed by Antigravity and its findings fixed; tried with remote key presses on the arm64 Android 14 test devices, as a phone and in TV mode at 1920x1080 (home, topic, card, game, result). Not yet tried on a real Android TV or a 32-bit box, and the sound on a TV box is unchecked. The voice clips haven't been listened to one by one.
 
 ## Credits
 
