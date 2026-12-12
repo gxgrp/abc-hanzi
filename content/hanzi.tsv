@@ -11,6 +11,13 @@ hz-numbers	九	jiǔ	九个	jiǔ gè	nine	9️⃣
 hz-numbers	十	shí	十个	shí gè	ten	🔟	
 hz-numbers	百	bǎi	一百	yì bǎi	hundred	💯	
 hz-numbers	千	qiān	一千	yì qiān	thousand	🧮	
+hz-numbers	半	bàn	一半	yí bàn	half	🌗	
+hz-numbers	两	liǎng	两个	liǎng gè	two	✌️	
+hz-numbers	双	shuāng	一双	yì shuāng	pair	🧦	
+hz-numbers	万	wàn	一万	yí wàn	ten thousand	🏟️	
+hz-numbers	几	jǐ	几个	jǐ gè	how many	🔢	ex
+hz-numbers	共	gòng	一共	yí gòng	altogether	🟰	
+hz-numbers	条	tiáo	一条鱼	yì tiáo yú	(counting word)	🐟	
 hz-nature	日	rì	日出	rì chū	sun	☀️	
 hz-nature	月	yuè	月亮	yuè liang	moon	🌙	
 hz-nature	星	xīng	星星	xīng xing	star	⭐	
@@ -35,6 +42,25 @@ hz-nature	叶	yè	树叶	shù yè	leaf	🍃
 hz-nature	林	lín	树林	shù lín	woods	🌲	
 hz-nature	光	guāng	阳光	yáng guāng	light	✨	
 hz-nature	电	diàn	电视	diàn shì	electricity	⚡	
+hz-nature	海	hǎi	大海	dà hǎi	sea	🌊	
+hz-nature	江	jiāng	长江	cháng jiāng	river	🏞️	
+hz-nature	竹	zhú	竹子	zhú zi	bamboo	🎋	
+hz-time	春	chūn	春天	chūn tiān	spring	🌸	
+hz-time	秋	qiū	秋天	qiū tiān	autumn	🍂	
+hz-time	冬	dōng	冬天	dōng tiān	winter	⛄	
+hz-time	阳	yáng	太阳	tài yáng	sun	🌞	
+hz-time	阴	yīn	阴天	yīn tiān	cloudy	☁️	
+hz-time	气	qì	天气	tiān qì	weather	🌦️	
+hz-time	时	shí	时间	shí jiān	time	⏱️	
+hz-time	午	wǔ	中午	zhōng wǔ	noon	🕛	
+hz-time	现	xiàn	现在	xiàn zài	now	⌚	
+hz-time	每	měi	每天	měi tiān	every day	📆	
+hz-time	生	shēng	生日	shēng rì	birthday	🥳	
+hz-time	先	xiān	先后	xiān hòu	first	🥇	
+hz-time	才	cái	刚才	gāng cái	just now	⏳	
+hz-time	再	zài	再见	zài jiàn	bye	👋	
+hz-time	又	yòu	又来了	yòu lái le	again	🔁	
+hz-time	次	cì	一次	yí cì	once	🔂	
 hz-body	人	rén	大人	dà rén	person	🧑	
 hz-body	口	kǒu	口水	kǒu shuǐ	mouth	👄	
 hz-body	手	shǒu	小手	xiǎo shǒu	hand	✋	
@@ -51,6 +77,8 @@ hz-body	身	shēn	身体	shēn tǐ	body	🧍
 hz-body	脚	jiǎo	小脚	xiǎo jiǎo	foot	👣	
 hz-body	眼	yǎn	眼睛	yǎn jing	eye	👀	
 hz-body	脸	liǎn	笑脸	xiào liǎn	face	😊	
+hz-body	皮	pí	皮肤	pí fū	skin	🤚	
+hz-body	力	lì	力气	lì qi	strength	💪	
 hz-family	爸	bà	爸爸	bà ba	dad	👨	
 hz-family	妈	mā	妈妈	mā ma	mom	👩	
 hz-family	爷	yé	爷爷	yé ye	grandpa	👴	
@@ -67,6 +95,19 @@ hz-family	们	men	我们	wǒ men	(more than one)	👨‍👩‍👧‍👦	ex
 hz-family	家	jiā	回家	huí jiā	home	🏠	
 hz-family	男	nán	男孩	nán hái	boy	🚹	
 hz-family	女	nǚ	女孩	nǚ hái	girl	🚺	
+hz-family	儿	ér	儿子	ér zi	son	👦	
+hz-people	孩	hái	女孩	nǚ hái	girl	👧	
+hz-people	朋	péng	朋友	péng you	friend	🤝	
+hz-people	师	shī	老师	lǎo shī	teacher	🧑‍🏫	
+hz-people	医	yī	医生	yī shēng	doctor	🧑‍⚕️	
+hz-people	工	gōng	工人	gōng rén	worker	👷	
+hz-people	农	nóng	农民	nóng mín	farmer	🧑‍🌾	
+hz-people	军	jūn	军人	jūn rén	soldier	🪖	
+hz-people	王	wáng	国王	guó wáng	king	🤴	
+hz-people	民	mín	人民	rén mín	people	👥	
+hz-people	自	zì	自己	zì jǐ	myself	🪞	ex
+hz-people	己	jǐ	自己	zì jǐ	myself	🪞	ex
+hz-people	主	zhǔ	公主	gōng zhǔ	princess	👸	
 hz-animals	牛	niú	奶牛	nǎi niú	cow	🐮	
 hz-animals	羊	yáng	小羊	xiǎo yáng	sheep	🐑	
 hz-animals	马	mǎ	小马	xiǎo mǎ	horse	🐴	
@@ -83,6 +124,8 @@ hz-animals	龙	lóng	龙舟	lóng zhōu	dragon	🐉
 hz-animals	虎	hǔ	老虎	lǎo hǔ	tiger	🐯	
 hz-animals	象	xiàng	大象	dà xiàng	elephant	🐘	
 hz-animals	猴	hóu	猴子	hóu zi	monkey	🐵	
+hz-animals	贝	bèi	贝壳	bèi ké	shell	🐚	
+hz-animals	羽	yǔ	羽毛	yǔ máo	feather	🪶	
 hz-food	米	mǐ	大米	dà mǐ	rice	🍙	
 hz-food	饭	fàn	米饭	mǐ fàn	meal	🍚	
 hz-food	面	miàn	面条	miàn tiáo	noodles	🍜	
@@ -123,6 +166,14 @@ hz-place	少	shǎo	很少	hěn shǎo	few	🤏
 hz-place	高	gāo	很高	hěn gāo	tall	🦒	
 hz-place	长	cháng	长短	cháng duǎn	long	🐍	ex
 hz-place	短	duǎn	长短	cháng duǎn	short	🩳	
+hz-places	国	guó	中国	zhōng guó	China	🌏	
+hz-places	京	jīng	北京	běi jīng	Beijing	🏯	
+hz-places	市	shì	城市	chéng shì	city	🏙️	
+hz-places	公	gōng	公园	gōng yuán	park	🌳	
+hz-places	广	guǎng	广场	guǎng chǎng	square	⛲	
+hz-places	厂	chǎng	工厂	gōng chǎng	factory	🏭	
+hz-places	台	tái	舞台	wǔ tái	stage	🎭	
+hz-places	边	biān	旁边	páng biān	beside	↔️	
 hz-things	门	mén	开门	kāi mén	door	🚪	
 hz-things	车	chē	汽车	qì chē	car	🚗	
 hz-things	船	chuán	小船	xiǎo chuán	boat	⛵	
@@ -143,6 +194,29 @@ hz-things	纸	zhǐ	白纸	bái zhǐ	paper	📄
 hz-things	画	huà	画画	huà huà	picture	🖼️	
 hz-things	字	zì	汉字	hàn zì	character	🀄	
 hz-things	本	běn	本子	běn zi	notebook	📓	
+hz-things2	刀	dāo	小刀	xiǎo dāo	knife	🔪	
+hz-things2	巾	jīn	围巾	wéi jīn	scarf	🧣	
+hz-things2	机	jī	手机	shǒu jī	phone	📱	
+hz-things2	网	wǎng	网球	wǎng qiú	tennis	🎾	
+hz-things2	片	piàn	卡片	kǎ piàn	card	🃏	ex
+hz-things2	票	piào	车票	chē piào	ticket	🎫	
+hz-things2	金	jīn	金子	jīn zi	gold	🪙	
+hz-things2	窗	chuāng	窗户	chuāng hu	window	🪟	
+hz-things2	声	shēng	声音	shēng yīn	sound	🔔	
+hz-things2	元	yuán	一元	yì yuán	yuan	💴	
+hz-things2	业	yè	作业	zuò yè	homework	📒	
+hz-things2	话	huà	电话	diàn huà	telephone	☎️	
+hz-school	校	xiào	学校	xué xiào	school	🏫	ex
+hz-school	班	bān	班级	bān jí	class	🧑‍🤝‍🧑	
+hz-school	课	kè	上课	shàng kè	lesson	📚	
+hz-school	习	xí	学习	xué xí	study	📝	
+hz-school	问	wèn	问题	wèn tí	question	❔	
+hz-school	文	wén	中文	zhōng wén	Chinese	🀄	
+hz-school	语	yǔ	英语	yīng yǔ	English	🔤	
+hz-school	音	yīn	音乐	yīn yuè	music	🎵	
+hz-school	册	cè	画册	huà cè	picture book	📔	
+hz-school	页	yè	一页	yí yè	page	📃	
+hz-school	尺	chǐ	尺子	chǐ zi	ruler	📏	
 hz-actions	吃	chī	吃饭	chī fàn	eat	🍽️	
 hz-actions	喝	hē	喝水	hē shuǐ	drink	🥛	
 hz-actions	看	kàn	看书	kàn shū	look	👀	
@@ -167,6 +241,37 @@ hz-actions	睡	shuì	睡觉	shuì jiào	sleep	😴
 hz-actions	哭	kū	大哭	dà kū	cry	😢	
 hz-actions	笑	xiào	大笑	dà xiào	laugh	😄	
 hz-actions	爱	ài	我爱你	wǒ ài nǐ	love	🥰	
+hz-actions2	打	dǎ	打球	dǎ qiú	play ball	🏓	
+hz-actions2	出	chū	出来	chū lái	come out	🐣	
+hz-actions2	进	jìn	进来	jìn lái	come in	🚪	
+hz-actions2	回	huí	回家	huí jiā	go home	🏡	
+hz-actions2	到	dào	到了	dào le	arrive	📍	
+hz-actions2	过	guò	过河	guò hé	cross	🌉	
+hz-actions2	起	qǐ	起来	qǐ lái	get up	🥱	
+hz-actions2	穿	chuān	穿衣	chuān yī	get dressed	🧥	
+hz-actions2	发	fā	出发	chū fā	set off	🚀	ex
+hz-actions2	放	fàng	放风筝	fàng fēng zheng	fly (a kite)	🪁	
+hz-actions2	给	gěi	给你	gěi nǐ	give	🤲	ex
+hz-actions2	加	jiā	加一	jiā yī	add	➕	
+hz-actions2	见	jiàn	看见	kàn jiàn	see	👁️	
+hz-actions2	叫	jiào	叫我	jiào wǒ	call	📣	
+hz-actions2	交	jiāo	交朋友	jiāo péng you	make friends	🤗	
+hz-actions3	做	zuò	做饭	zuò fàn	cook	🍳	
+hz-actions3	作	zuò	工作	gōng zuò	work	💼	
+hz-actions3	干	gàn	干活	gàn huó	do work	🧹	ex
+hz-actions3	办	bàn	办法	bàn fǎ	way (to do it)	🛠️	
+hz-actions3	用	yòng	用笔	yòng bǐ	use	🖊️	
+hz-actions3	找	zhǎo	找到	zhǎo dào	find	🔦	
+hz-actions3	要	yào	我要	wǒ yào	want	🍭	ex
+hz-actions3	知	zhī	知道	zhī dao	know	🧠	
+hz-actions3	住	zhù	住在	zhù zài	live	🏘️	
+hz-actions3	立	lì	立正	lì zhèng	stand straight	💂	
+hz-actions3	动	dòng	运动	yùn dòng	exercise	🤸	
+hz-actions3	合	hé	合上	hé shàng	close	📕	
+hz-actions3	分	fēn	分开	fēn kāi	split	✂️	ex
+hz-actions3	让	ràng	让座	ràng zuò	give a seat	💺	
+hz-actions3	成	chéng	成功	chéng gōng	succeed	🏆	
+hz-actions3	反	fǎn	反面	fǎn miàn	back side	🙃	
 hz-describe	好	hǎo	你好	nǐ hǎo	good	👍	
 hz-describe	坏	huài	坏了	huài le	bad	👎	
 hz-describe	不	bù	不要	bú yào	no, not	🚫	
@@ -181,6 +286,21 @@ hz-describe	快	kuài	很快	hěn kuài	fast	🐇
 hz-describe	慢	màn	很慢	hěn màn	slow	🐢	
 hz-describe	冷	lěng	很冷	hěn lěng	cold	🥶	
 hz-describe	热	rè	很热	hěn rè	hot	🥵	
+hz-describe2	美	měi	美丽	měi lì	beautiful	🌺	
+hz-describe2	亮	liàng	明亮	míng liàng	bright	🔆	
+hz-describe2	青	qīng	青草	qīng cǎo	green	🌿	
+hz-describe2	胖	pàng	胖胖	pàng pàng	chubby	🐼	ex
+hz-describe2	饱	bǎo	吃饱	chī bǎo	full	😋	
+hz-describe2	吵	chǎo	吵闹	chǎo nào	noisy	🔊	
+hz-describe2	乐	lè	快乐	kuài lè	happy	🎉	ex
+hz-describe2	兴	xìng	高兴	gāo xìng	glad	😊	ex
+hz-describe2	奇	qí	奇怪	qí guài	strange	🤨	ex
+hz-describe2	真	zhēn	真棒	zhēn bàng	great	🤩	
+hz-describe2	正	zhèng	正好	zhèng hǎo	just right	👌	ex
+hz-describe2	直	zhí	一直	yì zhí	straight on	⬆️	
+hz-describe2	平	píng	平地	píng dì	flat	🥞	
+hz-describe2	全	quán	全部	quán bù	all	💯	
+hz-describe2	卫	wèi	卫生	wèi shēng	clean	🧽	
 hz-common	今	jīn	今天	jīn tiān	today	📅	
 hz-common	明	míng	明天	míng tiān	tomorrow	🌄	
 hz-common	年	nián	新年	xīn nián	year	🧧	
@@ -199,3 +319,34 @@ hz-common	什	shén	什么	shén me	(what)	🤔	ex
 hz-common	么	me	什么	shén me	(what)	🤔	ex
 hz-common	子	zǐ	孩子	hái zi	child	🧒	ex
 hz-common	宝	bǎo	宝宝	bǎo bao	baby	👶	
+hz-common2	对	duì	对了	duì le	right	⭕	
+hz-common2	别	bié	别动	bié dòng	don't	⛔	
+hz-common2	可	kě	可以	kě yǐ	can	🆗	
+hz-common2	会	huì	我会	wǒ huì	can do	🦸	ex
+hz-common2	都	dōu	都是	dōu shì	all	🙌	ex
+hz-common2	还	hái	还有	hái yǒu	also	➕	ex
+hz-common2	比	bǐ	比赛	bǐ sài	race	🏁	
+hz-common2	从	cóng	从前	cóng qián	long ago	🏰	
+hz-common2	但	dàn	但是	dàn shì	but	🔀	
+hz-common2	当	dāng	当然	dāng rán	of course	🙆	ex
+hz-common2	道	dào	道路	dào lù	road	🛣️	
+hz-common2	方	fāng	方形	fāng xíng	square	🟥	
+hz-common2	被	bèi	被子	bèi zi	quilt	🛏️	
+hz-common2	把	bǎ	一把伞	yì bǎ sǎn	(counting word)	☂️	ex
+hz-common2	就	jiù	就是	jiù shì	exactly	🎯	
+hz-common3	为	wèi	为什么	wèi shén me	why	⁉️	ex
+hz-common3	因	yīn	因为	yīn wèi	because	💭	
+hz-common3	然	rán	然后	rán hòu	then	⏭️	
+hz-common3	以	yǐ	以后	yǐ hòu	later	🔜	
+hz-common3	经	jīng	已经	yǐ jīng	already	☑️	
+hz-common3	只	zhǐ	只有	zhǐ yǒu	only	☝️	ex
+hz-common3	些	xiē	一些	yì xiē	some	🫘	
+hz-common3	样	yàng	一样	yí yàng	same	👯	
+hz-common3	同	tóng	同学	tóng xué	classmate	👫	
+hz-common3	太	tài	太大了	tài dà le	too (big)	🦕	
+hz-common3	更	gèng	更好	gèng hǎo	even better	📈	ex
+hz-common3	向	xiàng	向前	xiàng qián	toward	➡️	
+hz-common3	行	xíng	自行车	zì xíng chē	bike	🚲	ex
+hz-common3	点	diǎn	点心	diǎn xin	snack	🧁	
+hz-common3	着	zhe	看着	kàn zhe	(-ing)	👀	ex
+hz-common3	很	hěn	很好	hěn hǎo	very (good)	🌟	

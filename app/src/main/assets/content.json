@@ -5287,6 +5287,159 @@
       ]
      },
      "id": "hz-numbers-11"
+    },
+    {
+     "img": "img/1f317.webp",
+     "text": "半",
+     "sub": "bàn",
+     "note": "一半  yí bàn",
+     "face": "text",
+     "sound": "bàn|yí bàn",
+     "say": [
+      "audio/3a9506d8b343b6b3.mp3"
+     ],
+     "ask": [
+      "audio/3a9506d8b343b6b3.mp3"
+     ],
+     "en": {
+      "note": "一半  yí bàn  ·  half",
+      "say": [
+       "audio/3a9506d8b343b6b3.mp3",
+       "audio/82694b7c07551127.mp3"
+      ]
+     },
+     "id": "hz-numbers-12"
+    },
+    {
+     "img": "img/270c.webp",
+     "text": "两",
+     "sub": "liǎng",
+     "note": "两个  liǎng gè",
+     "face": "text",
+     "sound": "liǎng|liǎng gè",
+     "say": [
+      "audio/53142b6a65e88927.mp3"
+     ],
+     "ask": [
+      "audio/53142b6a65e88927.mp3"
+     ],
+     "en": {
+      "note": "两个  liǎng gè  ·  two",
+      "say": [
+       "audio/53142b6a65e88927.mp3",
+       "audio/86263ffd5cf647c6.mp3"
+      ]
+     },
+     "id": "hz-numbers-13"
+    },
+    {
+     "img": "img/1f9e6.webp",
+     "text": "双",
+     "sub": "shuāng",
+     "note": "一双  yì shuāng",
+     "face": "text",
+     "sound": "shuāng|yì shuāng",
+     "say": [
+      "audio/8db6e398a752b8d0.mp3"
+     ],
+     "ask": [
+      "audio/8db6e398a752b8d0.mp3"
+     ],
+     "en": {
+      "note": "一双  yì shuāng  ·  pair",
+      "say": [
+       "audio/8db6e398a752b8d0.mp3",
+       "audio/e25fd1e35fc77376.mp3"
+      ]
+     },
+     "id": "hz-numbers-14"
+    },
+    {
+     "img": "img/1f3df.webp",
+     "text": "万",
+     "sub": "wàn",
+     "note": "一万  yí wàn",
+     "face": "text",
+     "sound": "wàn|yí wàn",
+     "say": [
+      "audio/7ad1539b27b83791.mp3"
+     ],
+     "ask": [
+      "audio/7ad1539b27b83791.mp3"
+     ],
+     "en": {
+      "note": "一万  yí wàn  ·  ten thousand",
+      "say": [
+       "audio/7ad1539b27b83791.mp3",
+       "audio/4f4d791d084e3307.mp3"
+      ]
+     },
+     "id": "hz-numbers-15"
+    },
+    {
+     "img": "img/1f522.webp",
+     "text": "几",
+     "sub": "jǐ",
+     "note": "几个  jǐ gè",
+     "face": "text",
+     "sound": "jǐ gè",
+     "say": [
+      "audio/bbc694f162c84e93.mp3"
+     ],
+     "ask": [
+      "audio/bbc694f162c84e93.mp3"
+     ],
+     "en": {
+      "note": "几个  jǐ gè  ·  how many",
+      "say": [
+       "audio/bbc694f162c84e93.mp3",
+       "audio/fbf7d3f6b6444848.mp3"
+      ]
+     },
+     "id": "hz-numbers-16"
+    },
+    {
+     "img": "img/1f7f0.webp",
+     "text": "共",
+     "sub": "gòng",
+     "note": "一共  yí gòng",
+     "face": "text",
+     "sound": "gòng|yí gòng",
+     "say": [
+      "audio/6aebcdd674e3ccb8.mp3"
+     ],
+     "ask": [
+      "audio/6aebcdd674e3ccb8.mp3"
+     ],
+     "en": {
+      "note": "一共  yí gòng  ·  altogether",
+      "say": [
+       "audio/6aebcdd674e3ccb8.mp3",
+       "audio/64e8e91998049a35.mp3"
+      ]
+     },
+     "id": "hz-numbers-17"
+    },
+    {
+     "img": "img/1f41f.webp",
+     "text": "条",
+     "sub": "tiáo",
+     "note": "一条鱼  yì tiáo yú",
+     "face": "text",
+     "sound": "tiáo|yì tiáo yú",
+     "say": [
+      "audio/012c169148085db2.mp3"
+     ],
+     "ask": [
+      "audio/012c169148085db2.mp3"
+     ],
+     "en": {
+      "note": "一条鱼  yì tiáo yú  ·  (counting word)",
+      "say": [
+       "audio/012c169148085db2.mp3"
+      ]
+     },
+     "id": "hz-numbers-18"
     }
    ],
    "iconText": "一二三"
@@ -5825,9 +5978,437 @@
       ]
      },
      "id": "hz-nature-23"
+    },
+    {
+     "img": "img/1f30a.webp",
+     "text": "海",
+     "sub": "hǎi",
+     "note": "大海  dà hǎi",
+     "face": "text",
+     "sound": "hǎi|dà hǎi",
+     "say": [
+      "audio/640b8ce9db788a7c.mp3"
+     ],
+     "ask": [
+      "audio/640b8ce9db788a7c.mp3"
+     ],
+     "en": {
+      "note": "大海  dà hǎi  ·  sea",
+      "say": [
+       "audio/640b8ce9db788a7c.mp3",
+       "audio/2b767c5eaf91cfed.mp3"
+      ]
+     },
+     "id": "hz-nature-24"
+    },
+    {
+     "img": "img/1f3de.webp",
+     "text": "江",
+     "sub": "jiāng",
+     "note": "长江  cháng jiāng",
+     "face": "text",
+     "sound": "jiāng|cháng jiāng",
+     "say": [
+      "audio/773bf529577626af.mp3"
+     ],
+     "ask": [
+      "audio/773bf529577626af.mp3"
+     ],
+     "en": {
+      "note": "长江  cháng jiāng  ·  river",
+      "say": [
+       "audio/773bf529577626af.mp3",
+       "audio/b79ab878d90ca5ed.mp3"
+      ]
+     },
+     "id": "hz-nature-25"
+    },
+    {
+     "img": "img/1f38b.webp",
+     "text": "竹",
+     "sub": "zhú",
+     "note": "竹子  zhú zi",
+     "face": "text",
+     "sound": "zhú|zhú zi",
+     "say": [
+      "audio/b6b40e71a93e2be2.mp3"
+     ],
+     "ask": [
+      "audio/b6b40e71a93e2be2.mp3"
+     ],
+     "en": {
+      "note": "竹子  zhú zi  ·  bamboo",
+      "say": [
+       "audio/b6b40e71a93e2be2.mp3",
+       "audio/c86a93e2d1d01f66.mp3"
+      ]
+     },
+     "id": "hz-nature-26"
     }
    ],
    "iconText": "日月山"
+  },
+  {
+   "id": "hz-time",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Time and weather",
+   "titleZh": "时间天气",
+   "items": [
+    {
+     "img": "img/1f338.webp",
+     "text": "春",
+     "sub": "chūn",
+     "note": "春天  chūn tiān",
+     "face": "text",
+     "sound": "chūn|chūn tiān",
+     "say": [
+      "audio/aae735a01360ad54.mp3"
+     ],
+     "ask": [
+      "audio/aae735a01360ad54.mp3"
+     ],
+     "en": {
+      "note": "春天  chūn tiān  ·  spring",
+      "say": [
+       "audio/aae735a01360ad54.mp3",
+       "audio/1f6c45a80d3848b7.mp3"
+      ]
+     },
+     "id": "hz-time-0"
+    },
+    {
+     "img": "img/1f342.webp",
+     "text": "秋",
+     "sub": "qiū",
+     "note": "秋天  qiū tiān",
+     "face": "text",
+     "sound": "qiū|qiū tiān",
+     "say": [
+      "audio/2629ed898febc88f.mp3"
+     ],
+     "ask": [
+      "audio/2629ed898febc88f.mp3"
+     ],
+     "en": {
+      "note": "秋天  qiū tiān  ·  autumn",
+      "say": [
+       "audio/2629ed898febc88f.mp3",
+       "audio/6586adb34887df68.mp3"
+      ]
+     },
+     "id": "hz-time-1"
+    },
+    {
+     "img": "img/26c4.webp",
+     "text": "冬",
+     "sub": "dōng",
+     "note": "冬天  dōng tiān",
+     "face": "text",
+     "sound": "dōng|dōng tiān",
+     "say": [
+      "audio/802e794b7039d063.mp3"
+     ],
+     "ask": [
+      "audio/802e794b7039d063.mp3"
+     ],
+     "en": {
+      "note": "冬天  dōng tiān  ·  winter",
+      "say": [
+       "audio/802e794b7039d063.mp3",
+       "audio/dd103f2fcf5e30e5.mp3"
+      ]
+     },
+     "id": "hz-time-2"
+    },
+    {
+     "img": "img/1f31e.webp",
+     "text": "阳",
+     "sub": "yáng",
+     "note": "太阳  tài yáng",
+     "face": "text",
+     "sound": "yáng|tài yáng",
+     "say": [
+      "audio/9af60d4d1c072b40.mp3"
+     ],
+     "ask": [
+      "audio/9af60d4d1c072b40.mp3"
+     ],
+     "en": {
+      "note": "太阳  tài yáng  ·  sun",
+      "say": [
+       "audio/9af60d4d1c072b40.mp3",
+       "audio/34b6cd50294870cf.mp3"
+      ]
+     },
+     "id": "hz-time-3"
+    },
+    {
+     "img": "img/2601.webp",
+     "text": "阴",
+     "sub": "yīn",
+     "note": "阴天  yīn tiān",
+     "face": "text",
+     "sound": "yīn|yīn tiān",
+     "say": [
+      "audio/c5b06cd03d50ffd4.mp3"
+     ],
+     "ask": [
+      "audio/c5b06cd03d50ffd4.mp3"
+     ],
+     "en": {
+      "note": "阴天  yīn tiān  ·  cloudy",
+      "say": [
+       "audio/c5b06cd03d50ffd4.mp3",
+       "audio/781a66520ab4113b.mp3"
+      ]
+     },
+     "id": "hz-time-4"
+    },
+    {
+     "img": "img/1f326.webp",
+     "text": "气",
+     "sub": "qì",
+     "note": "天气  tiān qì",
+     "face": "text",
+     "sound": "qì|tiān qì",
+     "say": [
+      "audio/824535555d0da754.mp3"
+     ],
+     "ask": [
+      "audio/824535555d0da754.mp3"
+     ],
+     "en": {
+      "note": "天气  tiān qì  ·  weather",
+      "say": [
+       "audio/824535555d0da754.mp3",
+       "audio/57966e38e5a3e2fb.mp3"
+      ]
+     },
+     "id": "hz-time-5"
+    },
+    {
+     "img": "img/23f1.webp",
+     "text": "时",
+     "sub": "shí",
+     "note": "时间  shí jiān",
+     "face": "text",
+     "sound": "shí|shí jiān",
+     "say": [
+      "audio/54b37eb5e3f7fae8.mp3"
+     ],
+     "ask": [
+      "audio/54b37eb5e3f7fae8.mp3"
+     ],
+     "en": {
+      "note": "时间  shí jiān  ·  time",
+      "say": [
+       "audio/54b37eb5e3f7fae8.mp3",
+       "audio/cc198d337f3d649b.mp3"
+      ]
+     },
+     "id": "hz-time-6"
+    },
+    {
+     "img": "img/1f55b.webp",
+     "text": "午",
+     "sub": "wǔ",
+     "note": "中午  zhōng wǔ",
+     "face": "text",
+     "sound": "wǔ|zhōng wǔ",
+     "say": [
+      "audio/66ef66cf103bc94f.mp3"
+     ],
+     "ask": [
+      "audio/66ef66cf103bc94f.mp3"
+     ],
+     "en": {
+      "note": "中午  zhōng wǔ  ·  noon",
+      "say": [
+       "audio/66ef66cf103bc94f.mp3",
+       "audio/07c1804c9ff34011.mp3"
+      ]
+     },
+     "id": "hz-time-7"
+    },
+    {
+     "img": "img/231a.webp",
+     "text": "现",
+     "sub": "xiàn",
+     "note": "现在  xiàn zài",
+     "face": "text",
+     "sound": "xiàn|xiàn zài",
+     "say": [
+      "audio/1175691caf0cbad6.mp3"
+     ],
+     "ask": [
+      "audio/1175691caf0cbad6.mp3"
+     ],
+     "en": {
+      "note": "现在  xiàn zài  ·  now",
+      "say": [
+       "audio/1175691caf0cbad6.mp3",
+       "audio/8b8c27d6907a490e.mp3"
+      ]
+     },
+     "id": "hz-time-8"
+    },
+    {
+     "img": "img/1f4c6.webp",
+     "text": "每",
+     "sub": "měi",
+     "note": "每天  měi tiān",
+     "face": "text",
+     "sound": "měi|měi tiān",
+     "say": [
+      "audio/c5a92922de937a3c.mp3"
+     ],
+     "ask": [
+      "audio/c5a92922de937a3c.mp3"
+     ],
+     "en": {
+      "note": "每天  měi tiān  ·  every day",
+      "say": [
+       "audio/c5a92922de937a3c.mp3",
+       "audio/3b6a40ede9492afb.mp3"
+      ]
+     },
+     "id": "hz-time-9"
+    },
+    {
+     "img": "img/1f973.webp",
+     "text": "生",
+     "sub": "shēng",
+     "note": "生日  shēng rì",
+     "face": "text",
+     "sound": "shēng|shēng rì",
+     "say": [
+      "audio/65df3ca50916b32a.mp3"
+     ],
+     "ask": [
+      "audio/65df3ca50916b32a.mp3"
+     ],
+     "en": {
+      "note": "生日  shēng rì  ·  birthday",
+      "say": [
+       "audio/65df3ca50916b32a.mp3",
+       "audio/83311a3edfb7240d.mp3"
+      ]
+     },
+     "id": "hz-time-10"
+    },
+    {
+     "img": "img/1f947.webp",
+     "text": "先",
+     "sub": "xiān",
+     "note": "先后  xiān hòu",
+     "face": "text",
+     "sound": "xiān|xiān hòu",
+     "say": [
+      "audio/e5dd9abb1342b821.mp3"
+     ],
+     "ask": [
+      "audio/e5dd9abb1342b821.mp3"
+     ],
+     "en": {
+      "note": "先后  xiān hòu  ·  first",
+      "say": [
+       "audio/e5dd9abb1342b821.mp3",
+       "audio/85d3244e47e2dd27.mp3"
+      ]
+     },
+     "id": "hz-time-11"
+    },
+    {
+     "img": "img/23f3.webp",
+     "text": "才",
+     "sub": "cái",
+     "note": "刚才  gāng cái",
+     "face": "text",
+     "sound": "cái|gāng cái",
+     "say": [
+      "audio/b69de7fbfa2ab98c.mp3"
+     ],
+     "ask": [
+      "audio/b69de7fbfa2ab98c.mp3"
+     ],
+     "en": {
+      "note": "刚才  gāng cái  ·  just now",
+      "say": [
+       "audio/b69de7fbfa2ab98c.mp3",
+       "audio/a190451c978d26f8.mp3"
+      ]
+     },
+     "id": "hz-time-12"
+    },
+    {
+     "img": "img/1f44b.webp",
+     "text": "再",
+     "sub": "zài",
+     "note": "再见  zài jiàn",
+     "face": "text",
+     "sound": "zài|zài jiàn",
+     "say": [
+      "audio/afcaa1ff5c2206b3.mp3"
+     ],
+     "ask": [
+      "audio/afcaa1ff5c2206b3.mp3"
+     ],
+     "en": {
+      "note": "再见  zài jiàn  ·  bye",
+      "say": [
+       "audio/afcaa1ff5c2206b3.mp3",
+       "audio/ddc4eab80ca881fd.mp3"
+      ]
+     },
+     "id": "hz-time-13"
+    },
+    {
+     "img": "img/1f501.webp",
+     "text": "又",
+     "sub": "yòu",
+     "note": "又来了  yòu lái le",
+     "face": "text",
+     "sound": "yòu|yòu lái le",
+     "say": [
+      "audio/a49a0b9804f66e96.mp3"
+     ],
+     "ask": [
+      "audio/a49a0b9804f66e96.mp3"
+     ],
+     "en": {
+      "note": "又来了  yòu lái le  ·  again",
+      "say": [
+       "audio/a49a0b9804f66e96.mp3",
+       "audio/0ea230536125072d.mp3"
+      ]
+     },
+     "id": "hz-time-14"
+    },
+    {
+     "img": "img/1f502.webp",
+     "text": "次",
+     "sub": "cì",
+     "note": "一次  yí cì",
+     "face": "text",
+     "sound": "cì|yí cì",
+     "say": [
+      "audio/cd0741bfab73310e.mp3"
+     ],
+     "ask": [
+      "audio/cd0741bfab73310e.mp3"
+     ],
+     "en": {
+      "note": "一次  yí cì  ·  once",
+      "say": [
+       "audio/cd0741bfab73310e.mp3",
+       "audio/1da6ec79f78130f2.mp3"
+      ]
+     },
+     "id": "hz-time-15"
+    }
+   ],
+   "iconText": "春秋冬"
   },
   {
    "id": "hz-body",
@@ -6187,6 +6768,50 @@
       ]
      },
      "id": "hz-body-15"
+    },
+    {
+     "img": "img/1f91a.webp",
+     "text": "皮",
+     "sub": "pí",
+     "note": "皮肤  pí fū",
+     "face": "text",
+     "sound": "pí|pí fū",
+     "say": [
+      "audio/f9c47d13d82debcf.mp3"
+     ],
+     "ask": [
+      "audio/f9c47d13d82debcf.mp3"
+     ],
+     "en": {
+      "note": "皮肤  pí fū  ·  skin",
+      "say": [
+       "audio/f9c47d13d82debcf.mp3",
+       "audio/bb973103c17a57cb.mp3"
+      ]
+     },
+     "id": "hz-body-16"
+    },
+    {
+     "img": "img/1f4aa.webp",
+     "text": "力",
+     "sub": "lì",
+     "note": "力气  lì qi",
+     "face": "text",
+     "sound": "lì|lì qi",
+     "say": [
+      "audio/58f347a51682d017.mp3"
+     ],
+     "ask": [
+      "audio/58f347a51682d017.mp3"
+     ],
+     "en": {
+      "note": "力气  lì qi  ·  strength",
+      "say": [
+       "audio/58f347a51682d017.mp3",
+       "audio/325c8ad640615145.mp3"
+      ]
+     },
+     "id": "hz-body-17"
     }
    ],
    "iconText": "人口手"
@@ -6548,9 +7173,305 @@
       ]
      },
      "id": "hz-family-15"
+    },
+    {
+     "img": "img/1f466.webp",
+     "text": "儿",
+     "sub": "ér",
+     "note": "儿子  ér zi",
+     "face": "text",
+     "sound": "ér|ér zi",
+     "say": [
+      "audio/39b58ec3f6d27260.mp3"
+     ],
+     "ask": [
+      "audio/39b58ec3f6d27260.mp3"
+     ],
+     "en": {
+      "note": "儿子  ér zi  ·  son",
+      "say": [
+       "audio/39b58ec3f6d27260.mp3",
+       "audio/852845be41a15b6c.mp3"
+      ]
+     },
+     "id": "hz-family-16"
     }
    ],
    "iconText": "爸妈我"
+  },
+  {
+   "id": "hz-people",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "People",
+   "titleZh": "人物",
+   "items": [
+    {
+     "img": "img/1f467.webp",
+     "text": "孩",
+     "sub": "hái",
+     "note": "女孩  nǚ hái",
+     "face": "text",
+     "sound": "hái|nǚ hái",
+     "say": [
+      "audio/0d8181b58d6ee8c3.mp3"
+     ],
+     "ask": [
+      "audio/0d8181b58d6ee8c3.mp3"
+     ],
+     "en": {
+      "note": "女孩  nǚ hái  ·  girl",
+      "say": [
+       "audio/0d8181b58d6ee8c3.mp3",
+       "audio/44e6c1287a2e578e.mp3"
+      ]
+     },
+     "id": "hz-people-0"
+    },
+    {
+     "img": "img/1f91d.webp",
+     "text": "朋",
+     "sub": "péng",
+     "note": "朋友  péng you",
+     "face": "text",
+     "sound": "péng|péng you",
+     "say": [
+      "audio/e445a05b04c424e4.mp3"
+     ],
+     "ask": [
+      "audio/e445a05b04c424e4.mp3"
+     ],
+     "en": {
+      "note": "朋友  péng you  ·  friend",
+      "say": [
+       "audio/e445a05b04c424e4.mp3",
+       "audio/ba2582f14f0d321d.mp3"
+      ]
+     },
+     "id": "hz-people-1"
+    },
+    {
+     "img": "img/1f9d1-200d-1f3eb.webp",
+     "text": "师",
+     "sub": "shī",
+     "note": "老师  lǎo shī",
+     "face": "text",
+     "sound": "shī|lǎo shī",
+     "say": [
+      "audio/47d1aced56fc098d.mp3"
+     ],
+     "ask": [
+      "audio/47d1aced56fc098d.mp3"
+     ],
+     "en": {
+      "note": "老师  lǎo shī  ·  teacher",
+      "say": [
+       "audio/47d1aced56fc098d.mp3",
+       "audio/51b8a397c0e2b27a.mp3"
+      ]
+     },
+     "id": "hz-people-2"
+    },
+    {
+     "img": "img/1f9d1-200d-2695-fe0f.webp",
+     "text": "医",
+     "sub": "yī",
+     "note": "医生  yī shēng",
+     "face": "text",
+     "sound": "yī|yī shēng",
+     "say": [
+      "audio/c515e1fd1755df42.mp3"
+     ],
+     "ask": [
+      "audio/c515e1fd1755df42.mp3"
+     ],
+     "en": {
+      "note": "医生  yī shēng  ·  doctor",
+      "say": [
+       "audio/c515e1fd1755df42.mp3",
+       "audio/9c7cae251caac9aa.mp3"
+      ]
+     },
+     "id": "hz-people-3"
+    },
+    {
+     "img": "img/1f477.webp",
+     "text": "工",
+     "sub": "gōng",
+     "note": "工人  gōng rén",
+     "face": "text",
+     "sound": "gōng|gōng rén",
+     "say": [
+      "audio/636f082f9874af0e.mp3"
+     ],
+     "ask": [
+      "audio/636f082f9874af0e.mp3"
+     ],
+     "en": {
+      "note": "工人  gōng rén  ·  worker",
+      "say": [
+       "audio/636f082f9874af0e.mp3",
+       "audio/9249d768a7718c78.mp3"
+      ]
+     },
+     "id": "hz-people-4"
+    },
+    {
+     "img": "img/1f9d1-200d-1f33e.webp",
+     "text": "农",
+     "sub": "nóng",
+     "note": "农民  nóng mín",
+     "face": "text",
+     "sound": "nóng|nóng mín",
+     "say": [
+      "audio/20e947b73dc93cc8.mp3"
+     ],
+     "ask": [
+      "audio/20e947b73dc93cc8.mp3"
+     ],
+     "en": {
+      "note": "农民  nóng mín  ·  farmer",
+      "say": [
+       "audio/20e947b73dc93cc8.mp3",
+       "audio/0d3968dcc3b9832a.mp3"
+      ]
+     },
+     "id": "hz-people-5"
+    },
+    {
+     "img": "img/1fa96.webp",
+     "text": "军",
+     "sub": "jūn",
+     "note": "军人  jūn rén",
+     "face": "text",
+     "sound": "jūn|jūn rén",
+     "say": [
+      "audio/30201d8166f7174f.mp3"
+     ],
+     "ask": [
+      "audio/30201d8166f7174f.mp3"
+     ],
+     "en": {
+      "note": "军人  jūn rén  ·  soldier",
+      "say": [
+       "audio/30201d8166f7174f.mp3",
+       "audio/8c33cb4d0a8abfe0.mp3"
+      ]
+     },
+     "id": "hz-people-6"
+    },
+    {
+     "img": "img/1f934.webp",
+     "text": "王",
+     "sub": "wáng",
+     "note": "国王  guó wáng",
+     "face": "text",
+     "sound": "wáng|guó wáng",
+     "say": [
+      "audio/dad9d67d47f16824.mp3"
+     ],
+     "ask": [
+      "audio/dad9d67d47f16824.mp3"
+     ],
+     "en": {
+      "note": "国王  guó wáng  ·  king",
+      "say": [
+       "audio/dad9d67d47f16824.mp3",
+       "audio/fd696aeb58216610.mp3"
+      ]
+     },
+     "id": "hz-people-7"
+    },
+    {
+     "img": "img/1f465.webp",
+     "text": "民",
+     "sub": "mín",
+     "note": "人民  rén mín",
+     "face": "text",
+     "sound": "mín|rén mín",
+     "say": [
+      "audio/ec514c4fbaba5696.mp3"
+     ],
+     "ask": [
+      "audio/ec514c4fbaba5696.mp3"
+     ],
+     "en": {
+      "note": "人民  rén mín  ·  people",
+      "say": [
+       "audio/ec514c4fbaba5696.mp3",
+       "audio/959f37fde783fb63.mp3"
+      ]
+     },
+     "id": "hz-people-8"
+    },
+    {
+     "img": "img/1fa9e.webp",
+     "text": "自",
+     "sub": "zì",
+     "note": "自己  zì jǐ",
+     "face": "text",
+     "sound": "zì jǐ",
+     "say": [
+      "audio/347a96bf31810475.mp3"
+     ],
+     "ask": [
+      "audio/347a96bf31810475.mp3"
+     ],
+     "en": {
+      "note": "自己  zì jǐ  ·  myself",
+      "say": [
+       "audio/347a96bf31810475.mp3",
+       "audio/617dc9b17b54c9b5.mp3"
+      ]
+     },
+     "id": "hz-people-9"
+    },
+    {
+     "img": "img/1fa9e.webp",
+     "text": "己",
+     "sub": "jǐ",
+     "note": "自己  zì jǐ",
+     "face": "text",
+     "sound": "zì jǐ",
+     "say": [
+      "audio/347a96bf31810475.mp3"
+     ],
+     "ask": [
+      "audio/347a96bf31810475.mp3"
+     ],
+     "en": {
+      "note": "自己  zì jǐ  ·  myself",
+      "say": [
+       "audio/347a96bf31810475.mp3",
+       "audio/617dc9b17b54c9b5.mp3"
+      ]
+     },
+     "id": "hz-people-10"
+    },
+    {
+     "img": "img/1f478.webp",
+     "text": "主",
+     "sub": "zhǔ",
+     "note": "公主  gōng zhǔ",
+     "face": "text",
+     "sound": "zhǔ|gōng zhǔ",
+     "say": [
+      "audio/46d79078a9e60fd5.mp3"
+     ],
+     "ask": [
+      "audio/46d79078a9e60fd5.mp3"
+     ],
+     "en": {
+      "note": "公主  gōng zhǔ  ·  princess",
+      "say": [
+       "audio/46d79078a9e60fd5.mp3",
+       "audio/89c9c9d89eaab29d.mp3"
+      ]
+     },
+     "id": "hz-people-11"
+    }
+   ],
+   "iconText": "师医工"
   },
   {
    "id": "hz-animals",
@@ -6910,6 +7831,50 @@
       ]
      },
      "id": "hz-animals-15"
+    },
+    {
+     "img": "img/1f41a.webp",
+     "text": "贝",
+     "sub": "bèi",
+     "note": "贝壳  bèi ké",
+     "face": "text",
+     "sound": "bèi|bèi ké",
+     "say": [
+      "audio/0f95364e0904ed39.mp3"
+     ],
+     "ask": [
+      "audio/0f95364e0904ed39.mp3"
+     ],
+     "en": {
+      "note": "贝壳  bèi ké  ·  shell",
+      "say": [
+       "audio/0f95364e0904ed39.mp3",
+       "audio/5837c448c2075f3b.mp3"
+      ]
+     },
+     "id": "hz-animals-16"
+    },
+    {
+     "img": "img/1fab6.webp",
+     "text": "羽",
+     "sub": "yǔ",
+     "note": "羽毛  yǔ máo",
+     "face": "text",
+     "sound": "yǔ|yǔ máo",
+     "say": [
+      "audio/57cf77c88816cdee.mp3"
+     ],
+     "ask": [
+      "audio/57cf77c88816cdee.mp3"
+     ],
+     "en": {
+      "note": "羽毛  yǔ máo  ·  feather",
+      "say": [
+       "audio/57cf77c88816cdee.mp3",
+       "audio/22d63cd081dc8e12.mp3"
+      ]
+     },
+     "id": "hz-animals-17"
     }
    ],
    "iconText": "牛羊马"
@@ -7825,6 +8790,192 @@
    "iconText": "大小上"
   },
   {
+   "id": "hz-places",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Places",
+   "titleZh": "地方",
+   "items": [
+    {
+     "img": "img/1f30f.webp",
+     "text": "国",
+     "sub": "guó",
+     "note": "中国  zhōng guó",
+     "face": "text",
+     "sound": "guó|zhōng guó",
+     "say": [
+      "audio/e05c518555af2037.mp3"
+     ],
+     "ask": [
+      "audio/e05c518555af2037.mp3"
+     ],
+     "en": {
+      "note": "中国  zhōng guó  ·  China",
+      "say": [
+       "audio/e05c518555af2037.mp3",
+       "audio/2a2fa7be90e26946.mp3"
+      ]
+     },
+     "id": "hz-places-0"
+    },
+    {
+     "img": "img/1f3ef.webp",
+     "text": "京",
+     "sub": "jīng",
+     "note": "北京  běi jīng",
+     "face": "text",
+     "sound": "jīng|běi jīng",
+     "say": [
+      "audio/75ceda1a1a761371.mp3"
+     ],
+     "ask": [
+      "audio/75ceda1a1a761371.mp3"
+     ],
+     "en": {
+      "note": "北京  běi jīng  ·  Beijing",
+      "say": [
+       "audio/75ceda1a1a761371.mp3",
+       "audio/657c67e773468d9a.mp3"
+      ]
+     },
+     "id": "hz-places-1"
+    },
+    {
+     "img": "img/1f3d9.webp",
+     "text": "市",
+     "sub": "shì",
+     "note": "城市  chéng shì",
+     "face": "text",
+     "sound": "shì|chéng shì",
+     "say": [
+      "audio/db112a4c40cfd416.mp3"
+     ],
+     "ask": [
+      "audio/db112a4c40cfd416.mp3"
+     ],
+     "en": {
+      "note": "城市  chéng shì  ·  city",
+      "say": [
+       "audio/db112a4c40cfd416.mp3",
+       "audio/386221139355e180.mp3"
+      ]
+     },
+     "id": "hz-places-2"
+    },
+    {
+     "img": "img/1f333.webp",
+     "text": "公",
+     "sub": "gōng",
+     "note": "公园  gōng yuán",
+     "face": "text",
+     "sound": "gōng|gōng yuán",
+     "say": [
+      "audio/a266eec6e65d77ab.mp3"
+     ],
+     "ask": [
+      "audio/a266eec6e65d77ab.mp3"
+     ],
+     "en": {
+      "note": "公园  gōng yuán  ·  park",
+      "say": [
+       "audio/a266eec6e65d77ab.mp3",
+       "audio/d3f944517feea942.mp3"
+      ]
+     },
+     "id": "hz-places-3"
+    },
+    {
+     "img": "img/26f2.webp",
+     "text": "广",
+     "sub": "guǎng",
+     "note": "广场  guǎng chǎng",
+     "face": "text",
+     "sound": "guǎng|guǎng chǎng",
+     "say": [
+      "audio/3997a69bb8ed6a7f.mp3"
+     ],
+     "ask": [
+      "audio/3997a69bb8ed6a7f.mp3"
+     ],
+     "en": {
+      "note": "广场  guǎng chǎng  ·  square",
+      "say": [
+       "audio/3997a69bb8ed6a7f.mp3",
+       "audio/bfcccd7c73ebee3f.mp3"
+      ]
+     },
+     "id": "hz-places-4"
+    },
+    {
+     "img": "img/1f3ed.webp",
+     "text": "厂",
+     "sub": "chǎng",
+     "note": "工厂  gōng chǎng",
+     "face": "text",
+     "sound": "chǎng|gōng chǎng",
+     "say": [
+      "audio/e5f77cb6e2dfd82b.mp3"
+     ],
+     "ask": [
+      "audio/e5f77cb6e2dfd82b.mp3"
+     ],
+     "en": {
+      "note": "工厂  gōng chǎng  ·  factory",
+      "say": [
+       "audio/e5f77cb6e2dfd82b.mp3",
+       "audio/80c9846a30ab1599.mp3"
+      ]
+     },
+     "id": "hz-places-5"
+    },
+    {
+     "img": "img/1f3ad.webp",
+     "text": "台",
+     "sub": "tái",
+     "note": "舞台  wǔ tái",
+     "face": "text",
+     "sound": "tái|wǔ tái",
+     "say": [
+      "audio/e8095e60dfe8e03b.mp3"
+     ],
+     "ask": [
+      "audio/e8095e60dfe8e03b.mp3"
+     ],
+     "en": {
+      "note": "舞台  wǔ tái  ·  stage",
+      "say": [
+       "audio/e8095e60dfe8e03b.mp3",
+       "audio/4c2b407c7e00e945.mp3"
+      ]
+     },
+     "id": "hz-places-6"
+    },
+    {
+     "img": "img/2194.webp",
+     "text": "边",
+     "sub": "biān",
+     "note": "旁边  páng biān",
+     "face": "text",
+     "sound": "biān|páng biān",
+     "say": [
+      "audio/ad61f6524f35fbf7.mp3"
+     ],
+     "ask": [
+      "audio/ad61f6524f35fbf7.mp3"
+     ],
+     "en": {
+      "note": "旁边  páng biān  ·  beside",
+      "say": [
+       "audio/ad61f6524f35fbf7.mp3",
+       "audio/0501bb3185f48425.mp3"
+      ]
+     },
+     "id": "hz-places-7"
+    }
+   ],
+   "iconText": "国京市"
+  },
+  {
    "id": "hz-things",
    "section": "hanzi",
    "kind": "hanzi",
@@ -8273,6 +9424,532 @@
     }
    ],
    "iconText": "门车书"
+  },
+  {
+   "id": "hz-things2",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "More things",
+   "titleZh": "东西二",
+   "items": [
+    {
+     "img": "img/1f52a.webp",
+     "text": "刀",
+     "sub": "dāo",
+     "note": "小刀  xiǎo dāo",
+     "face": "text",
+     "sound": "dāo|xiǎo dāo",
+     "say": [
+      "audio/ed278529299e2b81.mp3"
+     ],
+     "ask": [
+      "audio/ed278529299e2b81.mp3"
+     ],
+     "en": {
+      "note": "小刀  xiǎo dāo  ·  knife",
+      "say": [
+       "audio/ed278529299e2b81.mp3",
+       "audio/eaf4747cabf38a93.mp3"
+      ]
+     },
+     "id": "hz-things2-0"
+    },
+    {
+     "img": "img/1f9e3.webp",
+     "text": "巾",
+     "sub": "jīn",
+     "note": "围巾  wéi jīn",
+     "face": "text",
+     "sound": "jīn|wéi jīn",
+     "say": [
+      "audio/a44f54f0051d8dce.mp3"
+     ],
+     "ask": [
+      "audio/a44f54f0051d8dce.mp3"
+     ],
+     "en": {
+      "note": "围巾  wéi jīn  ·  scarf",
+      "say": [
+       "audio/a44f54f0051d8dce.mp3",
+       "audio/c8b721274862b072.mp3"
+      ]
+     },
+     "id": "hz-things2-1"
+    },
+    {
+     "img": "img/1f4f1.webp",
+     "text": "机",
+     "sub": "jī",
+     "note": "手机  shǒu jī",
+     "face": "text",
+     "sound": "jī|shǒu jī",
+     "say": [
+      "audio/acd5c8894cf868ee.mp3"
+     ],
+     "ask": [
+      "audio/acd5c8894cf868ee.mp3"
+     ],
+     "en": {
+      "note": "手机  shǒu jī  ·  phone",
+      "say": [
+       "audio/acd5c8894cf868ee.mp3",
+       "audio/66cc591075eddf3a.mp3"
+      ]
+     },
+     "id": "hz-things2-2"
+    },
+    {
+     "img": "img/1f3be.webp",
+     "text": "网",
+     "sub": "wǎng",
+     "note": "网球  wǎng qiú",
+     "face": "text",
+     "sound": "wǎng|wǎng qiú",
+     "say": [
+      "audio/a74f690cfe6e5f37.mp3"
+     ],
+     "ask": [
+      "audio/a74f690cfe6e5f37.mp3"
+     ],
+     "en": {
+      "note": "网球  wǎng qiú  ·  tennis",
+      "say": [
+       "audio/a74f690cfe6e5f37.mp3",
+       "audio/6ed0a78e13c6c163.mp3"
+      ]
+     },
+     "id": "hz-things2-3"
+    },
+    {
+     "img": "img/1f0cf.webp",
+     "text": "片",
+     "sub": "piàn",
+     "note": "卡片  kǎ piàn",
+     "face": "text",
+     "sound": "kǎ piàn",
+     "say": [
+      "audio/07dae5e752084c55.mp3"
+     ],
+     "ask": [
+      "audio/07dae5e752084c55.mp3"
+     ],
+     "en": {
+      "note": "卡片  kǎ piàn  ·  card",
+      "say": [
+       "audio/07dae5e752084c55.mp3",
+       "audio/79bc10e4f182d00f.mp3"
+      ]
+     },
+     "id": "hz-things2-4"
+    },
+    {
+     "img": "img/1f3ab.webp",
+     "text": "票",
+     "sub": "piào",
+     "note": "车票  chē piào",
+     "face": "text",
+     "sound": "piào|chē piào",
+     "say": [
+      "audio/8f3485971cbbdc38.mp3"
+     ],
+     "ask": [
+      "audio/8f3485971cbbdc38.mp3"
+     ],
+     "en": {
+      "note": "车票  chē piào  ·  ticket",
+      "say": [
+       "audio/8f3485971cbbdc38.mp3",
+       "audio/3ac19dbd9cbfb8f3.mp3"
+      ]
+     },
+     "id": "hz-things2-5"
+    },
+    {
+     "img": "img/1fa99.webp",
+     "text": "金",
+     "sub": "jīn",
+     "note": "金子  jīn zi",
+     "face": "text",
+     "sound": "jīn|jīn zi",
+     "say": [
+      "audio/083eb4312f958b57.mp3"
+     ],
+     "ask": [
+      "audio/083eb4312f958b57.mp3"
+     ],
+     "en": {
+      "note": "金子  jīn zi  ·  gold",
+      "say": [
+       "audio/083eb4312f958b57.mp3",
+       "audio/0b45401e30195183.mp3"
+      ]
+     },
+     "id": "hz-things2-6"
+    },
+    {
+     "img": "img/1fa9f.webp",
+     "text": "窗",
+     "sub": "chuāng",
+     "note": "窗户  chuāng hu",
+     "face": "text",
+     "sound": "chuāng|chuāng hu",
+     "say": [
+      "audio/7cbcbd8e172ab5f2.mp3"
+     ],
+     "ask": [
+      "audio/7cbcbd8e172ab5f2.mp3"
+     ],
+     "en": {
+      "note": "窗户  chuāng hu  ·  window",
+      "say": [
+       "audio/7cbcbd8e172ab5f2.mp3",
+       "audio/8e91f4ef187224dd.mp3"
+      ]
+     },
+     "id": "hz-things2-7"
+    },
+    {
+     "img": "img/1f514.webp",
+     "text": "声",
+     "sub": "shēng",
+     "note": "声音  shēng yīn",
+     "face": "text",
+     "sound": "shēng|shēng yīn",
+     "say": [
+      "audio/4d1cee5891105589.mp3"
+     ],
+     "ask": [
+      "audio/4d1cee5891105589.mp3"
+     ],
+     "en": {
+      "note": "声音  shēng yīn  ·  sound",
+      "say": [
+       "audio/4d1cee5891105589.mp3",
+       "audio/3f63b3f2d1f226d8.mp3"
+      ]
+     },
+     "id": "hz-things2-8"
+    },
+    {
+     "img": "img/1f4b4.webp",
+     "text": "元",
+     "sub": "yuán",
+     "note": "一元  yì yuán",
+     "face": "text",
+     "sound": "yuán|yì yuán",
+     "say": [
+      "audio/db94b249859448ac.mp3"
+     ],
+     "ask": [
+      "audio/db94b249859448ac.mp3"
+     ],
+     "en": {
+      "note": "一元  yì yuán  ·  yuan",
+      "say": [
+       "audio/db94b249859448ac.mp3",
+       "audio/9824d38f801f095c.mp3"
+      ]
+     },
+     "id": "hz-things2-9"
+    },
+    {
+     "img": "img/1f4d2.webp",
+     "text": "业",
+     "sub": "yè",
+     "note": "作业  zuò yè",
+     "face": "text",
+     "sound": "yè|zuò yè",
+     "say": [
+      "audio/f08a8129b0cc2943.mp3"
+     ],
+     "ask": [
+      "audio/f08a8129b0cc2943.mp3"
+     ],
+     "en": {
+      "note": "作业  zuò yè  ·  homework",
+      "say": [
+       "audio/f08a8129b0cc2943.mp3",
+       "audio/98567b2221eb308a.mp3"
+      ]
+     },
+     "id": "hz-things2-10"
+    },
+    {
+     "img": "img/260e.webp",
+     "text": "话",
+     "sub": "huà",
+     "note": "电话  diàn huà",
+     "face": "text",
+     "sound": "huà|diàn huà",
+     "say": [
+      "audio/936226fb3e4b6248.mp3"
+     ],
+     "ask": [
+      "audio/936226fb3e4b6248.mp3"
+     ],
+     "en": {
+      "note": "电话  diàn huà  ·  telephone",
+      "say": [
+       "audio/936226fb3e4b6248.mp3",
+       "audio/3d8cbfc8c22a90c5.mp3"
+      ]
+     },
+     "id": "hz-things2-11"
+    }
+   ],
+   "iconText": "刀票金"
+  },
+  {
+   "id": "hz-school",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "School",
+   "titleZh": "学校",
+   "items": [
+    {
+     "img": "img/1f3eb.webp",
+     "text": "校",
+     "sub": "xiào",
+     "note": "学校  xué xiào",
+     "face": "text",
+     "sound": "xué xiào",
+     "say": [
+      "audio/88f41d88d73f8964.mp3"
+     ],
+     "ask": [
+      "audio/88f41d88d73f8964.mp3"
+     ],
+     "en": {
+      "note": "学校  xué xiào  ·  school",
+      "say": [
+       "audio/88f41d88d73f8964.mp3",
+       "audio/fcfa5e9890c10691.mp3"
+      ]
+     },
+     "id": "hz-school-0"
+    },
+    {
+     "img": "img/1f9d1-200d-1f91d-200d-1f9d1.webp",
+     "text": "班",
+     "sub": "bān",
+     "note": "班级  bān jí",
+     "face": "text",
+     "sound": "bān|bān jí",
+     "say": [
+      "audio/f80ffbe280b2b5c2.mp3"
+     ],
+     "ask": [
+      "audio/f80ffbe280b2b5c2.mp3"
+     ],
+     "en": {
+      "note": "班级  bān jí  ·  class",
+      "say": [
+       "audio/f80ffbe280b2b5c2.mp3",
+       "audio/65f0f4a222e7506f.mp3"
+      ]
+     },
+     "id": "hz-school-1"
+    },
+    {
+     "img": "img/1f4da.webp",
+     "text": "课",
+     "sub": "kè",
+     "note": "上课  shàng kè",
+     "face": "text",
+     "sound": "kè|shàng kè",
+     "say": [
+      "audio/1414e08898c9c409.mp3"
+     ],
+     "ask": [
+      "audio/1414e08898c9c409.mp3"
+     ],
+     "en": {
+      "note": "上课  shàng kè  ·  lesson",
+      "say": [
+       "audio/1414e08898c9c409.mp3",
+       "audio/90bac00b9bd8f418.mp3"
+      ]
+     },
+     "id": "hz-school-2"
+    },
+    {
+     "img": "img/1f4dd.webp",
+     "text": "习",
+     "sub": "xí",
+     "note": "学习  xué xí",
+     "face": "text",
+     "sound": "xí|xué xí",
+     "say": [
+      "audio/ab2d892041168acd.mp3"
+     ],
+     "ask": [
+      "audio/ab2d892041168acd.mp3"
+     ],
+     "en": {
+      "note": "学习  xué xí  ·  study",
+      "say": [
+       "audio/ab2d892041168acd.mp3",
+       "audio/c455e0f21c98d853.mp3"
+      ]
+     },
+     "id": "hz-school-3"
+    },
+    {
+     "img": "img/2754.webp",
+     "text": "问",
+     "sub": "wèn",
+     "note": "问题  wèn tí",
+     "face": "text",
+     "sound": "wèn|wèn tí",
+     "say": [
+      "audio/7a7d030bd6a0c68e.mp3"
+     ],
+     "ask": [
+      "audio/7a7d030bd6a0c68e.mp3"
+     ],
+     "en": {
+      "note": "问题  wèn tí  ·  question",
+      "say": [
+       "audio/7a7d030bd6a0c68e.mp3",
+       "audio/914667b93314ca30.mp3"
+      ]
+     },
+     "id": "hz-school-4"
+    },
+    {
+     "img": "img/1f004.webp",
+     "text": "文",
+     "sub": "wén",
+     "note": "中文  zhōng wén",
+     "face": "text",
+     "sound": "wén|zhōng wén",
+     "say": [
+      "audio/821a64c4141f4d7a.mp3"
+     ],
+     "ask": [
+      "audio/821a64c4141f4d7a.mp3"
+     ],
+     "en": {
+      "note": "中文  zhōng wén  ·  Chinese",
+      "say": [
+       "audio/821a64c4141f4d7a.mp3",
+       "audio/77cd631a4b564223.mp3"
+      ]
+     },
+     "id": "hz-school-5"
+    },
+    {
+     "img": "img/1f524.webp",
+     "text": "语",
+     "sub": "yǔ",
+     "note": "英语  yīng yǔ",
+     "face": "text",
+     "sound": "yǔ|yīng yǔ",
+     "say": [
+      "audio/84eade39c803b5d6.mp3"
+     ],
+     "ask": [
+      "audio/84eade39c803b5d6.mp3"
+     ],
+     "en": {
+      "note": "英语  yīng yǔ  ·  English",
+      "say": [
+       "audio/84eade39c803b5d6.mp3",
+       "audio/2484ff64eee266d6.mp3"
+      ]
+     },
+     "id": "hz-school-6"
+    },
+    {
+     "img": "img/1f3b5.webp",
+     "text": "音",
+     "sub": "yīn",
+     "note": "音乐  yīn yuè",
+     "face": "text",
+     "sound": "yīn|yīn yuè",
+     "say": [
+      "audio/3d9c7f8abdeb73ca.mp3"
+     ],
+     "ask": [
+      "audio/3d9c7f8abdeb73ca.mp3"
+     ],
+     "en": {
+      "note": "音乐  yīn yuè  ·  music",
+      "say": [
+       "audio/3d9c7f8abdeb73ca.mp3",
+       "audio/a648b403acd408ff.mp3"
+      ]
+     },
+     "id": "hz-school-7"
+    },
+    {
+     "img": "img/1f4d4.webp",
+     "text": "册",
+     "sub": "cè",
+     "note": "画册  huà cè",
+     "face": "text",
+     "sound": "cè|huà cè",
+     "say": [
+      "audio/c4c097e48f34fcca.mp3"
+     ],
+     "ask": [
+      "audio/c4c097e48f34fcca.mp3"
+     ],
+     "en": {
+      "note": "画册  huà cè  ·  picture book",
+      "say": [
+       "audio/c4c097e48f34fcca.mp3",
+       "audio/f356b7a59b7ee5d7.mp3"
+      ]
+     },
+     "id": "hz-school-8"
+    },
+    {
+     "img": "img/1f4c3.webp",
+     "text": "页",
+     "sub": "yè",
+     "note": "一页  yí yè",
+     "face": "text",
+     "sound": "yè|yí yè",
+     "say": [
+      "audio/d0e0082284b63e5b.mp3"
+     ],
+     "ask": [
+      "audio/d0e0082284b63e5b.mp3"
+     ],
+     "en": {
+      "note": "一页  yí yè  ·  page",
+      "say": [
+       "audio/d0e0082284b63e5b.mp3",
+       "audio/af0ef9db8c1be18c.mp3"
+      ]
+     },
+     "id": "hz-school-9"
+    },
+    {
+     "img": "img/1f4cf.webp",
+     "text": "尺",
+     "sub": "chǐ",
+     "note": "尺子  chǐ zi",
+     "face": "text",
+     "sound": "chǐ|chǐ zi",
+     "say": [
+      "audio/ecd7258d50f7a9d5.mp3"
+     ],
+     "ask": [
+      "audio/ecd7258d50f7a9d5.mp3"
+     ],
+     "en": {
+      "note": "尺子  chǐ zi  ·  ruler",
+      "say": [
+       "audio/ecd7258d50f7a9d5.mp3",
+       "audio/d89fd4a8b99d80d7.mp3"
+      ]
+     },
+     "id": "hz-school-10"
+    }
+   ],
+   "iconText": "课校文"
   },
   {
    "id": "hz-actions",
@@ -8813,6 +10490,708 @@
    "iconText": "吃喝看"
   },
   {
+   "id": "hz-actions2",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "More actions",
+   "titleZh": "动作二",
+   "items": [
+    {
+     "img": "img/1f3d3.webp",
+     "text": "打",
+     "sub": "dǎ",
+     "note": "打球  dǎ qiú",
+     "face": "text",
+     "sound": "dǎ|dǎ qiú",
+     "say": [
+      "audio/b8ec14b91c82cdda.mp3"
+     ],
+     "ask": [
+      "audio/b8ec14b91c82cdda.mp3"
+     ],
+     "en": {
+      "note": "打球  dǎ qiú  ·  play ball",
+      "say": [
+       "audio/b8ec14b91c82cdda.mp3",
+       "audio/d13633d958bab2df.mp3"
+      ]
+     },
+     "id": "hz-actions2-0"
+    },
+    {
+     "img": "img/1f423.webp",
+     "text": "出",
+     "sub": "chū",
+     "note": "出来  chū lái",
+     "face": "text",
+     "sound": "chū|chū lái",
+     "say": [
+      "audio/10205b951932df97.mp3"
+     ],
+     "ask": [
+      "audio/10205b951932df97.mp3"
+     ],
+     "en": {
+      "note": "出来  chū lái  ·  come out",
+      "say": [
+       "audio/10205b951932df97.mp3",
+       "audio/04da5ada8a6cfc4a.mp3"
+      ]
+     },
+     "id": "hz-actions2-1"
+    },
+    {
+     "img": "img/1f6aa.webp",
+     "text": "进",
+     "sub": "jìn",
+     "note": "进来  jìn lái",
+     "face": "text",
+     "sound": "jìn|jìn lái",
+     "say": [
+      "audio/4bd336ca26cb31a0.mp3"
+     ],
+     "ask": [
+      "audio/4bd336ca26cb31a0.mp3"
+     ],
+     "en": {
+      "note": "进来  jìn lái  ·  come in",
+      "say": [
+       "audio/4bd336ca26cb31a0.mp3",
+       "audio/401b671cafcb24f0.mp3"
+      ]
+     },
+     "id": "hz-actions2-2"
+    },
+    {
+     "img": "img/1f3e1.webp",
+     "text": "回",
+     "sub": "huí",
+     "note": "回家  huí jiā",
+     "face": "text",
+     "sound": "huí|huí jiā",
+     "say": [
+      "audio/e21d398919379afd.mp3"
+     ],
+     "ask": [
+      "audio/e21d398919379afd.mp3"
+     ],
+     "en": {
+      "note": "回家  huí jiā  ·  go home",
+      "say": [
+       "audio/e21d398919379afd.mp3",
+       "audio/121fea7f5721aa2b.mp3"
+      ]
+     },
+     "id": "hz-actions2-3"
+    },
+    {
+     "img": "img/1f4cd.webp",
+     "text": "到",
+     "sub": "dào",
+     "note": "到了  dào le",
+     "face": "text",
+     "sound": "dào|dào le",
+     "say": [
+      "audio/35bc2d8e665d6db6.mp3"
+     ],
+     "ask": [
+      "audio/35bc2d8e665d6db6.mp3"
+     ],
+     "en": {
+      "note": "到了  dào le  ·  arrive",
+      "say": [
+       "audio/35bc2d8e665d6db6.mp3",
+       "audio/2a4ee75343e351c3.mp3"
+      ]
+     },
+     "id": "hz-actions2-4"
+    },
+    {
+     "img": "img/1f309.webp",
+     "text": "过",
+     "sub": "guò",
+     "note": "过河  guò hé",
+     "face": "text",
+     "sound": "guò|guò hé",
+     "say": [
+      "audio/18a1b2c40a150d3f.mp3"
+     ],
+     "ask": [
+      "audio/18a1b2c40a150d3f.mp3"
+     ],
+     "en": {
+      "note": "过河  guò hé  ·  cross",
+      "say": [
+       "audio/18a1b2c40a150d3f.mp3",
+       "audio/ac9f15451a689985.mp3"
+      ]
+     },
+     "id": "hz-actions2-5"
+    },
+    {
+     "img": "img/1f971.webp",
+     "text": "起",
+     "sub": "qǐ",
+     "note": "起来  qǐ lái",
+     "face": "text",
+     "sound": "qǐ|qǐ lái",
+     "say": [
+      "audio/bcab82e2d56fe34b.mp3"
+     ],
+     "ask": [
+      "audio/bcab82e2d56fe34b.mp3"
+     ],
+     "en": {
+      "note": "起来  qǐ lái  ·  get up",
+      "say": [
+       "audio/bcab82e2d56fe34b.mp3",
+       "audio/71a6cbf010bcc608.mp3"
+      ]
+     },
+     "id": "hz-actions2-6"
+    },
+    {
+     "img": "img/1f9e5.webp",
+     "text": "穿",
+     "sub": "chuān",
+     "note": "穿衣  chuān yī",
+     "face": "text",
+     "sound": "chuān|chuān yī",
+     "say": [
+      "audio/f6a490eeb6de6772.mp3"
+     ],
+     "ask": [
+      "audio/f6a490eeb6de6772.mp3"
+     ],
+     "en": {
+      "note": "穿衣  chuān yī  ·  get dressed",
+      "say": [
+       "audio/f6a490eeb6de6772.mp3",
+       "audio/e75a5b71369c0cea.mp3"
+      ]
+     },
+     "id": "hz-actions2-7"
+    },
+    {
+     "img": "img/1f680.webp",
+     "text": "发",
+     "sub": "fā",
+     "note": "出发  chū fā",
+     "face": "text",
+     "sound": "chū fā",
+     "say": [
+      "audio/c6cffe25323b85f5.mp3"
+     ],
+     "ask": [
+      "audio/c6cffe25323b85f5.mp3"
+     ],
+     "en": {
+      "note": "出发  chū fā  ·  set off",
+      "say": [
+       "audio/c6cffe25323b85f5.mp3",
+       "audio/2a2e25cd8a429d22.mp3"
+      ]
+     },
+     "id": "hz-actions2-8"
+    },
+    {
+     "img": "img/1fa81.webp",
+     "text": "放",
+     "sub": "fàng",
+     "note": "放风筝  fàng fēng zheng",
+     "face": "text",
+     "sound": "fàng|fàng fēng zheng",
+     "say": [
+      "audio/b95824307bec09eb.mp3"
+     ],
+     "ask": [
+      "audio/b95824307bec09eb.mp3"
+     ],
+     "en": {
+      "note": "放风筝  fàng fēng zheng  ·  fly (a kite)",
+      "say": [
+       "audio/b95824307bec09eb.mp3",
+       "audio/e8bce2983307535a.mp3"
+      ]
+     },
+     "id": "hz-actions2-9"
+    },
+    {
+     "img": "img/1f932.webp",
+     "text": "给",
+     "sub": "gěi",
+     "note": "给你  gěi nǐ",
+     "face": "text",
+     "sound": "gěi nǐ",
+     "say": [
+      "audio/f1953210ab320159.mp3"
+     ],
+     "ask": [
+      "audio/f1953210ab320159.mp3"
+     ],
+     "en": {
+      "note": "给你  gěi nǐ  ·  give",
+      "say": [
+       "audio/f1953210ab320159.mp3",
+       "audio/cb00c4a42c68b413.mp3"
+      ]
+     },
+     "id": "hz-actions2-10"
+    },
+    {
+     "img": "img/2795.webp",
+     "text": "加",
+     "sub": "jiā",
+     "note": "加一  jiā yī",
+     "face": "text",
+     "sound": "jiā|jiā yī",
+     "say": [
+      "audio/ed075903057cbc03.mp3"
+     ],
+     "ask": [
+      "audio/ed075903057cbc03.mp3"
+     ],
+     "en": {
+      "note": "加一  jiā yī  ·  add",
+      "say": [
+       "audio/ed075903057cbc03.mp3",
+       "audio/730e48b809b1c6e0.mp3"
+      ]
+     },
+     "id": "hz-actions2-11"
+    },
+    {
+     "img": "img/1f441.webp",
+     "text": "见",
+     "sub": "jiàn",
+     "note": "看见  kàn jiàn",
+     "face": "text",
+     "sound": "jiàn|kàn jiàn",
+     "say": [
+      "audio/d0c79e15cb2aa068.mp3"
+     ],
+     "ask": [
+      "audio/d0c79e15cb2aa068.mp3"
+     ],
+     "en": {
+      "note": "看见  kàn jiàn  ·  see",
+      "say": [
+       "audio/d0c79e15cb2aa068.mp3",
+       "audio/1bcffe4327c9f154.mp3"
+      ]
+     },
+     "id": "hz-actions2-12"
+    },
+    {
+     "img": "img/1f4e3.webp",
+     "text": "叫",
+     "sub": "jiào",
+     "note": "叫我  jiào wǒ",
+     "face": "text",
+     "sound": "jiào|jiào wǒ",
+     "say": [
+      "audio/4dcb99de04b7081a.mp3"
+     ],
+     "ask": [
+      "audio/4dcb99de04b7081a.mp3"
+     ],
+     "en": {
+      "note": "叫我  jiào wǒ  ·  call",
+      "say": [
+       "audio/4dcb99de04b7081a.mp3",
+       "audio/b133472d0db77485.mp3"
+      ]
+     },
+     "id": "hz-actions2-13"
+    },
+    {
+     "img": "img/1f917.webp",
+     "text": "交",
+     "sub": "jiāo",
+     "note": "交朋友  jiāo péng you",
+     "face": "text",
+     "sound": "jiāo|jiāo péng you",
+     "say": [
+      "audio/9e9e62209fc13a6e.mp3"
+     ],
+     "ask": [
+      "audio/9e9e62209fc13a6e.mp3"
+     ],
+     "en": {
+      "note": "交朋友  jiāo péng you  ·  make friends",
+      "say": [
+       "audio/9e9e62209fc13a6e.mp3",
+       "audio/a2c9bdff19965574.mp3"
+      ]
+     },
+     "id": "hz-actions2-14"
+    }
+   ],
+   "iconText": "出进回"
+  },
+  {
+   "id": "hz-actions3",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Doing things",
+   "titleZh": "做事",
+   "items": [
+    {
+     "img": "img/1f373.webp",
+     "text": "做",
+     "sub": "zuò",
+     "note": "做饭  zuò fàn",
+     "face": "text",
+     "sound": "zuò|zuò fàn",
+     "say": [
+      "audio/2db0dcac8673467f.mp3"
+     ],
+     "ask": [
+      "audio/2db0dcac8673467f.mp3"
+     ],
+     "en": {
+      "note": "做饭  zuò fàn  ·  cook",
+      "say": [
+       "audio/2db0dcac8673467f.mp3",
+       "audio/16f31253e8b6abb7.mp3"
+      ]
+     },
+     "id": "hz-actions3-0"
+    },
+    {
+     "img": "img/1f4bc.webp",
+     "text": "作",
+     "sub": "zuò",
+     "note": "工作  gōng zuò",
+     "face": "text",
+     "sound": "zuò|gōng zuò",
+     "say": [
+      "audio/f051093b2b69488e.mp3"
+     ],
+     "ask": [
+      "audio/f051093b2b69488e.mp3"
+     ],
+     "en": {
+      "note": "工作  gōng zuò  ·  work",
+      "say": [
+       "audio/f051093b2b69488e.mp3",
+       "audio/c5f48f22fb9b5236.mp3"
+      ]
+     },
+     "id": "hz-actions3-1"
+    },
+    {
+     "img": "img/1f9f9.webp",
+     "text": "干",
+     "sub": "gàn",
+     "note": "干活  gàn huó",
+     "face": "text",
+     "sound": "gàn huó",
+     "say": [
+      "audio/006000a993323240.mp3"
+     ],
+     "ask": [
+      "audio/006000a993323240.mp3"
+     ],
+     "en": {
+      "note": "干活  gàn huó  ·  do work",
+      "say": [
+       "audio/006000a993323240.mp3",
+       "audio/4cca246f2ec7812a.mp3"
+      ]
+     },
+     "id": "hz-actions3-2"
+    },
+    {
+     "img": "img/1f6e0.webp",
+     "text": "办",
+     "sub": "bàn",
+     "note": "办法  bàn fǎ",
+     "face": "text",
+     "sound": "bàn|bàn fǎ",
+     "say": [
+      "audio/9d04f377bd9e4717.mp3"
+     ],
+     "ask": [
+      "audio/9d04f377bd9e4717.mp3"
+     ],
+     "en": {
+      "note": "办法  bàn fǎ  ·  way (to do it)",
+      "say": [
+       "audio/9d04f377bd9e4717.mp3",
+       "audio/d0f3c0c72190c0ca.mp3"
+      ]
+     },
+     "id": "hz-actions3-3"
+    },
+    {
+     "img": "img/1f58a.webp",
+     "text": "用",
+     "sub": "yòng",
+     "note": "用笔  yòng bǐ",
+     "face": "text",
+     "sound": "yòng|yòng bǐ",
+     "say": [
+      "audio/586d735f15b76adf.mp3"
+     ],
+     "ask": [
+      "audio/586d735f15b76adf.mp3"
+     ],
+     "en": {
+      "note": "用笔  yòng bǐ  ·  use",
+      "say": [
+       "audio/586d735f15b76adf.mp3",
+       "audio/2badb4514e5a57c8.mp3"
+      ]
+     },
+     "id": "hz-actions3-4"
+    },
+    {
+     "img": "img/1f526.webp",
+     "text": "找",
+     "sub": "zhǎo",
+     "note": "找到  zhǎo dào",
+     "face": "text",
+     "sound": "zhǎo|zhǎo dào",
+     "say": [
+      "audio/5aba4958a45ec07c.mp3"
+     ],
+     "ask": [
+      "audio/5aba4958a45ec07c.mp3"
+     ],
+     "en": {
+      "note": "找到  zhǎo dào  ·  find",
+      "say": [
+       "audio/5aba4958a45ec07c.mp3",
+       "audio/a2195ff7ad489be9.mp3"
+      ]
+     },
+     "id": "hz-actions3-5"
+    },
+    {
+     "img": "img/1f36d.webp",
+     "text": "要",
+     "sub": "yào",
+     "note": "我要  wǒ yào",
+     "face": "text",
+     "sound": "wǒ yào",
+     "say": [
+      "audio/93a2c53045ccb890.mp3"
+     ],
+     "ask": [
+      "audio/93a2c53045ccb890.mp3"
+     ],
+     "en": {
+      "note": "我要  wǒ yào  ·  want",
+      "say": [
+       "audio/93a2c53045ccb890.mp3",
+       "audio/e841becf797c20ac.mp3"
+      ]
+     },
+     "id": "hz-actions3-6"
+    },
+    {
+     "img": "img/1f9e0.webp",
+     "text": "知",
+     "sub": "zhī",
+     "note": "知道  zhī dao",
+     "face": "text",
+     "sound": "zhī|zhī dao",
+     "say": [
+      "audio/eeb9ed591a3ba7c5.mp3"
+     ],
+     "ask": [
+      "audio/eeb9ed591a3ba7c5.mp3"
+     ],
+     "en": {
+      "note": "知道  zhī dao  ·  know",
+      "say": [
+       "audio/eeb9ed591a3ba7c5.mp3",
+       "audio/46de98fc38ac7b8d.mp3"
+      ]
+     },
+     "id": "hz-actions3-7"
+    },
+    {
+     "img": "img/1f3d8.webp",
+     "text": "住",
+     "sub": "zhù",
+     "note": "住在  zhù zài",
+     "face": "text",
+     "sound": "zhù|zhù zài",
+     "say": [
+      "audio/896e866685bac865.mp3"
+     ],
+     "ask": [
+      "audio/896e866685bac865.mp3"
+     ],
+     "en": {
+      "note": "住在  zhù zài  ·  live",
+      "say": [
+       "audio/896e866685bac865.mp3",
+       "audio/6492c1c806a7eb51.mp3"
+      ]
+     },
+     "id": "hz-actions3-8"
+    },
+    {
+     "img": "img/1f482.webp",
+     "text": "立",
+     "sub": "lì",
+     "note": "立正  lì zhèng",
+     "face": "text",
+     "sound": "lì|lì zhèng",
+     "say": [
+      "audio/42b185864a5aca9a.mp3"
+     ],
+     "ask": [
+      "audio/42b185864a5aca9a.mp3"
+     ],
+     "en": {
+      "note": "立正  lì zhèng  ·  stand straight",
+      "say": [
+       "audio/42b185864a5aca9a.mp3",
+       "audio/a731fd456e55d504.mp3"
+      ]
+     },
+     "id": "hz-actions3-9"
+    },
+    {
+     "img": "img/1f938.webp",
+     "text": "动",
+     "sub": "dòng",
+     "note": "运动  yùn dòng",
+     "face": "text",
+     "sound": "dòng|yùn dòng",
+     "say": [
+      "audio/07276b3329ca3540.mp3"
+     ],
+     "ask": [
+      "audio/07276b3329ca3540.mp3"
+     ],
+     "en": {
+      "note": "运动  yùn dòng  ·  exercise",
+      "say": [
+       "audio/07276b3329ca3540.mp3",
+       "audio/3272d2042b3c332a.mp3"
+      ]
+     },
+     "id": "hz-actions3-10"
+    },
+    {
+     "img": "img/1f4d5.webp",
+     "text": "合",
+     "sub": "hé",
+     "note": "合上  hé shàng",
+     "face": "text",
+     "sound": "hé|hé shàng",
+     "say": [
+      "audio/fa60545fd940ef25.mp3"
+     ],
+     "ask": [
+      "audio/fa60545fd940ef25.mp3"
+     ],
+     "en": {
+      "note": "合上  hé shàng  ·  close",
+      "say": [
+       "audio/fa60545fd940ef25.mp3",
+       "audio/9081cb31081a11c9.mp3"
+      ]
+     },
+     "id": "hz-actions3-11"
+    },
+    {
+     "img": "img/2702.webp",
+     "text": "分",
+     "sub": "fēn",
+     "note": "分开  fēn kāi",
+     "face": "text",
+     "sound": "fēn kāi",
+     "say": [
+      "audio/2d215c5a37489f86.mp3"
+     ],
+     "ask": [
+      "audio/2d215c5a37489f86.mp3"
+     ],
+     "en": {
+      "note": "分开  fēn kāi  ·  split",
+      "say": [
+       "audio/2d215c5a37489f86.mp3",
+       "audio/c5c30002d40114aa.mp3"
+      ]
+     },
+     "id": "hz-actions3-12"
+    },
+    {
+     "img": "img/1f4ba.webp",
+     "text": "让",
+     "sub": "ràng",
+     "note": "让座  ràng zuò",
+     "face": "text",
+     "sound": "ràng|ràng zuò",
+     "say": [
+      "audio/4fce34f9d82b01ca.mp3"
+     ],
+     "ask": [
+      "audio/4fce34f9d82b01ca.mp3"
+     ],
+     "en": {
+      "note": "让座  ràng zuò  ·  give a seat",
+      "say": [
+       "audio/4fce34f9d82b01ca.mp3",
+       "audio/d9175afb8677547b.mp3"
+      ]
+     },
+     "id": "hz-actions3-13"
+    },
+    {
+     "img": "img/1f3c6.webp",
+     "text": "成",
+     "sub": "chéng",
+     "note": "成功  chéng gōng",
+     "face": "text",
+     "sound": "chéng|chéng gōng",
+     "say": [
+      "audio/1bdec4003b2c239a.mp3"
+     ],
+     "ask": [
+      "audio/1bdec4003b2c239a.mp3"
+     ],
+     "en": {
+      "note": "成功  chéng gōng  ·  succeed",
+      "say": [
+       "audio/1bdec4003b2c239a.mp3",
+       "audio/e6959c9d9b2f46e5.mp3"
+      ]
+     },
+     "id": "hz-actions3-14"
+    },
+    {
+     "img": "img/1f643.webp",
+     "text": "反",
+     "sub": "fǎn",
+     "note": "反面  fǎn miàn",
+     "face": "text",
+     "sound": "fǎn|fǎn miàn",
+     "say": [
+      "audio/47c75e2cb6617cd6.mp3"
+     ],
+     "ask": [
+      "audio/47c75e2cb6617cd6.mp3"
+     ],
+     "en": {
+      "note": "反面  fǎn miàn  ·  back side",
+      "say": [
+       "audio/47c75e2cb6617cd6.mp3",
+       "audio/d45d52e391bf8451.mp3"
+      ]
+     },
+     "id": "hz-actions3-15"
+    }
+   ],
+   "iconText": "做用找"
+  },
+  {
    "id": "hz-describe",
    "section": "hanzi",
    "kind": "hanzi",
@@ -9129,6 +11508,346 @@
     }
    ],
    "iconText": "好新快"
+  },
+  {
+   "id": "hz-describe2",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "More describing",
+   "titleZh": "形容二",
+   "items": [
+    {
+     "img": "img/1f33a.webp",
+     "text": "美",
+     "sub": "měi",
+     "note": "美丽  měi lì",
+     "face": "text",
+     "sound": "měi|měi lì",
+     "say": [
+      "audio/cd5ffe541b581f3e.mp3"
+     ],
+     "ask": [
+      "audio/cd5ffe541b581f3e.mp3"
+     ],
+     "en": {
+      "note": "美丽  měi lì  ·  beautiful",
+      "say": [
+       "audio/cd5ffe541b581f3e.mp3",
+       "audio/88a68f7afd238755.mp3"
+      ]
+     },
+     "id": "hz-describe2-0"
+    },
+    {
+     "img": "img/1f506.webp",
+     "text": "亮",
+     "sub": "liàng",
+     "note": "明亮  míng liàng",
+     "face": "text",
+     "sound": "liàng|míng liàng",
+     "say": [
+      "audio/f8d0cc37ada21beb.mp3"
+     ],
+     "ask": [
+      "audio/f8d0cc37ada21beb.mp3"
+     ],
+     "en": {
+      "note": "明亮  míng liàng  ·  bright",
+      "say": [
+       "audio/f8d0cc37ada21beb.mp3",
+       "audio/38cb0854425f80c5.mp3"
+      ]
+     },
+     "id": "hz-describe2-1"
+    },
+    {
+     "img": "img/1f33f.webp",
+     "text": "青",
+     "sub": "qīng",
+     "note": "青草  qīng cǎo",
+     "face": "text",
+     "sound": "qīng|qīng cǎo",
+     "say": [
+      "audio/ae107f9319696546.mp3"
+     ],
+     "ask": [
+      "audio/ae107f9319696546.mp3"
+     ],
+     "en": {
+      "note": "青草  qīng cǎo  ·  green",
+      "say": [
+       "audio/ae107f9319696546.mp3",
+       "audio/0b921ac9c700c5e6.mp3"
+      ]
+     },
+     "id": "hz-describe2-2"
+    },
+    {
+     "img": "img/1f43c.webp",
+     "text": "胖",
+     "sub": "pàng",
+     "note": "胖胖  pàng pàng",
+     "face": "text",
+     "sound": "pàng pàng",
+     "say": [
+      "audio/734995e8e0385e3a.mp3"
+     ],
+     "ask": [
+      "audio/734995e8e0385e3a.mp3"
+     ],
+     "en": {
+      "note": "胖胖  pàng pàng  ·  chubby",
+      "say": [
+       "audio/734995e8e0385e3a.mp3",
+       "audio/b79af3f1a203c2db.mp3"
+      ]
+     },
+     "id": "hz-describe2-3"
+    },
+    {
+     "img": "img/1f60b.webp",
+     "text": "饱",
+     "sub": "bǎo",
+     "note": "吃饱  chī bǎo",
+     "face": "text",
+     "sound": "bǎo|chī bǎo",
+     "say": [
+      "audio/d476b996cf1b21e8.mp3"
+     ],
+     "ask": [
+      "audio/d476b996cf1b21e8.mp3"
+     ],
+     "en": {
+      "note": "吃饱  chī bǎo  ·  full",
+      "say": [
+       "audio/d476b996cf1b21e8.mp3",
+       "audio/ce6a190f3a8c2811.mp3"
+      ]
+     },
+     "id": "hz-describe2-4"
+    },
+    {
+     "img": "img/1f50a.webp",
+     "text": "吵",
+     "sub": "chǎo",
+     "note": "吵闹  chǎo nào",
+     "face": "text",
+     "sound": "chǎo|chǎo nào",
+     "say": [
+      "audio/e2787bb287ed253f.mp3"
+     ],
+     "ask": [
+      "audio/e2787bb287ed253f.mp3"
+     ],
+     "en": {
+      "note": "吵闹  chǎo nào  ·  noisy",
+      "say": [
+       "audio/e2787bb287ed253f.mp3",
+       "audio/e2372258794abb4b.mp3"
+      ]
+     },
+     "id": "hz-describe2-5"
+    },
+    {
+     "img": "img/1f389.webp",
+     "text": "乐",
+     "sub": "lè",
+     "note": "快乐  kuài lè",
+     "face": "text",
+     "sound": "kuài lè",
+     "say": [
+      "audio/bcc5954614234504.mp3"
+     ],
+     "ask": [
+      "audio/bcc5954614234504.mp3"
+     ],
+     "en": {
+      "note": "快乐  kuài lè  ·  happy",
+      "say": [
+       "audio/bcc5954614234504.mp3",
+       "audio/c3ed49121372c6a1.mp3"
+      ]
+     },
+     "id": "hz-describe2-6"
+    },
+    {
+     "img": "img/1f60a.webp",
+     "text": "兴",
+     "sub": "xìng",
+     "note": "高兴  gāo xìng",
+     "face": "text",
+     "sound": "gāo xìng",
+     "say": [
+      "audio/4b30b71bc0947c22.mp3"
+     ],
+     "ask": [
+      "audio/4b30b71bc0947c22.mp3"
+     ],
+     "en": {
+      "note": "高兴  gāo xìng  ·  glad",
+      "say": [
+       "audio/4b30b71bc0947c22.mp3",
+       "audio/98b8964975ba5740.mp3"
+      ]
+     },
+     "id": "hz-describe2-7"
+    },
+    {
+     "img": "img/1f928.webp",
+     "text": "奇",
+     "sub": "qí",
+     "note": "奇怪  qí guài",
+     "face": "text",
+     "sound": "qí guài",
+     "say": [
+      "audio/da77072306c46979.mp3"
+     ],
+     "ask": [
+      "audio/da77072306c46979.mp3"
+     ],
+     "en": {
+      "note": "奇怪  qí guài  ·  strange",
+      "say": [
+       "audio/da77072306c46979.mp3",
+       "audio/a7491dccd0e7db9a.mp3"
+      ]
+     },
+     "id": "hz-describe2-8"
+    },
+    {
+     "img": "img/1f929.webp",
+     "text": "真",
+     "sub": "zhēn",
+     "note": "真棒  zhēn bàng",
+     "face": "text",
+     "sound": "zhēn|zhēn bàng",
+     "say": [
+      "audio/83e5b64dc7ab8354.mp3"
+     ],
+     "ask": [
+      "audio/83e5b64dc7ab8354.mp3"
+     ],
+     "en": {
+      "note": "真棒  zhēn bàng  ·  great",
+      "say": [
+       "audio/83e5b64dc7ab8354.mp3",
+       "audio/bc4c29b0ddaa2756.mp3"
+      ]
+     },
+     "id": "hz-describe2-9"
+    },
+    {
+     "img": "img/1f44c.webp",
+     "text": "正",
+     "sub": "zhèng",
+     "note": "正好  zhèng hǎo",
+     "face": "text",
+     "sound": "zhèng hǎo",
+     "say": [
+      "audio/87a0f721dd361191.mp3"
+     ],
+     "ask": [
+      "audio/87a0f721dd361191.mp3"
+     ],
+     "en": {
+      "note": "正好  zhèng hǎo  ·  just right",
+      "say": [
+       "audio/87a0f721dd361191.mp3",
+       "audio/dbb57bacdbe85f5a.mp3"
+      ]
+     },
+     "id": "hz-describe2-10"
+    },
+    {
+     "img": "img/2b06.webp",
+     "text": "直",
+     "sub": "zhí",
+     "note": "一直  yì zhí",
+     "face": "text",
+     "sound": "zhí|yì zhí",
+     "say": [
+      "audio/f746c51662bdb953.mp3"
+     ],
+     "ask": [
+      "audio/f746c51662bdb953.mp3"
+     ],
+     "en": {
+      "note": "一直  yì zhí  ·  straight on",
+      "say": [
+       "audio/f746c51662bdb953.mp3",
+       "audio/2a2d0801ed9504b8.mp3"
+      ]
+     },
+     "id": "hz-describe2-11"
+    },
+    {
+     "img": "img/1f95e.webp",
+     "text": "平",
+     "sub": "píng",
+     "note": "平地  píng dì",
+     "face": "text",
+     "sound": "píng|píng dì",
+     "say": [
+      "audio/0d5e2fb55c33e0f5.mp3"
+     ],
+     "ask": [
+      "audio/0d5e2fb55c33e0f5.mp3"
+     ],
+     "en": {
+      "note": "平地  píng dì  ·  flat",
+      "say": [
+       "audio/0d5e2fb55c33e0f5.mp3",
+       "audio/958b010c336c86d4.mp3"
+      ]
+     },
+     "id": "hz-describe2-12"
+    },
+    {
+     "img": "img/1f4af.webp",
+     "text": "全",
+     "sub": "quán",
+     "note": "全部  quán bù",
+     "face": "text",
+     "sound": "quán|quán bù",
+     "say": [
+      "audio/236c9e9f16956d2b.mp3"
+     ],
+     "ask": [
+      "audio/236c9e9f16956d2b.mp3"
+     ],
+     "en": {
+      "note": "全部  quán bù  ·  all",
+      "say": [
+       "audio/236c9e9f16956d2b.mp3",
+       "audio/a4fcbc98884a802f.mp3"
+      ]
+     },
+     "id": "hz-describe2-13"
+    },
+    {
+     "img": "img/1f9fd.webp",
+     "text": "卫",
+     "sub": "wèi",
+     "note": "卫生  wèi shēng",
+     "face": "text",
+     "sound": "wèi|wèi shēng",
+     "say": [
+      "audio/866935cd163edbd3.mp3"
+     ],
+     "ask": [
+      "audio/866935cd163edbd3.mp3"
+     ],
+     "en": {
+      "note": "卫生  wèi shēng  ·  clean",
+      "say": [
+       "audio/866935cd163edbd3.mp3",
+       "audio/de2ecae8d93119a3.mp3"
+      ]
+     },
+     "id": "hz-describe2-14"
+    }
+   ],
+   "iconText": "美亮真"
   },
   {
    "id": "hz-common",
@@ -9530,6 +12249,706 @@
     }
    ],
    "iconText": "今明年"
+  },
+  {
+   "id": "hz-common2",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Common words 2",
+   "titleZh": "常用二",
+   "items": [
+    {
+     "img": "img/2b55.webp",
+     "text": "对",
+     "sub": "duì",
+     "note": "对了  duì le",
+     "face": "text",
+     "sound": "duì|duì le",
+     "say": [
+      "audio/a71bd51a12c9780e.mp3"
+     ],
+     "ask": [
+      "audio/a71bd51a12c9780e.mp3"
+     ],
+     "en": {
+      "note": "对了  duì le  ·  right",
+      "say": [
+       "audio/a71bd51a12c9780e.mp3",
+       "audio/52e96e85ab214fe7.mp3"
+      ]
+     },
+     "id": "hz-common2-0"
+    },
+    {
+     "img": "img/26d4.webp",
+     "text": "别",
+     "sub": "bié",
+     "note": "别动  bié dòng",
+     "face": "text",
+     "sound": "bié|bié dòng",
+     "say": [
+      "audio/ea89131f42e15c41.mp3"
+     ],
+     "ask": [
+      "audio/ea89131f42e15c41.mp3"
+     ],
+     "en": {
+      "note": "别动  bié dòng  ·  don't",
+      "say": [
+       "audio/ea89131f42e15c41.mp3",
+       "audio/cf2ea95801d5c2a6.mp3"
+      ]
+     },
+     "id": "hz-common2-1"
+    },
+    {
+     "img": "img/1f197.webp",
+     "text": "可",
+     "sub": "kě",
+     "note": "可以  kě yǐ",
+     "face": "text",
+     "sound": "kě|kě yǐ",
+     "say": [
+      "audio/b4b3b6bdd0b52a63.mp3"
+     ],
+     "ask": [
+      "audio/b4b3b6bdd0b52a63.mp3"
+     ],
+     "en": {
+      "note": "可以  kě yǐ  ·  can",
+      "say": [
+       "audio/b4b3b6bdd0b52a63.mp3",
+       "audio/d5538f1e3c546eea.mp3"
+      ]
+     },
+     "id": "hz-common2-2"
+    },
+    {
+     "img": "img/1f9b8.webp",
+     "text": "会",
+     "sub": "huì",
+     "note": "我会  wǒ huì",
+     "face": "text",
+     "sound": "wǒ huì",
+     "say": [
+      "audio/3c3478f7895b2b05.mp3"
+     ],
+     "ask": [
+      "audio/3c3478f7895b2b05.mp3"
+     ],
+     "en": {
+      "note": "我会  wǒ huì  ·  can do",
+      "say": [
+       "audio/3c3478f7895b2b05.mp3",
+       "audio/25bf251f294dc122.mp3"
+      ]
+     },
+     "id": "hz-common2-3"
+    },
+    {
+     "img": "img/1f64c.webp",
+     "text": "都",
+     "sub": "dōu",
+     "note": "都是  dōu shì",
+     "face": "text",
+     "sound": "dōu shì",
+     "say": [
+      "audio/ca8e95a4add6a543.mp3"
+     ],
+     "ask": [
+      "audio/ca8e95a4add6a543.mp3"
+     ],
+     "en": {
+      "note": "都是  dōu shì  ·  all",
+      "say": [
+       "audio/ca8e95a4add6a543.mp3",
+       "audio/a4fcbc98884a802f.mp3"
+      ]
+     },
+     "id": "hz-common2-4"
+    },
+    {
+     "img": "img/2795.webp",
+     "text": "还",
+     "sub": "hái",
+     "note": "还有  hái yǒu",
+     "face": "text",
+     "sound": "hái yǒu",
+     "say": [
+      "audio/6d0ac1758a679d33.mp3"
+     ],
+     "ask": [
+      "audio/6d0ac1758a679d33.mp3"
+     ],
+     "en": {
+      "note": "还有  hái yǒu  ·  also",
+      "say": [
+       "audio/6d0ac1758a679d33.mp3",
+       "audio/55b4afe5f4c4ceb6.mp3"
+      ]
+     },
+     "id": "hz-common2-5"
+    },
+    {
+     "img": "img/1f3c1.webp",
+     "text": "比",
+     "sub": "bǐ",
+     "note": "比赛  bǐ sài",
+     "face": "text",
+     "sound": "bǐ|bǐ sài",
+     "say": [
+      "audio/1ef407f373fcd282.mp3"
+     ],
+     "ask": [
+      "audio/1ef407f373fcd282.mp3"
+     ],
+     "en": {
+      "note": "比赛  bǐ sài  ·  race",
+      "say": [
+       "audio/1ef407f373fcd282.mp3",
+       "audio/3833d54d0dd8e109.mp3"
+      ]
+     },
+     "id": "hz-common2-6"
+    },
+    {
+     "img": "img/1f3f0.webp",
+     "text": "从",
+     "sub": "cóng",
+     "note": "从前  cóng qián",
+     "face": "text",
+     "sound": "cóng|cóng qián",
+     "say": [
+      "audio/c4d9572c6a68464f.mp3"
+     ],
+     "ask": [
+      "audio/c4d9572c6a68464f.mp3"
+     ],
+     "en": {
+      "note": "从前  cóng qián  ·  long ago",
+      "say": [
+       "audio/c4d9572c6a68464f.mp3",
+       "audio/67d3364151922ba2.mp3"
+      ]
+     },
+     "id": "hz-common2-7"
+    },
+    {
+     "img": "img/1f500.webp",
+     "text": "但",
+     "sub": "dàn",
+     "note": "但是  dàn shì",
+     "face": "text",
+     "sound": "dàn|dàn shì",
+     "say": [
+      "audio/1449e6ca86c3f49c.mp3"
+     ],
+     "ask": [
+      "audio/1449e6ca86c3f49c.mp3"
+     ],
+     "en": {
+      "note": "但是  dàn shì  ·  but",
+      "say": [
+       "audio/1449e6ca86c3f49c.mp3",
+       "audio/12a7e6087a60232b.mp3"
+      ]
+     },
+     "id": "hz-common2-8"
+    },
+    {
+     "img": "img/1f646.webp",
+     "text": "当",
+     "sub": "dāng",
+     "note": "当然  dāng rán",
+     "face": "text",
+     "sound": "dāng rán",
+     "say": [
+      "audio/677239aacd06c15a.mp3"
+     ],
+     "ask": [
+      "audio/677239aacd06c15a.mp3"
+     ],
+     "en": {
+      "note": "当然  dāng rán  ·  of course",
+      "say": [
+       "audio/677239aacd06c15a.mp3",
+       "audio/7b6a88bf73639352.mp3"
+      ]
+     },
+     "id": "hz-common2-9"
+    },
+    {
+     "img": "img/1f6e3.webp",
+     "text": "道",
+     "sub": "dào",
+     "note": "道路  dào lù",
+     "face": "text",
+     "sound": "dào|dào lù",
+     "say": [
+      "audio/31fe0c837f67c90f.mp3"
+     ],
+     "ask": [
+      "audio/31fe0c837f67c90f.mp3"
+     ],
+     "en": {
+      "note": "道路  dào lù  ·  road",
+      "say": [
+       "audio/31fe0c837f67c90f.mp3",
+       "audio/516caf1d4fc8e602.mp3"
+      ]
+     },
+     "id": "hz-common2-10"
+    },
+    {
+     "img": "img/1f7e5.webp",
+     "text": "方",
+     "sub": "fāng",
+     "note": "方形  fāng xíng",
+     "face": "text",
+     "sound": "fāng|fāng xíng",
+     "say": [
+      "audio/5ccfad927496b553.mp3"
+     ],
+     "ask": [
+      "audio/5ccfad927496b553.mp3"
+     ],
+     "en": {
+      "note": "方形  fāng xíng  ·  square",
+      "say": [
+       "audio/5ccfad927496b553.mp3",
+       "audio/bfcccd7c73ebee3f.mp3"
+      ]
+     },
+     "id": "hz-common2-11"
+    },
+    {
+     "img": "img/1f6cf.webp",
+     "text": "被",
+     "sub": "bèi",
+     "note": "被子  bèi zi",
+     "face": "text",
+     "sound": "bèi|bèi zi",
+     "say": [
+      "audio/0621b0b1013e03e2.mp3"
+     ],
+     "ask": [
+      "audio/0621b0b1013e03e2.mp3"
+     ],
+     "en": {
+      "note": "被子  bèi zi  ·  quilt",
+      "say": [
+       "audio/0621b0b1013e03e2.mp3",
+       "audio/62ed448880303e0f.mp3"
+      ]
+     },
+     "id": "hz-common2-12"
+    },
+    {
+     "img": "img/2602.webp",
+     "text": "把",
+     "sub": "bǎ",
+     "note": "一把伞  yì bǎ sǎn",
+     "face": "text",
+     "sound": "yì bǎ sǎn",
+     "say": [
+      "audio/b663b48d881f1096.mp3"
+     ],
+     "ask": [
+      "audio/b663b48d881f1096.mp3"
+     ],
+     "en": {
+      "note": "一把伞  yì bǎ sǎn  ·  (counting word)",
+      "say": [
+       "audio/b663b48d881f1096.mp3"
+      ]
+     },
+     "id": "hz-common2-13"
+    },
+    {
+     "img": "img/1f3af.webp",
+     "text": "就",
+     "sub": "jiù",
+     "note": "就是  jiù shì",
+     "face": "text",
+     "sound": "jiù|jiù shì",
+     "say": [
+      "audio/32b414603ce79d73.mp3"
+     ],
+     "ask": [
+      "audio/32b414603ce79d73.mp3"
+     ],
+     "en": {
+      "note": "就是  jiù shì  ·  exactly",
+      "say": [
+       "audio/32b414603ce79d73.mp3",
+       "audio/9de69f12f24c7a82.mp3"
+      ]
+     },
+     "id": "hz-common2-14"
+    }
+   ],
+   "iconText": "对别可"
+  },
+  {
+   "id": "hz-common3",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Common words 3",
+   "titleZh": "常用三",
+   "items": [
+    {
+     "img": "img/2049.webp",
+     "text": "为",
+     "sub": "wèi",
+     "note": "为什么  wèi shén me",
+     "face": "text",
+     "sound": "wèi shén me",
+     "say": [
+      "audio/73a5a59391cf33ed.mp3"
+     ],
+     "ask": [
+      "audio/73a5a59391cf33ed.mp3"
+     ],
+     "en": {
+      "note": "为什么  wèi shén me  ·  why",
+      "say": [
+       "audio/73a5a59391cf33ed.mp3",
+       "audio/2b3ab2060838007e.mp3"
+      ]
+     },
+     "id": "hz-common3-0"
+    },
+    {
+     "img": "img/1f4ad.webp",
+     "text": "因",
+     "sub": "yīn",
+     "note": "因为  yīn wèi",
+     "face": "text",
+     "sound": "yīn|yīn wèi",
+     "say": [
+      "audio/cdaf6e75f0bc1599.mp3"
+     ],
+     "ask": [
+      "audio/cdaf6e75f0bc1599.mp3"
+     ],
+     "en": {
+      "note": "因为  yīn wèi  ·  because",
+      "say": [
+       "audio/cdaf6e75f0bc1599.mp3",
+       "audio/ef3b5bb3a6557479.mp3"
+      ]
+     },
+     "id": "hz-common3-1"
+    },
+    {
+     "img": "img/23ed.webp",
+     "text": "然",
+     "sub": "rán",
+     "note": "然后  rán hòu",
+     "face": "text",
+     "sound": "rán|rán hòu",
+     "say": [
+      "audio/d261ebf8af82d503.mp3"
+     ],
+     "ask": [
+      "audio/d261ebf8af82d503.mp3"
+     ],
+     "en": {
+      "note": "然后  rán hòu  ·  then",
+      "say": [
+       "audio/d261ebf8af82d503.mp3",
+       "audio/fa92b3557a4f3804.mp3"
+      ]
+     },
+     "id": "hz-common3-2"
+    },
+    {
+     "img": "img/1f51c.webp",
+     "text": "以",
+     "sub": "yǐ",
+     "note": "以后  yǐ hòu",
+     "face": "text",
+     "sound": "yǐ|yǐ hòu",
+     "say": [
+      "audio/9d52f7fc409dec84.mp3"
+     ],
+     "ask": [
+      "audio/9d52f7fc409dec84.mp3"
+     ],
+     "en": {
+      "note": "以后  yǐ hòu  ·  later",
+      "say": [
+       "audio/9d52f7fc409dec84.mp3",
+       "audio/c2cec4d3366301fa.mp3"
+      ]
+     },
+     "id": "hz-common3-3"
+    },
+    {
+     "img": "img/2611.webp",
+     "text": "经",
+     "sub": "jīng",
+     "note": "已经  yǐ jīng",
+     "face": "text",
+     "sound": "jīng|yǐ jīng",
+     "say": [
+      "audio/61ec9cb557dd9bd3.mp3"
+     ],
+     "ask": [
+      "audio/61ec9cb557dd9bd3.mp3"
+     ],
+     "en": {
+      "note": "已经  yǐ jīng  ·  already",
+      "say": [
+       "audio/61ec9cb557dd9bd3.mp3",
+       "audio/12c2806dcda8879c.mp3"
+      ]
+     },
+     "id": "hz-common3-4"
+    },
+    {
+     "img": "img/261d.webp",
+     "text": "只",
+     "sub": "zhǐ",
+     "note": "只有  zhǐ yǒu",
+     "face": "text",
+     "sound": "zhǐ yǒu",
+     "say": [
+      "audio/ce631fd20dd7d374.mp3"
+     ],
+     "ask": [
+      "audio/ce631fd20dd7d374.mp3"
+     ],
+     "en": {
+      "note": "只有  zhǐ yǒu  ·  only",
+      "say": [
+       "audio/ce631fd20dd7d374.mp3",
+       "audio/9c3e51cff5aafafa.mp3"
+      ]
+     },
+     "id": "hz-common3-5"
+    },
+    {
+     "img": "img/1fad8.webp",
+     "text": "些",
+     "sub": "xiē",
+     "note": "一些  yì xiē",
+     "face": "text",
+     "sound": "xiē|yì xiē",
+     "say": [
+      "audio/ee64aab257a419d5.mp3"
+     ],
+     "ask": [
+      "audio/ee64aab257a419d5.mp3"
+     ],
+     "en": {
+      "note": "一些  yì xiē  ·  some",
+      "say": [
+       "audio/ee64aab257a419d5.mp3",
+       "audio/27cc4b60ff376062.mp3"
+      ]
+     },
+     "id": "hz-common3-6"
+    },
+    {
+     "img": "img/1f46f.webp",
+     "text": "样",
+     "sub": "yàng",
+     "note": "一样  yí yàng",
+     "face": "text",
+     "sound": "yàng|yí yàng",
+     "say": [
+      "audio/89a3c6eef546f297.mp3"
+     ],
+     "ask": [
+      "audio/89a3c6eef546f297.mp3"
+     ],
+     "en": {
+      "note": "一样  yí yàng  ·  same",
+      "say": [
+       "audio/89a3c6eef546f297.mp3",
+       "audio/b2e6ee6ad47ec5c5.mp3"
+      ]
+     },
+     "id": "hz-common3-7"
+    },
+    {
+     "img": "img/1f46b.webp",
+     "text": "同",
+     "sub": "tóng",
+     "note": "同学  tóng xué",
+     "face": "text",
+     "sound": "tóng|tóng xué",
+     "say": [
+      "audio/7fd46bb8eadb610b.mp3"
+     ],
+     "ask": [
+      "audio/7fd46bb8eadb610b.mp3"
+     ],
+     "en": {
+      "note": "同学  tóng xué  ·  classmate",
+      "say": [
+       "audio/7fd46bb8eadb610b.mp3",
+       "audio/0ba60d1023325f19.mp3"
+      ]
+     },
+     "id": "hz-common3-8"
+    },
+    {
+     "img": "img/1f995.webp",
+     "text": "太",
+     "sub": "tài",
+     "note": "太大了  tài dà le",
+     "face": "text",
+     "sound": "tài|tài dà le",
+     "say": [
+      "audio/482bbd705d7b4758.mp3"
+     ],
+     "ask": [
+      "audio/482bbd705d7b4758.mp3"
+     ],
+     "en": {
+      "note": "太大了  tài dà le  ·  too (big)",
+      "say": [
+       "audio/482bbd705d7b4758.mp3",
+       "audio/4fc1846f5b14c257.mp3"
+      ]
+     },
+     "id": "hz-common3-9"
+    },
+    {
+     "img": "img/1f4c8.webp",
+     "text": "更",
+     "sub": "gèng",
+     "note": "更好  gèng hǎo",
+     "face": "text",
+     "sound": "gèng hǎo",
+     "say": [
+      "audio/b8ae4c54813ee8dd.mp3"
+     ],
+     "ask": [
+      "audio/b8ae4c54813ee8dd.mp3"
+     ],
+     "en": {
+      "note": "更好  gèng hǎo  ·  even better",
+      "say": [
+       "audio/b8ae4c54813ee8dd.mp3",
+       "audio/e63c67cd346dd63a.mp3"
+      ]
+     },
+     "id": "hz-common3-10"
+    },
+    {
+     "img": "img/27a1.webp",
+     "text": "向",
+     "sub": "xiàng",
+     "note": "向前  xiàng qián",
+     "face": "text",
+     "sound": "xiàng|xiàng qián",
+     "say": [
+      "audio/84e8bc7dfa15c435.mp3"
+     ],
+     "ask": [
+      "audio/84e8bc7dfa15c435.mp3"
+     ],
+     "en": {
+      "note": "向前  xiàng qián  ·  toward",
+      "say": [
+       "audio/84e8bc7dfa15c435.mp3",
+       "audio/be5a9fab3d544bc4.mp3"
+      ]
+     },
+     "id": "hz-common3-11"
+    },
+    {
+     "img": "img/1f6b2.webp",
+     "text": "行",
+     "sub": "xíng",
+     "note": "自行车  zì xíng chē",
+     "face": "text",
+     "sound": "zì xíng chē",
+     "say": [
+      "audio/e96b1369c1d4e621.mp3"
+     ],
+     "ask": [
+      "audio/e96b1369c1d4e621.mp3"
+     ],
+     "en": {
+      "note": "自行车  zì xíng chē  ·  bike",
+      "say": [
+       "audio/e96b1369c1d4e621.mp3",
+       "audio/7e828efd21799d0a.mp3"
+      ]
+     },
+     "id": "hz-common3-12"
+    },
+    {
+     "img": "img/1f9c1.webp",
+     "text": "点",
+     "sub": "diǎn",
+     "note": "点心  diǎn xin",
+     "face": "text",
+     "sound": "diǎn|diǎn xin",
+     "say": [
+      "audio/9b4235bc139b69bc.mp3"
+     ],
+     "ask": [
+      "audio/9b4235bc139b69bc.mp3"
+     ],
+     "en": {
+      "note": "点心  diǎn xin  ·  snack",
+      "say": [
+       "audio/9b4235bc139b69bc.mp3",
+       "audio/22c418d436fa1da4.mp3"
+      ]
+     },
+     "id": "hz-common3-13"
+    },
+    {
+     "img": "img/1f440.webp",
+     "text": "着",
+     "sub": "zhe",
+     "note": "看着  kàn zhe",
+     "face": "text",
+     "sound": "kàn zhe",
+     "say": [
+      "audio/d23fcfc009066473.mp3"
+     ],
+     "ask": [
+      "audio/d23fcfc009066473.mp3"
+     ],
+     "en": {
+      "note": "看着  kàn zhe  ·  (-ing)",
+      "say": [
+       "audio/d23fcfc009066473.mp3"
+      ]
+     },
+     "id": "hz-common3-14"
+    },
+    {
+     "img": "img/1f31f.webp",
+     "text": "很",
+     "sub": "hěn",
+     "note": "很好  hěn hǎo",
+     "face": "text",
+     "sound": "hěn|hěn hǎo",
+     "say": [
+      "audio/2e1b6d58514b8be5.mp3"
+     ],
+     "ask": [
+      "audio/2e1b6d58514b8be5.mp3"
+     ],
+     "en": {
+      "note": "很好  hěn hǎo  ·  very (good)",
+      "say": [
+       "audio/2e1b6d58514b8be5.mp3",
+       "audio/a4378ececb0eed13.mp3"
+      ]
+     },
+     "id": "hz-common3-15"
+    }
+   ],
+   "iconText": "为因然"
   }
  ],
  "sfx": {
