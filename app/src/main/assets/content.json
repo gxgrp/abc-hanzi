@@ -3433,6 +3433,576 @@
    "icon": "img/1f41e.webp"
   },
   {
+   "id": "opposites",
+   "section": "english",
+   "kind": "picture",
+   "title": "Opposites",
+   "titleZh": "反义词",
+   "items": [
+    {
+     "img": "img/1f418.webp",
+     "text": "big",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "big",
+     "say": [
+      "audio/d495c021ce226adb.mp3"
+     ],
+     "ask": [
+      "audio/d495c021ce226adb.mp3"
+     ],
+     "id": "opposites-0"
+    },
+    {
+     "img": "img/1f41c.webp",
+     "text": "little",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "little",
+     "say": [
+      "audio/fd7282989d42da29.mp3"
+     ],
+     "ask": [
+      "audio/fd7282989d42da29.mp3"
+     ],
+     "id": "opposites-1"
+    },
+    {
+     "img": "img/1f975.webp",
+     "text": "hot",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "hot",
+     "say": [
+      "audio/c44020b08878bcd2.mp3"
+     ],
+     "ask": [
+      "audio/c44020b08878bcd2.mp3"
+     ],
+     "id": "opposites-2"
+    },
+    {
+     "img": "img/1f976.webp",
+     "text": "cold",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "cold",
+     "say": [
+      "audio/bacf092497d3b300.mp3"
+     ],
+     "ask": [
+      "audio/bacf092497d3b300.mp3"
+     ],
+     "id": "opposites-3"
+    },
+    {
+     "img": "img/1f407.webp",
+     "text": "fast",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "fast",
+     "say": [
+      "audio/a87b25c7b9c6cbdb.mp3"
+     ],
+     "ask": [
+      "audio/a87b25c7b9c6cbdb.mp3"
+     ],
+     "id": "opposites-4"
+    },
+    {
+     "img": "img/1f422.webp",
+     "text": "slow",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "slow",
+     "say": [
+      "audio/d115c6659c67f8b0.mp3"
+     ],
+     "ask": [
+      "audio/d115c6659c67f8b0.mp3"
+     ],
+     "id": "opposites-5"
+    },
+    {
+     "img": "img/2b06.webp",
+     "text": "up",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "up",
+     "say": [
+      "audio/cba19615c4445f2b.mp3"
+     ],
+     "ask": [
+      "audio/cba19615c4445f2b.mp3"
+     ],
+     "id": "opposites-6"
+    },
+    {
+     "img": "img/2b07.webp",
+     "text": "down",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "down",
+     "say": [
+      "audio/d56786cf1893de78.mp3"
+     ],
+     "ask": [
+      "audio/d56786cf1893de78.mp3"
+     ],
+     "id": "opposites-7"
+    },
+    {
+     "img": "img/1f513.webp",
+     "text": "open",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "open",
+     "say": [
+      "audio/15fb29136cf0a3f6.mp3"
+     ],
+     "ask": [
+      "audio/15fb29136cf0a3f6.mp3"
+     ],
+     "id": "opposites-8"
+    },
+    {
+     "img": "img/1f512.webp",
+     "text": "closed",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "closed",
+     "say": [
+      "audio/13d6f14258b4c22e.mp3"
+     ],
+     "ask": [
+      "audio/13d6f14258b4c22e.mp3"
+     ],
+     "id": "opposites-9"
+    },
+    {
+     "img": "img/1f4e2.webp",
+     "text": "loud",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "loud",
+     "say": [
+      "audio/cd60354d755ba3e0.mp3"
+     ],
+     "ask": [
+      "audio/cd60354d755ba3e0.mp3"
+     ],
+     "id": "opposites-10"
+    },
+    {
+     "img": "img/1f92b.webp",
+     "text": "quiet",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "quiet",
+     "say": [
+      "audio/ddb6d50d88fd89c3.mp3"
+     ],
+     "ask": [
+      "audio/ddb6d50d88fd89c3.mp3"
+     ],
+     "id": "opposites-11"
+    },
+    {
+     "img": "img/2600.webp",
+     "text": "day",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "day",
+     "say": [
+      "audio/545f419292e09338.mp3"
+     ],
+     "ask": [
+      "audio/545f419292e09338.mp3"
+     ],
+     "id": "opposites-12"
+    },
+    {
+     "img": "img/1f319.webp",
+     "text": "night",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "night",
+     "say": [
+      "audio/46c32307a251866c.mp3"
+     ],
+     "ask": [
+      "audio/46c32307a251866c.mp3"
+     ],
+     "id": "opposites-13"
+    }
+   ],
+   "icon": "img/2195.webp"
+  },
+  {
+   "id": "where",
+   "section": "english",
+   "kind": "picture",
+   "title": "Where is it?",
+   "titleZh": "在哪里",
+   "items": [
+    {
+     "img": "img/in.webp",
+     "text": "in",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "in",
+     "say": [
+      "audio/9454554a58c0dc9c.mp3"
+     ],
+     "ask": [
+      "audio/9454554a58c0dc9c.mp3"
+     ],
+     "id": "where-0"
+    },
+    {
+     "img": "img/on.webp",
+     "text": "on",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "on",
+     "say": [
+      "audio/3ab6d1a6eefdd47c.mp3"
+     ],
+     "ask": [
+      "audio/3ab6d1a6eefdd47c.mp3"
+     ],
+     "id": "where-1"
+    },
+    {
+     "img": "img/under.webp",
+     "text": "under",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "under",
+     "say": [
+      "audio/4f8afe4720dc8ee8.mp3"
+     ],
+     "ask": [
+      "audio/4f8afe4720dc8ee8.mp3"
+     ],
+     "id": "where-2"
+    },
+    {
+     "img": "img/over.webp",
+     "text": "over",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "over",
+     "say": [
+      "audio/6f68d1b209c4f818.mp3"
+     ],
+     "ask": [
+      "audio/6f68d1b209c4f818.mp3"
+     ],
+     "id": "where-3"
+    },
+    {
+     "img": "img/next-to.webp",
+     "text": "next to",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "next to",
+     "say": [
+      "audio/4ec2136ddefb1dfa.mp3"
+     ],
+     "ask": [
+      "audio/4ec2136ddefb1dfa.mp3"
+     ],
+     "id": "where-4"
+    },
+    {
+     "img": "img/between.webp",
+     "text": "between",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "between",
+     "say": [
+      "audio/5983b38d64878db3.mp3"
+     ],
+     "ask": [
+      "audio/5983b38d64878db3.mp3"
+     ],
+     "id": "where-5"
+    },
+    {
+     "img": "img/in-front.webp",
+     "text": "in front",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "in front",
+     "say": [
+      "audio/36391ae2adc72c6b.mp3"
+     ],
+     "ask": [
+      "audio/36391ae2adc72c6b.mp3"
+     ],
+     "id": "where-6"
+    },
+    {
+     "img": "img/behind.webp",
+     "text": "behind",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "behind",
+     "say": [
+      "audio/a528f04810ad9130.mp3"
+     ],
+     "ask": [
+      "audio/a528f04810ad9130.mp3"
+     ],
+     "id": "where-7"
+    }
+   ],
+   "icon": "img/1f4cd.webp"
+  },
+  {
+   "id": "little",
+   "section": "english",
+   "kind": "picture",
+   "title": "Little words",
+   "titleZh": "常用小词",
+   "items": [
+    {
+     "img": "img/2714.webp",
+     "text": "yes",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "yes",
+     "say": [
+      "audio/9a4751af3ebb1e9d.mp3"
+     ],
+     "ask": [
+      "audio/9a4751af3ebb1e9d.mp3"
+     ],
+     "id": "little-0"
+    },
+    {
+     "img": "img/1f6ab.webp",
+     "text": "no",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "know",
+     "say": [
+      "audio/05233e90cb812b36.mp3"
+     ],
+     "ask": [
+      "audio/05233e90cb812b36.mp3"
+     ],
+     "id": "little-1"
+    },
+    {
+     "img": "img/1f64b.webp",
+     "text": "me",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "me",
+     "say": [
+      "audio/0ad7ff7667008e82.mp3"
+     ],
+     "ask": [
+      "audio/0ad7ff7667008e82.mp3"
+     ],
+     "id": "little-2"
+    },
+    {
+     "img": "img/1faf5.webp",
+     "text": "you",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "you",
+     "say": [
+      "audio/2c0ab63ed7c53dc1.mp3"
+     ],
+     "ask": [
+      "audio/2c0ab63ed7c53dc1.mp3"
+     ],
+     "id": "little-3"
+    },
+    {
+     "img": "img/2795.webp",
+     "text": "and",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "and",
+     "say": [
+      "audio/91a8b0360f3ae412.mp3"
+     ],
+     "ask": [
+      "audio/91a8b0360f3ae412.mp3"
+     ],
+     "id": "little-4"
+    },
+    {
+     "img": "img/1f44b.webp",
+     "text": "hi",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "hi",
+     "say": [
+      "audio/bcc0b61c56ef554e.mp3"
+     ],
+     "ask": [
+      "audio/bcc0b61c56ef554e.mp3"
+     ],
+     "id": "little-5"
+    },
+    {
+     "img": "img/1f64f.webp",
+     "text": "please",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "please",
+     "say": [
+      "audio/64242cc84f26017f.mp3"
+     ],
+     "ask": [
+      "audio/64242cc84f26017f.mp3"
+     ],
+     "id": "little-6"
+    },
+    {
+     "img": "img/1f614.webp",
+     "text": "sorry",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "sorry",
+     "say": [
+      "audio/23cb38e7c9a83815.mp3"
+     ],
+     "ask": [
+      "audio/23cb38e7c9a83815.mp3"
+     ],
+     "id": "little-7"
+    },
+    {
+     "img": "img/1f6d1.webp",
+     "text": "stop",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "stop",
+     "say": [
+      "audio/6ec5c2298201d141.mp3"
+     ],
+     "ask": [
+      "audio/6ec5c2298201d141.mp3"
+     ],
+     "id": "little-8"
+    },
+    {
+     "img": "img/1f7e2.webp",
+     "text": "go",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "go",
+     "say": [
+      "audio/aab22c3d5f39700b.mp3"
+     ],
+     "ask": [
+      "audio/aab22c3d5f39700b.mp3"
+     ],
+     "id": "little-9"
+    },
+    {
+     "img": "img/1f447.webp",
+     "text": "this",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "this",
+     "say": [
+      "audio/a13ba4fff9cc8db8.mp3"
+     ],
+     "ask": [
+      "audio/a13ba4fff9cc8db8.mp3"
+     ],
+     "id": "little-10"
+    },
+    {
+     "img": "img/1f449.webp",
+     "text": "that",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "that",
+     "say": [
+      "audio/1baa5643d22d6196.mp3"
+     ],
+     "ask": [
+      "audio/1baa5643d22d6196.mp3"
+     ],
+     "id": "little-11"
+    },
+    {
+     "img": "img/2753.webp",
+     "text": "what",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "what",
+     "say": [
+      "audio/9c489920b7136ff5.mp3"
+     ],
+     "ask": [
+      "audio/9c489920b7136ff5.mp3"
+     ],
+     "id": "little-12"
+    },
+    {
+     "img": "img/1f198.webp",
+     "text": "help",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "help",
+     "say": [
+      "audio/c0188690ed18da87.mp3"
+     ],
+     "ask": [
+      "audio/c0188690ed18da87.mp3"
+     ],
+     "id": "little-13"
+    }
+   ],
+   "icon": "img/1f44b.webp"
+  },
+  {
    "id": "nouns",
    "section": "english",
    "kind": "sight",

@@ -1,4 +1,4 @@
-# topic	emoji	word (English picture topics; the game shows pictures)
+# topic	emoji, or pic:NAME for content/pictures/NAME.png	word (English picture topics; the game shows pictures)
 body	👁️	eye
 body	👂	ear
 body	👃	nose
@@ -87,3 +87,39 @@ bugs	🐌	snail
 bugs	🦗	cricket
 bugs	🪲	beetle
 bugs	🦟	mosquito
+opposites	🐘	big
+opposites	🐜	little
+opposites	🥵	hot
+opposites	🥶	cold
+opposites	🐇	fast
+opposites	🐢	slow
+opposites	⬆️	up
+opposites	⬇️	down
+opposites	🔓	open
+opposites	🔒	closed
+opposites	📢	loud
+opposites	🤫	quiet
+opposites	☀️	day
+opposites	🌙	night
+where	pic:in	in
+where	pic:on	on
+where	pic:under	under
+where	pic:over	over
+where	pic:next-to	next to
+where	pic:between	between
+where	pic:in-front	in front
+where	pic:behind	behind
+little	✔️	yes
+little	🚫	no
+little	🙋	me
+little	🫵	you
+little	➕	and
+little	👋	hi
+little	🙏	please
+little	😔	sorry
+little	🛑	stop
+little	🟢	go
+little	👇	this
+little	👉	that
+little	❓	what
+little	🆘	help
