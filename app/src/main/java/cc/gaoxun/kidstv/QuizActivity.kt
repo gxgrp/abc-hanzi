@@ -113,8 +113,12 @@ class QuizActivity : LangActivity() {
         zoomOnFocus()
     }
 
-    // Chinese characters are studied in Chinese only, whatever the menu language.
-    private val zhPrompts: Boolean get() = zh || topic.kind == Content.KIND_HANZI
+    // Characters are studied in Chinese only and English topics in English only; words follow the menu language.
+    private val zhPrompts: Boolean get() = when (topic.section) {
+        Content.SECTION_HANZI -> true
+        Content.SECTION_ENGLISH -> false
+        else -> zh
+    }
 
     private fun current(): Round = rounds[round.coerceAtMost(rounds.size - 1)]
 

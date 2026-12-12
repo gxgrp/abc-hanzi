@@ -9,7 +9,7 @@ An English and Chinese learning app for young children (about age 4), made for A
 - **Characters 汉字**: 351 first characters in 22 groups, including all 300 of the 识字写字教学基本字表. Each card writes the character stroke by stroke in a 田 grid (OK writes it again), with pinyin and an example word, plus its English meaning in English mode. The voice and the game speak only Chinese here, in either mode: it reads the character and the example word; characters with more than one reading (长 了 的 地 和 谁 什 么 子 们 and others) are read only inside the example word, so the voice uses the right reading.
 - **Play 玩游戏** in every topic: hear a word and pick it from four tiles. Ten rounds, a star for each first-try answer; the best score shows on the topic's tile.
 
-The menus, buttons and game prompts are in English or Chinese, never both: the 🌐 button at the top of the home screen switches between them, and the choice is kept. The first time, the app follows the device language. The words follow the choice too: in Chinese they show and say 猫 māo, in English "cat". The English topics stay English, and the characters stay Chinese.
+The menus and buttons are in English or Chinese, never both: the 🌐 button at the top of the home screen switches between them, and the choice is kept. The first time, the app follows the device language. The words follow the choice too: in Chinese they show and say 猫 māo, in English "cat". The English topics stay English and the characters Chinese, game prompts included.
 
 Remote: arrows move, OK opens or answers. On a card, ◀ ▶ go to the previous or next card and OK says it again. Back goes back.
 
