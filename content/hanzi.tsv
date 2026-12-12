@@ -1,4 +1,4 @@
-# topic	char	pinyin	example	example pinyin	English (in brackets: shown, not spoken)	emoji (optional)	say: "ex" reads only the example (characters with more than one reading)
+# topic	char	pinyin	example	example pinyin	English (in brackets: shown, not spoken)	emoji, or pic:NAME (optional)	say: "ex" reads only the example (characters with more than one reading)
 hz-numbers	一	yī	一个	yí gè	one	1️⃣	
 hz-numbers	二	èr	二月	èr yuè	two	2️⃣	
 hz-numbers	三	sān	三岁	sān suì	three	3️⃣	
@@ -10,7 +10,7 @@ hz-numbers	八	bā	八个	bā gè	eight	8️⃣
 hz-numbers	九	jiǔ	九个	jiǔ gè	nine	9️⃣	
 hz-numbers	十	shí	十个	shí gè	ten	🔟	
 hz-numbers	百	bǎi	一百	yì bǎi	hundred	💯	
-hz-numbers	千	qiān	一千	yì qiān	thousand		
+hz-numbers	千	qiān	一千	yì qiān	thousand	🧮	
 hz-nature	日	rì	日出	rì chū	sun	☀️	
 hz-nature	月	yuè	月亮	yuè liang	moon	🌙	
 hz-nature	星	xīng	星星	xīng xing	star	⭐	
@@ -110,19 +110,19 @@ hz-place	下	xià	下面	xià miàn	down	⬇️
 hz-place	中	zhōng	中间	zhōng jiān	middle	🎯	
 hz-place	左	zuǒ	左边	zuǒ bian	left	⬅️	
 hz-place	右	yòu	右边	yòu bian	right	➡️	
-hz-place	前	qián	前面	qián miàn	front		
-hz-place	后	hòu	后面	hòu miàn	back		
+hz-place	前	qián	前面	qián miàn	front	⏩	
+hz-place	后	hòu	后面	hòu miàn	back	⏪	
 hz-place	里	lǐ	里面	lǐ miàn	inside	📦	
-hz-place	外	wài	外面	wài miàn	outside		
+hz-place	外	wài	外面	wài miàn	outside	🏞️	
 hz-place	东	dōng	东边	dōng bian	east	🌅	
 hz-place	西	xī	西边	xī bian	west	🌇	
-hz-place	南	nán	南方	nán fāng	south		
+hz-place	南	nán	南方	nán fāng	south	🌴	
 hz-place	北	běi	北方	běi fāng	north	🧭	
-hz-place	多	duō	很多	hěn duō	many		
-hz-place	少	shǎo	很少	hěn shǎo	few		
+hz-place	多	duō	很多	hěn duō	many	🍇	
+hz-place	少	shǎo	很少	hěn shǎo	few	🤏	
 hz-place	高	gāo	很高	hěn gāo	tall	🦒	
 hz-place	长	cháng	长短	cháng duǎn	long	🐍	ex
-hz-place	短	duǎn	长短	cháng duǎn	short		
+hz-place	短	duǎn	长短	cháng duǎn	short	🩳	
 hz-things	门	mén	开门	kāi mén	door	🚪	
 hz-things	车	chē	汽车	qì chē	car	🚗	
 hz-things	船	chuán	小船	xiǎo chuán	boat	⛵	
@@ -134,14 +134,14 @@ hz-things	鞋	xié	鞋子	xié zi	shoe	👟
 hz-things	床	chuáng	起床	qǐ chuáng	bed	🛏️	
 hz-things	灯	dēng	电灯	diàn dēng	lamp	💡	
 hz-things	球	qiú	皮球	pí qiú	ball	⚽	
-hz-things	桌	zhuō	桌子	zhuō zi	table		
+hz-things	桌	zhuō	桌子	zhuō zi	table	pic:table	
 hz-things	椅	yǐ	椅子	yǐ zi	chair	🪑	
 hz-things	杯	bēi	杯子	bēi zi	cup	🥤	
 hz-things	碗	wǎn	饭碗	fàn wǎn	bowl	🥣	
 hz-things	伞	sǎn	雨伞	yǔ sǎn	umbrella	☂️	
 hz-things	纸	zhǐ	白纸	bái zhǐ	paper	📄	
 hz-things	画	huà	画画	huà huà	picture	🖼️	
-hz-things	字	zì	汉字	hàn zì	character		
+hz-things	字	zì	汉字	hàn zì	character	🀄	
 hz-things	本	běn	本子	běn zi	notebook	📓	
 hz-actions	吃	chī	吃饭	chī fàn	eat	🍽️	
 hz-actions	喝	hē	喝水	hē shuǐ	drink	🥛	
@@ -153,8 +153,8 @@ hz-actions	跑	pǎo	跑步	pǎo bù	run	🏃
 hz-actions	跳	tiào	跳舞	tiào wǔ	jump	🦘	
 hz-actions	坐	zuò	坐下	zuò xià	sit	🪑	
 hz-actions	站	zhàn	站好	zhàn hǎo	stand	🧍	
-hz-actions	来	lái	过来	guò lái	come		
-hz-actions	去	qù	出去	chū qù	go		
+hz-actions	来	lái	过来	guò lái	come	🫴	
+hz-actions	去	qù	出去	chū qù	go	👋	
 hz-actions	开	kāi	开门	kāi mén	open	🔓	
 hz-actions	关	guān	关门	guān mén	close	🔒	
 hz-actions	飞	fēi	飞机	fēi jī	fly	✈️	
@@ -171,8 +171,8 @@ hz-describe	好	hǎo	你好	nǐ hǎo	good	👍
 hz-describe	坏	huài	坏了	huài le	bad	👎	
 hz-describe	不	bù	不要	bú yào	no, not	🚫	
 hz-describe	是	shì	是的	shì de	yes, is	✔️	
-hz-describe	有	yǒu	我有	wǒ yǒu	have		
-hz-describe	没	méi	没有	méi yǒu	don't have		
+hz-describe	有	yǒu	我有	wǒ yǒu	have	🎁	
+hz-describe	没	méi	没有	méi yǒu	don't have	🤷	
 hz-describe	新	xīn	新年	xīn nián	new	🆕	
 hz-describe	老	lǎo	老人	lǎo rén	old	👴	
 hz-describe	早	zǎo	早上	zǎo shang	morning	⏰	
@@ -182,20 +182,20 @@ hz-describe	慢	màn	很慢	hěn màn	slow	🐢
 hz-describe	冷	lěng	很冷	hěn lěng	cold	🥶	
 hz-describe	热	rè	很热	hěn rè	hot	🥵	
 hz-common	今	jīn	今天	jīn tiān	today	📅	
-hz-common	明	míng	明天	míng tiān	tomorrow		
+hz-common	明	míng	明天	míng tiān	tomorrow	🌄	
 hz-common	年	nián	新年	xīn nián	year	🧧	
 hz-common	岁	suì	三岁	sān suì	years old	🎂	
-hz-common	的	de	我的	wǒ de	('s)		ex
-hz-common	了	le	好了	hǎo le	(done)		ex
-hz-common	在	zài	在家	zài jiā	at		
-hz-common	和	hé	你和我	nǐ hé wǒ	and		ex
-hz-common	也	yě	我也	wǒ yě	also		
-hz-common	个	gè	一个	yí gè	(counting word)		
+hz-common	的	de	我的	wǒ de	('s)	🏷️	ex
+hz-common	了	le	好了	hǎo le	(done)	✅	ex
+hz-common	在	zài	在家	zài jiā	at	🏠	
+hz-common	和	hé	你和我	nǐ hé wǒ	and	🧑‍🤝‍🧑	ex
+hz-common	也	yě	我也	wǒ yě	also	🙋	
+hz-common	个	gè	一个	yí gè	(counting word)	☝️	
 hz-common	这	zhè	这个	zhè ge	this	👇	
 hz-common	那	nà	那个	nà ge	that	👉	
 hz-common	谁	shéi	是谁	shì shéi	who	❓	ex
-hz-common	哪	nǎ	哪里	nǎ lǐ	where		
-hz-common	什	shén	什么	shén me	(what)		ex
-hz-common	么	me	什么	shén me	(what)		ex
+hz-common	哪	nǎ	哪里	nǎ lǐ	where	🔍	
+hz-common	什	shén	什么	shén me	(what)	🤔	ex
+hz-common	么	me	什么	shén me	(what)	🤔	ex
 hz-common	子	zǐ	孩子	hái zi	child	🧒	ex
 hz-common	宝	bǎo	宝宝	bǎo bao	baby	👶	

@@ -42,6 +42,6 @@ python3 -I tools/build_content.py --openmoji DIR --openmoji-json FILE --strokes 
 
 ## Credits
 
-Pictures: [OpenMoji](https://openmoji.org), the open-source emoji and icon project, licensed CC BY-SA 4.0. The resized pictures in `app/src/main/assets/img` and the icons are under the same license.
+Pictures: [OpenMoji](https://openmoji.org), the open-source emoji and icon project, licensed CC BY-SA 4.0. The resized pictures in `app/src/main/assets/img` and the icons are under the same license. The table picture (`content/pictures/table.png`) was drawn for this app in the OpenMoji style, since OpenMoji has no table.
 
 Stroke order: [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) `graphics.txt`, derived from Arphic PL KaitiM GB and Arphic PL UKai and licensed under the Arphic Public License (`app/src/main/assets/ARPHICPL.TXT`, shipped in the app). The data in `app/src/main/assets/strokes` is under the same license.

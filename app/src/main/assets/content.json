@@ -4370,6 +4370,7 @@
      "id": "nouns-61"
     },
     {
+     "img": "img/table.webp",
      "text": "table",
      "sub": "",
      "note": "",
@@ -4696,6 +4697,7 @@
      "id": "hz-numbers-10"
     },
     {
+     "img": "img/1f9ee.webp",
      "text": "千",
      "sub": "qiān",
      "note": "一千  yì qiān",
@@ -6964,6 +6966,7 @@
      "id": "hz-place-6"
     },
     {
+     "img": "img/23e9.webp",
      "text": "前",
      "sub": "qián",
      "note": "前面  qián miàn",
@@ -6985,6 +6988,7 @@
      "id": "hz-place-7"
     },
     {
+     "img": "img/23ea.webp",
      "text": "后",
      "sub": "hòu",
      "note": "后面  hòu miàn",
@@ -7028,6 +7032,7 @@
      "id": "hz-place-9"
     },
     {
+     "img": "img/1f3de.webp",
      "text": "外",
      "sub": "wài",
      "note": "外面  wài miàn",
@@ -7093,6 +7098,7 @@
      "id": "hz-place-12"
     },
     {
+     "img": "img/1f334.webp",
      "text": "南",
      "sub": "nán",
      "note": "南方  nán fāng",
@@ -7136,6 +7142,7 @@
      "id": "hz-place-14"
     },
     {
+     "img": "img/1f347.webp",
      "text": "多",
      "sub": "duō",
      "note": "很多  hěn duō",
@@ -7157,6 +7164,7 @@
      "id": "hz-place-15"
     },
     {
+     "img": "img/1f90f.webp",
      "text": "少",
      "sub": "shǎo",
      "note": "很少  hěn shǎo",
@@ -7222,6 +7230,7 @@
      "id": "hz-place-18"
     },
     {
+     "img": "img/1fa73.webp",
      "text": "短",
      "sub": "duǎn",
      "note": "长短  cháng duǎn",
@@ -7495,6 +7504,7 @@
      "id": "hz-things-10"
     },
     {
+     "img": "img/table.webp",
      "text": "桌",
      "sub": "zhuō",
      "note": "桌子  zhuō zi",
@@ -7648,6 +7658,7 @@
      "id": "hz-things-17"
     },
     {
+     "img": "img/1f004.webp",
      "text": "字",
      "sub": "zì",
      "note": "汉字  hàn zì",
@@ -7921,6 +7932,7 @@
      "id": "hz-actions-9"
     },
     {
+     "img": "img/1faf4.webp",
      "text": "来",
      "sub": "lái",
      "note": "过来  guò lái",
@@ -7942,6 +7954,7 @@
      "id": "hz-actions-10"
     },
     {
+     "img": "img/1f44b.webp",
      "text": "去",
      "sub": "qù",
      "note": "出去  chū qù",
@@ -8325,6 +8338,7 @@
      "id": "hz-describe-3"
     },
     {
+     "img": "img/1f381.webp",
      "text": "有",
      "sub": "yǒu",
      "note": "我有  wǒ yǒu",
@@ -8346,6 +8360,7 @@
      "id": "hz-describe-4"
     },
     {
+     "img": "img/1f937.webp",
      "text": "没",
      "sub": "méi",
      "note": "没有  méi yǒu",
@@ -8575,6 +8590,7 @@
      "id": "hz-common-0"
     },
     {
+     "img": "img/1f304.webp",
      "text": "明",
      "sub": "míng",
      "note": "明天  míng tiān",
@@ -8640,6 +8656,7 @@
      "id": "hz-common-3"
     },
     {
+     "img": "img/1f3f7.webp",
      "text": "的",
      "sub": "de",
      "note": "我的  wǒ de",
@@ -8660,6 +8677,7 @@
      "id": "hz-common-4"
     },
     {
+     "img": "img/2705.webp",
      "text": "了",
      "sub": "le",
      "note": "好了  hǎo le",
@@ -8680,6 +8698,7 @@
      "id": "hz-common-5"
     },
     {
+     "img": "img/1f3e0.webp",
      "text": "在",
      "sub": "zài",
      "note": "在家  zài jiā",
@@ -8701,6 +8720,7 @@
      "id": "hz-common-6"
     },
     {
+     "img": "img/1f9d1-200d-1f91d-200d-1f9d1.webp",
      "text": "和",
      "sub": "hé",
      "note": "你和我  nǐ hé wǒ",
@@ -8722,6 +8742,7 @@
      "id": "hz-common-7"
     },
     {
+     "img": "img/1f64b.webp",
      "text": "也",
      "sub": "yě",
      "note": "我也  wǒ yě",
@@ -8743,6 +8764,7 @@
      "id": "hz-common-8"
     },
     {
+     "img": "img/261d.webp",
      "text": "个",
      "sub": "gè",
      "note": "一个  yí gè",
@@ -8829,6 +8851,7 @@
      "id": "hz-common-12"
     },
     {
+     "img": "img/1f50d.webp",
      "text": "哪",
      "sub": "nǎ",
      "note": "哪里  nǎ lǐ",
@@ -8850,6 +8873,7 @@
      "id": "hz-common-13"
     },
     {
+     "img": "img/1f914.webp",
      "text": "什",
      "sub": "shén",
      "note": "什么  shén me",
@@ -8870,6 +8894,7 @@
      "id": "hz-common-14"
     },
     {
+     "img": "img/1f914.webp",
      "text": "么",
      "sub": "me",
      "note": "什么  shén me",

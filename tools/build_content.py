@@ -66,9 +66,13 @@ class Pictures:
         return bool(s) and strip_vs(s) in self.by_emoji
 
     def get(self, emoji):
-        """Returns the asset path for an emoji, or None for an empty field."""
+        """Returns the asset path for an emoji or a pic:NAME of content/pictures, or None for an empty field."""
         if not emoji:
             return None
+        if emoji.startswith("pic:"):
+            name = f"img/{emoji[4:]}.webp"
+            self.used[name] = CONTENT / "pictures" / f"{emoji[4:]}.png"
+            return name
         hexcode = self.by_emoji.get(strip_vs(emoji))
         if hexcode is None:
             sys.exit(f"no OpenMoji picture for {emoji!r} ({' '.join(f'{ord(c):X}' for c in emoji)})")

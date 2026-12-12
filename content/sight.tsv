@@ -1,4 +1,4 @@
-# topic	word	emoji (optional)
+# topic	word	emoji, or pic:NAME for content/pictures/NAME.png
 nouns	apple	🍎
 nouns	baby	👶
 nouns	ball	⚽
@@ -61,7 +61,7 @@ nouns	sister	👧
 nouns	snow	❄️
 nouns	song	🎵
 nouns	sun	☀️
-nouns	table	
+nouns	table	pic:table
 nouns	toy	🧸
 nouns	tree	🌳
 nouns	water	💧
