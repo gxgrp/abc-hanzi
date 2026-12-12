@@ -26,12 +26,13 @@ class Topic(
     val iconText: String?,
     val items: List<Item>,
 ) {
-    val label: String get() = "$titleZh  $title"
+    fun title(zh: Boolean): String = if (zh) titleZh else title
 }
 
-class Content(val topics: List<Topic>, val quizRounds: Int, val sfx: Map<String, List<String>>) {
+// sfx: each prompt's clips per language ("en", "zh").
+class Content(val topics: List<Topic>, val quizRounds: Int, val sfx: Map<String, Map<String, List<String>>>) {
     fun topic(id: String?): Topic? = topics.firstOrNull { it.id == id }
-    fun sfx(name: String): List<String> = sfx[name].orEmpty()
+    fun sfx(name: String, zh: Boolean): List<String> = sfx[name]?.get(if (zh) "zh" else "en").orEmpty()
 
     companion object {
         const val SECTION_WORDS = "words"
@@ -88,7 +89,10 @@ class Content(val topics: List<Topic>, val quizRounds: Int, val sfx: Map<String,
             }
             val sfxObj = o.optJSONObject("sfx")
             val sfx = buildMap {
-                sfxObj?.keys()?.forEach { k -> put(k, strings(sfxObj.optJSONArray(k))) }
+                sfxObj?.keys()?.forEach { k ->
+                    val langs = sfxObj.getJSONObject(k)
+                    put(k, buildMap { langs.keys().forEach { l -> put(l, strings(langs.optJSONArray(l))) } })
+                }
             }
             return Content(topics, o.optInt("quizRounds", 10), sfx)
         }

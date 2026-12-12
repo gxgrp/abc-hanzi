@@ -1,6 +1,5 @@
 package cc.gaoxun.kidstv
 
-import android.app.Activity
 import android.os.Bundle
 import android.view.Gravity
 import android.view.KeyEvent
@@ -14,7 +13,7 @@ import android.widget.TextView
 import kotlin.random.Random
 
 // "Find it": hear a word, pick it from four tiles. A star for each first-try answer.
-class QuizActivity : Activity() {
+class QuizActivity : LangActivity() {
     private lateinit var topic: Topic
     private lateinit var content: Content
     private lateinit var player: Player
@@ -158,7 +157,7 @@ class QuizActivity : Activity() {
         }
         options.first().focusFirst()
         val ask = topic.items[r.target].ask
-        player.play(if (intro) content.sfx("find") + ask else ask)
+        player.play(if (intro) content.sfx("find", zh) + ask else ask)
     }
 
     private fun choose(i: Int) {
@@ -172,7 +171,7 @@ class QuizActivity : Activity() {
             stars.text = "⭐".repeat(score)
             view.setBackgroundResource(R.drawable.tile_right)
             pendingNext = true
-            player.play(content.sfx("great") + topic.items[idx].say) {
+            player.play(content.sfx("great", zh) + topic.items[idx].say) {
                 pendingNext = false
                 if (!isFinishing) next()
             }
@@ -187,7 +186,7 @@ class QuizActivity : Activity() {
                     view.animate().translationX(0f).setDuration(60).start()
                 }.start()
             }.start()
-            player.play(content.sfx("again") + topic.items[r.target].ask)
+            player.play(content.sfx("again", zh) + topic.items[r.target].ask)
         }
     }
 
@@ -207,7 +206,7 @@ class QuizActivity : Activity() {
         result.visibility = View.VISIBLE
         resultText.text = getString(R.string.result, score, rounds.size)
         again.focusFirst()
-        player.play(content.sfx("done"))
+        player.play(content.sfx("done", zh))
     }
 
     override fun onKeyDown(keyCode: Int, event: KeyEvent): Boolean {

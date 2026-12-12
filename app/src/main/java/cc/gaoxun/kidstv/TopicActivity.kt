@@ -1,6 +1,5 @@
 package cc.gaoxun.kidstv
 
-import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
 import android.view.Gravity
@@ -11,7 +10,7 @@ import android.widget.LinearLayout
 import android.widget.ScrollView
 
 // One topic: a Play button and every card as a tile.
-class TopicActivity : Activity() {
+class TopicActivity : LangActivity() {
     private lateinit var topic: Topic
     private val tiles = mutableListOf<View>()
 
@@ -24,7 +23,7 @@ class TopicActivity : Activity() {
             setPadding(0, dp(8), 0, dp(8))
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
-            addView(label(topic.label, 28f, R.color.on_bg, bold = true).apply { gravity = Gravity.START },
+            addView(label(topic.title(zh), 28f, R.color.on_bg, bold = true).apply { gravity = Gravity.START },
                 LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f).apply { leftMargin = dp(10) })
             addView(label(getString(R.string.play), 22f, R.color.ink, bold = true).apply {
                 setBackgroundResource(R.drawable.tile_bg)

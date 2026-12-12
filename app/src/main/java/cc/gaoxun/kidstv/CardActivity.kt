@@ -1,6 +1,5 @@
 package cc.gaoxun.kidstv
 
-import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
 import android.view.Gravity
@@ -15,7 +14,7 @@ import android.widget.LinearLayout
 import android.widget.TextView
 
 // One big card: left and right move through the topic, OK says it again.
-class CardActivity : Activity() {
+class CardActivity : LangActivity() {
     private lateinit var topic: Topic
     private lateinit var player: Player
     private lateinit var image: ImageView

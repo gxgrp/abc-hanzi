@@ -170,7 +170,7 @@ def build(pics, voices):
         for i in items:
             if i["img"] is None:
                 del i["img"]
-    sfx = {k: [voices.get(lang, text) for lang, text in v] for k, v in SFX.items()}
+    sfx = {k: {lang: [voices.get(lang, text)] for lang, text in v} for k, v in SFX.items()}
     return {"version": 1, "quizRounds": QUIZ_ROUNDS, "topics": topics, "sfx": sfx}
 
 

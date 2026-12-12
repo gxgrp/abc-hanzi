@@ -7709,21 +7709,37 @@
   }
  ],
  "sfx": {
-  "find": [
-   "audio/86a4bf4f424d2626.mp3",
-   "audio/6b84fc01a2b62c5f.mp3"
-  ],
-  "great": [
-   "audio/ac483aef5a6f5af6.mp3",
-   "audio/da749b0b63b2c43d.mp3"
-  ],
-  "again": [
-   "audio/9c11a01f456d93f5.mp3",
-   "audio/e0b58344b8fda01f.mp3"
-  ],
-  "done": [
-   "audio/02df0cbe81186da6.mp3",
-   "audio/f982cc26f1be45dd.mp3"
-  ]
+  "find": {
+   "en": [
+    "audio/86a4bf4f424d2626.mp3"
+   ],
+   "zh": [
+    "audio/6b84fc01a2b62c5f.mp3"
+   ]
+  },
+  "great": {
+   "en": [
+    "audio/ac483aef5a6f5af6.mp3"
+   ],
+   "zh": [
+    "audio/da749b0b63b2c43d.mp3"
+   ]
+  },
+  "again": {
+   "en": [
+    "audio/9c11a01f456d93f5.mp3"
+   ],
+   "zh": [
+    "audio/e0b58344b8fda01f.mp3"
+   ]
+  },
+  "done": {
+   "en": [
+    "audio/02df0cbe81186da6.mp3"
+   ],
+   "zh": [
+    "audio/f982cc26f1be45dd.mp3"
+   ]
+  }
  }
 }

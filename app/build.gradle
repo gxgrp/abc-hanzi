@@ -39,6 +39,12 @@ android {
     androidResources {
         noCompress 'mp3'
     }
+    // The menu language is chosen in the app, so a bundle must keep both languages.
+    bundle {
+        language {
+            enableSplit = false
+        }
+    }
     lint {
         abortOnError true
         checkReleaseBuilds false

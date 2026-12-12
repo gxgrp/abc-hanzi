@@ -1,6 +1,5 @@
 package cc.gaoxun.kidstv
 
-import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
 import android.view.View
@@ -11,9 +10,10 @@ import android.widget.ScrollView
 import android.widget.TextView
 
 // Home: every topic as a tile, grouped into words, English and characters.
-class MainActivity : Activity() {
+class MainActivity : LangActivity() {
     private val scoreLabels = mutableMapOf<String, TextView>()
     private lateinit var scores: Scores
+    private var focusLanguage = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -23,6 +23,23 @@ class MainActivity : Activity() {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(SAFE_H), dp(SAFE_V), dp(SAFE_H), dp(SAFE_V))
         }
+        val language = label(getString(R.string.switch_language), 18f, R.color.ink, bold = true).apply {
+            setBackgroundResource(R.drawable.tile_bg)
+            isFocusable = true
+            isClickable = true
+            setPadding(dp(20), dp(8), dp(20), dp(8))
+            zoomOnFocus()
+            setOnClickListener {
+                Lang.set(this@MainActivity, !zh)
+                focusLanguage = true
+                recreate()
+            }
+        }
+        column.addView(LinearLayout(this).apply {
+            clipChildren = false
+            gravity = android.view.Gravity.END
+            addView(language, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { rightMargin = dp(10) })
+        }, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
         var first: View? = null
         val sections = listOf(
             Content.SECTION_WORDS to R.string.section_words,
@@ -37,7 +54,7 @@ class MainActivity : Activity() {
                 setPadding(dp(10), dp(12), 0, dp(4))
             })
             val tiles = topics.map { t ->
-                tile(t.icon, t.iconText, 30f, "${t.titleZh}\n${t.title}", sample = 2, picDp = 64).apply {
+                tile(t.icon, t.iconText, 30f, t.title(zh), sample = 2, picDp = 64).apply {
                     val score = label("", 14f, R.color.ink_soft)
                     scoreLabels[t.id] = score
                     addView(score)
@@ -49,7 +66,12 @@ class MainActivity : Activity() {
         }
         column.addView(label(getString(R.string.credits), 12f, R.color.on_bg_soft).apply { setPadding(0, dp(16), 0, 0) })
         setContentView(scroller(column))
-        first?.focusFirst()
+        if (savedInstanceState?.getBoolean(KEY_FOCUS_LANGUAGE) == true) language.focusFirst() else first?.focusFirst()
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        outState.putBoolean(KEY_FOCUS_LANGUAGE, focusLanguage)
     }
 
     override fun onResume() {
@@ -63,5 +85,6 @@ class MainActivity : Activity() {
     companion object {
         const val EXTRA_TOPIC = "topic"
         const val EXTRA_INDEX = "index"
+        private const val KEY_FOCUS_LANGUAGE = "focusLanguage"
     }
 }

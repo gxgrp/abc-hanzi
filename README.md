@@ -9,6 +9,8 @@ An English and Chinese learning app for young children (about age 4), made for A
 - **Characters 汉字**: 200 first characters in 12 groups, each with pinyin, an example word and its meaning. The voice reads the character and the example word; characters with more than one reading (长 了 的 地 和 谁 什 么 子 们) are read only inside the example word, so the voice uses the right reading.
 - **Play 玩游戏** in every topic: hear a word and pick it from four tiles. Ten rounds, a star for each first-try answer; the best score shows on the topic's tile.
 
+The menus, buttons and game prompts are in English or Chinese, never both: the 🌐 button at the top of the home screen switches between them, and the choice is kept. The first time, the app follows the device language. The cards and word tiles show both languages, since they teach them.
+
 Remote: arrows move, OK opens or answers. On a card, ◀ ▶ go to the previous or next card and OK says it again. Back goes back.
 
 ## Build

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_words">词语</string>
+    <string name="section_english">英语</string>
+    <string name="section_hanzi">汉字</string>
+    <string name="play">▶  玩游戏</string>
+    <string name="play_again">再玩一次</string>
+    <string name="back">返回</string>
+    <string name="switch_language">🌐  English</string>
+    <string name="credits">图片：OpenMoji（openmoji.org），CC BY-SA 4.0</string>
+</resources>
