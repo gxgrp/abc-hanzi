@@ -21,7 +21,7 @@ JAVA_HOME=~/tools/jdk-21 ANDROID_HOME=~/tools/android-sdk ./gradlew assembleDebu
 
 The APK is `app/build/outputs/apk/debug/app-debug.apk`. A release build is signed when `KIDS_KEYSTORE`, `KIDS_KEYSTORE_PASSWORD` and `KIDS_KEY_ALIAS` are set; the version comes from `KIDS_VERSION_CODE` and `KIDS_VERSION_NAME`.
 
-Install on the TV: copy the APK to a USB stick and open it with a file manager on the TV (allow installs from that app once), or `adb install` over the network with the TV's developer options on.
+Install on the TV: download `abc-hanzi-<version>.apk` from the [releases](https://github.com/gxgrp/abc-hanzi/releases), copy it to a USB stick and open it with a file manager on the TV (allow installs from that app once), or `adb install` over the network with the TV's developer options on.
 
 ## Content
 
@@ -36,7 +36,7 @@ python3 -I tools/build_content.py --openmoji DIR --openmoji-json FILE
 
 ## Status
 
-- [~] First version: built, lint clean, unit tests pass; reviewed by Antigravity and its findings fixed; tried with remote key presses on the arm64 Android 14 test devices, as a phone and in TV mode at 1920x1080 (home, topic, card, game, result). Not yet tried on a real Android TV or a 32-bit box, and the sound on a TV box is unchecked. The voice clips haven't been listened to one by one.
+- [~] 1.0.0: built, lint clean, unit tests pass; reviewed by Antigravity and its findings fixed; tried with remote key presses on the arm64 Android 14 test devices, as a phone and in TV mode at 1920x1080 (home, topic, card, game, result). Not yet tried on a real Android TV or a 32-bit box, and the sound on a TV box is unchecked. The voice clips haven't been listened to one by one.
 
 ## Credits
 
