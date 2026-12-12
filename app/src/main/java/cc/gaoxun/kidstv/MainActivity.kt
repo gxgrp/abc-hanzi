@@ -48,10 +48,7 @@ class MainActivity : Activity() {
             column.addView(grid(tiles, columns = 6, tileHeightDp = 150))
         }
         column.addView(label(getString(R.string.credits), 12f, R.color.on_bg_soft).apply { setPadding(0, dp(16), 0, 0) })
-        setContentView(ScrollView(this).apply {
-            isFillViewport = true
-            addView(column, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
-        })
+        setContentView(scroller(column))
         first?.focusFirst()
     }
 

@@ -15,6 +15,7 @@
      "sub": "māo",
      "note": "cat",
      "face": "img",
+     "sound": "cat|māo",
      "say": [
       "audio/595ece084ebe8d66.mp3",
       "audio/3c0bdfefa4dc26f9.mp3"
@@ -31,6 +32,7 @@
      "sub": "gǒu",
      "note": "dog",
      "face": "img",
+     "sound": "dog|gǒu",
      "say": [
       "audio/cfaa8ae60dfbe7da.mp3",
       "audio/944e740b6854dd79.mp3"
@@ -47,6 +49,7 @@
      "sub": "yú",
      "note": "fish",
      "face": "img",
+     "sound": "fish|yú",
      "say": [
       "audio/6651dbe44f36e45d.mp3",
       "audio/c8aeef8b3eadb104.mp3"
@@ -63,6 +66,7 @@
      "sub": "niǎo",
      "note": "bird",
      "face": "img",
+     "sound": "bird|niǎo",
      "say": [
       "audio/b83d7fafbd607e4c.mp3",
       "audio/efca5b463b74d29f.mp3"
@@ -79,6 +83,7 @@
      "sub": "tùzi",
      "note": "rabbit",
      "face": "img",
+     "sound": "rabbit|tùzi",
      "say": [
       "audio/8602d7134a79c106.mp3",
       "audio/c7f71cc63f9ff993.mp3"
@@ -95,6 +100,7 @@
      "sub": "zhū",
      "note": "pig",
      "face": "img",
+     "sound": "pig|zhū",
      "say": [
       "audio/dea16afcad9d93f5.mp3",
       "audio/6700d893f13156d1.mp3"
@@ -111,6 +117,7 @@
      "sub": "niú",
      "note": "cow",
      "face": "img",
+     "sound": "cow|niú",
      "say": [
       "audio/56230c7f80bd9f80.mp3",
       "audio/488da561aa5e4900.mp3"
@@ -127,6 +134,7 @@
      "sub": "mǎ",
      "note": "horse",
      "face": "img",
+     "sound": "horse|mǎ",
      "say": [
       "audio/f0d659b75d62c133.mp3",
       "audio/31a88369294d8501.mp3"
@@ -143,6 +151,7 @@
      "sub": "hóuzi",
      "note": "monkey",
      "face": "img",
+     "sound": "monkey|hóuzi",
      "say": [
       "audio/959b926ad33a3a60.mp3",
       "audio/9f21479b056461ac.mp3"
@@ -159,6 +168,7 @@
      "sub": "dàxiàng",
      "note": "elephant",
      "face": "img",
+     "sound": "elephant|dàxiàng",
      "say": [
       "audio/013f082d171e3f20.mp3",
       "audio/ebba554bcf12fd4c.mp3"
@@ -185,6 +195,7 @@
      "sub": "píngguǒ",
      "note": "apple",
      "face": "img",
+     "sound": "apple|píngguǒ",
      "say": [
       "audio/9166f0f0e458d5ec.mp3",
       "audio/8e34bf0d0b3ddb1a.mp3"
@@ -201,6 +212,7 @@
      "sub": "xiāngjiāo",
      "note": "banana",
      "face": "img",
+     "sound": "banana|xiāngjiāo",
      "say": [
       "audio/9b0936d9d2dac52c.mp3",
       "audio/1f8f08599d52d6a7.mp3"
@@ -217,6 +229,7 @@
      "sub": "chéngzi",
      "note": "orange",
      "face": "img",
+     "sound": "orange|chéngzi",
      "say": [
       "audio/651f9f02c8844d75.mp3",
       "audio/6223f0bd3325bac8.mp3"
@@ -233,6 +246,7 @@
      "sub": "pútao",
      "note": "grapes",
      "face": "img",
+     "sound": "grapes|pútao",
      "say": [
       "audio/6e02cd804e0a295f.mp3",
       "audio/48ff46f0ca668d1e.mp3"
@@ -249,6 +263,7 @@
      "sub": "xīguā",
      "note": "watermelon",
      "face": "img",
+     "sound": "watermelon|xīguā",
      "say": [
       "audio/90a7bac8223b29d8.mp3",
       "audio/6f393c5d86664722.mp3"
@@ -265,6 +280,7 @@
      "sub": "mǐfàn",
      "note": "rice",
      "face": "img",
+     "sound": "rice|mǐfàn",
      "say": [
       "audio/064300ef10c734d3.mp3",
       "audio/debe3fee826a1b12.mp3"
@@ -281,6 +297,7 @@
      "sub": "miàntiáo",
      "note": "noodles",
      "face": "img",
+     "sound": "noodles|miàntiáo",
      "say": [
       "audio/3508d00c202b1d3f.mp3",
       "audio/70bf4c8fed29edd3.mp3"
@@ -297,6 +314,7 @@
      "sub": "jīdàn",
      "note": "egg",
      "face": "img",
+     "sound": "egg|jīdàn",
      "say": [
       "audio/1ef0d172fe3f769b.mp3",
       "audio/51c6ede41e378295.mp3"
@@ -313,6 +331,7 @@
      "sub": "niúnǎi",
      "note": "milk",
      "face": "img",
+     "sound": "milk|niúnǎi",
      "say": [
       "audio/08bf1c7aed13315f.mp3",
       "audio/735f5d40776722fe.mp3"
@@ -329,6 +348,7 @@
      "sub": "miànbāo",
      "note": "bread",
      "face": "img",
+     "sound": "bread|miànbāo",
      "say": [
       "audio/422076ea3fa3c319.mp3",
       "audio/26045b7e7f25dd6c.mp3"
@@ -355,6 +375,7 @@
      "sub": "hóngsè",
      "note": "red",
      "face": "img",
+     "sound": "red|hóngsè",
      "say": [
       "audio/6cb007aad8c6cffa.mp3",
       "audio/19ed9754ecc72b17.mp3"
@@ -371,6 +392,7 @@
      "sub": "huángsè",
      "note": "yellow",
      "face": "img",
+     "sound": "yellow|huángsè",
      "say": [
       "audio/66a0c7ca0a928b55.mp3",
       "audio/6c69a047d6b46abe.mp3"
@@ -387,6 +409,7 @@
      "sub": "lánsè",
      "note": "blue",
      "face": "img",
+     "sound": "blue|lánsè",
      "say": [
       "audio/108bf097f1642e4d.mp3",
       "audio/1e51ad4ff86f247f.mp3"
@@ -403,6 +426,7 @@
      "sub": "lǜsè",
      "note": "green",
      "face": "img",
+     "sound": "green|lǜsè",
      "say": [
       "audio/403e9ac41a081245.mp3",
       "audio/2fefcb6f6703cee3.mp3"
@@ -419,6 +443,7 @@
      "sub": "chéngsè",
      "note": "orange",
      "face": "img",
+     "sound": "orange|chéngsè",
      "say": [
       "audio/651f9f02c8844d75.mp3",
       "audio/54840d5e8dc3d495.mp3"
@@ -435,6 +460,7 @@
      "sub": "zǐsè",
      "note": "purple",
      "face": "img",
+     "sound": "purple|zǐsè",
      "say": [
       "audio/21891d9fd6068a13.mp3",
       "audio/3f51fe3e2134c2fb.mp3"
@@ -451,6 +477,7 @@
      "sub": "fěnsè",
      "note": "pink",
      "face": "img",
+     "sound": "pink|fěnsè",
      "say": [
       "audio/e6d52c84e750c29b.mp3",
       "audio/2ba1a16f8974e396.mp3"
@@ -467,6 +494,7 @@
      "sub": "hēisè",
      "note": "black",
      "face": "img",
+     "sound": "black|hēisè",
      "say": [
       "audio/162989fa71d0b8ce.mp3",
       "audio/31f6a3e65774867b.mp3"
@@ -483,6 +511,7 @@
      "sub": "báisè",
      "note": "white",
      "face": "img",
+     "sound": "white|báisè",
      "say": [
       "audio/8206a7c2d6c87f57.mp3",
       "audio/99a370c7155a40ae.mp3"
@@ -499,6 +528,7 @@
      "sub": "zōngsè",
      "note": "brown",
      "face": "img",
+     "sound": "brown|zōngsè",
      "say": [
       "audio/748cf00023bebff5.mp3",
       "audio/4c0a3cc42eea2121.mp3"
@@ -525,6 +555,7 @@
      "sub": "yī",
      "note": "one",
      "face": "img",
+     "sound": "one|yī",
      "say": [
       "audio/2067eb4a2dcab585.mp3",
       "audio/fef281b03a55b610.mp3"
@@ -541,6 +572,7 @@
      "sub": "èr",
      "note": "two",
      "face": "img",
+     "sound": "two|èr",
      "say": [
       "audio/928e51abf4d4fa30.mp3",
       "audio/3e0d29fb94c5804d.mp3"
@@ -557,6 +589,7 @@
      "sub": "sān",
      "note": "three",
      "face": "img",
+     "sound": "three|sān",
      "say": [
       "audio/882a6a7daadf03f5.mp3",
       "audio/829a8aa216f6e75e.mp3"
@@ -573,6 +606,7 @@
      "sub": "sì",
      "note": "four",
      "face": "img",
+     "sound": "four|sì",
      "say": [
       "audio/61115245970aa821.mp3",
       "audio/8c0a529098b8b2b0.mp3"
@@ -589,6 +623,7 @@
      "sub": "wǔ",
      "note": "five",
      "face": "img",
+     "sound": "five|wǔ",
      "say": [
       "audio/c51f22050567bf65.mp3",
       "audio/f0e3dd57a32356a9.mp3"
@@ -605,6 +640,7 @@
      "sub": "liù",
      "note": "six",
      "face": "img",
+     "sound": "six|liù",
      "say": [
       "audio/83cdd719a0b9cee5.mp3",
       "audio/22f78118fe51ac80.mp3"
@@ -621,6 +657,7 @@
      "sub": "qī",
      "note": "seven",
      "face": "img",
+     "sound": "seven|qī",
      "say": [
       "audio/395802cca19d8d68.mp3",
       "audio/80b481658ade18fb.mp3"
@@ -637,6 +674,7 @@
      "sub": "bā",
      "note": "eight",
      "face": "img",
+     "sound": "eight|bā",
      "say": [
       "audio/93411a1ff8e94a8c.mp3",
       "audio/d79322b7049575cc.mp3"
@@ -653,6 +691,7 @@
      "sub": "jiǔ",
      "note": "nine",
      "face": "img",
+     "sound": "nine|jiǔ",
      "say": [
       "audio/dc9e1b61131ec7b3.mp3",
       "audio/64b7e9d27ef5a791.mp3"
@@ -669,6 +708,7 @@
      "sub": "shí",
      "note": "ten",
      "face": "img",
+     "sound": "ten|shí",
      "say": [
       "audio/7010c2cf6148d328.mp3",
       "audio/c796eacee5232079.mp3"
@@ -695,6 +735,7 @@
      "sub": "māma",
      "note": "mom",
      "face": "img",
+     "sound": "mom|māma",
      "say": [
       "audio/77b8775a7dc74196.mp3",
       "audio/6d5d186bb5c15654.mp3"
@@ -711,6 +752,7 @@
      "sub": "bàba",
      "note": "dad",
      "face": "img",
+     "sound": "dad|bàba",
      "say": [
       "audio/8f3dfb205a35a72e.mp3",
       "audio/2061b45121205700.mp3"
@@ -727,6 +769,7 @@
      "sub": "yéye",
      "note": "grandpa",
      "face": "img",
+     "sound": "grandpa|yéye",
      "say": [
       "audio/9266f5768034db34.mp3",
       "audio/dcec8c47d816efae.mp3"
@@ -743,6 +786,7 @@
      "sub": "nǎinai",
      "note": "grandma",
      "face": "img",
+     "sound": "grandma|nǎinai",
      "say": [
       "audio/0fbfba982d6d16e1.mp3",
       "audio/e55d1acd218d0723.mp3"
@@ -759,6 +803,7 @@
      "sub": "gēge",
      "note": "brother",
      "face": "img",
+     "sound": "brother|gēge",
      "say": [
       "audio/a1691936de079320.mp3",
       "audio/4317010df9479b4d.mp3"
@@ -775,6 +820,7 @@
      "sub": "jiějie",
      "note": "sister",
      "face": "img",
+     "sound": "sister|jiějie",
      "say": [
       "audio/d690d76d0792fcbf.mp3",
       "audio/5121d4656dc78366.mp3"
@@ -791,6 +837,7 @@
      "sub": "bǎobao",
      "note": "baby",
      "face": "img",
+     "sound": "baby|bǎobao",
      "say": [
       "audio/f279d6351528ad67.mp3",
       "audio/a9bcfb548c19b744.mp3"
@@ -807,6 +854,7 @@
      "sub": "yìjiārén",
      "note": "family",
      "face": "img",
+     "sound": "family|yìjiārén",
      "say": [
       "audio/4b66952cf435f7d1.mp3",
       "audio/5f1efd7c33f4a42f.mp3"
@@ -823,6 +871,7 @@
      "sub": "péngyou",
      "note": "friend",
      "face": "img",
+     "sound": "friend|péngyou",
      "say": [
       "audio/c2c6b2b5285f3c0b.mp3",
       "audio/6e3eec2040b9cad0.mp3"
@@ -839,6 +888,7 @@
      "sub": "wǒ",
      "note": "me",
      "face": "img",
+     "sound": "me|wǒ",
      "say": [
       "audio/f13dc36ea70ba804.mp3",
       "audio/9069c9196e46b876.mp3"
@@ -865,6 +915,7 @@
      "sub": "qìchē",
      "note": "car",
      "face": "img",
+     "sound": "car|qìchē",
      "say": [
       "audio/51251f14d20b145c.mp3",
       "audio/5d69e41877d5804e.mp3"
@@ -881,6 +932,7 @@
      "sub": "gōngjiāochē",
      "note": "bus",
      "face": "img",
+     "sound": "bus|gōngjiāochē",
      "say": [
       "audio/5745b1cba8684728.mp3",
       "audio/fc2e9821c598289e.mp3"
@@ -897,6 +949,7 @@
      "sub": "huǒchē",
      "note": "train",
      "face": "img",
+     "sound": "train|huǒchē",
      "say": [
       "audio/164a4126b2722029.mp3",
       "audio/a7bd59186b1e3114.mp3"
@@ -913,6 +966,7 @@
      "sub": "fēijī",
      "note": "plane",
      "face": "img",
+     "sound": "plane|fēijī",
      "say": [
       "audio/619323fa1585370f.mp3",
       "audio/e76d2a2bef976fdb.mp3"
@@ -929,6 +983,7 @@
      "sub": "chuán",
      "note": "boat",
      "face": "img",
+     "sound": "boat|chuán",
      "say": [
       "audio/e1cc347eef784d24.mp3",
       "audio/71a11479bd68a521.mp3"
@@ -945,6 +1000,7 @@
      "sub": "zìxíngchē",
      "note": "bike",
      "face": "img",
+     "sound": "bike|zìxíngchē",
      "say": [
       "audio/86d821e922254a21.mp3",
       "audio/54786ce691f449e3.mp3"
@@ -961,6 +1017,7 @@
      "sub": "xiāofángchē",
      "note": "fire truck",
      "face": "img",
+     "sound": "fire truck|xiāofángchē",
      "say": [
       "audio/84566b6dd718a555.mp3",
       "audio/e180277a1456618d.mp3"
@@ -977,6 +1034,7 @@
      "sub": "jǐngchē",
      "note": "police car",
      "face": "img",
+     "sound": "police car|jǐngchē",
      "say": [
       "audio/7b459b110db64d18.mp3",
       "audio/b8014565a3b36b79.mp3"
@@ -993,6 +1051,7 @@
      "sub": "chūzūchē",
      "note": "taxi",
      "face": "img",
+     "sound": "taxi|chūzūchē",
      "say": [
       "audio/84dae62438fe15e2.mp3",
       "audio/3797f82b836161a7.mp3"
@@ -1009,6 +1068,7 @@
      "sub": "huǒjiàn",
      "note": "rocket",
      "face": "img",
+     "sound": "rocket|huǒjiàn",
      "say": [
       "audio/0dd56e51b0151419.mp3",
       "audio/1651ecd563f12923.mp3"
@@ -1035,6 +1095,7 @@
      "sub": "apple",
      "note": "",
      "face": "text",
+     "sound": "A",
      "say": [
       "audio/d031fc8e3d6ab5a1.mp3"
      ],
@@ -1049,6 +1110,7 @@
      "sub": "ball",
      "note": "",
      "face": "text",
+     "sound": "B",
      "say": [
       "audio/62a198580f7da870.mp3"
      ],
@@ -1063,6 +1125,7 @@
      "sub": "cat",
      "note": "",
      "face": "text",
+     "sound": "C",
      "say": [
       "audio/5bdcaafd9018a34d.mp3"
      ],
@@ -1077,6 +1140,7 @@
      "sub": "dog",
      "note": "",
      "face": "text",
+     "sound": "D",
      "say": [
       "audio/a045fcf11a24abbf.mp3"
      ],
@@ -1091,6 +1155,7 @@
      "sub": "egg",
      "note": "",
      "face": "text",
+     "sound": "E",
      "say": [
       "audio/cd42435a90c2570c.mp3"
      ],
@@ -1105,6 +1170,7 @@
      "sub": "fish",
      "note": "",
      "face": "text",
+     "sound": "F",
      "say": [
       "audio/ac90866635b1c7f0.mp3"
      ],
@@ -1119,6 +1185,7 @@
      "sub": "grapes",
      "note": "",
      "face": "text",
+     "sound": "G",
      "say": [
       "audio/e77a3229dd83eae5.mp3"
      ],
@@ -1133,6 +1200,7 @@
      "sub": "hat",
      "note": "",
      "face": "text",
+     "sound": "H",
      "say": [
       "audio/927c30c6f01c0c7d.mp3"
      ],
@@ -1147,6 +1215,7 @@
      "sub": "ice cream",
      "note": "",
      "face": "text",
+     "sound": "I",
      "say": [
       "audio/b85e95bb177fa3ca.mp3"
      ],
@@ -1161,6 +1230,7 @@
      "sub": "juice",
      "note": "",
      "face": "text",
+     "sound": "J",
      "say": [
       "audio/9e50aa5261615f41.mp3"
      ],
@@ -1175,6 +1245,7 @@
      "sub": "kite",
      "note": "",
      "face": "text",
+     "sound": "K",
      "say": [
       "audio/e07de37b6b5278b3.mp3"
      ],
@@ -1189,6 +1260,7 @@
      "sub": "lion",
      "note": "",
      "face": "text",
+     "sound": "L",
      "say": [
       "audio/47fb75fe84bf8504.mp3"
      ],
@@ -1203,6 +1275,7 @@
      "sub": "moon",
      "note": "",
      "face": "text",
+     "sound": "M",
      "say": [
       "audio/b85a7cbc55642363.mp3"
      ],
@@ -1217,6 +1290,7 @@
      "sub": "nose",
      "note": "",
      "face": "text",
+     "sound": "N",
      "say": [
       "audio/c04bbc4c3870c100.mp3"
      ],
@@ -1231,6 +1305,7 @@
      "sub": "octopus",
      "note": "",
      "face": "text",
+     "sound": "O",
      "say": [
       "audio/2f104e117ea7b41c.mp3"
      ],
@@ -1245,6 +1320,7 @@
      "sub": "pig",
      "note": "",
      "face": "text",
+     "sound": "P",
      "say": [
       "audio/eb58b8a1610be165.mp3"
      ],
@@ -1259,6 +1335,7 @@
      "sub": "queen",
      "note": "",
      "face": "text",
+     "sound": "Q",
      "say": [
       "audio/2e19b7e443a1b7be.mp3"
      ],
@@ -1273,6 +1350,7 @@
      "sub": "rabbit",
      "note": "",
      "face": "text",
+     "sound": "R",
      "say": [
       "audio/2ad10f1622345224.mp3"
      ],
@@ -1287,6 +1365,7 @@
      "sub": "sun",
      "note": "",
      "face": "text",
+     "sound": "S",
      "say": [
       "audio/27c7e35a553eb490.mp3"
      ],
@@ -1301,6 +1380,7 @@
      "sub": "tree",
      "note": "",
      "face": "text",
+     "sound": "T",
      "say": [
       "audio/de67ef13e6deb5ba.mp3"
      ],
@@ -1315,6 +1395,7 @@
      "sub": "umbrella",
      "note": "",
      "face": "text",
+     "sound": "U",
      "say": [
       "audio/cbbe58e10387a7ac.mp3"
      ],
@@ -1329,6 +1410,7 @@
      "sub": "violin",
      "note": "",
      "face": "text",
+     "sound": "V",
      "say": [
       "audio/a37e3d4b2c6c64ed.mp3"
      ],
@@ -1343,6 +1425,7 @@
      "sub": "watch",
      "note": "",
      "face": "text",
+     "sound": "W",
      "say": [
       "audio/09f0ddfdd71f1910.mp3"
      ],
@@ -1357,6 +1440,7 @@
      "sub": "box",
      "note": "",
      "face": "text",
+     "sound": "X",
      "say": [
       "audio/806d7624fc05104a.mp3"
      ],
@@ -1371,6 +1455,7 @@
      "sub": "yo-yo",
      "note": "",
      "face": "text",
+     "sound": "Y",
      "say": [
       "audio/2613c96b588951a4.mp3"
      ],
@@ -1385,6 +1470,7 @@
      "sub": "zebra",
      "note": "",
      "face": "text",
+     "sound": "Z",
      "say": [
       "audio/eebcc22fd1ebade8.mp3"
      ],
@@ -1408,6 +1494,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "a",
      "say": [
       "audio/9925ffb78189c9a3.mp3"
      ],
@@ -1421,6 +1508,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "and",
      "say": [
       "audio/e9951e1a63dc9b89.mp3"
      ],
@@ -1434,6 +1522,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "away",
      "say": [
       "audio/23c139ea3b457a95.mp3"
      ],
@@ -1448,6 +1537,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "big",
      "say": [
       "audio/613e512ff5b75843.mp3"
      ],
@@ -1462,6 +1552,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "blue",
      "say": [
       "audio/108bf097f1642e4d.mp3"
      ],
@@ -1475,6 +1566,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "can",
      "say": [
       "audio/f46a50eac678bf99.mp3"
      ],
@@ -1488,6 +1580,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "come",
      "say": [
       "audio/0a57c52f8f7819f5.mp3"
      ],
@@ -1502,6 +1595,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "down",
      "say": [
       "audio/cc257a01f2a3f116.mp3"
      ],
@@ -1515,6 +1609,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "find",
      "say": [
       "audio/210a2c69e0b41491.mp3"
      ],
@@ -1528,6 +1623,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "for",
      "say": [
       "audio/1414c13f4d945c46.mp3"
      ],
@@ -1542,6 +1638,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "funny",
      "say": [
       "audio/2735acc103e11b6f.mp3"
      ],
@@ -1555,6 +1652,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "go",
      "say": [
       "audio/e92ee0c00fd63961.mp3"
      ],
@@ -1568,6 +1666,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "help",
      "say": [
       "audio/24dd387094f4e292.mp3"
      ],
@@ -1581,6 +1680,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "here",
      "say": [
       "audio/d7d676b99d2ba794.mp3"
      ],
@@ -1594,6 +1694,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "I",
      "say": [
       "audio/0276278bd9903a57.mp3"
      ],
@@ -1607,6 +1708,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "in",
      "say": [
       "audio/3ecaf530d1fb461e.mp3"
      ],
@@ -1620,6 +1722,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "is",
      "say": [
       "audio/47e78f5778ba9479.mp3"
      ],
@@ -1633,6 +1736,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "it",
      "say": [
       "audio/feebedf2c79a9db0.mp3"
      ],
@@ -1647,6 +1751,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "jump",
      "say": [
       "audio/1f47805ead115081.mp3"
      ],
@@ -1661,6 +1766,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "little",
      "say": [
       "audio/ea819b642dc56cd7.mp3"
      ],
@@ -1675,6 +1781,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "look",
      "say": [
       "audio/d566692dc034409f.mp3"
      ],
@@ -1688,6 +1795,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "make",
      "say": [
       "audio/395f9546d5cbb80c.mp3"
      ],
@@ -1701,6 +1809,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "me",
      "say": [
       "audio/f13dc36ea70ba804.mp3"
      ],
@@ -1714,6 +1823,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "my",
      "say": [
       "audio/3c1872a64bdb73f5.mp3"
      ],
@@ -1727,6 +1837,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "not",
      "say": [
       "audio/d4f1f0ca58b69b67.mp3"
      ],
@@ -1741,6 +1852,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "one",
      "say": [
       "audio/2067eb4a2dcab585.mp3"
      ],
@@ -1755,6 +1867,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "play",
      "say": [
       "audio/04bb150e6b0e916d.mp3"
      ],
@@ -1769,6 +1882,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "read",
      "say": [
       "audio/6cb007aad8c6cffa.mp3"
      ],
@@ -1783,6 +1897,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "run",
      "say": [
       "audio/dfffe738ae132aec.mp3"
      ],
@@ -1796,6 +1911,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "said",
      "say": [
       "audio/3a54c0c27eae0cb6.mp3"
      ],
@@ -1809,6 +1925,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "sea",
      "say": [
       "audio/cc9a4f8f4af960e5.mp3"
      ],
@@ -1822,6 +1939,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "the",
      "say": [
       "audio/141c66cc5cc1659f.mp3"
      ],
@@ -1836,6 +1954,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "three",
      "say": [
       "audio/882a6a7daadf03f5.mp3"
      ],
@@ -1849,6 +1968,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "to",
      "say": [
       "audio/e4db84e016c093a1.mp3"
      ],
@@ -1863,6 +1983,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "to",
      "say": [
       "audio/928e51abf4d4fa30.mp3"
      ],
@@ -1877,6 +1998,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "up",
      "say": [
       "audio/433c8a8586297351.mp3"
      ],
@@ -1890,6 +2012,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "we",
      "say": [
       "audio/f34ed953c02902ab.mp3"
      ],
@@ -1903,6 +2026,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "where",
      "say": [
       "audio/a7a91121ac26941d.mp3"
      ],
@@ -1917,6 +2041,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "yellow",
      "say": [
       "audio/66a0c7ca0a928b55.mp3"
      ],
@@ -1930,6 +2055,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "you",
      "say": [
       "audio/3d2b22de26518cdc.mp3"
      ],
@@ -1953,6 +2079,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "all",
      "say": [
       "audio/4818dbc128b355cf.mp3"
      ],
@@ -1966,6 +2093,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "am",
      "say": [
       "audio/6b2ea682ba72ad17.mp3"
      ],
@@ -1979,6 +2107,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "are",
      "say": [
       "audio/d3a65bd689009f6c.mp3"
      ],
@@ -1992,6 +2121,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "at",
      "say": [
       "audio/8192d123f570b418.mp3"
      ],
@@ -2005,6 +2135,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "ate",
      "say": [
       "audio/9699a47f2829905d.mp3"
      ],
@@ -2018,6 +2149,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "be",
      "say": [
       "audio/a2f83f6b81045bdd.mp3"
      ],
@@ -2032,6 +2164,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "black",
      "say": [
       "audio/162989fa71d0b8ce.mp3"
      ],
@@ -2046,6 +2179,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "brown",
      "say": [
       "audio/748cf00023bebff5.mp3"
      ],
@@ -2059,6 +2193,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "but",
      "say": [
       "audio/29b99961b61bb973.mp3"
      ],
@@ -2072,6 +2207,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "came",
      "say": [
       "audio/02d76f6704aa63d7.mp3"
      ],
@@ -2085,6 +2221,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "did",
      "say": [
       "audio/c36b5cc13fe2f375.mp3"
      ],
@@ -2098,6 +2235,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "do",
      "say": [
       "audio/eb2f85879ccefe75.mp3"
      ],
@@ -2112,6 +2250,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "eat",
      "say": [
       "audio/26ea3105d9fe7ec7.mp3"
      ],
@@ -2126,6 +2265,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "for",
      "say": [
       "audio/61115245970aa821.mp3"
      ],
@@ -2139,6 +2279,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "get",
      "say": [
       "audio/73b30b6cc7f60e72.mp3"
      ],
@@ -2152,6 +2293,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "good",
      "say": [
       "audio/e8be69df54e7adaf.mp3"
      ],
@@ -2165,6 +2307,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "have",
      "say": [
       "audio/9cecf2e7df39589a.mp3"
      ],
@@ -2178,6 +2321,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "he",
      "say": [
       "audio/73851c7df7b18ae1.mp3"
      ],
@@ -2191,6 +2335,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "into",
      "say": [
       "audio/d946e18764c08773.mp3"
      ],
@@ -2204,6 +2349,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "like",
      "say": [
       "audio/dd56778792a6f519.mp3"
      ],
@@ -2217,6 +2363,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "must",
      "say": [
       "audio/40701ab488ed6503.mp3"
      ],
@@ -2231,6 +2378,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "new",
      "say": [
       "audio/e2e0a69f92bb255b.mp3"
      ],
@@ -2245,6 +2393,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "know",
      "say": [
       "audio/5eaf59f40623bcfe.mp3"
      ],
@@ -2258,6 +2407,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "now",
      "say": [
       "audio/5fcb28f899192cbd.mp3"
      ],
@@ -2271,6 +2421,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "on",
      "say": [
       "audio/4d310f157e45e766.mp3"
      ],
@@ -2284,6 +2435,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "our",
      "say": [
       "audio/4cb0c8d0eabbfcdf.mp3"
      ],
@@ -2297,6 +2449,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "out",
      "say": [
       "audio/99749fe07c824746.mp3"
      ],
@@ -2310,6 +2463,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "please",
      "say": [
       "audio/8fdb7f1ad42adbe6.mp3"
      ],
@@ -2323,6 +2477,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "pretty",
      "say": [
       "audio/820a84badccd2bd3.mp3"
      ],
@@ -2336,6 +2491,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "ran",
      "say": [
       "audio/446b1cb1b10ddca5.mp3"
      ],
@@ -2350,6 +2506,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "ride",
      "say": [
       "audio/df1c8aa52fc4b1b9.mp3"
      ],
@@ -2363,6 +2520,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "saw",
      "say": [
       "audio/48af9597765e2ac8.mp3"
      ],
@@ -2376,6 +2534,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "say",
      "say": [
       "audio/d0f12c206ef85dd7.mp3"
      ],
@@ -2389,6 +2548,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "she",
      "say": [
       "audio/ca248fdcc2cc469e.mp3"
      ],
@@ -2402,6 +2562,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "so",
      "say": [
       "audio/4a8015320b809142.mp3"
      ],
@@ -2415,6 +2576,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "soon",
      "say": [
       "audio/8cf4cb144b9a6bc9.mp3"
      ],
@@ -2428,6 +2590,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "that",
      "say": [
       "audio/d5a540552a9cf70d.mp3"
      ],
@@ -2441,6 +2604,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "their",
      "say": [
       "audio/9038f1133f7284ac.mp3"
      ],
@@ -2454,6 +2618,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "they",
      "say": [
       "audio/4937f5cd84e50d14.mp3"
      ],
@@ -2467,6 +2632,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "this",
      "say": [
       "audio/9c144a5c02e2d6df.mp3"
      ],
@@ -2480,6 +2646,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "to",
      "say": [
       "audio/8a14bed96e7daa04.mp3"
      ],
@@ -2493,6 +2660,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "under",
      "say": [
       "audio/30fd51546db70865.mp3"
      ],
@@ -2506,6 +2674,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "want",
      "say": [
       "audio/b4da63b8c68161e7.mp3"
      ],
@@ -2519,6 +2688,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "was",
      "say": [
       "audio/66e0b649a2d5935c.mp3"
      ],
@@ -2532,6 +2702,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "well",
      "say": [
       "audio/35e6f4835f3ec922.mp3"
      ],
@@ -2545,6 +2716,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "went",
      "say": [
       "audio/b5b09e5fce6a6cc2.mp3"
      ],
@@ -2558,6 +2730,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "what",
      "say": [
       "audio/257e93e01cf46371.mp3"
      ],
@@ -2572,6 +2745,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "white",
      "say": [
       "audio/8206a7c2d6c87f57.mp3"
      ],
@@ -2585,6 +2759,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "who",
      "say": [
       "audio/85804aea9bafc058.mp3"
      ],
@@ -2598,6 +2773,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "will",
      "say": [
       "audio/67a08b19ce3e6812.mp3"
      ],
@@ -2611,6 +2787,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "with",
      "say": [
       "audio/d28e8d79c8ecca72.mp3"
      ],
@@ -2625,6 +2802,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "yes",
      "say": [
       "audio/0a228210c7d76a5a.mp3"
      ],
@@ -2648,6 +2826,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "after",
      "say": [
       "audio/1095f8eabc6d8297.mp3"
      ],
@@ -2661,6 +2840,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "again",
      "say": [
       "audio/27fa1b2ea1a7adbc.mp3"
      ],
@@ -2674,6 +2854,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "an",
      "say": [
       "audio/3de1942f5b3a90ad.mp3"
      ],
@@ -2687,6 +2868,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "any",
      "say": [
       "audio/f93e690b557cf88b.mp3"
      ],
@@ -2700,6 +2882,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "as",
      "say": [
       "audio/8c3f740632b2b8aa.mp3"
      ],
@@ -2713,6 +2896,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "ask",
      "say": [
       "audio/51591e13be7598c9.mp3"
      ],
@@ -2726,6 +2910,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "buy",
      "say": [
       "audio/c15319e34f0d0a4a.mp3"
      ],
@@ -2739,6 +2924,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "could",
      "say": [
       "audio/b30026154422dd21.mp3"
      ],
@@ -2752,6 +2938,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "every",
      "say": [
       "audio/ed3c3009cb955455.mp3"
      ],
@@ -2766,6 +2953,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "fly",
      "say": [
       "audio/e70c276ebc642788.mp3"
      ],
@@ -2779,6 +2967,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "from",
      "say": [
       "audio/9789f46e01627881.mp3"
      ],
@@ -2792,6 +2981,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "give",
      "say": [
       "audio/5e94ecd3dab41814.mp3"
      ],
@@ -2805,6 +2995,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "going",
      "say": [
       "audio/b2c1274283d17731.mp3"
      ],
@@ -2818,6 +3009,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "had",
      "say": [
       "audio/a812c1b7f257deef.mp3"
      ],
@@ -2831,6 +3023,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "has",
      "say": [
       "audio/bd3b2ccba6f84e93.mp3"
      ],
@@ -2844,6 +3037,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "her",
      "say": [
       "audio/ab4e7448663f3762.mp3"
      ],
@@ -2857,6 +3051,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "him",
      "say": [
       "audio/f5f024b279bf2afa.mp3"
      ],
@@ -2870,6 +3065,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "his",
      "say": [
       "audio/86c5bf3958cf166d.mp3"
      ],
@@ -2883,6 +3079,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "how",
      "say": [
       "audio/f67f835013acadb0.mp3"
      ],
@@ -2896,6 +3093,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "just",
      "say": [
       "audio/4c16b486c898dc31.mp3"
      ],
@@ -2909,6 +3107,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "know",
      "say": [
       "audio/c821069d9ad19424.mp3"
      ],
@@ -2922,6 +3121,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "let",
      "say": [
       "audio/3d02b958d7d38b02.mp3"
      ],
@@ -2935,6 +3135,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "live",
      "say": [
       "audio/2db91f3ae3a76377.mp3"
      ],
@@ -2948,6 +3149,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "may",
      "say": [
       "audio/17b3d3e12e8591be.mp3"
      ],
@@ -2961,6 +3163,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "of",
      "say": [
       "audio/7256a2f335f00177.mp3"
      ],
@@ -2974,6 +3177,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "old",
      "say": [
       "audio/30f679ebff06d005.mp3"
      ],
@@ -2987,6 +3191,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "once",
      "say": [
       "audio/bc9b3537fa8035d2.mp3"
      ],
@@ -3001,6 +3206,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "open",
      "say": [
       "audio/236b680c25f0c5e5.mp3"
      ],
@@ -3014,6 +3220,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "over",
      "say": [
       "audio/1ee9bc8e64525a8a.mp3"
      ],
@@ -3027,6 +3234,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "put",
      "say": [
       "audio/13018b31acaa5c64.mp3"
      ],
@@ -3040,6 +3248,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "round",
      "say": [
       "audio/ca8520089d28c4d5.mp3"
      ],
@@ -3053,6 +3262,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "some",
      "say": [
       "audio/65f5631c60eaaf21.mp3"
      ],
@@ -3067,6 +3277,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "stop",
      "say": [
       "audio/acdf042af6e82817.mp3"
      ],
@@ -3080,6 +3291,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "take",
      "say": [
       "audio/b6674678fb8793a3.mp3"
      ],
@@ -3094,6 +3306,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "thank",
      "say": [
       "audio/f3ff65162538efd1.mp3"
      ],
@@ -3107,6 +3320,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "them",
      "say": [
       "audio/2fb10b6021c46be2.mp3"
      ],
@@ -3120,6 +3334,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "then",
      "say": [
       "audio/4524aeb6a67b2bb0.mp3"
      ],
@@ -3133,6 +3348,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "think",
      "say": [
       "audio/1440e32f4e39171e.mp3"
      ],
@@ -3147,6 +3363,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "walk",
      "say": [
       "audio/7567a799b6952988.mp3"
      ],
@@ -3160,6 +3377,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "were",
      "say": [
       "audio/19b8ce6adcf19559.mp3"
      ],
@@ -3173,6 +3391,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "when",
      "say": [
       "audio/9b4b2fccb11836a9.mp3"
      ],
@@ -3197,6 +3416,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "apple",
      "say": [
       "audio/9166f0f0e458d5ec.mp3"
      ],
@@ -3211,6 +3431,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "baby",
      "say": [
       "audio/f279d6351528ad67.mp3"
      ],
@@ -3225,6 +3446,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "ball",
      "say": [
       "audio/9f1013d516553fa8.mp3"
      ],
@@ -3239,6 +3461,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "bear",
      "say": [
       "audio/ff5985df6808ccb3.mp3"
      ],
@@ -3253,6 +3476,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "bed",
      "say": [
       "audio/eb98acc9e6692791.mp3"
      ],
@@ -3267,6 +3491,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "bell",
      "say": [
       "audio/03faf5fe65970f94.mp3"
      ],
@@ -3281,6 +3506,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "bird",
      "say": [
       "audio/b83d7fafbd607e4c.mp3"
      ],
@@ -3295,6 +3521,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "birthday",
      "say": [
       "audio/8400d1014bfce58b.mp3"
      ],
@@ -3309,6 +3536,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "boat",
      "say": [
       "audio/e1cc347eef784d24.mp3"
      ],
@@ -3323,6 +3551,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "box",
      "say": [
       "audio/ad58327479bd6a13.mp3"
      ],
@@ -3337,6 +3566,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "boy",
      "say": [
       "audio/5527a2b2211334eb.mp3"
      ],
@@ -3351,6 +3581,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "bread",
      "say": [
       "audio/422076ea3fa3c319.mp3"
      ],
@@ -3365,6 +3596,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "brother",
      "say": [
       "audio/a1691936de079320.mp3"
      ],
@@ -3379,6 +3611,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "cake",
      "say": [
       "audio/621028c779c84719.mp3"
      ],
@@ -3393,6 +3626,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "car",
      "say": [
       "audio/51251f14d20b145c.mp3"
      ],
@@ -3407,6 +3641,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "cat",
      "say": [
       "audio/595ece084ebe8d66.mp3"
      ],
@@ -3421,6 +3656,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "chair",
      "say": [
       "audio/e0cd59a36ebb3bf5.mp3"
      ],
@@ -3435,6 +3671,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "chicken",
      "say": [
       "audio/693c980c480ebd5c.mp3"
      ],
@@ -3449,6 +3686,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "coat",
      "say": [
       "audio/a011edcd103e5a86.mp3"
      ],
@@ -3463,6 +3701,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "cow",
      "say": [
       "audio/56230c7f80bd9f80.mp3"
      ],
@@ -3477,6 +3716,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "day",
      "say": [
       "audio/ac18b6a6be920260.mp3"
      ],
@@ -3491,6 +3731,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "dog",
      "say": [
       "audio/cfaa8ae60dfbe7da.mp3"
      ],
@@ -3505,6 +3746,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "doll",
      "say": [
       "audio/4dcfca612d3902ef.mp3"
      ],
@@ -3519,6 +3761,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "door",
      "say": [
       "audio/866de65c0840e202.mp3"
      ],
@@ -3533,6 +3776,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "duck",
      "say": [
       "audio/108f7d4293623167.mp3"
      ],
@@ -3547,6 +3791,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "egg",
      "say": [
       "audio/1ef0d172fe3f769b.mp3"
      ],
@@ -3561,6 +3806,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "I",
      "say": [
       "audio/03853b90c4788a2d.mp3"
      ],
@@ -3575,6 +3821,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "farm",
      "say": [
       "audio/14d467a04f008bef.mp3"
      ],
@@ -3589,6 +3836,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "father",
      "say": [
       "audio/899c9def5fbce895.mp3"
      ],
@@ -3603,6 +3851,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "feet",
      "say": [
       "audio/d3e682eca0140d76.mp3"
      ],
@@ -3617,6 +3866,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "fire",
      "say": [
       "audio/f65b1d23e96cf8a6.mp3"
      ],
@@ -3631,6 +3881,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "fish",
      "say": [
       "audio/6651dbe44f36e45d.mp3"
      ],
@@ -3645,6 +3896,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "flower",
      "say": [
       "audio/3db482782a4594cb.mp3"
      ],
@@ -3659,6 +3911,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "girl",
      "say": [
       "audio/5d84cbf0f7ba89ee.mp3"
      ],
@@ -3673,6 +3926,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "grass",
      "say": [
       "audio/09fa973a0cf007a3.mp3"
      ],
@@ -3687,6 +3941,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "hand",
      "say": [
       "audio/82d8ea218434e20f.mp3"
      ],
@@ -3701,6 +3956,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "head",
      "say": [
       "audio/ba59242b2a14bd4b.mp3"
      ],
@@ -3715,6 +3971,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "hill",
      "say": [
       "audio/f4515f3d001f6b59.mp3"
      ],
@@ -3729,6 +3986,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "home",
      "say": [
       "audio/09aa8fce7309e7ce.mp3"
      ],
@@ -3743,6 +4001,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "horse",
      "say": [
       "audio/f0d659b75d62c133.mp3"
      ],
@@ -3757,6 +4016,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "house",
      "say": [
       "audio/9bcddecc9ee781bb.mp3"
      ],
@@ -3771,6 +4031,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "leg",
      "say": [
       "audio/f1dc18d2cfe8427a.mp3"
      ],
@@ -3785,6 +4046,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "man",
      "say": [
       "audio/ec37af8025b4b2b0.mp3"
      ],
@@ -3799,6 +4061,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "milk",
      "say": [
       "audio/08bf1c7aed13315f.mp3"
      ],
@@ -3813,6 +4076,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "money",
      "say": [
       "audio/bff31008d471bdf9.mp3"
      ],
@@ -3827,6 +4091,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "morning",
      "say": [
       "audio/649eb14641f683eb.mp3"
      ],
@@ -3841,6 +4106,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "mother",
      "say": [
       "audio/89a1504859938d79.mp3"
      ],
@@ -3855,6 +4121,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "nest",
      "say": [
       "audio/944331efca2d10c2.mp3"
      ],
@@ -3869,6 +4136,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "night",
      "say": [
       "audio/13bf8788610fa15f.mp3"
      ],
@@ -3883,6 +4151,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "paper",
      "say": [
       "audio/6826777e2f8f4e7d.mp3"
      ],
@@ -3897,6 +4166,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "picture",
      "say": [
       "audio/b72b3ead945f3ca3.mp3"
      ],
@@ -3911,6 +4181,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "pig",
      "say": [
       "audio/dea16afcad9d93f5.mp3"
      ],
@@ -3925,6 +4196,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "rabbit",
      "say": [
       "audio/8602d7134a79c106.mp3"
      ],
@@ -3939,6 +4211,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "rain",
      "say": [
       "audio/23f3015d5422ec06.mp3"
      ],
@@ -3953,6 +4226,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "ring",
      "say": [
       "audio/a38aaa0051e413e1.mp3"
      ],
@@ -3967,6 +4241,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "school",
      "say": [
       "audio/b9fbf28239276fbd.mp3"
      ],
@@ -3981,6 +4256,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "sheep",
      "say": [
       "audio/fa1f349c62b387ef.mp3"
      ],
@@ -3995,6 +4271,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "shoe",
      "say": [
       "audio/fd4bc71fa4e966f8.mp3"
      ],
@@ -4009,6 +4286,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "sister",
      "say": [
       "audio/d690d76d0792fcbf.mp3"
      ],
@@ -4023,6 +4301,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "snow",
      "say": [
       "audio/37cda26e70579f4f.mp3"
      ],
@@ -4037,6 +4316,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "song",
      "say": [
       "audio/089cd9902cff9b59.mp3"
      ],
@@ -4051,6 +4331,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "sun",
      "say": [
       "audio/9b2d6de4e267678c.mp3"
      ],
@@ -4064,6 +4345,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "table",
      "say": [
       "audio/10a9f4b610b98fe7.mp3"
      ],
@@ -4078,6 +4360,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "toy",
      "say": [
       "audio/bd948d5fd767a416.mp3"
      ],
@@ -4092,6 +4375,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "tree",
      "say": [
       "audio/8ac6f85fa0c16ad9.mp3"
      ],
@@ -4106,6 +4390,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "water",
      "say": [
       "audio/c61170319e74a25a.mp3"
      ],
@@ -4120,6 +4405,7 @@
      "sub": "",
      "note": "",
      "face": "text",
+     "sound": "window",
      "say": [
       "audio/e1803505f8652bd8.mp3"
      ],
@@ -4144,6 +4430,7 @@
      "sub": "yī",
      "note": "一个  yí gè  ·  one",
      "face": "text",
+     "sound": "yī|yí gè",
      "say": [
       "audio/4897115d191bf8a8.mp3",
       "audio/2067eb4a2dcab585.mp3"
@@ -4159,6 +4446,7 @@
      "sub": "èr",
      "note": "二月  èr yuè  ·  two",
      "face": "text",
+     "sound": "èr|èr yuè",
      "say": [
       "audio/2eb627aa01824f9d.mp3",
       "audio/928e51abf4d4fa30.mp3"
@@ -4174,6 +4462,7 @@
      "sub": "sān",
      "note": "三岁  sān suì  ·  three",
      "face": "text",
+     "sound": "sān|sān suì",
      "say": [
       "audio/ca88abe50447db09.mp3",
       "audio/882a6a7daadf03f5.mp3"
@@ -4189,6 +4478,7 @@
      "sub": "sì",
      "note": "四个  sì gè  ·  four",
      "face": "text",
+     "sound": "sì|sì gè",
      "say": [
       "audio/a7aeaf5b9474ebd1.mp3",
       "audio/61115245970aa821.mp3"
@@ -4204,6 +4494,7 @@
      "sub": "wǔ",
      "note": "五个  wǔ gè  ·  five",
      "face": "text",
+     "sound": "wǔ|wǔ gè",
      "say": [
       "audio/68370da2735db5b0.mp3",
       "audio/c51f22050567bf65.mp3"
@@ -4219,6 +4510,7 @@
      "sub": "liù",
      "note": "六个  liù gè  ·  six",
      "face": "text",
+     "sound": "liù|liù gè",
      "say": [
       "audio/56929c28b216ae7b.mp3",
       "audio/83cdd719a0b9cee5.mp3"
@@ -4234,6 +4526,7 @@
      "sub": "qī",
      "note": "七个  qī gè  ·  seven",
      "face": "text",
+     "sound": "qī|qī gè",
      "say": [
       "audio/11a6709ce535aede.mp3",
       "audio/395802cca19d8d68.mp3"
@@ -4249,6 +4542,7 @@
      "sub": "bā",
      "note": "八个  bā gè  ·  eight",
      "face": "text",
+     "sound": "bā|bā gè",
      "say": [
       "audio/8a8aff11745527c4.mp3",
       "audio/93411a1ff8e94a8c.mp3"
@@ -4264,6 +4558,7 @@
      "sub": "jiǔ",
      "note": "九个  jiǔ gè  ·  nine",
      "face": "text",
+     "sound": "jiǔ|jiǔ gè",
      "say": [
       "audio/63cf294527de4ef4.mp3",
       "audio/dc9e1b61131ec7b3.mp3"
@@ -4279,6 +4574,7 @@
      "sub": "shí",
      "note": "十个  shí gè  ·  ten",
      "face": "text",
+     "sound": "shí|shí gè",
      "say": [
       "audio/ebaa0b4a00c141bb.mp3",
       "audio/7010c2cf6148d328.mp3"
@@ -4294,6 +4590,7 @@
      "sub": "bǎi",
      "note": "一百  yì bǎi  ·  hundred",
      "face": "text",
+     "sound": "bǎi|yì bǎi",
      "say": [
       "audio/8de2e40fd80870d6.mp3",
       "audio/b1eb7626d8c52fa4.mp3"
@@ -4308,6 +4605,7 @@
      "sub": "qiān",
      "note": "一千  yì qiān  ·  thousand",
      "face": "text",
+     "sound": "qiān|yì qiān",
      "say": [
       "audio/82f8325b56d37890.mp3",
       "audio/956a16ac9d343ca9.mp3"
@@ -4333,6 +4631,7 @@
      "sub": "rì",
      "note": "日出  rì chū  ·  sun",
      "face": "text",
+     "sound": "rì|rì chū",
      "say": [
       "audio/b513ead59c2e2dbd.mp3",
       "audio/9b2d6de4e267678c.mp3"
@@ -4348,6 +4647,7 @@
      "sub": "yuè",
      "note": "月亮  yuè liang  ·  moon",
      "face": "text",
+     "sound": "yuè|yuè liang",
      "say": [
       "audio/e233a445974d2c91.mp3",
       "audio/118acd165cc2c230.mp3"
@@ -4363,6 +4663,7 @@
      "sub": "xīng",
      "note": "星星  xīng xing  ·  star",
      "face": "text",
+     "sound": "xīng|xīng xing",
      "say": [
       "audio/88656ac9f2e058ab.mp3",
       "audio/e23bfe80bb1c9761.mp3"
@@ -4378,6 +4679,7 @@
      "sub": "tiān",
      "note": "天空  tiān kōng  ·  sky",
      "face": "text",
+     "sound": "tiān|tiān kōng",
      "say": [
       "audio/9b608b6987921230.mp3",
       "audio/81f1bc202a19472d.mp3"
@@ -4393,6 +4695,7 @@
      "sub": "dì",
      "note": "地球  dì qiú  ·  earth",
      "face": "text",
+     "sound": "dì qiú",
      "say": [
       "audio/50521e807200d4c9.mp3",
       "audio/e1b767a57586c9a8.mp3"
@@ -4408,6 +4711,7 @@
      "sub": "yún",
      "note": "白云  bái yún  ·  cloud",
      "face": "text",
+     "sound": "yún|bái yún",
      "say": [
       "audio/336618415df539a4.mp3",
       "audio/3b92e938c989f194.mp3"
@@ -4423,6 +4727,7 @@
      "sub": "yǔ",
      "note": "下雨  xià yǔ  ·  rain",
      "face": "text",
+     "sound": "yǔ|xià yǔ",
      "say": [
       "audio/f7de61bb789eaa3f.mp3",
       "audio/23f3015d5422ec06.mp3"
@@ -4438,6 +4743,7 @@
      "sub": "xuě",
      "note": "雪花  xuě huā  ·  snow",
      "face": "text",
+     "sound": "xuě|xuě huā",
      "say": [
       "audio/8380701a6e45c9e8.mp3",
       "audio/37cda26e70579f4f.mp3"
@@ -4453,6 +4759,7 @@
      "sub": "fēng",
      "note": "大风  dà fēng  ·  wind",
      "face": "text",
+     "sound": "fēng|dà fēng",
      "say": [
       "audio/a03494c9577f8cad.mp3",
       "audio/61d547360c76e941.mp3"
@@ -4468,6 +4775,7 @@
      "sub": "shān",
      "note": "大山  dà shān  ·  mountain",
      "face": "text",
+     "sound": "shān|dà shān",
      "say": [
       "audio/30dfcb309d26055a.mp3",
       "audio/70d26624feef7766.mp3"
@@ -4483,6 +4791,7 @@
      "sub": "shí",
      "note": "石头  shí tou  ·  stone",
      "face": "text",
+     "sound": "shí|shí tou",
      "say": [
       "audio/03d139169cf445ef.mp3",
       "audio/d27328ca80f6ff46.mp3"
@@ -4498,6 +4807,7 @@
      "sub": "shuǐ",
      "note": "喝水  hē shuǐ  ·  water",
      "face": "text",
+     "sound": "shuǐ|hē shuǐ",
      "say": [
       "audio/4b2ce61241829e0b.mp3",
       "audio/c61170319e74a25a.mp3"
@@ -4513,6 +4823,7 @@
      "sub": "huǒ",
      "note": "大火  dà huǒ  ·  fire",
      "face": "text",
+     "sound": "huǒ|dà huǒ",
      "say": [
       "audio/044d371434c032a2.mp3",
       "audio/f65b1d23e96cf8a6.mp3"
@@ -4528,6 +4839,7 @@
      "sub": "tǔ",
      "note": "泥土  ní tǔ  ·  soil",
      "face": "text",
+     "sound": "tǔ|ní tǔ",
      "say": [
       "audio/093ef3d76ec1365e.mp3",
       "audio/280d1b7c91b369b0.mp3"
@@ -4543,6 +4855,7 @@
      "sub": "mù",
      "note": "木头  mù tou  ·  wood",
      "face": "text",
+     "sound": "mù|mù tou",
      "say": [
       "audio/fbb995941633f5a6.mp3",
       "audio/c2de34e1a40bca6b.mp3"
@@ -4558,6 +4871,7 @@
      "sub": "tián",
      "note": "田地  tián dì  ·  field",
      "face": "text",
+     "sound": "tián|tián dì",
      "say": [
       "audio/39eaa92777c6999f.mp3",
       "audio/ce1916ff4c94ba7a.mp3"
@@ -4573,6 +4887,7 @@
      "sub": "hé",
      "note": "小河  xiǎo hé  ·  river",
      "face": "text",
+     "sound": "hé|xiǎo hé",
      "say": [
       "audio/a3ee6a5b7743b26c.mp3",
       "audio/87b9ccf30216ff49.mp3"
@@ -4588,6 +4903,7 @@
      "sub": "huā",
      "note": "花朵  huā duǒ  ·  flower",
      "face": "text",
+     "sound": "huā|huā duǒ",
      "say": [
       "audio/217227123355473a.mp3",
       "audio/3db482782a4594cb.mp3"
@@ -4603,6 +4919,7 @@
      "sub": "cǎo",
      "note": "小草  xiǎo cǎo  ·  grass",
      "face": "text",
+     "sound": "cǎo|xiǎo cǎo",
      "say": [
       "audio/03978f1fa6dc0c32.mp3",
       "audio/09fa973a0cf007a3.mp3"
@@ -4618,6 +4935,7 @@
      "sub": "shù",
      "note": "大树  dà shù  ·  tree",
      "face": "text",
+     "sound": "shù|dà shù",
      "say": [
       "audio/09d8e9f60fb14239.mp3",
       "audio/8ac6f85fa0c16ad9.mp3"
@@ -4633,6 +4951,7 @@
      "sub": "yè",
      "note": "树叶  shù yè  ·  leaf",
      "face": "text",
+     "sound": "yè|shù yè",
      "say": [
       "audio/0bf84aff475be3de.mp3",
       "audio/0443c22a6678c1b2.mp3"
@@ -4648,6 +4967,7 @@
      "sub": "lín",
      "note": "树林  shù lín  ·  woods",
      "face": "text",
+     "sound": "lín|shù lín",
      "say": [
       "audio/bb7a466370928199.mp3",
       "audio/f393ca3f2505997d.mp3"
@@ -4663,6 +4983,7 @@
      "sub": "guāng",
      "note": "阳光  yáng guāng  ·  light",
      "face": "text",
+     "sound": "guāng|yáng guāng",
      "say": [
       "audio/c2f942528ab7d232.mp3",
       "audio/efad44f3cf3164a9.mp3"
@@ -4678,6 +4999,7 @@
      "sub": "diàn",
      "note": "电视  diàn shì  ·  electricity",
      "face": "text",
+     "sound": "diàn|diàn shì",
      "say": [
       "audio/be1bac90c16dc1af.mp3",
       "audio/a1a2d46026602bcd.mp3"
@@ -4703,6 +5025,7 @@
      "sub": "rén",
      "note": "大人  dà rén  ·  person",
      "face": "text",
+     "sound": "rén|dà rén",
      "say": [
       "audio/b26ef2186de1926a.mp3",
       "audio/55a837ea5ae86292.mp3"
@@ -4718,6 +5041,7 @@
      "sub": "kǒu",
      "note": "口水  kǒu shuǐ  ·  mouth",
      "face": "text",
+     "sound": "kǒu|kǒu shuǐ",
      "say": [
       "audio/4bc685cbaaa2d963.mp3",
       "audio/1539adeba4ee1ebb.mp3"
@@ -4733,6 +5057,7 @@
      "sub": "shǒu",
      "note": "小手  xiǎo shǒu  ·  hand",
      "face": "text",
+     "sound": "shǒu|xiǎo shǒu",
      "say": [
       "audio/fcbe4bfcae060f6d.mp3",
       "audio/82d8ea218434e20f.mp3"
@@ -4748,6 +5073,7 @@
      "sub": "zú",
      "note": "足球  zú qiú  ·  foot",
      "face": "text",
+     "sound": "zú|zú qiú",
      "say": [
       "audio/0ff16422f0cdf9fe.mp3",
       "audio/c14c6f79392c2e66.mp3"
@@ -4763,6 +5089,7 @@
      "sub": "mù",
      "note": "目光  mù guāng  ·  eye",
      "face": "text",
+     "sound": "mù|mù guāng",
      "say": [
       "audio/2a09e16c762e5420.mp3",
       "audio/03853b90c4788a2d.mp3"
@@ -4778,6 +5105,7 @@
      "sub": "ěr",
      "note": "耳朵  ěr duo  ·  ear",
      "face": "text",
+     "sound": "ěr|ěr duo",
      "say": [
       "audio/9e8b37f2961d887e.mp3",
       "audio/6239fc49e58abc17.mp3"
@@ -4793,6 +5121,7 @@
      "sub": "tóu",
      "note": "头发  tóu fa  ·  head",
      "face": "text",
+     "sound": "tóu|tóu fa",
      "say": [
       "audio/b3cb89879ef51f69.mp3",
       "audio/ba59242b2a14bd4b.mp3"
@@ -4808,6 +5137,7 @@
      "sub": "xīn",
      "note": "开心  kāi xīn  ·  heart",
      "face": "text",
+     "sound": "xīn|kāi xīn",
      "say": [
       "audio/ad9ef486fd796048.mp3",
       "audio/8bab3cdf125b9829.mp3"
@@ -4823,6 +5153,7 @@
      "sub": "yá",
      "note": "牙齿  yá chǐ  ·  tooth",
      "face": "text",
+     "sound": "yá|yá chǐ",
      "say": [
       "audio/fff02f8733aab9fd.mp3",
       "audio/14709baa47149974.mp3"
@@ -4838,6 +5169,7 @@
      "sub": "shé",
      "note": "舌头  shé tou  ·  tongue",
      "face": "text",
+     "sound": "shé|shé tou",
      "say": [
       "audio/a8e2cc2ad7898f9a.mp3",
       "audio/a0180f374441c86a.mp3"
@@ -4853,6 +5185,7 @@
      "sub": "bí",
      "note": "鼻子  bí zi  ·  nose",
      "face": "text",
+     "sound": "bí|bí zi",
      "say": [
       "audio/92efd9d08e3139be.mp3",
       "audio/a7d2f41768846226.mp3"
@@ -4868,6 +5201,7 @@
      "sub": "máo",
      "note": "羽毛  yǔ máo  ·  hair, fur",
      "face": "text",
+     "sound": "máo|yǔ máo",
      "say": [
       "audio/32e81070f215a943.mp3",
       "audio/ba9d0870f8d280f8.mp3"
@@ -4883,6 +5217,7 @@
      "sub": "shēn",
      "note": "身体  shēn tǐ  ·  body",
      "face": "text",
+     "sound": "shēn|shēn tǐ",
      "say": [
       "audio/fa28694c6d28e913.mp3",
       "audio/5a2ba878bbb7275c.mp3"
@@ -4898,6 +5233,7 @@
      "sub": "jiǎo",
      "note": "小脚  xiǎo jiǎo  ·  foot",
      "face": "text",
+     "sound": "jiǎo|xiǎo jiǎo",
      "say": [
       "audio/8b8cf9a95ae17ba4.mp3",
       "audio/c14c6f79392c2e66.mp3"
@@ -4913,6 +5249,7 @@
      "sub": "yǎn",
      "note": "眼睛  yǎn jing  ·  eye",
      "face": "text",
+     "sound": "yǎn|yǎn jing",
      "say": [
       "audio/55d4982e390dfbfe.mp3",
       "audio/03853b90c4788a2d.mp3"
@@ -4928,6 +5265,7 @@
      "sub": "liǎn",
      "note": "笑脸  xiào liǎn  ·  face",
      "face": "text",
+     "sound": "liǎn|xiào liǎn",
      "say": [
       "audio/144302db11f18585.mp3",
       "audio/cc8fc14e93399c39.mp3"
@@ -4953,6 +5291,7 @@
      "sub": "bà",
      "note": "爸爸  bà ba  ·  dad",
      "face": "text",
+     "sound": "bà|bà ba",
      "say": [
       "audio/012a51c221895e8a.mp3",
       "audio/8f3dfb205a35a72e.mp3"
@@ -4968,6 +5307,7 @@
      "sub": "mā",
      "note": "妈妈  mā ma  ·  mom",
      "face": "text",
+     "sound": "mā|mā ma",
      "say": [
       "audio/85ac2dc3c0b422d5.mp3",
       "audio/77b8775a7dc74196.mp3"
@@ -4983,6 +5323,7 @@
      "sub": "yé",
      "note": "爷爷  yé ye  ·  grandpa",
      "face": "text",
+     "sound": "yé|yé ye",
      "say": [
       "audio/7ca341cb17ce7a40.mp3",
       "audio/9266f5768034db34.mp3"
@@ -4998,6 +5339,7 @@
      "sub": "nǎi",
      "note": "奶奶  nǎi nai  ·  grandma",
      "face": "text",
+     "sound": "nǎi|nǎi nai",
      "say": [
       "audio/55cadeeb6b129a08.mp3",
       "audio/0fbfba982d6d16e1.mp3"
@@ -5013,6 +5355,7 @@
      "sub": "gē",
      "note": "哥哥  gē ge  ·  big brother",
      "face": "text",
+     "sound": "gē|gē ge",
      "say": [
       "audio/7e8dc18c48272f28.mp3",
       "audio/f665f236c15cc229.mp3"
@@ -5028,6 +5371,7 @@
      "sub": "jiě",
      "note": "姐姐  jiě jie  ·  big sister",
      "face": "text",
+     "sound": "jiě|jiě jie",
      "say": [
       "audio/2c78ca303f899845.mp3",
       "audio/dc9047d924ac920b.mp3"
@@ -5043,6 +5387,7 @@
      "sub": "dì",
      "note": "弟弟  dì di  ·  little brother",
      "face": "text",
+     "sound": "dì|dì di",
      "say": [
       "audio/cb8d0e218e09e523.mp3",
       "audio/dcefe7b56e760e10.mp3"
@@ -5058,6 +5403,7 @@
      "sub": "mèi",
      "note": "妹妹  mèi mei  ·  little sister",
      "face": "text",
+     "sound": "mèi|mèi mei",
      "say": [
       "audio/2d5f295bcafbedba.mp3",
       "audio/d7bcc36efc3c1663.mp3"
@@ -5073,6 +5419,7 @@
      "sub": "wǒ",
      "note": "我们  wǒ men  ·  I, me",
      "face": "text",
+     "sound": "wǒ|wǒ men",
      "say": [
       "audio/135236b5a3b0e0bd.mp3",
       "audio/9e2cab85b7d09034.mp3"
@@ -5088,6 +5435,7 @@
      "sub": "nǐ",
      "note": "你好  nǐ hǎo  ·  you",
      "face": "text",
+     "sound": "nǐ|nǐ hǎo",
      "say": [
       "audio/182202ef86a40ea0.mp3",
       "audio/3d2b22de26518cdc.mp3"
@@ -5103,6 +5451,7 @@
      "sub": "tā",
      "note": "他们  tā men  ·  he",
      "face": "text",
+     "sound": "tā|tā men",
      "say": [
       "audio/46ff3f2d80662d87.mp3",
       "audio/73851c7df7b18ae1.mp3"
@@ -5118,6 +5467,7 @@
      "sub": "tā",
      "note": "她们  tā men  ·  she",
      "face": "text",
+     "sound": "tā|tā men",
      "say": [
       "audio/053b8f4c05912671.mp3",
       "audio/ca248fdcc2cc469e.mp3"
@@ -5133,6 +5483,7 @@
      "sub": "men",
      "note": "我们  wǒ men  ·  (more than one)",
      "face": "text",
+     "sound": "wǒ men",
      "say": [
       "audio/5f410ae02d0ab9da.mp3"
      ],
@@ -5147,6 +5498,7 @@
      "sub": "jiā",
      "note": "回家  huí jiā  ·  home",
      "face": "text",
+     "sound": "jiā|huí jiā",
      "say": [
       "audio/510101ee0fc8ceae.mp3",
       "audio/09aa8fce7309e7ce.mp3"
@@ -5162,6 +5514,7 @@
      "sub": "nán",
      "note": "男孩  nán hái  ·  boy",
      "face": "text",
+     "sound": "nán|nán hái",
      "say": [
       "audio/dd3be1ed6b6e5c10.mp3",
       "audio/5527a2b2211334eb.mp3"
@@ -5177,6 +5530,7 @@
      "sub": "nǚ",
      "note": "女孩  nǚ hái  ·  girl",
      "face": "text",
+     "sound": "nǚ|nǚ hái",
      "say": [
       "audio/cf1b312d5b0de9fc.mp3",
       "audio/5d84cbf0f7ba89ee.mp3"
@@ -5202,6 +5556,7 @@
      "sub": "niú",
      "note": "奶牛  nǎi niú  ·  cow",
      "face": "text",
+     "sound": "niú|nǎi niú",
      "say": [
       "audio/7e60edcffdd1a8ac.mp3",
       "audio/56230c7f80bd9f80.mp3"
@@ -5217,6 +5572,7 @@
      "sub": "yáng",
      "note": "小羊  xiǎo yáng  ·  sheep",
      "face": "text",
+     "sound": "yáng|xiǎo yáng",
      "say": [
       "audio/2c7e367df9c2eb99.mp3",
       "audio/fa1f349c62b387ef.mp3"
@@ -5232,6 +5588,7 @@
      "sub": "mǎ",
      "note": "小马  xiǎo mǎ  ·  horse",
      "face": "text",
+     "sound": "mǎ|xiǎo mǎ",
      "say": [
       "audio/ba9da1feb7294bcf.mp3",
       "audio/f0d659b75d62c133.mp3"
@@ -5247,6 +5604,7 @@
      "sub": "niǎo",
      "note": "小鸟  xiǎo niǎo  ·  bird",
      "face": "text",
+     "sound": "niǎo|xiǎo niǎo",
      "say": [
       "audio/01dff80bab80c434.mp3",
       "audio/b83d7fafbd607e4c.mp3"
@@ -5262,6 +5620,7 @@
      "sub": "yú",
      "note": "小鱼  xiǎo yú  ·  fish",
      "face": "text",
+     "sound": "yú|xiǎo yú",
      "say": [
       "audio/b70fabae0fdbea4d.mp3",
       "audio/6651dbe44f36e45d.mp3"
@@ -5277,6 +5636,7 @@
      "sub": "chóng",
      "note": "虫子  chóng zi  ·  bug",
      "face": "text",
+     "sound": "chóng|chóng zi",
      "say": [
       "audio/876c805a07fe7316.mp3",
       "audio/c04afb0c6430e9bc.mp3"
@@ -5292,6 +5652,7 @@
      "sub": "māo",
      "note": "小猫  xiǎo māo  ·  cat",
      "face": "text",
+     "sound": "māo|xiǎo māo",
      "say": [
       "audio/976878378efdd7d6.mp3",
       "audio/595ece084ebe8d66.mp3"
@@ -5307,6 +5668,7 @@
      "sub": "gǒu",
      "note": "小狗  xiǎo gǒu  ·  dog",
      "face": "text",
+     "sound": "gǒu|xiǎo gǒu",
      "say": [
       "audio/d8c11afc099c87eb.mp3",
       "audio/cfaa8ae60dfbe7da.mp3"
@@ -5322,6 +5684,7 @@
      "sub": "jī",
      "note": "小鸡  xiǎo jī  ·  chicken",
      "face": "text",
+     "sound": "jī|xiǎo jī",
      "say": [
       "audio/0927cbbb28f87aff.mp3",
       "audio/693c980c480ebd5c.mp3"
@@ -5337,6 +5700,7 @@
      "sub": "yā",
      "note": "小鸭  xiǎo yā  ·  duck",
      "face": "text",
+     "sound": "yā|xiǎo yā",
      "say": [
       "audio/cc5700ec265542fd.mp3",
       "audio/108f7d4293623167.mp3"
@@ -5352,6 +5716,7 @@
      "sub": "zhū",
      "note": "小猪  xiǎo zhū  ·  pig",
      "face": "text",
+     "sound": "zhū|xiǎo zhū",
      "say": [
       "audio/4b5a5e6526b5d46c.mp3",
       "audio/dea16afcad9d93f5.mp3"
@@ -5367,6 +5732,7 @@
      "sub": "tù",
      "note": "兔子  tù zi  ·  rabbit",
      "face": "text",
+     "sound": "tù|tù zi",
      "say": [
       "audio/e8a66c73ae20e46b.mp3",
       "audio/8602d7134a79c106.mp3"
@@ -5382,6 +5748,7 @@
      "sub": "lóng",
      "note": "龙舟  lóng zhōu  ·  dragon",
      "face": "text",
+     "sound": "lóng|lóng zhōu",
      "say": [
       "audio/fae103ceb2e82872.mp3",
       "audio/fd72b8d662d2a9bb.mp3"
@@ -5397,6 +5764,7 @@
      "sub": "hǔ",
      "note": "老虎  lǎo hǔ  ·  tiger",
      "face": "text",
+     "sound": "hǔ|lǎo hǔ",
      "say": [
       "audio/170275e533e11564.mp3",
       "audio/b9e0ca51503d5a2b.mp3"
@@ -5412,6 +5780,7 @@
      "sub": "xiàng",
      "note": "大象  dà xiàng  ·  elephant",
      "face": "text",
+     "sound": "xiàng|dà xiàng",
      "say": [
       "audio/94be02036c5f3ed8.mp3",
       "audio/013f082d171e3f20.mp3"
@@ -5427,6 +5796,7 @@
      "sub": "hóu",
      "note": "猴子  hóu zi  ·  monkey",
      "face": "text",
+     "sound": "hóu|hóu zi",
      "say": [
       "audio/02240d73e22ee0d5.mp3",
       "audio/959b926ad33a3a60.mp3"
@@ -5452,6 +5822,7 @@
      "sub": "mǐ",
      "note": "大米  dà mǐ  ·  rice",
      "face": "text",
+     "sound": "mǐ|dà mǐ",
      "say": [
       "audio/0da476ea05c864c4.mp3",
       "audio/064300ef10c734d3.mp3"
@@ -5467,6 +5838,7 @@
      "sub": "fàn",
      "note": "米饭  mǐ fàn  ·  meal",
      "face": "text",
+     "sound": "fàn|mǐ fàn",
      "say": [
       "audio/b75fdc1051acba81.mp3",
       "audio/f31453b7a339a034.mp3"
@@ -5482,6 +5854,7 @@
      "sub": "miàn",
      "note": "面条  miàn tiáo  ·  noodles",
      "face": "text",
+     "sound": "miàn|miàn tiáo",
      "say": [
       "audio/b6eca12c68421796.mp3",
       "audio/3508d00c202b1d3f.mp3"
@@ -5497,6 +5870,7 @@
      "sub": "cài",
      "note": "青菜  qīng cài  ·  vegetables",
      "face": "text",
+     "sound": "cài|qīng cài",
      "say": [
       "audio/5ea903c74208edce.mp3",
       "audio/e0168b531d411662.mp3"
@@ -5512,6 +5886,7 @@
      "sub": "guǒ",
      "note": "水果  shuǐ guǒ  ·  fruit",
      "face": "text",
+     "sound": "guǒ|shuǐ guǒ",
      "say": [
       "audio/8869e9f9a2932ccc.mp3",
       "audio/e672cf4d9ba41353.mp3"
@@ -5527,6 +5902,7 @@
      "sub": "guā",
      "note": "西瓜  xī guā  ·  melon",
      "face": "text",
+     "sound": "guā|xī guā",
      "say": [
       "audio/83e4893d264205a0.mp3",
       "audio/09f5ca814e35b755.mp3"
@@ -5542,6 +5918,7 @@
      "sub": "dòu",
      "note": "豆子  dòu zi  ·  bean",
      "face": "text",
+     "sound": "dòu|dòu zi",
      "say": [
       "audio/bb6019919889ffa3.mp3",
       "audio/6797e55f29392c01.mp3"
@@ -5557,6 +5934,7 @@
      "sub": "ròu",
      "note": "吃肉  chī ròu  ·  meat",
      "face": "text",
+     "sound": "ròu|chī ròu",
      "say": [
       "audio/97bb4280977e053e.mp3",
       "audio/ba140dacf79a80f1.mp3"
@@ -5572,6 +5950,7 @@
      "sub": "dàn",
      "note": "鸡蛋  jī dàn  ·  egg",
      "face": "text",
+     "sound": "dàn|jī dàn",
      "say": [
       "audio/656176b4e7a9af65.mp3",
       "audio/1ef0d172fe3f769b.mp3"
@@ -5587,6 +5966,7 @@
      "sub": "táng",
      "note": "糖果  táng guǒ  ·  candy",
      "face": "text",
+     "sound": "táng|táng guǒ",
      "say": [
       "audio/a4d639e2816f0a78.mp3",
       "audio/f47c6a4c00c0599a.mp3"
@@ -5602,6 +5982,7 @@
      "sub": "tāng",
      "note": "喝汤  hē tāng  ·  soup",
      "face": "text",
+     "sound": "tāng|hē tāng",
      "say": [
       "audio/010d6ffe67e13b98.mp3",
       "audio/6cc04eabfae7e83a.mp3"
@@ -5617,6 +5998,7 @@
      "sub": "bāo",
      "note": "包子  bāo zi  ·  bun",
      "face": "text",
+     "sound": "bāo|bāo zi",
      "say": [
       "audio/eedaa0e162e7f3d8.mp3",
       "audio/dbe57feec0e9c095.mp3"
@@ -5642,6 +6024,7 @@
      "sub": "hóng",
      "note": "红色  hóng sè  ·  red",
      "face": "text",
+     "sound": "hóng|hóng sè",
      "say": [
       "audio/0a111d59f67c5790.mp3",
       "audio/6cb007aad8c6cffa.mp3"
@@ -5657,6 +6040,7 @@
      "sub": "huáng",
      "note": "黄色  huáng sè  ·  yellow",
      "face": "text",
+     "sound": "huáng|huáng sè",
      "say": [
       "audio/749e4c78e5764077.mp3",
       "audio/66a0c7ca0a928b55.mp3"
@@ -5672,6 +6056,7 @@
      "sub": "lán",
      "note": "蓝色  lán sè  ·  blue",
      "face": "text",
+     "sound": "lán|lán sè",
      "say": [
       "audio/0304dc2326812b7a.mp3",
       "audio/108bf097f1642e4d.mp3"
@@ -5687,6 +6072,7 @@
      "sub": "lǜ",
      "note": "绿色  lǜ sè  ·  green",
      "face": "text",
+     "sound": "lǜ|lǜ sè",
      "say": [
       "audio/d3cd21c89fa006cf.mp3",
       "audio/403e9ac41a081245.mp3"
@@ -5702,6 +6088,7 @@
      "sub": "bái",
      "note": "白色  bái sè  ·  white",
      "face": "text",
+     "sound": "bái|bái sè",
      "say": [
       "audio/22f6ffecbf89765c.mp3",
       "audio/8206a7c2d6c87f57.mp3"
@@ -5717,6 +6104,7 @@
      "sub": "hēi",
      "note": "黑色  hēi sè  ·  black",
      "face": "text",
+     "sound": "hēi|hēi sè",
      "say": [
       "audio/3ad4e7819a358008.mp3",
       "audio/162989fa71d0b8ce.mp3"
@@ -5732,6 +6120,7 @@
      "sub": "zǐ",
      "note": "紫色  zǐ sè  ·  purple",
      "face": "text",
+     "sound": "zǐ|zǐ sè",
      "say": [
       "audio/f1aa33d9fd6ab5ba.mp3",
       "audio/21891d9fd6068a13.mp3"
@@ -5747,6 +6136,7 @@
      "sub": "sè",
      "note": "颜色  yán sè  ·  color",
      "face": "text",
+     "sound": "sè|yán sè",
      "say": [
       "audio/9910d384d24bdd9a.mp3",
       "audio/5cf6f0d8276e5fcd.mp3"
@@ -5772,6 +6162,7 @@
      "sub": "dà",
      "note": "大小  dà xiǎo  ·  big",
      "face": "text",
+     "sound": "dà|dà xiǎo",
      "say": [
       "audio/998100e37aa13cf8.mp3",
       "audio/613e512ff5b75843.mp3"
@@ -5787,6 +6178,7 @@
      "sub": "xiǎo",
      "note": "小鸟  xiǎo niǎo  ·  small",
      "face": "text",
+     "sound": "xiǎo|xiǎo niǎo",
      "say": [
       "audio/50c935c190bd8ac0.mp3",
       "audio/50562f4762768a13.mp3"
@@ -5802,6 +6194,7 @@
      "sub": "shàng",
      "note": "上面  shàng miàn  ·  up",
      "face": "text",
+     "sound": "shàng|shàng miàn",
      "say": [
       "audio/0a9658057672d652.mp3",
       "audio/433c8a8586297351.mp3"
@@ -5817,6 +6210,7 @@
      "sub": "xià",
      "note": "下面  xià miàn  ·  down",
      "face": "text",
+     "sound": "xià|xià miàn",
      "say": [
       "audio/baee688767f40c6f.mp3",
       "audio/cc257a01f2a3f116.mp3"
@@ -5832,6 +6226,7 @@
      "sub": "zhōng",
      "note": "中间  zhōng jiān  ·  middle",
      "face": "text",
+     "sound": "zhōng|zhōng jiān",
      "say": [
       "audio/7174d9611ecb474e.mp3",
       "audio/c10430fd4c0b4c1a.mp3"
@@ -5847,6 +6242,7 @@
      "sub": "zuǒ",
      "note": "左边  zuǒ bian  ·  left",
      "face": "text",
+     "sound": "zuǒ|zuǒ bian",
      "say": [
       "audio/6c5a21d49af40ed2.mp3",
       "audio/c74ac2a0a1a62b3c.mp3"
@@ -5862,6 +6258,7 @@
      "sub": "yòu",
      "note": "右边  yòu bian  ·  right",
      "face": "text",
+     "sound": "yòu|yòu bian",
      "say": [
       "audio/b40848dc3802658e.mp3",
       "audio/a7a0bdc95984c69d.mp3"
@@ -5876,6 +6273,7 @@
      "sub": "qián",
      "note": "前面  qián miàn  ·  front",
      "face": "text",
+     "sound": "qián|qián miàn",
      "say": [
       "audio/afbcdd52893cf1a1.mp3",
       "audio/e8f305b4f3060a2f.mp3"
@@ -5890,6 +6288,7 @@
      "sub": "hòu",
      "note": "后面  hòu miàn  ·  back",
      "face": "text",
+     "sound": "hòu|hòu miàn",
      "say": [
       "audio/34d855b2dec71810.mp3",
       "audio/2da90145833f8ae1.mp3"
@@ -5905,6 +6304,7 @@
      "sub": "lǐ",
      "note": "里面  lǐ miàn  ·  inside",
      "face": "text",
+     "sound": "lǐ|lǐ miàn",
      "say": [
       "audio/c37b3c50fa44a13a.mp3",
       "audio/e7ef8ed8db774284.mp3"
@@ -5919,6 +6319,7 @@
      "sub": "wài",
      "note": "外面  wài miàn  ·  outside",
      "face": "text",
+     "sound": "wài|wài miàn",
      "say": [
       "audio/77db8b8171714fde.mp3",
       "audio/2fffb68c6143ff1d.mp3"
@@ -5934,6 +6335,7 @@
      "sub": "dōng",
      "note": "东边  dōng bian  ·  east",
      "face": "text",
+     "sound": "dōng|dōng bian",
      "say": [
       "audio/7573521469c02c99.mp3",
       "audio/300e338ef132aebc.mp3"
@@ -5949,6 +6351,7 @@
      "sub": "xī",
      "note": "西边  xī bian  ·  west",
      "face": "text",
+     "sound": "xī|xī bian",
      "say": [
       "audio/217b98ffaed94fe9.mp3",
       "audio/4f930534d7701cf1.mp3"
@@ -5963,6 +6366,7 @@
      "sub": "nán",
      "note": "南方  nán fāng  ·  south",
      "face": "text",
+     "sound": "nán|nán fāng",
      "say": [
       "audio/70eacdeb2ef00c13.mp3",
       "audio/62e33f6932c71380.mp3"
@@ -5978,6 +6382,7 @@
      "sub": "běi",
      "note": "北方  běi fāng  ·  north",
      "face": "text",
+     "sound": "běi|běi fāng",
      "say": [
       "audio/6640fcb4eb7161ab.mp3",
       "audio/4e1189fc07f108ba.mp3"
@@ -5992,6 +6397,7 @@
      "sub": "duō",
      "note": "很多  hěn duō  ·  many",
      "face": "text",
+     "sound": "duō|hěn duō",
      "say": [
       "audio/28b72c9ae0329546.mp3",
       "audio/d9dfd7f68b9c4333.mp3"
@@ -6006,6 +6412,7 @@
      "sub": "shǎo",
      "note": "很少  hěn shǎo  ·  few",
      "face": "text",
+     "sound": "shǎo|hěn shǎo",
      "say": [
       "audio/2d38e4357e5e6a56.mp3",
       "audio/e70f04036b86526a.mp3"
@@ -6021,6 +6428,7 @@
      "sub": "gāo",
      "note": "很高  hěn gāo  ·  tall",
      "face": "text",
+     "sound": "gāo|hěn gāo",
      "say": [
       "audio/a384e951434c43a9.mp3",
       "audio/2adf366d0273cead.mp3"
@@ -6036,6 +6444,7 @@
      "sub": "cháng",
      "note": "长短  cháng duǎn  ·  long",
      "face": "text",
+     "sound": "cháng duǎn",
      "say": [
       "audio/4b473ffd703a3e8a.mp3",
       "audio/4251e480732a6f3d.mp3"
@@ -6050,6 +6459,7 @@
      "sub": "duǎn",
      "note": "长短  cháng duǎn  ·  short",
      "face": "text",
+     "sound": "duǎn|cháng duǎn",
      "say": [
       "audio/649d02e38f336787.mp3",
       "audio/6c8744e184788b0b.mp3"
@@ -6075,6 +6485,7 @@
      "sub": "mén",
      "note": "开门  kāi mén  ·  door",
      "face": "text",
+     "sound": "mén|kāi mén",
      "say": [
       "audio/a9a0f955947e9b44.mp3",
       "audio/866de65c0840e202.mp3"
@@ -6090,6 +6501,7 @@
      "sub": "chē",
      "note": "汽车  qì chē  ·  car",
      "face": "text",
+     "sound": "chē|qì chē",
      "say": [
       "audio/010f1da2d16e6f3f.mp3",
       "audio/51251f14d20b145c.mp3"
@@ -6105,6 +6517,7 @@
      "sub": "chuán",
      "note": "小船  xiǎo chuán  ·  boat",
      "face": "text",
+     "sound": "chuán|xiǎo chuán",
      "say": [
       "audio/4abfdf18faa5a75e.mp3",
       "audio/e1cc347eef784d24.mp3"
@@ -6120,6 +6533,7 @@
      "sub": "shū",
      "note": "看书  kàn shū  ·  book",
      "face": "text",
+     "sound": "shū|kàn shū",
      "say": [
       "audio/5bed1e2702fe33ff.mp3",
       "audio/32875cf9155fafcb.mp3"
@@ -6135,6 +6549,7 @@
      "sub": "bǐ",
      "note": "铅笔  qiān bǐ  ·  pencil",
      "face": "text",
+     "sound": "bǐ|qiān bǐ",
      "say": [
       "audio/1f5857167315dbc7.mp3",
       "audio/45b1680a757c2d09.mp3"
@@ -6150,6 +6565,7 @@
      "sub": "yī",
      "note": "衣服  yī fu  ·  clothes",
      "face": "text",
+     "sound": "yī|yī fu",
      "say": [
       "audio/d359e4424a68f01b.mp3",
       "audio/1f94b1d022478c03.mp3"
@@ -6165,6 +6581,7 @@
      "sub": "mào",
      "note": "帽子  mào zi  ·  hat",
      "face": "text",
+     "sound": "mào|mào zi",
      "say": [
       "audio/5c1296f1d17a7314.mp3",
       "audio/3d61f1cdff0a2845.mp3"
@@ -6180,6 +6597,7 @@
      "sub": "xié",
      "note": "鞋子  xié zi  ·  shoe",
      "face": "text",
+     "sound": "xié|xié zi",
      "say": [
       "audio/59cb8aad4f89735c.mp3",
       "audio/fd4bc71fa4e966f8.mp3"
@@ -6195,6 +6613,7 @@
      "sub": "chuáng",
      "note": "起床  qǐ chuáng  ·  bed",
      "face": "text",
+     "sound": "chuáng|qǐ chuáng",
      "say": [
       "audio/db80f739dc82baa4.mp3",
       "audio/eb98acc9e6692791.mp3"
@@ -6210,6 +6629,7 @@
      "sub": "dēng",
      "note": "电灯  diàn dēng  ·  lamp",
      "face": "text",
+     "sound": "dēng|diàn dēng",
      "say": [
       "audio/de3d22bc18aa7542.mp3",
       "audio/d32c13596212bc31.mp3"
@@ -6225,6 +6645,7 @@
      "sub": "qiú",
      "note": "皮球  pí qiú  ·  ball",
      "face": "text",
+     "sound": "qiú|pí qiú",
      "say": [
       "audio/da17897cae8fabbf.mp3",
       "audio/9f1013d516553fa8.mp3"
@@ -6239,6 +6660,7 @@
      "sub": "zhuō",
      "note": "桌子  zhuō zi  ·  table",
      "face": "text",
+     "sound": "zhuō|zhuō zi",
      "say": [
       "audio/ba8633b83b30252d.mp3",
       "audio/10a9f4b610b98fe7.mp3"
@@ -6254,6 +6676,7 @@
      "sub": "yǐ",
      "note": "椅子  yǐ zi  ·  chair",
      "face": "text",
+     "sound": "yǐ|yǐ zi",
      "say": [
       "audio/40080d03cc16760f.mp3",
       "audio/e0cd59a36ebb3bf5.mp3"
@@ -6269,6 +6692,7 @@
      "sub": "bēi",
      "note": "杯子  bēi zi  ·  cup",
      "face": "text",
+     "sound": "bēi|bēi zi",
      "say": [
       "audio/37af8a5eee978012.mp3",
       "audio/235f85d1acd1a621.mp3"
@@ -6284,6 +6708,7 @@
      "sub": "wǎn",
      "note": "饭碗  fàn wǎn  ·  bowl",
      "face": "text",
+     "sound": "wǎn|fàn wǎn",
      "say": [
       "audio/73b61d6ffb531903.mp3",
       "audio/904c5d8e16fa26b6.mp3"
@@ -6299,6 +6724,7 @@
      "sub": "sǎn",
      "note": "雨伞  yǔ sǎn  ·  umbrella",
      "face": "text",
+     "sound": "sǎn|yǔ sǎn",
      "say": [
       "audio/e633927208c817a9.mp3",
       "audio/0ef590834717342e.mp3"
@@ -6314,6 +6740,7 @@
      "sub": "zhǐ",
      "note": "白纸  bái zhǐ  ·  paper",
      "face": "text",
+     "sound": "zhǐ|bái zhǐ",
      "say": [
       "audio/aafa69cbdffd9a54.mp3",
       "audio/6826777e2f8f4e7d.mp3"
@@ -6329,6 +6756,7 @@
      "sub": "huà",
      "note": "画画  huà huà  ·  picture",
      "face": "text",
+     "sound": "huà|huà huà",
      "say": [
       "audio/3d60d4d94aab2ae7.mp3",
       "audio/b72b3ead945f3ca3.mp3"
@@ -6343,6 +6771,7 @@
      "sub": "zì",
      "note": "汉字  hàn zì  ·  character",
      "face": "text",
+     "sound": "zì|hàn zì",
      "say": [
       "audio/333ec33638ea01e1.mp3",
       "audio/dff41e6b77cccafe.mp3"
@@ -6358,6 +6787,7 @@
      "sub": "běn",
      "note": "本子  běn zi  ·  notebook",
      "face": "text",
+     "sound": "běn|běn zi",
      "say": [
       "audio/d0227c53bacfde50.mp3",
       "audio/c0d8d5dec0f5457a.mp3"
@@ -6383,6 +6813,7 @@
      "sub": "chī",
      "note": "吃饭  chī fàn  ·  eat",
      "face": "text",
+     "sound": "chī|chī fàn",
      "say": [
       "audio/6d70c3d283edf628.mp3",
       "audio/26ea3105d9fe7ec7.mp3"
@@ -6398,6 +6829,7 @@
      "sub": "hē",
      "note": "喝水  hē shuǐ  ·  drink",
      "face": "text",
+     "sound": "hē|hē shuǐ",
      "say": [
       "audio/5cd6eb5fd143c930.mp3",
       "audio/d6f0769482219b5c.mp3"
@@ -6413,6 +6845,7 @@
      "sub": "kàn",
      "note": "看书  kàn shū  ·  look",
      "face": "text",
+     "sound": "kàn|kàn shū",
      "say": [
       "audio/02ea1ab0d6ba0d9e.mp3",
       "audio/d566692dc034409f.mp3"
@@ -6428,6 +6861,7 @@
      "sub": "tīng",
      "note": "听歌  tīng gē  ·  listen",
      "face": "text",
+     "sound": "tīng|tīng gē",
      "say": [
       "audio/fb7e98cb8b6a229b.mp3",
       "audio/200f5ce96cd51d5f.mp3"
@@ -6443,6 +6877,7 @@
      "sub": "shuō",
      "note": "说话  shuō huà  ·  speak",
      "face": "text",
+     "sound": "shuō|shuō huà",
      "say": [
       "audio/6e57fa0e7be54ebd.mp3",
       "audio/575aacbe19448083.mp3"
@@ -6458,6 +6893,7 @@
      "sub": "zǒu",
      "note": "走路  zǒu lù  ·  walk",
      "face": "text",
+     "sound": "zǒu|zǒu lù",
      "say": [
       "audio/7354e9c6da227cb8.mp3",
       "audio/7567a799b6952988.mp3"
@@ -6473,6 +6909,7 @@
      "sub": "pǎo",
      "note": "跑步  pǎo bù  ·  run",
      "face": "text",
+     "sound": "pǎo|pǎo bù",
      "say": [
       "audio/b3ec61c482da5209.mp3",
       "audio/dfffe738ae132aec.mp3"
@@ -6488,6 +6925,7 @@
      "sub": "tiào",
      "note": "跳舞  tiào wǔ  ·  jump",
      "face": "text",
+     "sound": "tiào|tiào wǔ",
      "say": [
       "audio/879db7f075cd624d.mp3",
       "audio/1f47805ead115081.mp3"
@@ -6503,6 +6941,7 @@
      "sub": "zuò",
      "note": "坐下  zuò xià  ·  sit",
      "face": "text",
+     "sound": "zuò|zuò xià",
      "say": [
       "audio/9b4d5cfb58919e9e.mp3",
       "audio/82caf07a5e1515e8.mp3"
@@ -6518,6 +6957,7 @@
      "sub": "zhàn",
      "note": "站好  zhàn hǎo  ·  stand",
      "face": "text",
+     "sound": "zhàn|zhàn hǎo",
      "say": [
       "audio/a7d71006766e9c7d.mp3",
       "audio/3ed6f4cb6e0461c5.mp3"
@@ -6532,6 +6972,7 @@
      "sub": "lái",
      "note": "过来  guò lái  ·  come",
      "face": "text",
+     "sound": "lái|guò lái",
      "say": [
       "audio/b97f0b421844280d.mp3",
       "audio/0a57c52f8f7819f5.mp3"
@@ -6546,6 +6987,7 @@
      "sub": "qù",
      "note": "出去  chū qù  ·  go",
      "face": "text",
+     "sound": "qù|chū qù",
      "say": [
       "audio/0405cbec8bb4f31b.mp3",
       "audio/e92ee0c00fd63961.mp3"
@@ -6561,6 +7003,7 @@
      "sub": "kāi",
      "note": "开门  kāi mén  ·  open",
      "face": "text",
+     "sound": "kāi|kāi mén",
      "say": [
       "audio/fbf849919cd0edea.mp3",
       "audio/236b680c25f0c5e5.mp3"
@@ -6576,6 +7019,7 @@
      "sub": "guān",
      "note": "关门  guān mén  ·  close",
      "face": "text",
+     "sound": "guān|guān mén",
      "say": [
       "audio/9fa3dd85ea5cd483.mp3",
       "audio/2ebb9bff3975ab22.mp3"
@@ -6591,6 +7035,7 @@
      "sub": "fēi",
      "note": "飞机  fēi jī  ·  fly",
      "face": "text",
+     "sound": "fēi|fēi jī",
      "say": [
       "audio/9bdba71d14b7ad9f.mp3",
       "audio/e70c276ebc642788.mp3"
@@ -6606,6 +7051,7 @@
      "sub": "wán",
      "note": "玩具  wán jù  ·  play",
      "face": "text",
+     "sound": "wán|wán jù",
      "say": [
       "audio/0656954570aa0352.mp3",
       "audio/04bb150e6b0e916d.mp3"
@@ -6621,6 +7067,7 @@
      "sub": "chàng",
      "note": "唱歌  chàng gē  ·  sing",
      "face": "text",
+     "sound": "chàng|chàng gē",
      "say": [
       "audio/21e5e6dc5ee266c8.mp3",
       "audio/b58274a7e91d070d.mp3"
@@ -6636,6 +7083,7 @@
      "sub": "xiě",
      "note": "写字  xiě zì  ·  write",
      "face": "text",
+     "sound": "xiě|xiě zì",
      "say": [
       "audio/f16896c3715cc767.mp3",
       "audio/0719617acfed2a8a.mp3"
@@ -6651,6 +7099,7 @@
      "sub": "xué",
      "note": "上学  shàng xué  ·  learn",
      "face": "text",
+     "sound": "xué|shàng xué",
      "say": [
       "audio/94bdb2253ad5b3b0.mp3",
       "audio/37762c4563c40fe4.mp3"
@@ -6666,6 +7115,7 @@
      "sub": "xǐ",
      "note": "洗手  xǐ shǒu  ·  wash",
      "face": "text",
+     "sound": "xǐ|xǐ shǒu",
      "say": [
       "audio/278610ba5b0bc1e9.mp3",
       "audio/761cf9d85a56de00.mp3"
@@ -6681,6 +7131,7 @@
      "sub": "shuì",
      "note": "睡觉  shuì jiào  ·  sleep",
      "face": "text",
+     "sound": "shuì|shuì jiào",
      "say": [
       "audio/47b09da6d6f9a9d0.mp3",
       "audio/0b6da8bb4ee49d17.mp3"
@@ -6696,6 +7147,7 @@
      "sub": "kū",
      "note": "大哭  dà kū  ·  cry",
      "face": "text",
+     "sound": "kū|dà kū",
      "say": [
       "audio/d3be622c0e1d7adc.mp3",
       "audio/b68a9e85fcec789b.mp3"
@@ -6711,6 +7163,7 @@
      "sub": "xiào",
      "note": "大笑  dà xiào  ·  laugh",
      "face": "text",
+     "sound": "xiào|dà xiào",
      "say": [
       "audio/7e647694be68865d.mp3",
       "audio/5f5a3296891a4a89.mp3"
@@ -6726,6 +7179,7 @@
      "sub": "ài",
      "note": "我爱你  wǒ ài nǐ  ·  love",
      "face": "text",
+     "sound": "ài|wǒ ài nǐ",
      "say": [
       "audio/12fd215a4bff3e03.mp3",
       "audio/199a39070e570885.mp3"
@@ -6751,6 +7205,7 @@
      "sub": "hǎo",
      "note": "你好  nǐ hǎo  ·  good",
      "face": "text",
+     "sound": "hǎo|nǐ hǎo",
      "say": [
       "audio/980ce3623e56b993.mp3",
       "audio/e8be69df54e7adaf.mp3"
@@ -6766,6 +7221,7 @@
      "sub": "huài",
      "note": "坏了  huài le  ·  bad",
      "face": "text",
+     "sound": "huài|huài le",
      "say": [
       "audio/4e68557c19294ac2.mp3",
       "audio/35642e0c16075724.mp3"
@@ -6781,6 +7237,7 @@
      "sub": "bù",
      "note": "不要  bú yào  ·  no, not",
      "face": "text",
+     "sound": "bù|bú yào",
      "say": [
       "audio/10e17a058c8ad0e8.mp3",
       "audio/1ef6be65a2747a8a.mp3"
@@ -6796,6 +7253,7 @@
      "sub": "shì",
      "note": "是的  shì de  ·  yes, is",
      "face": "text",
+     "sound": "shì|shì de",
      "say": [
       "audio/81fc78bb8c2f0ad6.mp3",
       "audio/9fe2377bf0f402d5.mp3"
@@ -6810,6 +7268,7 @@
      "sub": "yǒu",
      "note": "我有  wǒ yǒu  ·  have",
      "face": "text",
+     "sound": "yǒu|wǒ yǒu",
      "say": [
       "audio/642fc3a38b60c2e3.mp3",
       "audio/9cecf2e7df39589a.mp3"
@@ -6824,6 +7283,7 @@
      "sub": "méi",
      "note": "没有  méi yǒu  ·  don't have",
      "face": "text",
+     "sound": "méi|méi yǒu",
      "say": [
       "audio/a3d3d0e5e7e01290.mp3",
       "audio/9495b32182b0f49d.mp3"
@@ -6839,6 +7299,7 @@
      "sub": "xīn",
      "note": "新年  xīn nián  ·  new",
      "face": "text",
+     "sound": "xīn|xīn nián",
      "say": [
       "audio/b58b8b06e7f5132e.mp3",
       "audio/e2e0a69f92bb255b.mp3"
@@ -6854,6 +7315,7 @@
      "sub": "lǎo",
      "note": "老人  lǎo rén  ·  old",
      "face": "text",
+     "sound": "lǎo|lǎo rén",
      "say": [
       "audio/138aca1dd61ddc85.mp3",
       "audio/30f679ebff06d005.mp3"
@@ -6869,6 +7331,7 @@
      "sub": "zǎo",
      "note": "早上  zǎo shang  ·  morning",
      "face": "text",
+     "sound": "zǎo|zǎo shang",
      "say": [
       "audio/e171ad46a4308164.mp3",
       "audio/649eb14641f683eb.mp3"
@@ -6884,6 +7347,7 @@
      "sub": "wǎn",
      "note": "晚上  wǎn shang  ·  evening",
      "face": "text",
+     "sound": "wǎn|wǎn shang",
      "say": [
       "audio/0ac02b99f148151a.mp3",
       "audio/26e5e9ae2a27b5c9.mp3"
@@ -6899,6 +7363,7 @@
      "sub": "kuài",
      "note": "很快  hěn kuài  ·  fast",
      "face": "text",
+     "sound": "kuài|hěn kuài",
      "say": [
       "audio/a50ea7eec9ab4841.mp3",
       "audio/b983a7d23cf6d816.mp3"
@@ -6914,6 +7379,7 @@
      "sub": "màn",
      "note": "很慢  hěn màn  ·  slow",
      "face": "text",
+     "sound": "màn|hěn màn",
      "say": [
       "audio/1eddd5746543dea8.mp3",
       "audio/e1ea995ca64a0fce.mp3"
@@ -6929,6 +7395,7 @@
      "sub": "lěng",
      "note": "很冷  hěn lěng  ·  cold",
      "face": "text",
+     "sound": "lěng|hěn lěng",
      "say": [
       "audio/605ac3d7f8c3204e.mp3",
       "audio/3047009b7c82cd22.mp3"
@@ -6944,6 +7411,7 @@
      "sub": "rè",
      "note": "很热  hěn rè  ·  hot",
      "face": "text",
+     "sound": "rè|hěn rè",
      "say": [
       "audio/44eb682959583678.mp3",
       "audio/c33b524bb0ee6d86.mp3"
@@ -6969,6 +7437,7 @@
      "sub": "jīn",
      "note": "今天  jīn tiān  ·  today",
      "face": "text",
+     "sound": "jīn|jīn tiān",
      "say": [
       "audio/404a62849510250e.mp3",
       "audio/5d879ecd059f5b56.mp3"
@@ -6983,6 +7452,7 @@
      "sub": "míng",
      "note": "明天  míng tiān  ·  tomorrow",
      "face": "text",
+     "sound": "míng|míng tiān",
      "say": [
       "audio/1428bdd033701aa2.mp3",
       "audio/c6d6d4acb08c9ade.mp3"
@@ -6998,6 +7468,7 @@
      "sub": "nián",
      "note": "新年  xīn nián  ·  year",
      "face": "text",
+     "sound": "nián|xīn nián",
      "say": [
       "audio/dc13fd5986335bd0.mp3",
       "audio/60722d1d69a0e337.mp3"
@@ -7013,6 +7484,7 @@
      "sub": "suì",
      "note": "三岁  sān suì  ·  years old",
      "face": "text",
+     "sound": "suì|sān suì",
      "say": [
       "audio/598cfd55d2b16bbe.mp3",
       "audio/2bbe6b18ac9d0b20.mp3"
@@ -7027,6 +7499,7 @@
      "sub": "de",
      "note": "我的  wǒ de  ·  ('s)",
      "face": "text",
+     "sound": "wǒ de",
      "say": [
       "audio/7576f0cc8c030d51.mp3"
      ],
@@ -7040,6 +7513,7 @@
      "sub": "le",
      "note": "好了  hǎo le  ·  (done)",
      "face": "text",
+     "sound": "hǎo le",
      "say": [
       "audio/1b4fc276c8c7a10b.mp3"
      ],
@@ -7053,6 +7527,7 @@
      "sub": "zài",
      "note": "在家  zài jiā  ·  at",
      "face": "text",
+     "sound": "zài|zài jiā",
      "say": [
       "audio/6a6042a02dbcad5c.mp3",
       "audio/8192d123f570b418.mp3"
@@ -7067,6 +7542,7 @@
      "sub": "hé",
      "note": "你和我  nǐ hé wǒ  ·  and",
      "face": "text",
+     "sound": "nǐ hé wǒ",
      "say": [
       "audio/968e3076766ed92e.mp3",
       "audio/e9951e1a63dc9b89.mp3"
@@ -7081,6 +7557,7 @@
      "sub": "yě",
      "note": "我也  wǒ yě  ·  also",
      "face": "text",
+     "sound": "yě|wǒ yě",
      "say": [
       "audio/98e486d00f9019a3.mp3",
       "audio/ae036f98774b088c.mp3"
@@ -7095,6 +7572,7 @@
      "sub": "gè",
      "note": "一个  yí gè  ·  (counting word)",
      "face": "text",
+     "sound": "gè|yí gè",
      "say": [
       "audio/18f723e8a66dfe9f.mp3"
      ],
@@ -7109,6 +7587,7 @@
      "sub": "zhè",
      "note": "这个  zhè ge  ·  this",
      "face": "text",
+     "sound": "zhè|zhè ge",
      "say": [
       "audio/c346c5650cefd689.mp3",
       "audio/9c144a5c02e2d6df.mp3"
@@ -7124,6 +7603,7 @@
      "sub": "nà",
      "note": "那个  nà ge  ·  that",
      "face": "text",
+     "sound": "nà|nà ge",
      "say": [
       "audio/a57f9cecc7abf808.mp3",
       "audio/d5a540552a9cf70d.mp3"
@@ -7139,6 +7619,7 @@
      "sub": "shéi",
      "note": "是谁  shì shéi  ·  who",
      "face": "text",
+     "sound": "shì shéi",
      "say": [
       "audio/920a8d7f98e7adbc.mp3",
       "audio/85804aea9bafc058.mp3"
@@ -7153,6 +7634,7 @@
      "sub": "nǎ",
      "note": "哪里  nǎ lǐ  ·  where",
      "face": "text",
+     "sound": "nǎ|nǎ lǐ",
      "say": [
       "audio/b106257bc954a121.mp3",
       "audio/a7a91121ac26941d.mp3"
@@ -7167,6 +7649,7 @@
      "sub": "shén",
      "note": "什么  shén me  ·  (what)",
      "face": "text",
+     "sound": "shén me",
      "say": [
       "audio/adcda753d8aa84e6.mp3"
      ],
@@ -7180,6 +7663,7 @@
      "sub": "me",
      "note": "什么  shén me  ·  (what)",
      "face": "text",
+     "sound": "shén me",
      "say": [
       "audio/adcda753d8aa84e6.mp3"
      ],
@@ -7194,6 +7678,7 @@
      "sub": "zǐ",
      "note": "孩子  hái zi  ·  child",
      "face": "text",
+     "sound": "hái zi",
      "say": [
       "audio/36e4e7d023da366e.mp3",
       "audio/7cb96eaafe58f653.mp3"
@@ -7209,6 +7694,7 @@
      "sub": "bǎo",
      "note": "宝宝  bǎo bao  ·  baby",
      "face": "text",
+     "sound": "bǎo|bǎo bao",
      "say": [
       "audio/62e1a14bb612972e.mp3",
       "audio/f279d6351528ad67.mp3"

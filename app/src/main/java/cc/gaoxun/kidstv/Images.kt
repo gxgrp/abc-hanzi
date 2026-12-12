@@ -8,6 +8,7 @@ import android.os.Looper
 import android.util.LruCache
 import android.widget.ImageView
 import java.io.IOException
+import java.lang.ref.WeakReference
 import java.util.concurrent.Executors
 
 // Decodes asset pictures off the main thread and keeps recent ones in memory.
@@ -24,10 +25,11 @@ object Images {
         cache.get(key)?.let { view.setImageBitmap(it); return }
         view.setImageDrawable(null)
         val assets = view.context.applicationContext.assets
+        val ref = WeakReference(view)
         worker.execute {
-            val bmp = decode(assets, path, sample) ?: return@execute
-            cache.put(key, bmp)
-            main.post { if (view.tag == key) view.setImageBitmap(bmp) }
+            if (ref.get()?.tag != key) return@execute
+            val bmp = cache.get(key) ?: decode(assets, path, sample)?.also { cache.put(key, it) } ?: return@execute
+            main.post { ref.get()?.let { if (it.tag == key) it.setImageBitmap(bmp) } }
         }
     }
 

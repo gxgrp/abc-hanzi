@@ -20,6 +20,8 @@ class TopicActivity : Activity() {
         topic = Content.get(this).topic(intent.getStringExtra(MainActivity.EXTRA_TOPIC)) ?: return finish()
 
         val header = LinearLayout(this).apply {
+            clipChildren = false
+            setPadding(0, dp(8), 0, dp(8))
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
             addView(label(topic.label, 28f, R.color.on_bg, bold = true).apply { gravity = Gravity.START },
@@ -56,10 +58,7 @@ class TopicActivity : Activity() {
             addView(header, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
             addView(grid(tiles, columns, tileHeightDp = if (topic.kind == Content.KIND_HANZI) 110 else 140))
         }
-        setContentView(ScrollView(this).apply {
-            isFillViewport = true
-            addView(body, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
-        })
+        setContentView(scroller(body))
         tiles.firstOrNull()?.focusFirst()
     }
 

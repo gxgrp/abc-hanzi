@@ -10,6 +10,7 @@ import android.view.ViewGroup.LayoutParams.MATCH_PARENT
 import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
 import android.widget.ImageView
 import android.widget.LinearLayout
+import android.widget.ScrollView
 import android.widget.Space
 import android.widget.TextView
 import kotlin.math.roundToInt
@@ -71,13 +72,29 @@ fun Context.tile(img: String?, bigText: String?, bigSp: Float, caption: String?,
                 Images.into(this, img, sample)
             }, LinearLayout.LayoutParams(dp(picDp), dp(picDp)))
         } else if (bigText != null) {
-            addView(label(bigText, bigSp, R.color.ink, bold = true).apply { maxLines = 1 })
+            val big = label(bigText, bigSp, R.color.ink, bold = true).apply { maxLines = 1 }
+            addView(big)
+            post { big.fitTo(width - paddingLeft - paddingRight, bigSp) }
         }
         if (caption != null) {
-            addView(label(caption, 15f, R.color.ink_soft).apply { maxLines = 2 })
+            val cap = label(caption, 15f, R.color.ink_soft).apply { maxLines = 2 }
+            addView(cap)
+            // One word (pinyin) shrinks instead of breaking mid-word.
+            if (caption.none { it == ' ' || it == '\n' }) post { cap.fitTo(width - paddingLeft - paddingRight, 15f) }
         }
         zoomOnFocus()
     }
+
+// A vertical scroller whose fading edges keep the focused row clear of the TV's overscan.
+fun Context.scroller(content: View): ScrollView = object : ScrollView(this) {
+    // A solid fade color avoids an offscreen layer per frame on slow boxes.
+    override fun getSolidColor() = color(R.color.bg)
+}.apply {
+    isFillViewport = true
+    isVerticalFadingEdgeEnabled = true
+    setFadingEdgeLength(dp(SAFE_V + 20))
+    addView(content, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
+}
 
 // Lays tiles out in rows of `columns`, padding the last row so tiles keep the same width.
 fun Context.grid(tiles: List<View>, columns: Int, tileHeightDp: Int): LinearLayout = LinearLayout(this).apply {

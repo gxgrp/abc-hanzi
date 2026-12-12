@@ -24,6 +24,9 @@ ZH_VOICE = "zh-CN-XiaoxiaoNeural"
 RATE = "-15%"
 IMG_SIZE = 320
 QUIZ_ROUNDS = 10
+# English words that sound the same; the game never offers two of a group at once.
+HOMOPHONES = [{"to", "two", "too"}, {"for", "four"}, {"no", "know"}, {"one", "won"}, {"I", "eye"}, {"be", "bee"},
+              {"see", "sea"}, {"there", "their"}, {"by", "buy", "bye"}, {"red", "read"}, {"ate", "eight"}]
 
 SFX = {
     "find": [("en", "Find it!"), ("zh", "找一找！")],
@@ -131,21 +134,24 @@ def build(pics, voices):
 
     for tid, emoji, en, zh, py in rows("words.tsv"):
         say = [voices.get("en", en), voices.get("zh", zh)]
-        add(tid, {"img": pics.get(emoji), "text": zh, "sub": py, "note": en, "face": "img", "say": say, "ask": say})
+        add(tid, {"img": pics.get(emoji), "text": zh, "sub": py, "note": en, "face": "img", "sound": f"{en}|{py}", "say": say, "ask": say})
 
     for letter, emoji, word, line in rows("letters.tsv"):
-        add("letters", {"img": pics.get(emoji), "text": f"{letter} {letter.lower()}", "sub": word, "note": "", "face": "text",
+        add("letters", {"img": pics.get(emoji), "text": f"{letter} {letter.lower()}", "sub": word, "note": "", "face": "text", "sound": letter,
                         "say": [voices.get("en", line)], "ask": [voices.get("en", f"The letter {letter}.")]})
 
     for tid, word, emoji in rows("sight.tsv"):
         say = [voices.get("en", word)]
-        add(tid, {"img": pics.get(emoji), "text": word, "sub": "", "note": "", "face": "text", "say": say, "ask": say})
+        sound = next((min(g) for g in HOMOPHONES if word in g), word)
+        add(tid, {"img": pics.get(emoji), "text": word, "sub": "", "note": "", "face": "text", "sound": sound, "say": say, "ask": say})
 
     for tid, ch, py, ex, ex_py, en, emoji, mode in rows("hanzi.tsv"):
         zh = voices.get("zh", ex if mode == "ex" else f"{ch}，{ex}")
         say = [zh] if en.startswith("(") else [zh, voices.get("en", en)]
+        # What the game says, as pinyin: 他/她 and 什/么 sound the same and are never offered together.
+        sound = ex_py if mode == "ex" else f"{py}|{ex_py}"
         add(tid, {"img": pics.get(emoji), "text": ch, "sub": py, "note": f"{ex}  {ex_py}  ·  {en}", "face": "text",
-                  "say": say, "ask": [zh]})
+                  "sound": sound, "say": say, "ask": [zh]})
 
     for t in topics:
         items = t["items"]
@@ -154,6 +160,13 @@ def build(pics, voices):
         faces = [i["img"] if i["face"] == "img" else i["text"] for i in items]
         if len(set(faces)) != len(faces):
             sys.exit(f"topic {t['id']} has two items that look the same in the quiz")
+        sound_of = {}
+        for i in items:
+            clip = tuple(i["ask"])
+            if sound_of.setdefault(clip, i["sound"]) != i["sound"]:
+                sys.exit(f"topic {t['id']}: {i['text']} uses the same voice clip as another item but a different sound key")
+        if len({i["sound"] for i in items}) < 4:
+            sys.exit(f"topic {t['id']} needs 4 items that sound different")
         for i in items:
             if i["img"] is None:
                 del i["img"]

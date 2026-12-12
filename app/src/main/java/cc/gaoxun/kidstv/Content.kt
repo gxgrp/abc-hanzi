@@ -11,6 +11,7 @@ class Item(
     val sub: String,
     val note: String,
     val faceIsImage: Boolean,
+    val sound: String,
     val say: List<String>,
     val ask: List<String>,
 )
@@ -68,6 +69,7 @@ class Content(val topics: List<Topic>, val quizRounds: Int, val sfx: Map<String,
                             sub = i.optString("sub"),
                             note = i.optString("note"),
                             faceIsImage = i.optString("face") == "img",
+                            sound = i.optString("sound").ifEmpty { i.getString("id") },
                             say = strings(i.optJSONArray("say")),
                             ask = strings(i.optJSONArray("ask")),
                         )

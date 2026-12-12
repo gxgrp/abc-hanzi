@@ -40,10 +40,11 @@ class QuizActivity : Activity() {
         topic = content.topic(intent.getStringExtra(MainActivity.EXTRA_TOPIC)) ?: return finish()
         player = Player(this)
 
-        replay = button(getString(R.string.replay), 34f).apply { setOnClickListener { player.play(current().let { topic.items[it.target].ask }) } }
+        replay = button(getString(R.string.replay), 34f).apply { setOnClickListener { askAgain() } }
         progress = label("", 22f, R.color.on_bg_soft)
         stars = label("", 28f, R.color.focus)
         val top = LinearLayout(this).apply {
+            clipChildren = false
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
             addView(replay, LinearLayout.LayoutParams(dp(110), dp(80)).apply { leftMargin = dp(10) })
@@ -53,7 +54,10 @@ class QuizActivity : Activity() {
         val dm = resources.displayMetrics
         optionWidth = (dm.widthPixels - 2 * dp(SAFE_H)) / OPTIONS - dp(28) - dp(16)
         val optionHeight = minOf(dp(250), dm.heightPixels - 2 * dp(SAFE_V) - dp(80) - dp(30))
-        val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        val row = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            clipChildren = false
+        }
         repeat(OPTIONS) { i ->
             val option = LinearLayout(this).apply {
                 orientation = LinearLayout.VERTICAL
@@ -68,6 +72,7 @@ class QuizActivity : Activity() {
             row.addView(option, LinearLayout.LayoutParams(0, optionHeight, 1f).apply { setMargins(dp(14), 0, dp(14), 0) })
         }
         play = LinearLayout(this).apply {
+            clipChildren = false
             orientation = LinearLayout.VERTICAL
             addView(top, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
             addView(View(context), LinearLayout.LayoutParams(MATCH_PARENT, 0, 1f))
@@ -79,11 +84,13 @@ class QuizActivity : Activity() {
         again = button(getString(R.string.play_again), 26f).apply { setOnClickListener { start() } }
         val back = button(getString(R.string.back), 26f).apply { setOnClickListener { finish() } }
         result = LinearLayout(this).apply {
+            clipChildren = false
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER
             visibility = View.GONE
             addView(resultText)
             addView(LinearLayout(context).apply {
+                clipChildren = false
                 orientation = LinearLayout.HORIZONTAL
                 gravity = Gravity.CENTER
                 addView(again, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { setMargins(dp(16), dp(30), dp(16), 0) })
@@ -91,6 +98,7 @@ class QuizActivity : Activity() {
             })
         }
         setContentView(FrameLayout(this).apply {
+            clipChildren = false
             setPadding(dp(SAFE_H), dp(SAFE_V), dp(SAFE_H), dp(SAFE_V))
             addView(play, FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
             addView(result, FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
@@ -109,7 +117,7 @@ class QuizActivity : Activity() {
     private fun current(): Round = rounds[round.coerceAtMost(rounds.size - 1)]
 
     private fun start() {
-        rounds = Quiz.plan(topic.items.size, content.quizRounds, OPTIONS, Random.Default)
+        rounds = Quiz.plan(topic.items.map { it.sound }, content.quizRounds, OPTIONS, Random.Default)
         round = 0
         score = 0
         result.visibility = View.GONE
@@ -131,6 +139,8 @@ class QuizActivity : Activity() {
             val item = topic.items[idx]
             view.setBackgroundResource(R.drawable.tile_bg)
             view.alpha = 1f
+            view.animate().cancel()
+            view.translationX = 0f
             if (item.faceIsImage && item.img != null) {
                 view.addView(ImageView(this).apply {
                     scaleType = ImageView.ScaleType.FIT_CENTER
@@ -169,6 +179,8 @@ class QuizActivity : Activity() {
         } else {
             firstTry = false
             view.setBackgroundResource(R.drawable.tile_wrong)
+            view.animate().cancel()
+            view.translationX = 0f
             view.alpha = 0.5f
             view.animate().translationX(dp(12).toFloat()).setDuration(60).withEndAction {
                 view.animate().translationX(-dp(12).toFloat()).setDuration(60).withEndAction {
@@ -177,6 +189,11 @@ class QuizActivity : Activity() {
             }.start()
             player.play(content.sfx("again") + topic.items[r.target].ask)
         }
+    }
+
+    // Not while the praise plays: restarting the player would drop the move to the next round.
+    private fun askAgain() {
+        if (play.visibility == View.VISIBLE && !locked) player.play(topic.items[current().target].ask)
     }
 
     private fun next() {
@@ -195,7 +212,7 @@ class QuizActivity : Activity() {
 
     override fun onKeyDown(keyCode: Int, event: KeyEvent): Boolean {
         if (keyCode == KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE || keyCode == KeyEvent.KEYCODE_MEDIA_PLAY) {
-            if (play.visibility == View.VISIBLE) player.play(topic.items[current().target].ask)
+            askAgain()
             return true
         }
         return super.onKeyDown(keyCode, event)
