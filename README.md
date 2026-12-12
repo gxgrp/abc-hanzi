@@ -6,7 +6,7 @@ An English and Chinese learning app for young children (about age 4), made for A
 
 - **Words 词语**: 60 picture words in 6 topics (animals, food, colors, numbers, family, things that go). Each card shows the picture and the word, in Chinese with pinyin or in English, and says it.
 - **English 英语**: the letters A–Z with a picture word each, and 200 Dolch sight words (pre-K, kindergarten, grade 1, and 67 picture nouns).
-- **Characters 汉字**: 200 first characters in 12 groups, each with pinyin and an example word, plus its English meaning in English mode. The voice reads the character and the example word (and the meaning, in English mode); characters with more than one reading (长 了 的 地 和 谁 什 么 子 们) are read only inside the example word, so the voice uses the right reading.
+- **Characters 汉字**: 200 first characters in 12 groups. Each card writes the character stroke by stroke in a 田 grid (OK writes it again), with pinyin and an example word, plus its English meaning in English mode. The voice reads the character and the example word (and the meaning, in English mode); characters with more than one reading (长 了 的 地 和 谁 什 么 子 们) are read only inside the example word, so the voice uses the right reading.
 - **Play 玩游戏** in every topic: hear a word and pick it from four tiles. Ten rounds, a star for each first-try answer; the best score shows on the topic's tile.
 
 The menus, buttons and game prompts are in English or Chinese, never both: the 🌐 button at the top of the home screen switches between them, and the choice is kept. The first time, the app follows the device language. The words follow the choice too: in Chinese they show and say 猫 māo, in English "cat". The English topics stay English, and the characters stay Chinese.
@@ -31,10 +31,10 @@ The word lists are in `content/*.tsv`. `tools/build_content.py` turns them into 
 
 ```
 pip3 install --user edge-tts            # voices; Pillow is needed too
-python3 -I tools/build_content.py --openmoji DIR --openmoji-json FILE
+python3 -I tools/build_content.py --openmoji DIR --openmoji-json FILE --strokes GRAPHICS
 ```
 
-`DIR` is the unpacked `openmoji-618x618-color.zip` and `FILE` the `data/openmoji.json` of the same OpenMoji release (17.0). Voices are Microsoft's neural voices through `edge-tts` (en-US Jenny, zh-CN Xiaoxiao, 30% slower for young children), cached in `~/.cache/kids-tv/tts`. `tools/make_icons.py` makes the launcher icon and the TV banner.
+`DIR` is the unpacked `openmoji-618x618-color.zip` and `FILE` the `data/openmoji.json` of the same OpenMoji release (17.0). `GRAPHICS` is `graphics.txt` from [Make Me a Hanzi](https://github.com/skishore/makemeahanzi), the stroke order of each character. Voices are Microsoft's neural voices through `edge-tts` (en-US Jenny, zh-CN Xiaoxiao, 30% slower for young children), cached in `~/.cache/kids-tv/tts`. `tools/make_icons.py` makes the launcher icon and the TV banner.
 
 ## Status
 
@@ -43,3 +43,5 @@ python3 -I tools/build_content.py --openmoji DIR --openmoji-json FILE
 ## Credits
 
 Pictures: [OpenMoji](https://openmoji.org), the open-source emoji and icon project, licensed CC BY-SA 4.0. The resized pictures in `app/src/main/assets/img` and the icons are under the same license.
+
+Stroke order: [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) `graphics.txt`, derived from Arphic PL KaitiM GB and Arphic PL UKai and licensed under the Arphic Public License (`app/src/main/assets/ARPHICPL.TXT`, shipped in the app). The data in `app/src/main/assets/strokes` is under the same license.

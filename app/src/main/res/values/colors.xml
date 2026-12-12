@@ -10,4 +10,7 @@
     <color name="right">#FFC8F7C5</color>
     <color name="right_edge">#FF2E9E44</color>
     <color name="wrong">#FFF9D0D0</color>
+    <color name="grid_line">#FFE57373</color>
+    <color name="stroke_guide">#FFD8DEE7</color>
+    <color name="stroke_active">#FFE53935</color>
 </resources>

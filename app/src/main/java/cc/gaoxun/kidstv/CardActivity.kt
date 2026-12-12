@@ -22,6 +22,7 @@ class CardActivity : LangActivity() {
     private lateinit var sub: TextView
     private lateinit var note: TextView
     private lateinit var position: TextView
+    private var grid: StrokeView? = null
     private var index = 0
     private var textWidth = 0
     private var sizes = Triple(0f, 0f, 0f)
@@ -34,7 +35,7 @@ class CardActivity : LangActivity() {
             .coerceIn(0, topic.items.size - 1)
 
         sizes = when (topic.kind) {
-            Content.KIND_HANZI -> Triple(150f, 40f, 26f)
+            Content.KIND_HANZI -> Triple(150f, 56f, 30f)
             Content.KIND_PICTURE -> Triple(72f, 32f, 44f)
             Content.KIND_LETTER -> Triple(120f, 44f, 26f)
             else -> Triple(110f, 32f, 26f)
@@ -48,9 +49,12 @@ class CardActivity : LangActivity() {
         sub = label("", sizes.second, R.color.focus)
         note = label("", sizes.third, R.color.on_bg)
         position = label("", 18f, R.color.on_bg_soft)
+        // Characters: the 田 grid takes the picture's place and the picture moves above the pinyin.
+        grid = if (topic.kind == Content.KIND_HANZI) StrokeView(this) else null
         val words = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER
+            if (grid != null) addView(image, LinearLayout.LayoutParams(dp(130), dp(130)).apply { bottomMargin = dp(12) })
             addView(text)
             addView(sub)
             addView(note)
@@ -58,7 +62,7 @@ class CardActivity : LangActivity() {
         val row = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER
-            addView(image, LinearLayout.LayoutParams(picture, picture).apply { rightMargin = dp(40) })
+            addView(grid ?: image, LinearLayout.LayoutParams(picture, picture).apply { rightMargin = dp(40) })
             addView(words, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
         }
         setContentView(FrameLayout(this).apply {
@@ -79,8 +83,9 @@ class CardActivity : LangActivity() {
         } else {
             image.visibility = View.GONE
         }
-        val w = if (item.img != null) textWidth else resources.displayMetrics.widthPixels - 2 * dp(SAFE_H)
+        val w = if (item.img != null || grid != null) textWidth else resources.displayMetrics.widthPixels - 2 * dp(SAFE_H)
         text.text = item.text
+        text.visibility = if (grid?.show(item.text) == true) View.GONE else View.VISIBLE
         text.fitTo(w, sizes.first)
         sub.text = item.sub
         sub.fitTo(w, sizes.second)
@@ -90,6 +95,11 @@ class CardActivity : LangActivity() {
         note.visibility = if (item.note.isEmpty()) View.GONE else View.VISIBLE
         position.text = getString(R.string.progress, index + 1, topic.items.size)
         player.play(item.say)
+    }
+
+    private fun sayAgain() {
+        player.play(topic.items[index].say)
+        grid?.replay()
     }
 
     private fun move(delta: Int) {
@@ -105,7 +115,7 @@ class CardActivity : LangActivity() {
             KeyEvent.KEYCODE_DPAD_LEFT, KeyEvent.KEYCODE_MEDIA_PREVIOUS, KeyEvent.KEYCODE_MEDIA_REWIND -> move(-1)
             KeyEvent.KEYCODE_DPAD_RIGHT, KeyEvent.KEYCODE_MEDIA_NEXT, KeyEvent.KEYCODE_MEDIA_FAST_FORWARD -> move(1)
             KeyEvent.KEYCODE_DPAD_CENTER, KeyEvent.KEYCODE_ENTER, KeyEvent.KEYCODE_NUMPAD_ENTER,
-            KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE, KeyEvent.KEYCODE_MEDIA_PLAY -> player.play(topic.items[index].say)
+            KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE, KeyEvent.KEYCODE_MEDIA_PLAY -> sayAgain()
             else -> return super.onKeyDown(keyCode, event)
         }
         return true
@@ -118,7 +128,7 @@ class CardActivity : LangActivity() {
         when {
             event.x < third -> move(-1)
             event.x > 2 * third -> move(1)
-            else -> player.play(topic.items[index].say)
+            else -> sayAgain()
         }
         return true
     }

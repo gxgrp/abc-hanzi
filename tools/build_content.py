@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Builds app/src/main/assets (content.json, img/, audio/) from content/*.tsv.
 
-Pictures come from an unpacked OpenMoji 618x618 color release; voices from the edge-tts CLI.
-Usage: python3 -I tools/build_content.py --openmoji DIR --openmoji-json FILE [--cache DIR]
+Pictures come from an unpacked OpenMoji 618x618 color release; voices from the edge-tts CLI;
+stroke order from Make Me a Hanzi's graphics.txt.
+Usage: python3 -I tools/build_content.py --openmoji DIR --openmoji-json FILE --strokes FILE [--cache DIR]
 """
 import argparse
 import hashlib
@@ -81,6 +82,21 @@ class Pictures:
                 sys.exit(f"missing picture file {src}")
             img = Image.open(src).convert("RGBA").resize((IMG_SIZE, IMG_SIZE), Image.LANCZOS)
             img.save(out_dir / name, "WEBP", quality=85, method=6)
+
+
+def write_strokes(graphics, chars, out_dir):
+    """Writes strokes/<codepoint>.json (outlines and medians, Make Me a Hanzi coordinates) per character."""
+    want = set(chars)
+    found = {}
+    for line in Path(graphics).read_text(encoding="utf-8").splitlines():
+        o = json.loads(line)
+        if o["character"] in want:
+            found[o["character"]] = {"strokes": o["strokes"], "medians": o["medians"]}
+    missing = want - found.keys()
+    if missing:
+        sys.exit(f"no strokes for {' '.join(sorted(missing))}")
+    for ch, data in found.items():
+        (out_dir / f"{ord(ch):x}.json").write_text(json.dumps(data, separators=(",", ":")), encoding="utf-8")
 
 
 class Voices:
@@ -184,6 +200,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--openmoji", required=True, help="unpacked openmoji-618x618-color.zip")
     ap.add_argument("--openmoji-json", required=True, help="openmoji.json from the same release")
+    ap.add_argument("--strokes", required=True, help="graphics.txt from Make Me a Hanzi")
     ap.add_argument("--cache", default=str(Path.home() / ".cache" / "kids-tv" / "tts"))
     args = ap.parse_args()
 
@@ -191,11 +208,13 @@ def main():
     voices = Voices(args.cache)
     content = build(pics, voices)
 
-    for sub in ("img", "audio"):
+    for sub in ("img", "audio", "strokes"):
         shutil.rmtree(ASSETS / sub, ignore_errors=True)
         (ASSETS / sub).mkdir(parents=True)
     pics.write(ASSETS)
     voices.write(ASSETS)
+    hanzi = [i["text"] for t in content["topics"] if t["kind"] == "hanzi" for i in t["items"]]
+    write_strokes(args.strokes, hanzi, ASSETS / "strokes")
     (ASSETS / "content.json").write_text(json.dumps(content, ensure_ascii=False, indent=1), encoding="utf-8")
     n = sum(len(t["items"]) for t in content["topics"])
     print(f"{len(content['topics'])} topics, {n} cards, {len(pics.used)} pictures, {len(voices.clips)} voice clips")
