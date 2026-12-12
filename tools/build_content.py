@@ -162,6 +162,10 @@ def build(pics, voices):
         add("letters", {"img": pics.get(emoji), "text": f"{letter} {letter.lower()}", "sub": word, "note": "", "face": "text", "sound": letter,
                         "say": [voices.get("en", line)], "ask": [voices.get("en", f"The letter {letter}.")]})
 
+    for tid, emoji, word in rows("english.tsv"):
+        say = [voices.get("en", word)]
+        add(tid, {"img": pics.get(emoji), "text": word, "sub": "", "note": "", "face": "img", "sound": en_sound(word), "say": say, "ask": say})
+
     for tid, word, emoji in rows("sight.tsv"):
         say = [voices.get("en", word)]
         add(tid, {"img": pics.get(emoji), "text": word, "sub": "", "note": "", "face": "text", "sound": en_sound(word), "say": say, "ask": say})

@@ -5,7 +5,7 @@ An English and Chinese learning app for young children (about age 4), made for A
 ## What's in it
 
 - **Words 词语**: 60 picture words in 6 topics (animals, food, colors, numbers, family, things that go). Each card shows the picture and the word, in Chinese with pinyin or in English, and says it.
-- **English 英语**: the letters A–Z with a picture word each, and 200 Dolch sight words (pre-K, kindergarten, grade 1, and 67 picture nouns).
+- **English 英语**: the letters A–Z with a picture word each; 88 picture words in 9 topics (body, clothes, toys, at home, weather, feelings, actions, sea animals, bugs), whose game shows pictures; and 67 picture nouns from the Dolch list.
 - **Characters 汉字**: 200 first characters in 12 groups. Each card writes the character stroke by stroke in a 田 grid (OK writes it again), with pinyin and an example word, plus its English meaning in English mode. The voice reads the character and the example word (and the meaning, in English mode); characters with more than one reading (长 了 的 地 和 谁 什 么 子 们) are read only inside the example word, so the voice uses the right reading.
 - **Play 玩游戏** in every topic: hear a word and pick it from four tiles. Ten rounds, a star for each first-try answer; the best score shows on the topic's tile.
 

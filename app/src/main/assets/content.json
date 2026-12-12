@@ -2023,420 +2023,948 @@
    "icon": "img/1f524.webp"
   },
   {
-   "id": "sight-prek",
+   "id": "body",
    "section": "english",
-   "kind": "sight",
-   "title": "Words 1",
-   "titleZh": "单词一",
+   "kind": "picture",
+   "title": "Body",
+   "titleZh": "身体",
    "items": [
     {
-     "text": "a",
+     "img": "img/1f441.webp",
+     "text": "eye",
      "sub": "",
      "note": "",
-     "face": "text",
-     "sound": "a",
-     "say": [
-      "audio/06fe01ed4c8ef76f.mp3"
-     ],
-     "ask": [
-      "audio/06fe01ed4c8ef76f.mp3"
-     ],
-     "id": "sight-prek-0"
-    },
-    {
-     "text": "and",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "and",
-     "say": [
-      "audio/91a8b0360f3ae412.mp3"
-     ],
-     "ask": [
-      "audio/91a8b0360f3ae412.mp3"
-     ],
-     "id": "sight-prek-1"
-    },
-    {
-     "text": "away",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "away",
-     "say": [
-      "audio/2554513cdc2b9fd0.mp3"
-     ],
-     "ask": [
-      "audio/2554513cdc2b9fd0.mp3"
-     ],
-     "id": "sight-prek-2"
-    },
-    {
-     "img": "img/1f418.webp",
-     "text": "big",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "big",
-     "say": [
-      "audio/d495c021ce226adb.mp3"
-     ],
-     "ask": [
-      "audio/d495c021ce226adb.mp3"
-     ],
-     "id": "sight-prek-3"
-    },
-    {
-     "img": "img/1f499.webp",
-     "text": "blue",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "blue",
-     "say": [
-      "audio/927ec1136fc5cbac.mp3"
-     ],
-     "ask": [
-      "audio/927ec1136fc5cbac.mp3"
-     ],
-     "id": "sight-prek-4"
-    },
-    {
-     "text": "can",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "can",
-     "say": [
-      "audio/d5538f1e3c546eea.mp3"
-     ],
-     "ask": [
-      "audio/d5538f1e3c546eea.mp3"
-     ],
-     "id": "sight-prek-5"
-    },
-    {
-     "text": "come",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "come",
-     "say": [
-      "audio/aa8fa1278750b00c.mp3"
-     ],
-     "ask": [
-      "audio/aa8fa1278750b00c.mp3"
-     ],
-     "id": "sight-prek-6"
-    },
-    {
-     "img": "img/2b07.webp",
-     "text": "down",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "down",
-     "say": [
-      "audio/d56786cf1893de78.mp3"
-     ],
-     "ask": [
-      "audio/d56786cf1893de78.mp3"
-     ],
-     "id": "sight-prek-7"
-    },
-    {
-     "text": "find",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "find",
-     "say": [
-      "audio/a2195ff7ad489be9.mp3"
-     ],
-     "ask": [
-      "audio/a2195ff7ad489be9.mp3"
-     ],
-     "id": "sight-prek-8"
-    },
-    {
-     "text": "for",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "for",
-     "say": [
-      "audio/4fc506d5d48f59dd.mp3"
-     ],
-     "ask": [
-      "audio/4fc506d5d48f59dd.mp3"
-     ],
-     "id": "sight-prek-9"
-    },
-    {
-     "img": "img/1f604.webp",
-     "text": "funny",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "funny",
-     "say": [
-      "audio/5b053ad1ee8a2c72.mp3"
-     ],
-     "ask": [
-      "audio/5b053ad1ee8a2c72.mp3"
-     ],
-     "id": "sight-prek-10"
-    },
-    {
-     "text": "go",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "go",
-     "say": [
-      "audio/aab22c3d5f39700b.mp3"
-     ],
-     "ask": [
-      "audio/aab22c3d5f39700b.mp3"
-     ],
-     "id": "sight-prek-11"
-    },
-    {
-     "text": "help",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "help",
-     "say": [
-      "audio/c0188690ed18da87.mp3"
-     ],
-     "ask": [
-      "audio/c0188690ed18da87.mp3"
-     ],
-     "id": "sight-prek-12"
-    },
-    {
-     "text": "here",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "here",
-     "say": [
-      "audio/1c13b45427fcd6b8.mp3"
-     ],
-     "ask": [
-      "audio/1c13b45427fcd6b8.mp3"
-     ],
-     "id": "sight-prek-13"
-    },
-    {
-     "text": "I",
-     "sub": "",
-     "note": "",
-     "face": "text",
+     "face": "img",
      "sound": "I",
      "say": [
-      "audio/5786da964b3e4b48.mp3"
+      "audio/24a2af3dd509101e.mp3"
      ],
      "ask": [
-      "audio/5786da964b3e4b48.mp3"
+      "audio/24a2af3dd509101e.mp3"
      ],
-     "id": "sight-prek-14"
+     "id": "body-0"
     },
     {
-     "text": "in",
+     "img": "img/1f442.webp",
+     "text": "ear",
      "sub": "",
      "note": "",
-     "face": "text",
-     "sound": "in",
+     "face": "img",
+     "sound": "ear",
      "say": [
-      "audio/9454554a58c0dc9c.mp3"
+      "audio/b3d7d765decca7ed.mp3"
      ],
      "ask": [
-      "audio/9454554a58c0dc9c.mp3"
+      "audio/b3d7d765decca7ed.mp3"
      ],
-     "id": "sight-prek-15"
+     "id": "body-1"
     },
     {
-     "text": "is",
+     "img": "img/1f443.webp",
+     "text": "nose",
      "sub": "",
      "note": "",
-     "face": "text",
-     "sound": "is",
+     "face": "img",
+     "sound": "nose",
      "say": [
-      "audio/8b31e5df3276fcdc.mp3"
+      "audio/d6eb0adc88e50398.mp3"
      ],
      "ask": [
-      "audio/8b31e5df3276fcdc.mp3"
+      "audio/d6eb0adc88e50398.mp3"
      ],
-     "id": "sight-prek-16"
+     "id": "body-2"
     },
     {
-     "text": "it",
+     "img": "img/1f444.webp",
+     "text": "mouth",
      "sub": "",
      "note": "",
-     "face": "text",
-     "sound": "it",
+     "face": "img",
+     "sound": "mouth",
      "say": [
-      "audio/d9fe0fa2dca50002.mp3"
+      "audio/0fa65cbfe63206e9.mp3"
      ],
      "ask": [
-      "audio/d9fe0fa2dca50002.mp3"
+      "audio/0fa65cbfe63206e9.mp3"
      ],
-     "id": "sight-prek-17"
+     "id": "body-3"
     },
     {
-     "img": "img/1f998.webp",
-     "text": "jump",
+     "img": "img/1f9b7.webp",
+     "text": "tooth",
      "sub": "",
      "note": "",
-     "face": "text",
-     "sound": "jump",
+     "face": "img",
+     "sound": "tooth",
      "say": [
-      "audio/f7b555afc3be408a.mp3"
+      "audio/d0ed4ce541ded744.mp3"
      ],
      "ask": [
-      "audio/f7b555afc3be408a.mp3"
+      "audio/d0ed4ce541ded744.mp3"
      ],
-     "id": "sight-prek-18"
+     "id": "body-4"
     },
     {
-     "img": "img/1f41c.webp",
-     "text": "little",
+     "img": "img/1f445.webp",
+     "text": "tongue",
      "sub": "",
      "note": "",
-     "face": "text",
-     "sound": "little",
+     "face": "img",
+     "sound": "tongue",
      "say": [
-      "audio/fd7282989d42da29.mp3"
+      "audio/2481e41784722fd7.mp3"
      ],
      "ask": [
-      "audio/fd7282989d42da29.mp3"
+      "audio/2481e41784722fd7.mp3"
      ],
-     "id": "sight-prek-19"
+     "id": "body-5"
     },
     {
-     "img": "img/1f440.webp",
-     "text": "look",
+     "img": "img/270b.webp",
+     "text": "hand",
      "sub": "",
      "note": "",
-     "face": "text",
-     "sound": "look",
+     "face": "img",
+     "sound": "hand",
      "say": [
-      "audio/2cb2fca7f54570ff.mp3"
+      "audio/a0b56fc656df8c35.mp3"
      ],
      "ask": [
-      "audio/2cb2fca7f54570ff.mp3"
+      "audio/a0b56fc656df8c35.mp3"
      ],
-     "id": "sight-prek-20"
+     "id": "body-6"
     },
     {
-     "text": "make",
+     "img": "img/1f4aa.webp",
+     "text": "arm",
      "sub": "",
      "note": "",
-     "face": "text",
-     "sound": "make",
+     "face": "img",
+     "sound": "arm",
      "say": [
-      "audio/48432b9f924ec1b7.mp3"
+      "audio/ff8b3439939c700a.mp3"
      ],
      "ask": [
-      "audio/48432b9f924ec1b7.mp3"
+      "audio/ff8b3439939c700a.mp3"
      ],
-     "id": "sight-prek-21"
+     "id": "body-7"
     },
     {
-     "text": "me",
+     "img": "img/1f9b5.webp",
+     "text": "leg",
      "sub": "",
      "note": "",
-     "face": "text",
-     "sound": "me",
+     "face": "img",
+     "sound": "leg",
      "say": [
-      "audio/0ad7ff7667008e82.mp3"
+      "audio/3019fc99f24a81c0.mp3"
      ],
      "ask": [
-      "audio/0ad7ff7667008e82.mp3"
+      "audio/3019fc99f24a81c0.mp3"
      ],
-     "id": "sight-prek-22"
+     "id": "body-8"
     },
     {
-     "text": "my",
+     "img": "img/1f9b6.webp",
+     "text": "foot",
      "sub": "",
      "note": "",
-     "face": "text",
-     "sound": "my",
+     "face": "img",
+     "sound": "foot",
      "say": [
-      "audio/ca25eaafb87c4c35.mp3"
+      "audio/612ba2530ed89696.mp3"
      ],
      "ask": [
-      "audio/ca25eaafb87c4c35.mp3"
+      "audio/612ba2530ed89696.mp3"
      ],
-     "id": "sight-prek-23"
+     "id": "body-9"
+    }
+   ],
+   "icon": "img/270b.webp"
+  },
+  {
+   "id": "clothes",
+   "section": "english",
+   "kind": "picture",
+   "title": "Clothes",
+   "titleZh": "衣服",
+   "items": [
+    {
+     "img": "img/1f455.webp",
+     "text": "shirt",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "shirt",
+     "say": [
+      "audio/6a91e0d23f9a580a.mp3"
+     ],
+     "ask": [
+      "audio/6a91e0d23f9a580a.mp3"
+     ],
+     "id": "clothes-0"
     },
     {
-     "text": "not",
+     "img": "img/1f456.webp",
+     "text": "pants",
      "sub": "",
      "note": "",
-     "face": "text",
-     "sound": "not",
+     "face": "img",
+     "sound": "pants",
      "say": [
-      "audio/4abafd0c17652aa2.mp3"
+      "audio/247105f7d4bb6d30.mp3"
      ],
      "ask": [
-      "audio/4abafd0c17652aa2.mp3"
+      "audio/247105f7d4bb6d30.mp3"
      ],
-     "id": "sight-prek-24"
+     "id": "clothes-1"
     },
     {
-     "img": "img/0031-fe0f-20e3.webp",
-     "text": "one",
+     "img": "img/1fa73.webp",
+     "text": "shorts",
      "sub": "",
      "note": "",
-     "face": "text",
-     "sound": "one",
+     "face": "img",
+     "sound": "shorts",
      "say": [
-      "audio/134b7ee709e83d65.mp3"
+      "audio/bcaf9f1fcf00e61f.mp3"
      ],
      "ask": [
-      "audio/134b7ee709e83d65.mp3"
+      "audio/bcaf9f1fcf00e61f.mp3"
      ],
-     "id": "sight-prek-25"
+     "id": "clothes-2"
+    },
+    {
+     "img": "img/1f457.webp",
+     "text": "dress",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "dress",
+     "say": [
+      "audio/03c628b37a5fc657.mp3"
+     ],
+     "ask": [
+      "audio/03c628b37a5fc657.mp3"
+     ],
+     "id": "clothes-3"
+    },
+    {
+     "img": "img/1f9e5.webp",
+     "text": "coat",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "coat",
+     "say": [
+      "audio/82ec15ff0bd4921e.mp3"
+     ],
+     "ask": [
+      "audio/82ec15ff0bd4921e.mp3"
+     ],
+     "id": "clothes-4"
+    },
+    {
+     "img": "img/1f9e6.webp",
+     "text": "socks",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "socks",
+     "say": [
+      "audio/d88d1dce6f0acb63.mp3"
+     ],
+     "ask": [
+      "audio/d88d1dce6f0acb63.mp3"
+     ],
+     "id": "clothes-5"
+    },
+    {
+     "img": "img/1f45f.webp",
+     "text": "shoes",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "shoes",
+     "say": [
+      "audio/983a584345a35589.mp3"
+     ],
+     "ask": [
+      "audio/983a584345a35589.mp3"
+     ],
+     "id": "clothes-6"
+    },
+    {
+     "img": "img/1f452.webp",
+     "text": "hat",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "hat",
+     "say": [
+      "audio/bc8f7c71a28beba5.mp3"
+     ],
+     "ask": [
+      "audio/bc8f7c71a28beba5.mp3"
+     ],
+     "id": "clothes-7"
+    },
+    {
+     "img": "img/1f9e4.webp",
+     "text": "gloves",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "gloves",
+     "say": [
+      "audio/0a35728e796cbe72.mp3"
+     ],
+     "ask": [
+      "audio/0a35728e796cbe72.mp3"
+     ],
+     "id": "clothes-8"
+    },
+    {
+     "img": "img/1f9e3.webp",
+     "text": "scarf",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "scarf",
+     "say": [
+      "audio/c8b721274862b072.mp3"
+     ],
+     "ask": [
+      "audio/c8b721274862b072.mp3"
+     ],
+     "id": "clothes-9"
+    }
+   ],
+   "icon": "img/1f455.webp"
+  },
+  {
+   "id": "toys",
+   "section": "english",
+   "kind": "picture",
+   "title": "Toys",
+   "titleZh": "玩具",
+   "items": [
+    {
+     "img": "img/26bd.webp",
+     "text": "ball",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "ball",
+     "say": [
+      "audio/1f6b1f47b0834b41.mp3"
+     ],
+     "ask": [
+      "audio/1f6b1f47b0834b41.mp3"
+     ],
+     "id": "toys-0"
     },
     {
      "img": "img/1f9f8.webp",
-     "text": "play",
+     "text": "teddy bear",
      "sub": "",
      "note": "",
-     "face": "text",
-     "sound": "play",
+     "face": "img",
+     "sound": "teddy bear",
      "say": [
-      "audio/bb265d3dc189e2df.mp3"
+      "audio/0afbd43cbf3d9b1d.mp3"
      ],
      "ask": [
-      "audio/bb265d3dc189e2df.mp3"
+      "audio/0afbd43cbf3d9b1d.mp3"
      ],
-     "id": "sight-prek-26"
+     "id": "toys-1"
     },
     {
-     "img": "img/2764.webp",
-     "text": "red",
+     "img": "img/1fa81.webp",
+     "text": "kite",
      "sub": "",
      "note": "",
-     "face": "text",
-     "sound": "read",
+     "face": "img",
+     "sound": "kite",
      "say": [
-      "audio/449fcadd87165f92.mp3"
+      "audio/efd62b15aefe93e1.mp3"
      ],
      "ask": [
-      "audio/449fcadd87165f92.mp3"
+      "audio/efd62b15aefe93e1.mp3"
      ],
-     "id": "sight-prek-27"
+     "id": "toys-2"
     },
+    {
+     "img": "img/1f388.webp",
+     "text": "balloon",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "balloon",
+     "say": [
+      "audio/d045f055e56477e8.mp3"
+     ],
+     "ask": [
+      "audio/d045f055e56477e8.mp3"
+     ],
+     "id": "toys-3"
+    },
+    {
+     "img": "img/1fa80.webp",
+     "text": "yo-yo",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "yo-yo",
+     "say": [
+      "audio/613a47d028c749d1.mp3"
+     ],
+     "ask": [
+      "audio/613a47d028c749d1.mp3"
+     ],
+     "id": "toys-4"
+    },
+    {
+     "img": "img/1f9e9.webp",
+     "text": "puzzle",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "puzzle",
+     "say": [
+      "audio/94181f926b553544.mp3"
+     ],
+     "ask": [
+      "audio/94181f926b553544.mp3"
+     ],
+     "id": "toys-5"
+    },
+    {
+     "img": "img/1f941.webp",
+     "text": "drum",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "drum",
+     "say": [
+      "audio/4043c1e43d12ce37.mp3"
+     ],
+     "ask": [
+      "audio/4043c1e43d12ce37.mp3"
+     ],
+     "id": "toys-6"
+    },
+    {
+     "img": "img/1f916.webp",
+     "text": "robot",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "robot",
+     "say": [
+      "audio/92a64f04aed7c9bf.mp3"
+     ],
+     "ask": [
+      "audio/92a64f04aed7c9bf.mp3"
+     ],
+     "id": "toys-7"
+    },
+    {
+     "img": "img/1fa86.webp",
+     "text": "doll",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "doll",
+     "say": [
+      "audio/a37fb2999f61274e.mp3"
+     ],
+     "ask": [
+      "audio/a37fb2999f61274e.mp3"
+     ],
+     "id": "toys-8"
+    },
+    {
+     "img": "img/1f3b2.webp",
+     "text": "dice",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "dice",
+     "say": [
+      "audio/739a9cf4a945c2c1.mp3"
+     ],
+     "ask": [
+      "audio/739a9cf4a945c2c1.mp3"
+     ],
+     "id": "toys-9"
+    }
+   ],
+   "icon": "img/1f9f8.webp"
+  },
+  {
+   "id": "home",
+   "section": "english",
+   "kind": "picture",
+   "title": "At home",
+   "titleZh": "家里",
+   "items": [
+    {
+     "img": "img/1f6cf.webp",
+     "text": "bed",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "bed",
+     "say": [
+      "audio/7f0083107f2f1e58.mp3"
+     ],
+     "ask": [
+      "audio/7f0083107f2f1e58.mp3"
+     ],
+     "id": "home-0"
+    },
+    {
+     "img": "img/1fa91.webp",
+     "text": "chair",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "chair",
+     "say": [
+      "audio/ac52d788a3cf94d9.mp3"
+     ],
+     "ask": [
+      "audio/ac52d788a3cf94d9.mp3"
+     ],
+     "id": "home-1"
+    },
+    {
+     "img": "img/1f6cb.webp",
+     "text": "couch",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "couch",
+     "say": [
+      "audio/cb9b56977f0e7b8d.mp3"
+     ],
+     "ask": [
+      "audio/cb9b56977f0e7b8d.mp3"
+     ],
+     "id": "home-2"
+    },
+    {
+     "img": "img/1f6aa.webp",
+     "text": "door",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "door",
+     "say": [
+      "audio/fae824352eeea264.mp3"
+     ],
+     "ask": [
+      "audio/fae824352eeea264.mp3"
+     ],
+     "id": "home-3"
+    },
+    {
+     "img": "img/1fa9f.webp",
+     "text": "window",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "window",
+     "say": [
+      "audio/8e91f4ef187224dd.mp3"
+     ],
+     "ask": [
+      "audio/8e91f4ef187224dd.mp3"
+     ],
+     "id": "home-4"
+    },
+    {
+     "img": "img/1f6c1.webp",
+     "text": "bathtub",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "bathtub",
+     "say": [
+      "audio/00c97d415c7af88f.mp3"
+     ],
+     "ask": [
+      "audio/00c97d415c7af88f.mp3"
+     ],
+     "id": "home-5"
+    },
+    {
+     "img": "img/1f6bd.webp",
+     "text": "toilet",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "toilet",
+     "say": [
+      "audio/46b31eead56fe95e.mp3"
+     ],
+     "ask": [
+      "audio/46b31eead56fe95e.mp3"
+     ],
+     "id": "home-6"
+    },
+    {
+     "img": "img/1f4fa.webp",
+     "text": "TV",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "TV",
+     "say": [
+      "audio/f0291188a376e73a.mp3"
+     ],
+     "ask": [
+      "audio/f0291188a376e73a.mp3"
+     ],
+     "id": "home-7"
+    },
+    {
+     "img": "img/1f4a1.webp",
+     "text": "light",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "light",
+     "say": [
+      "audio/2c6f51f272a53d85.mp3"
+     ],
+     "ask": [
+      "audio/2c6f51f272a53d85.mp3"
+     ],
+     "id": "home-8"
+    },
+    {
+     "img": "img/1f570.webp",
+     "text": "clock",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "clock",
+     "say": [
+      "audio/422906582723bc06.mp3"
+     ],
+     "ask": [
+      "audio/422906582723bc06.mp3"
+     ],
+     "id": "home-9"
+    }
+   ],
+   "icon": "img/1f3e0.webp"
+  },
+  {
+   "id": "weather",
+   "section": "english",
+   "kind": "picture",
+   "title": "Weather",
+   "titleZh": "天气",
+   "items": [
+    {
+     "img": "img/2600.webp",
+     "text": "sun",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "sun",
+     "say": [
+      "audio/34b6cd50294870cf.mp3"
+     ],
+     "ask": [
+      "audio/34b6cd50294870cf.mp3"
+     ],
+     "id": "weather-0"
+    },
+    {
+     "img": "img/2601.webp",
+     "text": "cloud",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "cloud",
+     "say": [
+      "audio/febfbc9c5fc32f61.mp3"
+     ],
+     "ask": [
+      "audio/febfbc9c5fc32f61.mp3"
+     ],
+     "id": "weather-1"
+    },
+    {
+     "img": "img/1f327.webp",
+     "text": "rain",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "rain",
+     "say": [
+      "audio/27981b5c56b8aa53.mp3"
+     ],
+     "ask": [
+      "audio/27981b5c56b8aa53.mp3"
+     ],
+     "id": "weather-2"
+    },
+    {
+     "img": "img/2744.webp",
+     "text": "snow",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "snow",
+     "say": [
+      "audio/556857a16585c8ff.mp3"
+     ],
+     "ask": [
+      "audio/556857a16585c8ff.mp3"
+     ],
+     "id": "weather-3"
+    },
+    {
+     "img": "img/1f308.webp",
+     "text": "rainbow",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "rainbow",
+     "say": [
+      "audio/c6a5041161c3a656.mp3"
+     ],
+     "ask": [
+      "audio/c6a5041161c3a656.mp3"
+     ],
+     "id": "weather-4"
+    },
+    {
+     "img": "img/26a1.webp",
+     "text": "lightning",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "lightning",
+     "say": [
+      "audio/3dce3d1fdaafe99e.mp3"
+     ],
+     "ask": [
+      "audio/3dce3d1fdaafe99e.mp3"
+     ],
+     "id": "weather-5"
+    },
+    {
+     "img": "img/1f32c.webp",
+     "text": "wind",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "wind",
+     "say": [
+      "audio/354468663c5beca3.mp3"
+     ],
+     "ask": [
+      "audio/354468663c5beca3.mp3"
+     ],
+     "id": "weather-6"
+    },
+    {
+     "img": "img/2602.webp",
+     "text": "umbrella",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "umbrella",
+     "say": [
+      "audio/52d738453f0ffa38.mp3"
+     ],
+     "ask": [
+      "audio/52d738453f0ffa38.mp3"
+     ],
+     "id": "weather-7"
+    },
+    {
+     "img": "img/1f319.webp",
+     "text": "moon",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "moon",
+     "say": [
+      "audio/7b7c34b3cdcf4084.mp3"
+     ],
+     "ask": [
+      "audio/7b7c34b3cdcf4084.mp3"
+     ],
+     "id": "weather-8"
+    },
+    {
+     "img": "img/2b50.webp",
+     "text": "star",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "star",
+     "say": [
+      "audio/ea45fa7f82c5e755.mp3"
+     ],
+     "ask": [
+      "audio/ea45fa7f82c5e755.mp3"
+     ],
+     "id": "weather-9"
+    }
+   ],
+   "icon": "img/1f308.webp"
+  },
+  {
+   "id": "feelings",
+   "section": "english",
+   "kind": "picture",
+   "title": "Feelings",
+   "titleZh": "心情",
+   "items": [
+    {
+     "img": "img/1f600.webp",
+     "text": "happy",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "happy",
+     "say": [
+      "audio/c3ed49121372c6a1.mp3"
+     ],
+     "ask": [
+      "audio/c3ed49121372c6a1.mp3"
+     ],
+     "id": "feelings-0"
+    },
+    {
+     "img": "img/1f622.webp",
+     "text": "sad",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "sad",
+     "say": [
+      "audio/f11ff2df0bfc9831.mp3"
+     ],
+     "ask": [
+      "audio/f11ff2df0bfc9831.mp3"
+     ],
+     "id": "feelings-1"
+    },
+    {
+     "img": "img/1f620.webp",
+     "text": "angry",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "angry",
+     "say": [
+      "audio/b9dc6329834e8aac.mp3"
+     ],
+     "ask": [
+      "audio/b9dc6329834e8aac.mp3"
+     ],
+     "id": "feelings-2"
+    },
+    {
+     "img": "img/1f628.webp",
+     "text": "scared",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "scared",
+     "say": [
+      "audio/46cd8c07e3cdd24b.mp3"
+     ],
+     "ask": [
+      "audio/46cd8c07e3cdd24b.mp3"
+     ],
+     "id": "feelings-3"
+    },
+    {
+     "img": "img/1f634.webp",
+     "text": "sleepy",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "sleepy",
+     "say": [
+      "audio/7fa1454186497c58.mp3"
+     ],
+     "ask": [
+      "audio/7fa1454186497c58.mp3"
+     ],
+     "id": "feelings-4"
+    },
+    {
+     "img": "img/1f632.webp",
+     "text": "surprised",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "surprised",
+     "say": [
+      "audio/a544229ba7f263d0.mp3"
+     ],
+     "ask": [
+      "audio/a544229ba7f263d0.mp3"
+     ],
+     "id": "feelings-5"
+    },
+    {
+     "img": "img/1f912.webp",
+     "text": "sick",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "sick",
+     "say": [
+      "audio/29bbc9e6ed39bb7c.mp3"
+     ],
+     "ask": [
+      "audio/29bbc9e6ed39bb7c.mp3"
+     ],
+     "id": "feelings-6"
+    },
+    {
+     "img": "img/1f92a.webp",
+     "text": "silly",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "silly",
+     "say": [
+      "audio/5f4185dc452dca03.mp3"
+     ],
+     "ask": [
+      "audio/5f4185dc452dca03.mp3"
+     ],
+     "id": "feelings-7"
+    }
+   ],
+   "icon": "img/1f600.webp"
+  },
+  {
+   "id": "actions",
+   "section": "english",
+   "kind": "picture",
+   "title": "Actions",
+   "titleZh": "动作",
+   "items": [
     {
      "img": "img/1f3c3.webp",
      "text": "run",
      "sub": "",
      "note": "",
-     "face": "text",
+     "face": "img",
      "sound": "run",
      "say": [
       "audio/ec837498bdfc5b80.mp3"
@@ -2444,1465 +2972,14 @@
      "ask": [
       "audio/ec837498bdfc5b80.mp3"
      ],
-     "id": "sight-prek-28"
-    },
-    {
-     "text": "said",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "said",
-     "say": [
-      "audio/16e5496c0c629162.mp3"
-     ],
-     "ask": [
-      "audio/16e5496c0c629162.mp3"
-     ],
-     "id": "sight-prek-29"
-    },
-    {
-     "text": "see",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "sea",
-     "say": [
-      "audio/1bcffe4327c9f154.mp3"
-     ],
-     "ask": [
-      "audio/1bcffe4327c9f154.mp3"
-     ],
-     "id": "sight-prek-30"
-    },
-    {
-     "text": "the",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "the",
-     "say": [
-      "audio/51dba71f32581c4e.mp3"
-     ],
-     "ask": [
-      "audio/51dba71f32581c4e.mp3"
-     ],
-     "id": "sight-prek-31"
-    },
-    {
-     "img": "img/0033-fe0f-20e3.webp",
-     "text": "three",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "three",
-     "say": [
-      "audio/633f7691e4db05b0.mp3"
-     ],
-     "ask": [
-      "audio/633f7691e4db05b0.mp3"
-     ],
-     "id": "sight-prek-32"
-    },
-    {
-     "text": "to",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "to",
-     "say": [
-      "audio/b86a2d984db77d6d.mp3"
-     ],
-     "ask": [
-      "audio/b86a2d984db77d6d.mp3"
-     ],
-     "id": "sight-prek-33"
-    },
-    {
-     "img": "img/0032-fe0f-20e3.webp",
-     "text": "two",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "to",
-     "say": [
-      "audio/86263ffd5cf647c6.mp3"
-     ],
-     "ask": [
-      "audio/86263ffd5cf647c6.mp3"
-     ],
-     "id": "sight-prek-34"
-    },
-    {
-     "img": "img/2b06.webp",
-     "text": "up",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "up",
-     "say": [
-      "audio/cba19615c4445f2b.mp3"
-     ],
-     "ask": [
-      "audio/cba19615c4445f2b.mp3"
-     ],
-     "id": "sight-prek-35"
-    },
-    {
-     "text": "we",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "we",
-     "say": [
-      "audio/1e800c984f6b039a.mp3"
-     ],
-     "ask": [
-      "audio/1e800c984f6b039a.mp3"
-     ],
-     "id": "sight-prek-36"
-    },
-    {
-     "text": "where",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "where",
-     "say": [
-      "audio/8d5a10316d08b614.mp3"
-     ],
-     "ask": [
-      "audio/8d5a10316d08b614.mp3"
-     ],
-     "id": "sight-prek-37"
-    },
-    {
-     "img": "img/1f49b.webp",
-     "text": "yellow",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "yellow",
-     "say": [
-      "audio/a630d2a4f00fbf89.mp3"
-     ],
-     "ask": [
-      "audio/a630d2a4f00fbf89.mp3"
-     ],
-     "id": "sight-prek-38"
-    },
-    {
-     "text": "you",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "you",
-     "say": [
-      "audio/2c0ab63ed7c53dc1.mp3"
-     ],
-     "ask": [
-      "audio/2c0ab63ed7c53dc1.mp3"
-     ],
-     "id": "sight-prek-39"
-    }
-   ],
-   "iconText": "see"
-  },
-  {
-   "id": "sight-k",
-   "section": "english",
-   "kind": "sight",
-   "title": "Words 2",
-   "titleZh": "单词二",
-   "items": [
-    {
-     "text": "all",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "all",
-     "say": [
-      "audio/a4fcbc98884a802f.mp3"
-     ],
-     "ask": [
-      "audio/a4fcbc98884a802f.mp3"
-     ],
-     "id": "sight-k-0"
-    },
-    {
-     "text": "am",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "am",
-     "say": [
-      "audio/30eaca8207d7c62b.mp3"
-     ],
-     "ask": [
-      "audio/30eaca8207d7c62b.mp3"
-     ],
-     "id": "sight-k-1"
-    },
-    {
-     "text": "are",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "are",
-     "say": [
-      "audio/71b5ba72090f453f.mp3"
-     ],
-     "ask": [
-      "audio/71b5ba72090f453f.mp3"
-     ],
-     "id": "sight-k-2"
-    },
-    {
-     "text": "at",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "at",
-     "say": [
-      "audio/326ab55525295567.mp3"
-     ],
-     "ask": [
-      "audio/326ab55525295567.mp3"
-     ],
-     "id": "sight-k-3"
-    },
-    {
-     "text": "ate",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "ate",
-     "say": [
-      "audio/78686503aeb02acb.mp3"
-     ],
-     "ask": [
-      "audio/78686503aeb02acb.mp3"
-     ],
-     "id": "sight-k-4"
-    },
-    {
-     "text": "be",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "be",
-     "say": [
-      "audio/f3800a5c46518d1c.mp3"
-     ],
-     "ask": [
-      "audio/f3800a5c46518d1c.mp3"
-     ],
-     "id": "sight-k-5"
-    },
-    {
-     "img": "img/1f5a4.webp",
-     "text": "black",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "black",
-     "say": [
-      "audio/fc383bbcdedbca01.mp3"
-     ],
-     "ask": [
-      "audio/fc383bbcdedbca01.mp3"
-     ],
-     "id": "sight-k-6"
-    },
-    {
-     "img": "img/1f90e.webp",
-     "text": "brown",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "brown",
-     "say": [
-      "audio/a0aa3bf42a098bd5.mp3"
-     ],
-     "ask": [
-      "audio/a0aa3bf42a098bd5.mp3"
-     ],
-     "id": "sight-k-7"
-    },
-    {
-     "text": "but",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "but",
-     "say": [
-      "audio/12a7e6087a60232b.mp3"
-     ],
-     "ask": [
-      "audio/12a7e6087a60232b.mp3"
-     ],
-     "id": "sight-k-8"
-    },
-    {
-     "text": "came",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "came",
-     "say": [
-      "audio/c7ee0c670f9104cf.mp3"
-     ],
-     "ask": [
-      "audio/c7ee0c670f9104cf.mp3"
-     ],
-     "id": "sight-k-9"
-    },
-    {
-     "text": "did",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "did",
-     "say": [
-      "audio/00dbcd0e54c3d472.mp3"
-     ],
-     "ask": [
-      "audio/00dbcd0e54c3d472.mp3"
-     ],
-     "id": "sight-k-10"
-    },
-    {
-     "text": "do",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "do",
-     "say": [
-      "audio/d4b93908f13adae8.mp3"
-     ],
-     "ask": [
-      "audio/d4b93908f13adae8.mp3"
-     ],
-     "id": "sight-k-11"
-    },
-    {
-     "img": "img/1f37d.webp",
-     "text": "eat",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "eat",
-     "say": [
-      "audio/6ccd05aadec7b2bf.mp3"
-     ],
-     "ask": [
-      "audio/6ccd05aadec7b2bf.mp3"
-     ],
-     "id": "sight-k-12"
-    },
-    {
-     "img": "img/0034-fe0f-20e3.webp",
-     "text": "four",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "for",
-     "say": [
-      "audio/2f383639f72efb0f.mp3"
-     ],
-     "ask": [
-      "audio/2f383639f72efb0f.mp3"
-     ],
-     "id": "sight-k-13"
-    },
-    {
-     "text": "get",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "get",
-     "say": [
-      "audio/ac595cb2418a531a.mp3"
-     ],
-     "ask": [
-      "audio/ac595cb2418a531a.mp3"
-     ],
-     "id": "sight-k-14"
-    },
-    {
-     "text": "good",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "good",
-     "say": [
-      "audio/77cd04cc5c69cd55.mp3"
-     ],
-     "ask": [
-      "audio/77cd04cc5c69cd55.mp3"
-     ],
-     "id": "sight-k-15"
-    },
-    {
-     "text": "have",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "have",
-     "say": [
-      "audio/6b3f24ec5a3b3f20.mp3"
-     ],
-     "ask": [
-      "audio/6b3f24ec5a3b3f20.mp3"
-     ],
-     "id": "sight-k-16"
-    },
-    {
-     "text": "he",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "he",
-     "say": [
-      "audio/d2f1f2a9e0d25834.mp3"
-     ],
-     "ask": [
-      "audio/d2f1f2a9e0d25834.mp3"
-     ],
-     "id": "sight-k-17"
-    },
-    {
-     "text": "into",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "into",
-     "say": [
-      "audio/e8a5085b25dbfa41.mp3"
-     ],
-     "ask": [
-      "audio/e8a5085b25dbfa41.mp3"
-     ],
-     "id": "sight-k-18"
-    },
-    {
-     "text": "like",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "like",
-     "say": [
-      "audio/cb58d60dd2ea825e.mp3"
-     ],
-     "ask": [
-      "audio/cb58d60dd2ea825e.mp3"
-     ],
-     "id": "sight-k-19"
-    },
-    {
-     "text": "must",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "must",
-     "say": [
-      "audio/4d9b25b28d8175c4.mp3"
-     ],
-     "ask": [
-      "audio/4d9b25b28d8175c4.mp3"
-     ],
-     "id": "sight-k-20"
-    },
-    {
-     "img": "img/1f195.webp",
-     "text": "new",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "new",
-     "say": [
-      "audio/0685d16c10189d5c.mp3"
-     ],
-     "ask": [
-      "audio/0685d16c10189d5c.mp3"
-     ],
-     "id": "sight-k-21"
-    },
-    {
-     "img": "img/1f6ab.webp",
-     "text": "no",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "know",
-     "say": [
-      "audio/05233e90cb812b36.mp3"
-     ],
-     "ask": [
-      "audio/05233e90cb812b36.mp3"
-     ],
-     "id": "sight-k-22"
-    },
-    {
-     "text": "now",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "now",
-     "say": [
-      "audio/8b8c27d6907a490e.mp3"
-     ],
-     "ask": [
-      "audio/8b8c27d6907a490e.mp3"
-     ],
-     "id": "sight-k-23"
-    },
-    {
-     "text": "on",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "on",
-     "say": [
-      "audio/3ab6d1a6eefdd47c.mp3"
-     ],
-     "ask": [
-      "audio/3ab6d1a6eefdd47c.mp3"
-     ],
-     "id": "sight-k-24"
-    },
-    {
-     "text": "our",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "our",
-     "say": [
-      "audio/ca5b6601f3e43bd0.mp3"
-     ],
-     "ask": [
-      "audio/ca5b6601f3e43bd0.mp3"
-     ],
-     "id": "sight-k-25"
-    },
-    {
-     "text": "out",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "out",
-     "say": [
-      "audio/c6859abaaa7d213b.mp3"
-     ],
-     "ask": [
-      "audio/c6859abaaa7d213b.mp3"
-     ],
-     "id": "sight-k-26"
-    },
-    {
-     "text": "please",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "please",
-     "say": [
-      "audio/64242cc84f26017f.mp3"
-     ],
-     "ask": [
-      "audio/64242cc84f26017f.mp3"
-     ],
-     "id": "sight-k-27"
-    },
-    {
-     "text": "pretty",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "pretty",
-     "say": [
-      "audio/dd4ae448e3c7dac5.mp3"
-     ],
-     "ask": [
-      "audio/dd4ae448e3c7dac5.mp3"
-     ],
-     "id": "sight-k-28"
-    },
-    {
-     "text": "ran",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "ran",
-     "say": [
-      "audio/c6614dc55200dc55.mp3"
-     ],
-     "ask": [
-      "audio/c6614dc55200dc55.mp3"
-     ],
-     "id": "sight-k-29"
-    },
-    {
-     "img": "img/1f6b2.webp",
-     "text": "ride",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "ride",
-     "say": [
-      "audio/7fe1c353575fed61.mp3"
-     ],
-     "ask": [
-      "audio/7fe1c353575fed61.mp3"
-     ],
-     "id": "sight-k-30"
-    },
-    {
-     "text": "saw",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "saw",
-     "say": [
-      "audio/c6ce14d94bda54c6.mp3"
-     ],
-     "ask": [
-      "audio/c6ce14d94bda54c6.mp3"
-     ],
-     "id": "sight-k-31"
-    },
-    {
-     "text": "say",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "say",
-     "say": [
-      "audio/b877cef31c0e6c48.mp3"
-     ],
-     "ask": [
-      "audio/b877cef31c0e6c48.mp3"
-     ],
-     "id": "sight-k-32"
-    },
-    {
-     "text": "she",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "she",
-     "say": [
-      "audio/ecfdd38ff1073b56.mp3"
-     ],
-     "ask": [
-      "audio/ecfdd38ff1073b56.mp3"
-     ],
-     "id": "sight-k-33"
-    },
-    {
-     "text": "so",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "so",
-     "say": [
-      "audio/b4964323d2fd76f4.mp3"
-     ],
-     "ask": [
-      "audio/b4964323d2fd76f4.mp3"
-     ],
-     "id": "sight-k-34"
-    },
-    {
-     "text": "soon",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "soon",
-     "say": [
-      "audio/054aa927504d9056.mp3"
-     ],
-     "ask": [
-      "audio/054aa927504d9056.mp3"
-     ],
-     "id": "sight-k-35"
-    },
-    {
-     "text": "that",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "that",
-     "say": [
-      "audio/1baa5643d22d6196.mp3"
-     ],
-     "ask": [
-      "audio/1baa5643d22d6196.mp3"
-     ],
-     "id": "sight-k-36"
-    },
-    {
-     "text": "there",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "their",
-     "say": [
-      "audio/296c90fd0276248b.mp3"
-     ],
-     "ask": [
-      "audio/296c90fd0276248b.mp3"
-     ],
-     "id": "sight-k-37"
-    },
-    {
-     "text": "they",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "they",
-     "say": [
-      "audio/51e0769f7e7dbf96.mp3"
-     ],
-     "ask": [
-      "audio/51e0769f7e7dbf96.mp3"
-     ],
-     "id": "sight-k-38"
-    },
-    {
-     "text": "this",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "this",
-     "say": [
-      "audio/a13ba4fff9cc8db8.mp3"
-     ],
-     "ask": [
-      "audio/a13ba4fff9cc8db8.mp3"
-     ],
-     "id": "sight-k-39"
-    },
-    {
-     "text": "too",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "to",
-     "say": [
-      "audio/68b5db2c6aab6304.mp3"
-     ],
-     "ask": [
-      "audio/68b5db2c6aab6304.mp3"
-     ],
-     "id": "sight-k-40"
-    },
-    {
-     "text": "under",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "under",
-     "say": [
-      "audio/4f8afe4720dc8ee8.mp3"
-     ],
-     "ask": [
-      "audio/4f8afe4720dc8ee8.mp3"
-     ],
-     "id": "sight-k-41"
-    },
-    {
-     "text": "want",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "want",
-     "say": [
-      "audio/e841becf797c20ac.mp3"
-     ],
-     "ask": [
-      "audio/e841becf797c20ac.mp3"
-     ],
-     "id": "sight-k-42"
-    },
-    {
-     "text": "was",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "was",
-     "say": [
-      "audio/edb7915d262af133.mp3"
-     ],
-     "ask": [
-      "audio/edb7915d262af133.mp3"
-     ],
-     "id": "sight-k-43"
-    },
-    {
-     "text": "well",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "well",
-     "say": [
-      "audio/8f00decb0ed7939f.mp3"
-     ],
-     "ask": [
-      "audio/8f00decb0ed7939f.mp3"
-     ],
-     "id": "sight-k-44"
-    },
-    {
-     "text": "went",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "went",
-     "say": [
-      "audio/3bf2a7b79194ee25.mp3"
-     ],
-     "ask": [
-      "audio/3bf2a7b79194ee25.mp3"
-     ],
-     "id": "sight-k-45"
-    },
-    {
-     "text": "what",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "what",
-     "say": [
-      "audio/9c489920b7136ff5.mp3"
-     ],
-     "ask": [
-      "audio/9c489920b7136ff5.mp3"
-     ],
-     "id": "sight-k-46"
-    },
-    {
-     "img": "img/1f90d.webp",
-     "text": "white",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "white",
-     "say": [
-      "audio/20434f69b7b054d0.mp3"
-     ],
-     "ask": [
-      "audio/20434f69b7b054d0.mp3"
-     ],
-     "id": "sight-k-47"
-    },
-    {
-     "text": "who",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "who",
-     "say": [
-      "audio/bd78adb1923ceb68.mp3"
-     ],
-     "ask": [
-      "audio/bd78adb1923ceb68.mp3"
-     ],
-     "id": "sight-k-48"
-    },
-    {
-     "text": "will",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "will",
-     "say": [
-      "audio/e2c183e616a52533.mp3"
-     ],
-     "ask": [
-      "audio/e2c183e616a52533.mp3"
-     ],
-     "id": "sight-k-49"
-    },
-    {
-     "text": "with",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "with",
-     "say": [
-      "audio/a5a5b51ff275d76c.mp3"
-     ],
-     "ask": [
-      "audio/a5a5b51ff275d76c.mp3"
-     ],
-     "id": "sight-k-50"
-    },
-    {
-     "img": "img/2714.webp",
-     "text": "yes",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "yes",
-     "say": [
-      "audio/9a4751af3ebb1e9d.mp3"
-     ],
-     "ask": [
-      "audio/9a4751af3ebb1e9d.mp3"
-     ],
-     "id": "sight-k-51"
-    }
-   ],
-   "iconText": "yes"
-  },
-  {
-   "id": "sight-1",
-   "section": "english",
-   "kind": "sight",
-   "title": "Words 3",
-   "titleZh": "单词三",
-   "items": [
-    {
-     "text": "after",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "after",
-     "say": [
-      "audio/e3526ee6cb8560e7.mp3"
-     ],
-     "ask": [
-      "audio/e3526ee6cb8560e7.mp3"
-     ],
-     "id": "sight-1-0"
-    },
-    {
-     "text": "again",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "again",
-     "say": [
-      "audio/0ea230536125072d.mp3"
-     ],
-     "ask": [
-      "audio/0ea230536125072d.mp3"
-     ],
-     "id": "sight-1-1"
-    },
-    {
-     "text": "an",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "an",
-     "say": [
-      "audio/e7b1a404cc8e1fe1.mp3"
-     ],
-     "ask": [
-      "audio/e7b1a404cc8e1fe1.mp3"
-     ],
-     "id": "sight-1-2"
-    },
-    {
-     "text": "any",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "any",
-     "say": [
-      "audio/9fe258b56b5e2d75.mp3"
-     ],
-     "ask": [
-      "audio/9fe258b56b5e2d75.mp3"
-     ],
-     "id": "sight-1-3"
-    },
-    {
-     "text": "as",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "as",
-     "say": [
-      "audio/2a9430e6d8cc7e5f.mp3"
-     ],
-     "ask": [
-      "audio/2a9430e6d8cc7e5f.mp3"
-     ],
-     "id": "sight-1-4"
-    },
-    {
-     "text": "ask",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "ask",
-     "say": [
-      "audio/c60e83b83af1ed83.mp3"
-     ],
-     "ask": [
-      "audio/c60e83b83af1ed83.mp3"
-     ],
-     "id": "sight-1-5"
-    },
-    {
-     "text": "by",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "buy",
-     "say": [
-      "audio/8dc10ffe54546475.mp3"
-     ],
-     "ask": [
-      "audio/8dc10ffe54546475.mp3"
-     ],
-     "id": "sight-1-6"
-    },
-    {
-     "text": "could",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "could",
-     "say": [
-      "audio/f0a5f5fdd74ff17e.mp3"
-     ],
-     "ask": [
-      "audio/f0a5f5fdd74ff17e.mp3"
-     ],
-     "id": "sight-1-7"
-    },
-    {
-     "text": "every",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "every",
-     "say": [
-      "audio/e60ba735c1d17e10.mp3"
-     ],
-     "ask": [
-      "audio/e60ba735c1d17e10.mp3"
-     ],
-     "id": "sight-1-8"
-    },
-    {
-     "img": "img/2708.webp",
-     "text": "fly",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "fly",
-     "say": [
-      "audio/25ece366084fa3c7.mp3"
-     ],
-     "ask": [
-      "audio/25ece366084fa3c7.mp3"
-     ],
-     "id": "sight-1-9"
-    },
-    {
-     "text": "from",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "from",
-     "say": [
-      "audio/433cf6319fb7c7aa.mp3"
-     ],
-     "ask": [
-      "audio/433cf6319fb7c7aa.mp3"
-     ],
-     "id": "sight-1-10"
-    },
-    {
-     "text": "give",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "give",
-     "say": [
-      "audio/cb00c4a42c68b413.mp3"
-     ],
-     "ask": [
-      "audio/cb00c4a42c68b413.mp3"
-     ],
-     "id": "sight-1-11"
-    },
-    {
-     "text": "going",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "going",
-     "say": [
-      "audio/d1b3f808a0a52765.mp3"
-     ],
-     "ask": [
-      "audio/d1b3f808a0a52765.mp3"
-     ],
-     "id": "sight-1-12"
-    },
-    {
-     "text": "had",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "had",
-     "say": [
-      "audio/4cb04b266bf89a51.mp3"
-     ],
-     "ask": [
-      "audio/4cb04b266bf89a51.mp3"
-     ],
-     "id": "sight-1-13"
-    },
-    {
-     "text": "has",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "has",
-     "say": [
-      "audio/1f535e38def94d4c.mp3"
-     ],
-     "ask": [
-      "audio/1f535e38def94d4c.mp3"
-     ],
-     "id": "sight-1-14"
-    },
-    {
-     "text": "her",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "her",
-     "say": [
-      "audio/fb812eef501ed750.mp3"
-     ],
-     "ask": [
-      "audio/fb812eef501ed750.mp3"
-     ],
-     "id": "sight-1-15"
-    },
-    {
-     "text": "him",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "him",
-     "say": [
-      "audio/9f9089fec2d883f1.mp3"
-     ],
-     "ask": [
-      "audio/9f9089fec2d883f1.mp3"
-     ],
-     "id": "sight-1-16"
-    },
-    {
-     "text": "his",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "his",
-     "say": [
-      "audio/99d42f94bd66f571.mp3"
-     ],
-     "ask": [
-      "audio/99d42f94bd66f571.mp3"
-     ],
-     "id": "sight-1-17"
-    },
-    {
-     "text": "how",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "how",
-     "say": [
-      "audio/03d85abeac717eac.mp3"
-     ],
-     "ask": [
-      "audio/03d85abeac717eac.mp3"
-     ],
-     "id": "sight-1-18"
-    },
-    {
-     "text": "just",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "just",
-     "say": [
-      "audio/5c9a5c2971f8000b.mp3"
-     ],
-     "ask": [
-      "audio/5c9a5c2971f8000b.mp3"
-     ],
-     "id": "sight-1-19"
-    },
-    {
-     "text": "know",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "know",
-     "say": [
-      "audio/46de98fc38ac7b8d.mp3"
-     ],
-     "ask": [
-      "audio/46de98fc38ac7b8d.mp3"
-     ],
-     "id": "sight-1-20"
-    },
-    {
-     "text": "let",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "let",
-     "say": [
-      "audio/3ef41c4fbc5c5be4.mp3"
-     ],
-     "ask": [
-      "audio/3ef41c4fbc5c5be4.mp3"
-     ],
-     "id": "sight-1-21"
-    },
-    {
-     "text": "live",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "live",
-     "say": [
-      "audio/6492c1c806a7eb51.mp3"
-     ],
-     "ask": [
-      "audio/6492c1c806a7eb51.mp3"
-     ],
-     "id": "sight-1-22"
-    },
-    {
-     "text": "may",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "may",
-     "say": [
-      "audio/25a328922464b7c8.mp3"
-     ],
-     "ask": [
-      "audio/25a328922464b7c8.mp3"
-     ],
-     "id": "sight-1-23"
-    },
-    {
-     "text": "of",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "of",
-     "say": [
-      "audio/fd725f11e870c244.mp3"
-     ],
-     "ask": [
-      "audio/fd725f11e870c244.mp3"
-     ],
-     "id": "sight-1-24"
-    },
-    {
-     "text": "old",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "old",
-     "say": [
-      "audio/cd5ce445785bac4a.mp3"
-     ],
-     "ask": [
-      "audio/cd5ce445785bac4a.mp3"
-     ],
-     "id": "sight-1-25"
-    },
-    {
-     "text": "once",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "once",
-     "say": [
-      "audio/1da6ec79f78130f2.mp3"
-     ],
-     "ask": [
-      "audio/1da6ec79f78130f2.mp3"
-     ],
-     "id": "sight-1-26"
-    },
-    {
-     "img": "img/1f513.webp",
-     "text": "open",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "open",
-     "say": [
-      "audio/15fb29136cf0a3f6.mp3"
-     ],
-     "ask": [
-      "audio/15fb29136cf0a3f6.mp3"
-     ],
-     "id": "sight-1-27"
-    },
-    {
-     "text": "over",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "over",
-     "say": [
-      "audio/6f68d1b209c4f818.mp3"
-     ],
-     "ask": [
-      "audio/6f68d1b209c4f818.mp3"
-     ],
-     "id": "sight-1-28"
-    },
-    {
-     "text": "put",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "put",
-     "say": [
-      "audio/befc1e6553f3fc8c.mp3"
-     ],
-     "ask": [
-      "audio/befc1e6553f3fc8c.mp3"
-     ],
-     "id": "sight-1-29"
-    },
-    {
-     "text": "round",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "round",
-     "say": [
-      "audio/f75f8e6d4ab434cc.mp3"
-     ],
-     "ask": [
-      "audio/f75f8e6d4ab434cc.mp3"
-     ],
-     "id": "sight-1-30"
-    },
-    {
-     "text": "some",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "some",
-     "say": [
-      "audio/27cc4b60ff376062.mp3"
-     ],
-     "ask": [
-      "audio/27cc4b60ff376062.mp3"
-     ],
-     "id": "sight-1-31"
-    },
-    {
-     "img": "img/1f6d1.webp",
-     "text": "stop",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "stop",
-     "say": [
-      "audio/6ec5c2298201d141.mp3"
-     ],
-     "ask": [
-      "audio/6ec5c2298201d141.mp3"
-     ],
-     "id": "sight-1-32"
-    },
-    {
-     "text": "take",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "take",
-     "say": [
-      "audio/033b3f5ec066ebf1.mp3"
-     ],
-     "ask": [
-      "audio/033b3f5ec066ebf1.mp3"
-     ],
-     "id": "sight-1-33"
-    },
-    {
-     "img": "img/1f64f.webp",
-     "text": "thank",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "thank",
-     "say": [
-      "audio/b91589d0f511e63e.mp3"
-     ],
-     "ask": [
-      "audio/b91589d0f511e63e.mp3"
-     ],
-     "id": "sight-1-34"
-    },
-    {
-     "text": "them",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "them",
-     "say": [
-      "audio/053c730f85dbc680.mp3"
-     ],
-     "ask": [
-      "audio/053c730f85dbc680.mp3"
-     ],
-     "id": "sight-1-35"
-    },
-    {
-     "text": "then",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "then",
-     "say": [
-      "audio/fa92b3557a4f3804.mp3"
-     ],
-     "ask": [
-      "audio/fa92b3557a4f3804.mp3"
-     ],
-     "id": "sight-1-36"
-    },
-    {
-     "text": "think",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "think",
-     "say": [
-      "audio/c799f7ce676b09c5.mp3"
-     ],
-     "ask": [
-      "audio/c799f7ce676b09c5.mp3"
-     ],
-     "id": "sight-1-37"
+     "id": "actions-0"
     },
     {
      "img": "img/1f6b6.webp",
      "text": "walk",
      "sub": "",
      "note": "",
-     "face": "text",
+     "face": "img",
      "sound": "walk",
      "say": [
       "audio/65840dc1457b427d.mp3"
@@ -3910,38 +2987,450 @@
      "ask": [
       "audio/65840dc1457b427d.mp3"
      ],
-     "id": "sight-1-38"
+     "id": "actions-1"
     },
     {
-     "text": "were",
+     "img": "img/1f3ca.webp",
+     "text": "swim",
      "sub": "",
      "note": "",
-     "face": "text",
-     "sound": "were",
+     "face": "img",
+     "sound": "swim",
      "say": [
-      "audio/871bb38ed3874715.mp3"
+      "audio/4edc0923cd19a34a.mp3"
      ],
      "ask": [
-      "audio/871bb38ed3874715.mp3"
+      "audio/4edc0923cd19a34a.mp3"
      ],
-     "id": "sight-1-39"
+     "id": "actions-2"
     },
     {
-     "text": "when",
+     "img": "img/1f483.webp",
+     "text": "dance",
      "sub": "",
      "note": "",
-     "face": "text",
-     "sound": "when",
+     "face": "img",
+     "sound": "dance",
      "say": [
-      "audio/5495dea17e3d20ad.mp3"
+      "audio/e6b6b7a30a5b779a.mp3"
      ],
      "ask": [
-      "audio/5495dea17e3d20ad.mp3"
+      "audio/e6b6b7a30a5b779a.mp3"
      ],
-     "id": "sight-1-40"
+     "id": "actions-3"
+    },
+    {
+     "img": "img/1f9d7.webp",
+     "text": "climb",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "climb",
+     "say": [
+      "audio/8e4d0c097c6718f3.mp3"
+     ],
+     "ask": [
+      "audio/8e4d0c097c6718f3.mp3"
+     ],
+     "id": "actions-4"
+    },
+    {
+     "img": "img/1f6cc.webp",
+     "text": "sleep",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "sleep",
+     "say": [
+      "audio/039f104961712840.mp3"
+     ],
+     "ask": [
+      "audio/039f104961712840.mp3"
+     ],
+     "id": "actions-5"
+    },
+    {
+     "img": "img/1f37d.webp",
+     "text": "eat",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "eat",
+     "say": [
+      "audio/6ccd05aadec7b2bf.mp3"
+     ],
+     "ask": [
+      "audio/6ccd05aadec7b2bf.mp3"
+     ],
+     "id": "actions-6"
+    },
+    {
+     "img": "img/1f964.webp",
+     "text": "drink",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "drink",
+     "say": [
+      "audio/98cd46dd786a629b.mp3"
+     ],
+     "ask": [
+      "audio/98cd46dd786a629b.mp3"
+     ],
+     "id": "actions-7"
+    },
+    {
+     "img": "img/1f4d6.webp",
+     "text": "read",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "read",
+     "say": [
+      "audio/4d58c88be0fef57b.mp3"
+     ],
+     "ask": [
+      "audio/4d58c88be0fef57b.mp3"
+     ],
+     "id": "actions-8"
+    },
+    {
+     "img": "img/1f3a4.webp",
+     "text": "sing",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "sing",
+     "say": [
+      "audio/83de1fc9e76b55c7.mp3"
+     ],
+     "ask": [
+      "audio/83de1fc9e76b55c7.mp3"
+     ],
+     "id": "actions-9"
     }
    ],
-   "iconText": "fly"
+   "icon": "img/1f3c3.webp"
+  },
+  {
+   "id": "sea",
+   "section": "english",
+   "kind": "picture",
+   "title": "Sea animals",
+   "titleZh": "海洋动物",
+   "items": [
+    {
+     "img": "img/1f419.webp",
+     "text": "octopus",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "octopus",
+     "say": [
+      "audio/4f43895e0aaa8e41.mp3"
+     ],
+     "ask": [
+      "audio/4f43895e0aaa8e41.mp3"
+     ],
+     "id": "sea-0"
+    },
+    {
+     "img": "img/1f980.webp",
+     "text": "crab",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "crab",
+     "say": [
+      "audio/3a4f90377951b58c.mp3"
+     ],
+     "ask": [
+      "audio/3a4f90377951b58c.mp3"
+     ],
+     "id": "sea-1"
+    },
+    {
+     "img": "img/1f42c.webp",
+     "text": "dolphin",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "dolphin",
+     "say": [
+      "audio/fd0d30acff77b5a6.mp3"
+     ],
+     "ask": [
+      "audio/fd0d30acff77b5a6.mp3"
+     ],
+     "id": "sea-2"
+    },
+    {
+     "img": "img/1f433.webp",
+     "text": "whale",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "whale",
+     "say": [
+      "audio/96fbf44cbc7ae68b.mp3"
+     ],
+     "ask": [
+      "audio/96fbf44cbc7ae68b.mp3"
+     ],
+     "id": "sea-3"
+    },
+    {
+     "img": "img/1f988.webp",
+     "text": "shark",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "shark",
+     "say": [
+      "audio/8bebe9517bfe9960.mp3"
+     ],
+     "ask": [
+      "audio/8bebe9517bfe9960.mp3"
+     ],
+     "id": "sea-4"
+    },
+    {
+     "img": "img/1f422.webp",
+     "text": "turtle",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "turtle",
+     "say": [
+      "audio/ba14cc6b011cccc3.mp3"
+     ],
+     "ask": [
+      "audio/ba14cc6b011cccc3.mp3"
+     ],
+     "id": "sea-5"
+    },
+    {
+     "img": "img/1f991.webp",
+     "text": "squid",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "squid",
+     "say": [
+      "audio/c6217ca83ff9089c.mp3"
+     ],
+     "ask": [
+      "audio/c6217ca83ff9089c.mp3"
+     ],
+     "id": "sea-6"
+    },
+    {
+     "img": "img/1f99e.webp",
+     "text": "lobster",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "lobster",
+     "say": [
+      "audio/425ba40d54592386.mp3"
+     ],
+     "ask": [
+      "audio/425ba40d54592386.mp3"
+     ],
+     "id": "sea-7"
+    },
+    {
+     "img": "img/1f9ad.webp",
+     "text": "seal",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "seal",
+     "say": [
+      "audio/ac813d99bb691c0f.mp3"
+     ],
+     "ask": [
+      "audio/ac813d99bb691c0f.mp3"
+     ],
+     "id": "sea-8"
+    },
+    {
+     "img": "img/1fabc.webp",
+     "text": "jellyfish",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "jellyfish",
+     "say": [
+      "audio/c154f6b225d8d7f0.mp3"
+     ],
+     "ask": [
+      "audio/c154f6b225d8d7f0.mp3"
+     ],
+     "id": "sea-9"
+    }
+   ],
+   "icon": "img/1f419.webp"
+  },
+  {
+   "id": "bugs",
+   "section": "english",
+   "kind": "picture",
+   "title": "Bugs",
+   "titleZh": "虫子",
+   "items": [
+    {
+     "img": "img/1f41d.webp",
+     "text": "bee",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "be",
+     "say": [
+      "audio/9002707e9312cf68.mp3"
+     ],
+     "ask": [
+      "audio/9002707e9312cf68.mp3"
+     ],
+     "id": "bugs-0"
+    },
+    {
+     "img": "img/1f41e.webp",
+     "text": "ladybug",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "ladybug",
+     "say": [
+      "audio/3fc0751ae533369d.mp3"
+     ],
+     "ask": [
+      "audio/3fc0751ae533369d.mp3"
+     ],
+     "id": "bugs-1"
+    },
+    {
+     "img": "img/1f98b.webp",
+     "text": "butterfly",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "butterfly",
+     "say": [
+      "audio/390b9729bc94357a.mp3"
+     ],
+     "ask": [
+      "audio/390b9729bc94357a.mp3"
+     ],
+     "id": "bugs-2"
+    },
+    {
+     "img": "img/1f41c.webp",
+     "text": "ant",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "ant",
+     "say": [
+      "audio/be7a7e142dac9d36.mp3"
+     ],
+     "ask": [
+      "audio/be7a7e142dac9d36.mp3"
+     ],
+     "id": "bugs-3"
+    },
+    {
+     "img": "img/1f41b.webp",
+     "text": "caterpillar",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "caterpillar",
+     "say": [
+      "audio/c92cc209547d3617.mp3"
+     ],
+     "ask": [
+      "audio/c92cc209547d3617.mp3"
+     ],
+     "id": "bugs-4"
+    },
+    {
+     "img": "img/1f577.webp",
+     "text": "spider",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "spider",
+     "say": [
+      "audio/a599fb5b4497c4da.mp3"
+     ],
+     "ask": [
+      "audio/a599fb5b4497c4da.mp3"
+     ],
+     "id": "bugs-5"
+    },
+    {
+     "img": "img/1f40c.webp",
+     "text": "snail",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "snail",
+     "say": [
+      "audio/ea362a1db893ca5c.mp3"
+     ],
+     "ask": [
+      "audio/ea362a1db893ca5c.mp3"
+     ],
+     "id": "bugs-6"
+    },
+    {
+     "img": "img/1f997.webp",
+     "text": "cricket",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "cricket",
+     "say": [
+      "audio/6eded4f110031d38.mp3"
+     ],
+     "ask": [
+      "audio/6eded4f110031d38.mp3"
+     ],
+     "id": "bugs-7"
+    },
+    {
+     "img": "img/1fab2.webp",
+     "text": "beetle",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "beetle",
+     "say": [
+      "audio/558f0f024a0c7397.mp3"
+     ],
+     "ask": [
+      "audio/558f0f024a0c7397.mp3"
+     ],
+     "id": "bugs-8"
+    },
+    {
+     "img": "img/1f99f.webp",
+     "text": "mosquito",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "mosquito",
+     "say": [
+      "audio/b3f302cc97520977.mp3"
+     ],
+     "ask": [
+      "audio/b3f302cc97520977.mp3"
+     ],
+     "id": "bugs-9"
+    }
+   ],
+   "icon": "img/1f41e.webp"
   },
   {
    "id": "nouns",
