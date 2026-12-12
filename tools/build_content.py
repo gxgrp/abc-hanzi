@@ -21,7 +21,7 @@ CONTENT = ROOT / "content"
 ASSETS = ROOT / "app" / "src" / "main" / "assets"
 EN_VOICE = "en-US-JennyNeural"
 ZH_VOICE = "zh-CN-XiaoxiaoNeural"
-RATE = "-15%"
+RATE = "-30%"
 IMG_SIZE = 320
 QUIZ_ROUNDS = 10
 # English words that sound the same; the game never offers two of a group at once.
@@ -34,6 +34,10 @@ SFX = {
     "again": [("en", "Try again."), ("zh", "再试一次。")],
     "done": [("en", "All done!"), ("zh", "完成了！")],
 }
+
+
+def en_sound(word):
+    return next((min(g) for g in HOMOPHONES if word in g), word)
 
 
 def rows(name):
@@ -132,9 +136,11 @@ def build(pics, voices):
         item["id"] = f"{tid}-{len(t['items'])}"
         t["items"].append(item)
 
+    # An item's fields are for Chinese menus; "en" replaces some of them for English menus.
     for tid, emoji, en, zh, py in rows("words.tsv"):
-        say = [voices.get("en", en), voices.get("zh", zh)]
-        add(tid, {"img": pics.get(emoji), "text": zh, "sub": py, "note": en, "face": "img", "sound": f"{en}|{py}", "say": say, "ask": say})
+        say_zh, say_en = [voices.get("zh", zh)], [voices.get("en", en)]
+        add(tid, {"img": pics.get(emoji), "text": zh, "sub": py, "note": "", "face": "img", "sound": py, "say": say_zh, "ask": say_zh,
+                  "en": {"text": en, "sub": "", "sound": en_sound(en), "say": say_en, "ask": say_en}})
 
     for letter, emoji, word, line in rows("letters.tsv"):
         add("letters", {"img": pics.get(emoji), "text": f"{letter} {letter.lower()}", "sub": word, "note": "", "face": "text", "sound": letter,
@@ -142,32 +148,32 @@ def build(pics, voices):
 
     for tid, word, emoji in rows("sight.tsv"):
         say = [voices.get("en", word)]
-        sound = next((min(g) for g in HOMOPHONES if word in g), word)
-        add(tid, {"img": pics.get(emoji), "text": word, "sub": "", "note": "", "face": "text", "sound": sound, "say": say, "ask": say})
+        add(tid, {"img": pics.get(emoji), "text": word, "sub": "", "note": "", "face": "text", "sound": en_sound(word), "say": say, "ask": say})
 
     for tid, ch, py, ex, ex_py, en, emoji, mode in rows("hanzi.tsv"):
         zh = voices.get("zh", ex if mode == "ex" else f"{ch}，{ex}")
-        say = [zh] if en.startswith("(") else [zh, voices.get("en", en)]
+        say_en = [zh] if en.startswith("(") else [zh, voices.get("en", en)]
         # What the game says, as pinyin: 他/她 and 什/么 sound the same and are never offered together.
         sound = ex_py if mode == "ex" else f"{py}|{ex_py}"
-        add(tid, {"img": pics.get(emoji), "text": ch, "sub": py, "note": f"{ex}  {ex_py}  ·  {en}", "face": "text",
-                  "sound": sound, "say": say, "ask": [zh]})
+        add(tid, {"img": pics.get(emoji), "text": ch, "sub": py, "note": f"{ex}  {ex_py}", "face": "text",
+                  "sound": sound, "say": [zh], "ask": [zh], "en": {"note": f"{ex}  {ex_py}  ·  {en}", "say": say_en}})
 
-    for t in topics:
-        items = t["items"]
+    for t, lang in [(t, lang) for t in topics for lang in ("zh", "en")]:
+        items = [{**i, **i.get(lang, {})} for i in t["items"]]
         if len(items) < 4:
             sys.exit(f"topic {t['id']} has {len(items)} items; a quiz needs 4")
         faces = [i["img"] if i["face"] == "img" else i["text"] for i in items]
         if len(set(faces)) != len(faces):
-            sys.exit(f"topic {t['id']} has two items that look the same in the quiz")
+            sys.exit(f"topic {t['id']} ({lang}) has two items that look the same in the quiz")
         sound_of = {}
         for i in items:
             clip = tuple(i["ask"])
             if sound_of.setdefault(clip, i["sound"]) != i["sound"]:
-                sys.exit(f"topic {t['id']}: {i['text']} uses the same voice clip as another item but a different sound key")
+                sys.exit(f"topic {t['id']} ({lang}): {i['text']} uses the same voice clip as another item but a different sound key")
         if len({i["sound"] for i in items}) < 4:
-            sys.exit(f"topic {t['id']} needs 4 items that sound different")
-        for i in items:
+            sys.exit(f"topic {t['id']} ({lang}) needs 4 items that sound different")
+    for t in topics:
+        for i in t["items"]:
             if i["img"] is None:
                 del i["img"]
     sfx = {k: {lang: [voices.get(lang, text)] for lang, text in v} for k, v in SFX.items()}

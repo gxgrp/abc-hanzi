@@ -63,7 +63,7 @@ class TopicActivity : LangActivity() {
 
     private fun cardTile(item: Item): View = when {
         topic.kind == Content.KIND_HANZI -> tile(null, item.text, 44f, item.sub, sample = 2, picDp = 0)
-        item.img != null -> tile(item.img, null, 0f, if (topic.kind == Content.KIND_PICTURE) "${item.text}  ${item.note}" else item.text, sample = 2, picDp = 72)
+        item.img != null -> tile(item.img, null, 0f, item.text, sample = 2, picDp = 72)
         else -> tile(null, item.text, 34f, null, sample = 2, picDp = 0)
     }
 

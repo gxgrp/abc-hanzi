@@ -4,12 +4,12 @@ An English and Chinese learning app for young children (about age 4), made for A
 
 ## What's in it
 
-- **Words 词语**: 60 picture words in 6 topics (animals, food, colors, numbers, family, things that go). Each card shows the picture, the Chinese word with pinyin and the English word, and says it in English and Chinese.
+- **Words 词语**: 60 picture words in 6 topics (animals, food, colors, numbers, family, things that go). Each card shows the picture and the word, in Chinese with pinyin or in English, and says it.
 - **English 英语**: the letters A–Z with a picture word each, and 200 Dolch sight words (pre-K, kindergarten, grade 1, and 67 picture nouns).
-- **Characters 汉字**: 200 first characters in 12 groups, each with pinyin, an example word and its meaning. The voice reads the character and the example word; characters with more than one reading (长 了 的 地 和 谁 什 么 子 们) are read only inside the example word, so the voice uses the right reading.
+- **Characters 汉字**: 200 first characters in 12 groups, each with pinyin and an example word, plus its English meaning in English mode. The voice reads the character and the example word (and the meaning, in English mode); characters with more than one reading (长 了 的 地 和 谁 什 么 子 们) are read only inside the example word, so the voice uses the right reading.
 - **Play 玩游戏** in every topic: hear a word and pick it from four tiles. Ten rounds, a star for each first-try answer; the best score shows on the topic's tile.
 
-The menus, buttons and game prompts are in English or Chinese, never both: the 🌐 button at the top of the home screen switches between them, and the choice is kept. The first time, the app follows the device language. The cards and word tiles show both languages, since they teach them.
+The menus, buttons and game prompts are in English or Chinese, never both: the 🌐 button at the top of the home screen switches between them, and the choice is kept. The first time, the app follows the device language. The words follow the choice too: in Chinese they show and say 猫 māo, in English "cat". The English topics stay English, and the characters stay Chinese.
 
 Remote: arrows move, OK opens or answers. On a card, ◀ ▶ go to the previous or next card and OK says it again. Back goes back.
 
@@ -34,7 +34,7 @@ pip3 install --user edge-tts            # voices; Pillow is needed too
 python3 -I tools/build_content.py --openmoji DIR --openmoji-json FILE
 ```
 
-`DIR` is the unpacked `openmoji-618x618-color.zip` and `FILE` the `data/openmoji.json` of the same OpenMoji release (17.0). Voices are Microsoft's neural voices through `edge-tts` (en-US Jenny, zh-CN Xiaoxiao, 15% slower), cached in `~/.cache/kids-tv/tts`. `tools/make_icons.py` makes the launcher icon and the TV banner.
+`DIR` is the unpacked `openmoji-618x618-color.zip` and `FILE` the `data/openmoji.json` of the same OpenMoji release (17.0). Voices are Microsoft's neural voices through `edge-tts` (en-US Jenny, zh-CN Xiaoxiao, 30% slower for young children), cached in `~/.cache/kids-tv/tts`. `tools/make_icons.py` makes the launcher icon and the TV banner.
 
 ## Status
 

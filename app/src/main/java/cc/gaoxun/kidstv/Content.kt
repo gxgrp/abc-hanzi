@@ -42,27 +42,32 @@ class Content(val topics: List<Topic>, val quizRounds: Int, val sfx: Map<String,
         const val KIND_LETTER = "letter"
         const val KIND_HANZI = "hanzi"
 
-        @Volatile private var cached: Content? = null
+        private val cached = mutableMapOf<Boolean, Content>()
 
-        fun get(ctx: Context): Content = cached ?: synchronized(this) {
-            cached ?: load(ctx).also { cached = it }
+        // The content for the menu language: words are shown and spoken in that language only.
+        fun get(ctx: Context): Content {
+            val zh = Lang.isZh(ctx)
+            return synchronized(this) { cached.getOrPut(zh) { load(ctx, zh) } }
         }
 
-        private fun load(ctx: Context): Content {
+        private fun load(ctx: Context, zh: Boolean): Content {
             val text = ctx.assets.open("content.json").use { it.readBytes().toString(Charsets.UTF_8) }
-            return parse(JSONObject(text))
+            return parse(JSONObject(text), zh)
         }
 
         private fun strings(a: JSONArray?): List<String> =
             if (a == null) emptyList() else List(a.length()) { a.getString(it) }
 
-        private fun parse(o: JSONObject): Content {
+        private fun parse(o: JSONObject, zh: Boolean): Content {
             val topics = o.getJSONArray("topics").let { ta ->
                 List(ta.length()) { ti ->
                     val t = ta.getJSONObject(ti)
                     val ia = t.getJSONArray("items")
                     val items = List(ia.length()) { ii ->
-                        val i = ia.getJSONObject(ii)
+                        val base = ia.getJSONObject(ii)
+                        // An item's own fields are for Chinese; its "en" object replaces some of them for English.
+                        val en = if (zh) null else base.optJSONObject("en")
+                        val i = if (en == null) base else JSONObject(base.toString()).apply { en?.keys()?.forEach { k -> put(k, en.get(k)) } }
                         Item(
                             id = i.getString("id"),
                             img = i.optString("img").ifEmpty { null },
