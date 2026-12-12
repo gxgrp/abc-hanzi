@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""Builds app/src/main/assets (content.json, img/, audio/) from content/*.tsv.
+
+Pictures come from an unpacked OpenMoji 618x618 color release; voices from the edge-tts CLI.
+Usage: python3 -I tools/build_content.py --openmoji DIR --openmoji-json FILE [--cache DIR]
+"""
+import argparse
+import hashlib
+import json
+import os
+import shutil
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent.parent
+CONTENT = ROOT / "content"
+ASSETS = ROOT / "app" / "src" / "main" / "assets"
+EN_VOICE = "en-US-JennyNeural"
+ZH_VOICE = "zh-CN-XiaoxiaoNeural"
+RATE = "-15%"
+IMG_SIZE = 320
+QUIZ_ROUNDS = 10
+
+SFX = {
+    "find": [("en", "Find it!"), ("zh", "找一找！")],
+    "great": [("en", "Great job!"), ("zh", "真棒！")],
+    "again": [("en", "Try again."), ("zh", "再试一次。")],
+    "done": [("en", "All done!"), ("zh", "完成了！")],
+}
+
+
+def rows(name):
+    out = []
+    for line in (CONTENT / name).read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        out.append(line.split("\t"))
+    return out
+
+
+def strip_vs(s):
+    return s.replace("️", "")
+
+
+class Pictures:
+    def __init__(self, openmoji_dir, openmoji_json):
+        self.dir = Path(openmoji_dir)
+        self.by_emoji = {}
+        for e in json.loads(Path(openmoji_json).read_text(encoding="utf-8")):
+            self.by_emoji.setdefault(strip_vs(e["emoji"]), e["hexcode"])
+        self.used = {}
+
+    def is_emoji(self, s):
+        return bool(s) and strip_vs(s) in self.by_emoji
+
+    def get(self, emoji):
+        """Returns the asset path for an emoji, or None for an empty field."""
+        if not emoji:
+            return None
+        hexcode = self.by_emoji.get(strip_vs(emoji))
+        if hexcode is None:
+            sys.exit(f"no OpenMoji picture for {emoji!r} ({' '.join(f'{ord(c):X}' for c in emoji)})")
+        name = f"img/{hexcode.lower()}.webp"
+        self.used[name] = self.dir / f"{hexcode}.png"
+        return name
+
+    def write(self, out_dir):
+        for name, src in sorted(self.used.items()):
+            if not src.is_file():
+                sys.exit(f"missing picture file {src}")
+            img = Image.open(src).convert("RGBA").resize((IMG_SIZE, IMG_SIZE), Image.LANCZOS)
+            img.save(out_dir / name, "WEBP", quality=85, method=6)
+
+
+class Voices:
+    def __init__(self, cache):
+        self.cache = Path(cache)
+        self.cache.mkdir(parents=True, exist_ok=True)
+        self.clips = {}
+
+    def get(self, lang, text):
+        voice = EN_VOICE if lang == "en" else ZH_VOICE
+        key = hashlib.sha1(f"{voice}|{RATE}|{text}".encode()).hexdigest()[:16]
+        name = f"audio/{key}.mp3"
+        self.clips[name] = (voice, text, self.cache / f"{key}.mp3")
+        return name
+
+    def _make(self, job):
+        voice, text, path = job
+        if path.is_file() and path.stat().st_size > 0:
+            return
+        tmp = path.with_suffix(".part")
+        for attempt in range(3):
+            r = subprocess.run(["edge-tts", "--voice", voice, f"--rate={RATE}", "--text", text, "--write-media", str(tmp)],
+                               capture_output=True, text=True)
+            if r.returncode == 0 and tmp.is_file() and tmp.stat().st_size > 0:
+                tmp.rename(path)
+                return
+        sys.exit(f"edge-tts failed for {text!r}: {r.stderr.strip()[-300:]}")
+
+    def write(self, out_dir):
+        jobs = list(self.clips.values())
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            list(pool.map(self._make, jobs))
+        for name, (_, _, path) in self.clips.items():
+            shutil.copyfile(path, out_dir / name)
+
+
+def build(pics, voices):
+    topics = []
+    by_id = {}
+    for tid, section, kind, title_en, title_zh, icon in rows("topics.tsv"):
+        t = {"id": tid, "section": section, "kind": kind, "title": title_en, "titleZh": title_zh, "items": []}
+        if pics.is_emoji(icon):
+            t["icon"] = pics.get(icon)
+        else:
+            t["iconText"] = icon
+        topics.append(t)
+        by_id[tid] = t
+
+    def add(tid, item):
+        if tid not in by_id:
+            sys.exit(f"unknown topic {tid}")
+        t = by_id[tid]
+        item["id"] = f"{tid}-{len(t['items'])}"
+        t["items"].append(item)
+
+    for tid, emoji, en, zh, py in rows("words.tsv"):
+        say = [voices.get("en", en), voices.get("zh", zh)]
+        add(tid, {"img": pics.get(emoji), "text": zh, "sub": py, "note": en, "face": "img", "say": say, "ask": say})
+
+    for letter, emoji, word, line in rows("letters.tsv"):
+        add("letters", {"img": pics.get(emoji), "text": f"{letter} {letter.lower()}", "sub": word, "note": "", "face": "text",
+                        "say": [voices.get("en", line)], "ask": [voices.get("en", f"The letter {letter}.")]})
+
+    for tid, word, emoji in rows("sight.tsv"):
+        say = [voices.get("en", word)]
+        add(tid, {"img": pics.get(emoji), "text": word, "sub": "", "note": "", "face": "text", "say": say, "ask": say})
+
+    for tid, ch, py, ex, ex_py, en, emoji, mode in rows("hanzi.tsv"):
+        zh = voices.get("zh", ex if mode == "ex" else f"{ch}，{ex}")
+        say = [zh] if en.startswith("(") else [zh, voices.get("en", en)]
+        add(tid, {"img": pics.get(emoji), "text": ch, "sub": py, "note": f"{ex}  {ex_py}  ·  {en}", "face": "text",
+                  "say": say, "ask": [zh]})
+
+    for t in topics:
+        items = t["items"]
+        if len(items) < 4:
+            sys.exit(f"topic {t['id']} has {len(items)} items; a quiz needs 4")
+        faces = [i["img"] if i["face"] == "img" else i["text"] for i in items]
+        if len(set(faces)) != len(faces):
+            sys.exit(f"topic {t['id']} has two items that look the same in the quiz")
+        for i in items:
+            if i["img"] is None:
+                del i["img"]
+    sfx = {k: [voices.get(lang, text) for lang, text in v] for k, v in SFX.items()}
+    return {"version": 1, "quizRounds": QUIZ_ROUNDS, "topics": topics, "sfx": sfx}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--openmoji", required=True, help="unpacked openmoji-618x618-color.zip")
+    ap.add_argument("--openmoji-json", required=True, help="openmoji.json from the same release")
+    ap.add_argument("--cache", default=str(Path.home() / ".cache" / "kids-tv" / "tts"))
+    args = ap.parse_args()
+
+    pics = Pictures(args.openmoji, args.openmoji_json)
+    voices = Voices(args.cache)
+    content = build(pics, voices)
+
+    for sub in ("img", "audio"):
+        shutil.rmtree(ASSETS / sub, ignore_errors=True)
+        (ASSETS / sub).mkdir(parents=True)
+    pics.write(ASSETS)
+    voices.write(ASSETS)
+    (ASSETS / "content.json").write_text(json.dumps(content, ensure_ascii=False, indent=1), encoding="utf-8")
+    n = sum(len(t["items"]) for t in content["topics"])
+    print(f"{len(content['topics'])} topics, {n} cards, {len(pics.used)} pictures, {len(voices.clips)} voice clips")
+
+
+if __name__ == "__main__":
+    main()

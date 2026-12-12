@@ -1,3 +1,43 @@
 # ABC 汉字
 
-An English and Chinese learning app for young children on Android TV.
+An English and Chinese learning app for young children (about age 4), made for Android TV and driven by the remote. It runs on Android 5.0 and later, on 32-bit and 64-bit boxes: it has no native code. It also works on phones and tablets by touch.
+
+## What's in it
+
+- **Words 词语**: 60 picture words in 6 topics (animals, food, colors, numbers, family, things that go). Each card shows the picture, the Chinese word with pinyin and the English word, and says it in English and Chinese.
+- **English 英语**: the letters A–Z with a picture word each, and 200 Dolch sight words (pre-K, kindergarten, grade 1, and 67 picture nouns).
+- **Characters 汉字**: 200 first characters in 12 groups, each with pinyin, an example word and its meaning. The voice reads the character and the example word; characters with more than one reading (长 了 的 地 和 谁 什 么 子 们) are read only inside the example word, so the voice uses the right reading.
+- **Play 玩游戏** in every topic: hear a word and pick it from four tiles. Ten rounds, a star for each first-try answer; the best score shows on the topic's tile.
+
+Remote: arrows move, OK opens or answers. On a card, ◀ ▶ go to the previous or next card and OK says it again. Back goes back.
+
+## Build
+
+JDK 21 and the Android SDK (on the pod: `~/tools/jdk-21`, `~/tools/android-sdk`):
+
+```
+JAVA_HOME=~/tools/jdk-21 ANDROID_HOME=~/tools/android-sdk ./gradlew assembleDebug lintDebug testDebugUnitTest
+```
+
+The APK is `app/build/outputs/apk/debug/app-debug.apk`. A release build is signed when `KIDS_KEYSTORE`, `KIDS_KEYSTORE_PASSWORD` and `KIDS_KEY_ALIAS` are set; the version comes from `KIDS_VERSION_CODE` and `KIDS_VERSION_NAME`.
+
+Install on the TV: copy the APK to a USB stick and open it with a file manager on the TV (allow installs from that app once), or `adb install` over the network with the TV's developer options on.
+
+## Content
+
+The word lists are in `content/*.tsv`. `tools/build_content.py` turns them into `app/src/main/assets` (`content.json`, pictures and voice clips), which are committed so the app builds offline. After changing a list:
+
+```
+pip3 install --user edge-tts            # voices; Pillow is needed too
+python3 -I tools/build_content.py --openmoji DIR --openmoji-json FILE
+```
+
+`DIR` is the unpacked `openmoji-618x618-color.zip` and `FILE` the `data/openmoji.json` of the same OpenMoji release (17.0). Voices are Microsoft's neural voices through `edge-tts` (en-US Jenny, zh-CN Xiaoxiao, 15% slower), cached in `~/.cache/kids-tv/tts`. `tools/make_icons.py` makes the launcher icon and the TV banner.
+
+## Status
+
+- [~] First version: built, lint clean, unit tests pass; tried on the arm64 Android 14 test device (a phone screen) with remote key presses. Not yet tried on a real Android TV, so the layout at TV size and the sound on a TV box are unchecked. The voice clips haven't been listened to one by one.
+
+## Credits
+
+Pictures: [OpenMoji](https://openmoji.org), the open-source emoji and icon project, licensed CC BY-SA 4.0. The resized pictures in `app/src/main/assets/img` and the icons are under the same license.

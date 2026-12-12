@@ -1,0 +1,201 @@
+# topic	char	pinyin	example	example pinyin	English (in brackets: shown, not spoken)	emoji (optional)	say: "ex" reads only the example (characters with more than one reading)
+hz-numbers	一	yī	一个	yí gè	one	1️⃣	
+hz-numbers	二	èr	二月	èr yuè	two	2️⃣	
+hz-numbers	三	sān	三岁	sān suì	three	3️⃣	
+hz-numbers	四	sì	四个	sì gè	four	4️⃣	
+hz-numbers	五	wǔ	五个	wǔ gè	five	5️⃣	
+hz-numbers	六	liù	六个	liù gè	six	6️⃣	
+hz-numbers	七	qī	七个	qī gè	seven	7️⃣	
+hz-numbers	八	bā	八个	bā gè	eight	8️⃣	
+hz-numbers	九	jiǔ	九个	jiǔ gè	nine	9️⃣	
+hz-numbers	十	shí	十个	shí gè	ten	🔟	
+hz-numbers	百	bǎi	一百	yì bǎi	hundred	💯	
+hz-numbers	千	qiān	一千	yì qiān	thousand		
+hz-nature	日	rì	日出	rì chū	sun	☀️	
+hz-nature	月	yuè	月亮	yuè liang	moon	🌙	
+hz-nature	星	xīng	星星	xīng xing	star	⭐	
+hz-nature	天	tiān	天空	tiān kōng	sky	🌤️	
+hz-nature	地	dì	地球	dì qiú	earth	🌍	ex
+hz-nature	云	yún	白云	bái yún	cloud	☁️	
+hz-nature	雨	yǔ	下雨	xià yǔ	rain	🌧️	
+hz-nature	雪	xuě	雪花	xuě huā	snow	❄️	
+hz-nature	风	fēng	大风	dà fēng	wind	🌬️	
+hz-nature	山	shān	大山	dà shān	mountain	⛰️	
+hz-nature	石	shí	石头	shí tou	stone	🪨	
+hz-nature	水	shuǐ	喝水	hē shuǐ	water	💧	
+hz-nature	火	huǒ	大火	dà huǒ	fire	🔥	
+hz-nature	土	tǔ	泥土	ní tǔ	soil	🟫	
+hz-nature	木	mù	木头	mù tou	wood	🪵	
+hz-nature	田	tián	田地	tián dì	field	🌾	
+hz-nature	河	hé	小河	xiǎo hé	river	🏞️	
+hz-nature	花	huā	花朵	huā duǒ	flower	🌸	
+hz-nature	草	cǎo	小草	xiǎo cǎo	grass	🌱	
+hz-nature	树	shù	大树	dà shù	tree	🌳	
+hz-nature	叶	yè	树叶	shù yè	leaf	🍃	
+hz-nature	林	lín	树林	shù lín	woods	🌲	
+hz-nature	光	guāng	阳光	yáng guāng	light	✨	
+hz-nature	电	diàn	电视	diàn shì	electricity	⚡	
+hz-body	人	rén	大人	dà rén	person	🧑	
+hz-body	口	kǒu	口水	kǒu shuǐ	mouth	👄	
+hz-body	手	shǒu	小手	xiǎo shǒu	hand	✋	
+hz-body	足	zú	足球	zú qiú	foot	🦶	
+hz-body	目	mù	目光	mù guāng	eye	👁️	
+hz-body	耳	ěr	耳朵	ěr duo	ear	👂	
+hz-body	头	tóu	头发	tóu fa	head	😃	
+hz-body	心	xīn	开心	kāi xīn	heart	❤️	
+hz-body	牙	yá	牙齿	yá chǐ	tooth	🦷	
+hz-body	舌	shé	舌头	shé tou	tongue	👅	
+hz-body	鼻	bí	鼻子	bí zi	nose	👃	
+hz-body	毛	máo	羽毛	yǔ máo	hair, fur	🪶	
+hz-body	身	shēn	身体	shēn tǐ	body	🧍	
+hz-body	脚	jiǎo	小脚	xiǎo jiǎo	foot	👣	
+hz-body	眼	yǎn	眼睛	yǎn jing	eye	👀	
+hz-body	脸	liǎn	笑脸	xiào liǎn	face	😊	
+hz-family	爸	bà	爸爸	bà ba	dad	👨	
+hz-family	妈	mā	妈妈	mā ma	mom	👩	
+hz-family	爷	yé	爷爷	yé ye	grandpa	👴	
+hz-family	奶	nǎi	奶奶	nǎi nai	grandma	👵	
+hz-family	哥	gē	哥哥	gē ge	big brother	👦	
+hz-family	姐	jiě	姐姐	jiě jie	big sister	👱‍♀️	
+hz-family	弟	dì	弟弟	dì di	little brother	🧒	
+hz-family	妹	mèi	妹妹	mèi mei	little sister	👧	
+hz-family	我	wǒ	我们	wǒ men	I, me	🙋	
+hz-family	你	nǐ	你好	nǐ hǎo	you	🫵	
+hz-family	他	tā	他们	tā men	he	🧔	
+hz-family	她	tā	她们	tā men	she	👩‍🦰	
+hz-family	们	men	我们	wǒ men	(more than one)	👨‍👩‍👧‍👦	ex
+hz-family	家	jiā	回家	huí jiā	home	🏠	
+hz-family	男	nán	男孩	nán hái	boy	🚹	
+hz-family	女	nǚ	女孩	nǚ hái	girl	🚺	
+hz-animals	牛	niú	奶牛	nǎi niú	cow	🐮	
+hz-animals	羊	yáng	小羊	xiǎo yáng	sheep	🐑	
+hz-animals	马	mǎ	小马	xiǎo mǎ	horse	🐴	
+hz-animals	鸟	niǎo	小鸟	xiǎo niǎo	bird	🐦	
+hz-animals	鱼	yú	小鱼	xiǎo yú	fish	🐟	
+hz-animals	虫	chóng	虫子	chóng zi	bug	🐛	
+hz-animals	猫	māo	小猫	xiǎo māo	cat	🐱	
+hz-animals	狗	gǒu	小狗	xiǎo gǒu	dog	🐶	
+hz-animals	鸡	jī	小鸡	xiǎo jī	chicken	🐔	
+hz-animals	鸭	yā	小鸭	xiǎo yā	duck	🦆	
+hz-animals	猪	zhū	小猪	xiǎo zhū	pig	🐷	
+hz-animals	兔	tù	兔子	tù zi	rabbit	🐰	
+hz-animals	龙	lóng	龙舟	lóng zhōu	dragon	🐉	
+hz-animals	虎	hǔ	老虎	lǎo hǔ	tiger	🐯	
+hz-animals	象	xiàng	大象	dà xiàng	elephant	🐘	
+hz-animals	猴	hóu	猴子	hóu zi	monkey	🐵	
+hz-food	米	mǐ	大米	dà mǐ	rice	🍙	
+hz-food	饭	fàn	米饭	mǐ fàn	meal	🍚	
+hz-food	面	miàn	面条	miàn tiáo	noodles	🍜	
+hz-food	菜	cài	青菜	qīng cài	vegetables	🥬	
+hz-food	果	guǒ	水果	shuǐ guǒ	fruit	🍎	
+hz-food	瓜	guā	西瓜	xī guā	melon	🍉	
+hz-food	豆	dòu	豆子	dòu zi	bean	🫘	
+hz-food	肉	ròu	吃肉	chī ròu	meat	🍖	
+hz-food	蛋	dàn	鸡蛋	jī dàn	egg	🥚	
+hz-food	糖	táng	糖果	táng guǒ	candy	🍬	
+hz-food	汤	tāng	喝汤	hē tāng	soup	🍲	
+hz-food	包	bāo	包子	bāo zi	bun	🥟	
+hz-colors	红	hóng	红色	hóng sè	red	❤️	
+hz-colors	黄	huáng	黄色	huáng sè	yellow	💛	
+hz-colors	蓝	lán	蓝色	lán sè	blue	💙	
+hz-colors	绿	lǜ	绿色	lǜ sè	green	💚	
+hz-colors	白	bái	白色	bái sè	white	🤍	
+hz-colors	黑	hēi	黑色	hēi sè	black	🖤	
+hz-colors	紫	zǐ	紫色	zǐ sè	purple	💜	
+hz-colors	色	sè	颜色	yán sè	color	🎨	
+hz-place	大	dà	大小	dà xiǎo	big	🐘	
+hz-place	小	xiǎo	小鸟	xiǎo niǎo	small	🐜	
+hz-place	上	shàng	上面	shàng miàn	up	⬆️	
+hz-place	下	xià	下面	xià miàn	down	⬇️	
+hz-place	中	zhōng	中间	zhōng jiān	middle	🎯	
+hz-place	左	zuǒ	左边	zuǒ bian	left	⬅️	
+hz-place	右	yòu	右边	yòu bian	right	➡️	
+hz-place	前	qián	前面	qián miàn	front		
+hz-place	后	hòu	后面	hòu miàn	back		
+hz-place	里	lǐ	里面	lǐ miàn	inside	📦	
+hz-place	外	wài	外面	wài miàn	outside		
+hz-place	东	dōng	东边	dōng bian	east	🌅	
+hz-place	西	xī	西边	xī bian	west	🌇	
+hz-place	南	nán	南方	nán fāng	south		
+hz-place	北	běi	北方	běi fāng	north	🧭	
+hz-place	多	duō	很多	hěn duō	many		
+hz-place	少	shǎo	很少	hěn shǎo	few		
+hz-place	高	gāo	很高	hěn gāo	tall	🦒	
+hz-place	长	cháng	长短	cháng duǎn	long	🐍	ex
+hz-place	短	duǎn	长短	cháng duǎn	short		
+hz-things	门	mén	开门	kāi mén	door	🚪	
+hz-things	车	chē	汽车	qì chē	car	🚗	
+hz-things	船	chuán	小船	xiǎo chuán	boat	⛵	
+hz-things	书	shū	看书	kàn shū	book	📖	
+hz-things	笔	bǐ	铅笔	qiān bǐ	pencil	✏️	
+hz-things	衣	yī	衣服	yī fu	clothes	👕	
+hz-things	帽	mào	帽子	mào zi	hat	🧢	
+hz-things	鞋	xié	鞋子	xié zi	shoe	👟	
+hz-things	床	chuáng	起床	qǐ chuáng	bed	🛏️	
+hz-things	灯	dēng	电灯	diàn dēng	lamp	💡	
+hz-things	球	qiú	皮球	pí qiú	ball	⚽	
+hz-things	桌	zhuō	桌子	zhuō zi	table		
+hz-things	椅	yǐ	椅子	yǐ zi	chair	🪑	
+hz-things	杯	bēi	杯子	bēi zi	cup	🥤	
+hz-things	碗	wǎn	饭碗	fàn wǎn	bowl	🥣	
+hz-things	伞	sǎn	雨伞	yǔ sǎn	umbrella	☂️	
+hz-things	纸	zhǐ	白纸	bái zhǐ	paper	📄	
+hz-things	画	huà	画画	huà huà	picture	🖼️	
+hz-things	字	zì	汉字	hàn zì	character		
+hz-things	本	běn	本子	běn zi	notebook	📓	
+hz-actions	吃	chī	吃饭	chī fàn	eat	🍽️	
+hz-actions	喝	hē	喝水	hē shuǐ	drink	🥛	
+hz-actions	看	kàn	看书	kàn shū	look	👀	
+hz-actions	听	tīng	听歌	tīng gē	listen	🎧	
+hz-actions	说	shuō	说话	shuō huà	speak	🗣️	
+hz-actions	走	zǒu	走路	zǒu lù	walk	🚶	
+hz-actions	跑	pǎo	跑步	pǎo bù	run	🏃	
+hz-actions	跳	tiào	跳舞	tiào wǔ	jump	🦘	
+hz-actions	坐	zuò	坐下	zuò xià	sit	🪑	
+hz-actions	站	zhàn	站好	zhàn hǎo	stand	🧍	
+hz-actions	来	lái	过来	guò lái	come		
+hz-actions	去	qù	出去	chū qù	go		
+hz-actions	开	kāi	开门	kāi mén	open	🔓	
+hz-actions	关	guān	关门	guān mén	close	🔒	
+hz-actions	飞	fēi	飞机	fēi jī	fly	✈️	
+hz-actions	玩	wán	玩具	wán jù	play	🧸	
+hz-actions	唱	chàng	唱歌	chàng gē	sing	🎤	
+hz-actions	写	xiě	写字	xiě zì	write	✍️	
+hz-actions	学	xué	上学	shàng xué	learn	🎒	
+hz-actions	洗	xǐ	洗手	xǐ shǒu	wash	🧼	
+hz-actions	睡	shuì	睡觉	shuì jiào	sleep	😴	
+hz-actions	哭	kū	大哭	dà kū	cry	😢	
+hz-actions	笑	xiào	大笑	dà xiào	laugh	😄	
+hz-actions	爱	ài	我爱你	wǒ ài nǐ	love	🥰	
+hz-describe	好	hǎo	你好	nǐ hǎo	good	👍	
+hz-describe	坏	huài	坏了	huài le	bad	👎	
+hz-describe	不	bù	不要	bú yào	no, not	🚫	
+hz-describe	是	shì	是的	shì de	yes, is	✔️	
+hz-describe	有	yǒu	我有	wǒ yǒu	have		
+hz-describe	没	méi	没有	méi yǒu	don't have		
+hz-describe	新	xīn	新年	xīn nián	new	🆕	
+hz-describe	老	lǎo	老人	lǎo rén	old	👴	
+hz-describe	早	zǎo	早上	zǎo shang	morning	⏰	
+hz-describe	晚	wǎn	晚上	wǎn shang	evening	🌃	
+hz-describe	快	kuài	很快	hěn kuài	fast	🐇	
+hz-describe	慢	màn	很慢	hěn màn	slow	🐢	
+hz-describe	冷	lěng	很冷	hěn lěng	cold	🥶	
+hz-describe	热	rè	很热	hěn rè	hot	🥵	
+hz-common	今	jīn	今天	jīn tiān	today	📅	
+hz-common	明	míng	明天	míng tiān	tomorrow		
+hz-common	年	nián	新年	xīn nián	year	🧧	
+hz-common	岁	suì	三岁	sān suì	years old	🎂	
+hz-common	的	de	我的	wǒ de	('s)		ex
+hz-common	了	le	好了	hǎo le	(done)		ex
+hz-common	在	zài	在家	zài jiā	at		
+hz-common	和	hé	你和我	nǐ hé wǒ	and		ex
+hz-common	也	yě	我也	wǒ yě	also		
+hz-common	个	gè	一个	yí gè	(counting word)		
+hz-common	这	zhè	这个	zhè ge	this	👇	
+hz-common	那	nà	那个	nà ge	that	👉	
+hz-common	谁	shéi	是谁	shì shéi	who	❓	ex
+hz-common	哪	nǎ	哪里	nǎ lǐ	where		
+hz-common	什	shén	什么	shén me	(what)		ex
+hz-common	么	me	什么	shén me	(what)		ex
+hz-common	子	zǐ	孩子	hái zi	child	🧒	ex
+hz-common	宝	bǎo	宝宝	bǎo bao	baby	👶	

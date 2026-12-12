@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FF23395B</color>
+    <color name="tile">#FFF3F6FB</color>
+    <color name="focus">#FFFFC83D</color>
+    <color name="ink">#FF1F2933</color>
+    <color name="ink_soft">#FF52606D</color>
+    <color name="on_bg">#FFFFFFFF</color>
+    <color name="on_bg_soft">#FFB8C7DC</color>
+    <color name="right">#FFC8F7C5</color>
+    <color name="right_edge">#FF2E9E44</color>
+    <color name="wrong">#FFF9D0D0</color>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ABC 汉字</string>
+    <string name="section_words">Words 词语</string>
+    <string name="section_english">English 英语</string>
+    <string name="section_hanzi">Characters 汉字</string>
+    <string name="play">▶  Play 玩游戏</string>
+    <string name="play_again">Play again 再玩一次</string>
+    <string name="back">Back 返回</string>
+    <string name="replay">🔊</string>
+    <string name="card_hint">◀ ▶   OK 🔊</string>
+    <string name="best">⭐ %1$d / %2$d</string>
+    <string name="progress">%1$d / %2$d</string>
+    <string name="result">⭐ %1$d / %2$d</string>
+    <string name="credits">Pictures: OpenMoji (openmoji.org), CC BY-SA 4.0</string>
+</resources>

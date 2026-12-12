@@ -1,0 +1,56 @@
+apply plugin: 'com.android.application'
+apply plugin: 'org.jetbrains.kotlin.android'
+
+// Release builds: the version and the signing key come from Gradle properties or the environment.
+def env = { String k -> System.getenv(k) ?: '' }
+def versionCodeProp = (project.findProperty('kidsVersionCode') ?: env('KIDS_VERSION_CODE') ?: '1').toString().toInteger()
+def versionNameProp = (project.findProperty('kidsVersionName') ?: env('KIDS_VERSION_NAME') ?: '0.1.0-dev').toString()
+
+android {
+    namespace = "cc.gaoxun.kidstv"
+    compileSdk = rootProject.ext.compileSdkVersion
+    defaultConfig {
+        applicationId "cc.gaoxun.kidstv"
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode versionCodeProp
+        versionName versionNameProp
+    }
+    signingConfigs {
+        release {
+            if (env('KIDS_KEYSTORE')) {
+                storeFile file(env('KIDS_KEYSTORE'))
+                storePassword env('KIDS_KEYSTORE_PASSWORD')
+                keyAlias env('KIDS_KEY_ALIAS')
+                keyPassword env('KIDS_KEY_PASSWORD') ?: env('KIDS_KEYSTORE_PASSWORD')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (env('KIDS_KEYSTORE')) signingConfig signingConfigs.release
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    androidResources {
+        noCompress 'mp3'
+    }
+    lint {
+        abortOnError true
+        checkReleaseBuilds false
+    }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
+    }
+}
+
+dependencies {
+    testImplementation "junit:junit:$junitVersion"
+}

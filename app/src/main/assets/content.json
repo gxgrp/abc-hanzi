@@ -1,0 +1,7243 @@
+{
+ "version": 1,
+ "quizRounds": 10,
+ "topics": [
+  {
+   "id": "animals",
+   "section": "words",
+   "kind": "picture",
+   "title": "Animals",
+   "titleZh": "动物",
+   "items": [
+    {
+     "img": "img/1f431.webp",
+     "text": "猫",
+     "sub": "māo",
+     "note": "cat",
+     "face": "img",
+     "say": [
+      "audio/595ece084ebe8d66.mp3",
+      "audio/3c0bdfefa4dc26f9.mp3"
+     ],
+     "ask": [
+      "audio/595ece084ebe8d66.mp3",
+      "audio/3c0bdfefa4dc26f9.mp3"
+     ],
+     "id": "animals-0"
+    },
+    {
+     "img": "img/1f436.webp",
+     "text": "狗",
+     "sub": "gǒu",
+     "note": "dog",
+     "face": "img",
+     "say": [
+      "audio/cfaa8ae60dfbe7da.mp3",
+      "audio/944e740b6854dd79.mp3"
+     ],
+     "ask": [
+      "audio/cfaa8ae60dfbe7da.mp3",
+      "audio/944e740b6854dd79.mp3"
+     ],
+     "id": "animals-1"
+    },
+    {
+     "img": "img/1f41f.webp",
+     "text": "鱼",
+     "sub": "yú",
+     "note": "fish",
+     "face": "img",
+     "say": [
+      "audio/6651dbe44f36e45d.mp3",
+      "audio/c8aeef8b3eadb104.mp3"
+     ],
+     "ask": [
+      "audio/6651dbe44f36e45d.mp3",
+      "audio/c8aeef8b3eadb104.mp3"
+     ],
+     "id": "animals-2"
+    },
+    {
+     "img": "img/1f426.webp",
+     "text": "鸟",
+     "sub": "niǎo",
+     "note": "bird",
+     "face": "img",
+     "say": [
+      "audio/b83d7fafbd607e4c.mp3",
+      "audio/efca5b463b74d29f.mp3"
+     ],
+     "ask": [
+      "audio/b83d7fafbd607e4c.mp3",
+      "audio/efca5b463b74d29f.mp3"
+     ],
+     "id": "animals-3"
+    },
+    {
+     "img": "img/1f430.webp",
+     "text": "兔子",
+     "sub": "tùzi",
+     "note": "rabbit",
+     "face": "img",
+     "say": [
+      "audio/8602d7134a79c106.mp3",
+      "audio/c7f71cc63f9ff993.mp3"
+     ],
+     "ask": [
+      "audio/8602d7134a79c106.mp3",
+      "audio/c7f71cc63f9ff993.mp3"
+     ],
+     "id": "animals-4"
+    },
+    {
+     "img": "img/1f437.webp",
+     "text": "猪",
+     "sub": "zhū",
+     "note": "pig",
+     "face": "img",
+     "say": [
+      "audio/dea16afcad9d93f5.mp3",
+      "audio/6700d893f13156d1.mp3"
+     ],
+     "ask": [
+      "audio/dea16afcad9d93f5.mp3",
+      "audio/6700d893f13156d1.mp3"
+     ],
+     "id": "animals-5"
+    },
+    {
+     "img": "img/1f42e.webp",
+     "text": "牛",
+     "sub": "niú",
+     "note": "cow",
+     "face": "img",
+     "say": [
+      "audio/56230c7f80bd9f80.mp3",
+      "audio/488da561aa5e4900.mp3"
+     ],
+     "ask": [
+      "audio/56230c7f80bd9f80.mp3",
+      "audio/488da561aa5e4900.mp3"
+     ],
+     "id": "animals-6"
+    },
+    {
+     "img": "img/1f434.webp",
+     "text": "马",
+     "sub": "mǎ",
+     "note": "horse",
+     "face": "img",
+     "say": [
+      "audio/f0d659b75d62c133.mp3",
+      "audio/31a88369294d8501.mp3"
+     ],
+     "ask": [
+      "audio/f0d659b75d62c133.mp3",
+      "audio/31a88369294d8501.mp3"
+     ],
+     "id": "animals-7"
+    },
+    {
+     "img": "img/1f435.webp",
+     "text": "猴子",
+     "sub": "hóuzi",
+     "note": "monkey",
+     "face": "img",
+     "say": [
+      "audio/959b926ad33a3a60.mp3",
+      "audio/9f21479b056461ac.mp3"
+     ],
+     "ask": [
+      "audio/959b926ad33a3a60.mp3",
+      "audio/9f21479b056461ac.mp3"
+     ],
+     "id": "animals-8"
+    },
+    {
+     "img": "img/1f418.webp",
+     "text": "大象",
+     "sub": "dàxiàng",
+     "note": "elephant",
+     "face": "img",
+     "say": [
+      "audio/013f082d171e3f20.mp3",
+      "audio/ebba554bcf12fd4c.mp3"
+     ],
+     "ask": [
+      "audio/013f082d171e3f20.mp3",
+      "audio/ebba554bcf12fd4c.mp3"
+     ],
+     "id": "animals-9"
+    }
+   ],
+   "icon": "img/1f43c.webp"
+  },
+  {
+   "id": "food",
+   "section": "words",
+   "kind": "picture",
+   "title": "Food",
+   "titleZh": "食物",
+   "items": [
+    {
+     "img": "img/1f34e.webp",
+     "text": "苹果",
+     "sub": "píngguǒ",
+     "note": "apple",
+     "face": "img",
+     "say": [
+      "audio/9166f0f0e458d5ec.mp3",
+      "audio/8e34bf0d0b3ddb1a.mp3"
+     ],
+     "ask": [
+      "audio/9166f0f0e458d5ec.mp3",
+      "audio/8e34bf0d0b3ddb1a.mp3"
+     ],
+     "id": "food-0"
+    },
+    {
+     "img": "img/1f34c.webp",
+     "text": "香蕉",
+     "sub": "xiāngjiāo",
+     "note": "banana",
+     "face": "img",
+     "say": [
+      "audio/9b0936d9d2dac52c.mp3",
+      "audio/1f8f08599d52d6a7.mp3"
+     ],
+     "ask": [
+      "audio/9b0936d9d2dac52c.mp3",
+      "audio/1f8f08599d52d6a7.mp3"
+     ],
+     "id": "food-1"
+    },
+    {
+     "img": "img/1f34a.webp",
+     "text": "橙子",
+     "sub": "chéngzi",
+     "note": "orange",
+     "face": "img",
+     "say": [
+      "audio/651f9f02c8844d75.mp3",
+      "audio/6223f0bd3325bac8.mp3"
+     ],
+     "ask": [
+      "audio/651f9f02c8844d75.mp3",
+      "audio/6223f0bd3325bac8.mp3"
+     ],
+     "id": "food-2"
+    },
+    {
+     "img": "img/1f347.webp",
+     "text": "葡萄",
+     "sub": "pútao",
+     "note": "grapes",
+     "face": "img",
+     "say": [
+      "audio/6e02cd804e0a295f.mp3",
+      "audio/48ff46f0ca668d1e.mp3"
+     ],
+     "ask": [
+      "audio/6e02cd804e0a295f.mp3",
+      "audio/48ff46f0ca668d1e.mp3"
+     ],
+     "id": "food-3"
+    },
+    {
+     "img": "img/1f349.webp",
+     "text": "西瓜",
+     "sub": "xīguā",
+     "note": "watermelon",
+     "face": "img",
+     "say": [
+      "audio/90a7bac8223b29d8.mp3",
+      "audio/6f393c5d86664722.mp3"
+     ],
+     "ask": [
+      "audio/90a7bac8223b29d8.mp3",
+      "audio/6f393c5d86664722.mp3"
+     ],
+     "id": "food-4"
+    },
+    {
+     "img": "img/1f35a.webp",
+     "text": "米饭",
+     "sub": "mǐfàn",
+     "note": "rice",
+     "face": "img",
+     "say": [
+      "audio/064300ef10c734d3.mp3",
+      "audio/debe3fee826a1b12.mp3"
+     ],
+     "ask": [
+      "audio/064300ef10c734d3.mp3",
+      "audio/debe3fee826a1b12.mp3"
+     ],
+     "id": "food-5"
+    },
+    {
+     "img": "img/1f35c.webp",
+     "text": "面条",
+     "sub": "miàntiáo",
+     "note": "noodles",
+     "face": "img",
+     "say": [
+      "audio/3508d00c202b1d3f.mp3",
+      "audio/70bf4c8fed29edd3.mp3"
+     ],
+     "ask": [
+      "audio/3508d00c202b1d3f.mp3",
+      "audio/70bf4c8fed29edd3.mp3"
+     ],
+     "id": "food-6"
+    },
+    {
+     "img": "img/1f95a.webp",
+     "text": "鸡蛋",
+     "sub": "jīdàn",
+     "note": "egg",
+     "face": "img",
+     "say": [
+      "audio/1ef0d172fe3f769b.mp3",
+      "audio/51c6ede41e378295.mp3"
+     ],
+     "ask": [
+      "audio/1ef0d172fe3f769b.mp3",
+      "audio/51c6ede41e378295.mp3"
+     ],
+     "id": "food-7"
+    },
+    {
+     "img": "img/1f95b.webp",
+     "text": "牛奶",
+     "sub": "niúnǎi",
+     "note": "milk",
+     "face": "img",
+     "say": [
+      "audio/08bf1c7aed13315f.mp3",
+      "audio/735f5d40776722fe.mp3"
+     ],
+     "ask": [
+      "audio/08bf1c7aed13315f.mp3",
+      "audio/735f5d40776722fe.mp3"
+     ],
+     "id": "food-8"
+    },
+    {
+     "img": "img/1f35e.webp",
+     "text": "面包",
+     "sub": "miànbāo",
+     "note": "bread",
+     "face": "img",
+     "say": [
+      "audio/422076ea3fa3c319.mp3",
+      "audio/26045b7e7f25dd6c.mp3"
+     ],
+     "ask": [
+      "audio/422076ea3fa3c319.mp3",
+      "audio/26045b7e7f25dd6c.mp3"
+     ],
+     "id": "food-9"
+    }
+   ],
+   "icon": "img/1f34e.webp"
+  },
+  {
+   "id": "colors",
+   "section": "words",
+   "kind": "picture",
+   "title": "Colors",
+   "titleZh": "颜色",
+   "items": [
+    {
+     "img": "img/2764.webp",
+     "text": "红色",
+     "sub": "hóngsè",
+     "note": "red",
+     "face": "img",
+     "say": [
+      "audio/6cb007aad8c6cffa.mp3",
+      "audio/19ed9754ecc72b17.mp3"
+     ],
+     "ask": [
+      "audio/6cb007aad8c6cffa.mp3",
+      "audio/19ed9754ecc72b17.mp3"
+     ],
+     "id": "colors-0"
+    },
+    {
+     "img": "img/1f49b.webp",
+     "text": "黄色",
+     "sub": "huángsè",
+     "note": "yellow",
+     "face": "img",
+     "say": [
+      "audio/66a0c7ca0a928b55.mp3",
+      "audio/6c69a047d6b46abe.mp3"
+     ],
+     "ask": [
+      "audio/66a0c7ca0a928b55.mp3",
+      "audio/6c69a047d6b46abe.mp3"
+     ],
+     "id": "colors-1"
+    },
+    {
+     "img": "img/1f499.webp",
+     "text": "蓝色",
+     "sub": "lánsè",
+     "note": "blue",
+     "face": "img",
+     "say": [
+      "audio/108bf097f1642e4d.mp3",
+      "audio/1e51ad4ff86f247f.mp3"
+     ],
+     "ask": [
+      "audio/108bf097f1642e4d.mp3",
+      "audio/1e51ad4ff86f247f.mp3"
+     ],
+     "id": "colors-2"
+    },
+    {
+     "img": "img/1f49a.webp",
+     "text": "绿色",
+     "sub": "lǜsè",
+     "note": "green",
+     "face": "img",
+     "say": [
+      "audio/403e9ac41a081245.mp3",
+      "audio/2fefcb6f6703cee3.mp3"
+     ],
+     "ask": [
+      "audio/403e9ac41a081245.mp3",
+      "audio/2fefcb6f6703cee3.mp3"
+     ],
+     "id": "colors-3"
+    },
+    {
+     "img": "img/1f9e1.webp",
+     "text": "橙色",
+     "sub": "chéngsè",
+     "note": "orange",
+     "face": "img",
+     "say": [
+      "audio/651f9f02c8844d75.mp3",
+      "audio/54840d5e8dc3d495.mp3"
+     ],
+     "ask": [
+      "audio/651f9f02c8844d75.mp3",
+      "audio/54840d5e8dc3d495.mp3"
+     ],
+     "id": "colors-4"
+    },
+    {
+     "img": "img/1f49c.webp",
+     "text": "紫色",
+     "sub": "zǐsè",
+     "note": "purple",
+     "face": "img",
+     "say": [
+      "audio/21891d9fd6068a13.mp3",
+      "audio/3f51fe3e2134c2fb.mp3"
+     ],
+     "ask": [
+      "audio/21891d9fd6068a13.mp3",
+      "audio/3f51fe3e2134c2fb.mp3"
+     ],
+     "id": "colors-5"
+    },
+    {
+     "img": "img/1fa77.webp",
+     "text": "粉色",
+     "sub": "fěnsè",
+     "note": "pink",
+     "face": "img",
+     "say": [
+      "audio/e6d52c84e750c29b.mp3",
+      "audio/2ba1a16f8974e396.mp3"
+     ],
+     "ask": [
+      "audio/e6d52c84e750c29b.mp3",
+      "audio/2ba1a16f8974e396.mp3"
+     ],
+     "id": "colors-6"
+    },
+    {
+     "img": "img/1f5a4.webp",
+     "text": "黑色",
+     "sub": "hēisè",
+     "note": "black",
+     "face": "img",
+     "say": [
+      "audio/162989fa71d0b8ce.mp3",
+      "audio/31f6a3e65774867b.mp3"
+     ],
+     "ask": [
+      "audio/162989fa71d0b8ce.mp3",
+      "audio/31f6a3e65774867b.mp3"
+     ],
+     "id": "colors-7"
+    },
+    {
+     "img": "img/1f90d.webp",
+     "text": "白色",
+     "sub": "báisè",
+     "note": "white",
+     "face": "img",
+     "say": [
+      "audio/8206a7c2d6c87f57.mp3",
+      "audio/99a370c7155a40ae.mp3"
+     ],
+     "ask": [
+      "audio/8206a7c2d6c87f57.mp3",
+      "audio/99a370c7155a40ae.mp3"
+     ],
+     "id": "colors-8"
+    },
+    {
+     "img": "img/1f90e.webp",
+     "text": "棕色",
+     "sub": "zōngsè",
+     "note": "brown",
+     "face": "img",
+     "say": [
+      "audio/748cf00023bebff5.mp3",
+      "audio/4c0a3cc42eea2121.mp3"
+     ],
+     "ask": [
+      "audio/748cf00023bebff5.mp3",
+      "audio/4c0a3cc42eea2121.mp3"
+     ],
+     "id": "colors-9"
+    }
+   ],
+   "icon": "img/1f3a8.webp"
+  },
+  {
+   "id": "numbers",
+   "section": "words",
+   "kind": "picture",
+   "title": "Numbers",
+   "titleZh": "数字",
+   "items": [
+    {
+     "img": "img/0031-fe0f-20e3.webp",
+     "text": "一",
+     "sub": "yī",
+     "note": "one",
+     "face": "img",
+     "say": [
+      "audio/2067eb4a2dcab585.mp3",
+      "audio/fef281b03a55b610.mp3"
+     ],
+     "ask": [
+      "audio/2067eb4a2dcab585.mp3",
+      "audio/fef281b03a55b610.mp3"
+     ],
+     "id": "numbers-0"
+    },
+    {
+     "img": "img/0032-fe0f-20e3.webp",
+     "text": "二",
+     "sub": "èr",
+     "note": "two",
+     "face": "img",
+     "say": [
+      "audio/928e51abf4d4fa30.mp3",
+      "audio/3e0d29fb94c5804d.mp3"
+     ],
+     "ask": [
+      "audio/928e51abf4d4fa30.mp3",
+      "audio/3e0d29fb94c5804d.mp3"
+     ],
+     "id": "numbers-1"
+    },
+    {
+     "img": "img/0033-fe0f-20e3.webp",
+     "text": "三",
+     "sub": "sān",
+     "note": "three",
+     "face": "img",
+     "say": [
+      "audio/882a6a7daadf03f5.mp3",
+      "audio/829a8aa216f6e75e.mp3"
+     ],
+     "ask": [
+      "audio/882a6a7daadf03f5.mp3",
+      "audio/829a8aa216f6e75e.mp3"
+     ],
+     "id": "numbers-2"
+    },
+    {
+     "img": "img/0034-fe0f-20e3.webp",
+     "text": "四",
+     "sub": "sì",
+     "note": "four",
+     "face": "img",
+     "say": [
+      "audio/61115245970aa821.mp3",
+      "audio/8c0a529098b8b2b0.mp3"
+     ],
+     "ask": [
+      "audio/61115245970aa821.mp3",
+      "audio/8c0a529098b8b2b0.mp3"
+     ],
+     "id": "numbers-3"
+    },
+    {
+     "img": "img/0035-fe0f-20e3.webp",
+     "text": "五",
+     "sub": "wǔ",
+     "note": "five",
+     "face": "img",
+     "say": [
+      "audio/c51f22050567bf65.mp3",
+      "audio/f0e3dd57a32356a9.mp3"
+     ],
+     "ask": [
+      "audio/c51f22050567bf65.mp3",
+      "audio/f0e3dd57a32356a9.mp3"
+     ],
+     "id": "numbers-4"
+    },
+    {
+     "img": "img/0036-fe0f-20e3.webp",
+     "text": "六",
+     "sub": "liù",
+     "note": "six",
+     "face": "img",
+     "say": [
+      "audio/83cdd719a0b9cee5.mp3",
+      "audio/22f78118fe51ac80.mp3"
+     ],
+     "ask": [
+      "audio/83cdd719a0b9cee5.mp3",
+      "audio/22f78118fe51ac80.mp3"
+     ],
+     "id": "numbers-5"
+    },
+    {
+     "img": "img/0037-fe0f-20e3.webp",
+     "text": "七",
+     "sub": "qī",
+     "note": "seven",
+     "face": "img",
+     "say": [
+      "audio/395802cca19d8d68.mp3",
+      "audio/80b481658ade18fb.mp3"
+     ],
+     "ask": [
+      "audio/395802cca19d8d68.mp3",
+      "audio/80b481658ade18fb.mp3"
+     ],
+     "id": "numbers-6"
+    },
+    {
+     "img": "img/0038-fe0f-20e3.webp",
+     "text": "八",
+     "sub": "bā",
+     "note": "eight",
+     "face": "img",
+     "say": [
+      "audio/93411a1ff8e94a8c.mp3",
+      "audio/d79322b7049575cc.mp3"
+     ],
+     "ask": [
+      "audio/93411a1ff8e94a8c.mp3",
+      "audio/d79322b7049575cc.mp3"
+     ],
+     "id": "numbers-7"
+    },
+    {
+     "img": "img/0039-fe0f-20e3.webp",
+     "text": "九",
+     "sub": "jiǔ",
+     "note": "nine",
+     "face": "img",
+     "say": [
+      "audio/dc9e1b61131ec7b3.mp3",
+      "audio/64b7e9d27ef5a791.mp3"
+     ],
+     "ask": [
+      "audio/dc9e1b61131ec7b3.mp3",
+      "audio/64b7e9d27ef5a791.mp3"
+     ],
+     "id": "numbers-8"
+    },
+    {
+     "img": "img/1f51f.webp",
+     "text": "十",
+     "sub": "shí",
+     "note": "ten",
+     "face": "img",
+     "say": [
+      "audio/7010c2cf6148d328.mp3",
+      "audio/c796eacee5232079.mp3"
+     ],
+     "ask": [
+      "audio/7010c2cf6148d328.mp3",
+      "audio/c796eacee5232079.mp3"
+     ],
+     "id": "numbers-9"
+    }
+   ],
+   "icon": "img/1f522.webp"
+  },
+  {
+   "id": "family",
+   "section": "words",
+   "kind": "picture",
+   "title": "Family",
+   "titleZh": "家人",
+   "items": [
+    {
+     "img": "img/1f469.webp",
+     "text": "妈妈",
+     "sub": "māma",
+     "note": "mom",
+     "face": "img",
+     "say": [
+      "audio/77b8775a7dc74196.mp3",
+      "audio/6d5d186bb5c15654.mp3"
+     ],
+     "ask": [
+      "audio/77b8775a7dc74196.mp3",
+      "audio/6d5d186bb5c15654.mp3"
+     ],
+     "id": "family-0"
+    },
+    {
+     "img": "img/1f468.webp",
+     "text": "爸爸",
+     "sub": "bàba",
+     "note": "dad",
+     "face": "img",
+     "say": [
+      "audio/8f3dfb205a35a72e.mp3",
+      "audio/2061b45121205700.mp3"
+     ],
+     "ask": [
+      "audio/8f3dfb205a35a72e.mp3",
+      "audio/2061b45121205700.mp3"
+     ],
+     "id": "family-1"
+    },
+    {
+     "img": "img/1f474.webp",
+     "text": "爷爷",
+     "sub": "yéye",
+     "note": "grandpa",
+     "face": "img",
+     "say": [
+      "audio/9266f5768034db34.mp3",
+      "audio/dcec8c47d816efae.mp3"
+     ],
+     "ask": [
+      "audio/9266f5768034db34.mp3",
+      "audio/dcec8c47d816efae.mp3"
+     ],
+     "id": "family-2"
+    },
+    {
+     "img": "img/1f475.webp",
+     "text": "奶奶",
+     "sub": "nǎinai",
+     "note": "grandma",
+     "face": "img",
+     "say": [
+      "audio/0fbfba982d6d16e1.mp3",
+      "audio/e55d1acd218d0723.mp3"
+     ],
+     "ask": [
+      "audio/0fbfba982d6d16e1.mp3",
+      "audio/e55d1acd218d0723.mp3"
+     ],
+     "id": "family-3"
+    },
+    {
+     "img": "img/1f466.webp",
+     "text": "哥哥",
+     "sub": "gēge",
+     "note": "brother",
+     "face": "img",
+     "say": [
+      "audio/a1691936de079320.mp3",
+      "audio/4317010df9479b4d.mp3"
+     ],
+     "ask": [
+      "audio/a1691936de079320.mp3",
+      "audio/4317010df9479b4d.mp3"
+     ],
+     "id": "family-4"
+    },
+    {
+     "img": "img/1f467.webp",
+     "text": "姐姐",
+     "sub": "jiějie",
+     "note": "sister",
+     "face": "img",
+     "say": [
+      "audio/d690d76d0792fcbf.mp3",
+      "audio/5121d4656dc78366.mp3"
+     ],
+     "ask": [
+      "audio/d690d76d0792fcbf.mp3",
+      "audio/5121d4656dc78366.mp3"
+     ],
+     "id": "family-5"
+    },
+    {
+     "img": "img/1f476.webp",
+     "text": "宝宝",
+     "sub": "bǎobao",
+     "note": "baby",
+     "face": "img",
+     "say": [
+      "audio/f279d6351528ad67.mp3",
+      "audio/a9bcfb548c19b744.mp3"
+     ],
+     "ask": [
+      "audio/f279d6351528ad67.mp3",
+      "audio/a9bcfb548c19b744.mp3"
+     ],
+     "id": "family-6"
+    },
+    {
+     "img": "img/1f468-200d-1f469-200d-1f467.webp",
+     "text": "一家人",
+     "sub": "yìjiārén",
+     "note": "family",
+     "face": "img",
+     "say": [
+      "audio/4b66952cf435f7d1.mp3",
+      "audio/5f1efd7c33f4a42f.mp3"
+     ],
+     "ask": [
+      "audio/4b66952cf435f7d1.mp3",
+      "audio/5f1efd7c33f4a42f.mp3"
+     ],
+     "id": "family-7"
+    },
+    {
+     "img": "img/1f9d1-200d-1f91d-200d-1f9d1.webp",
+     "text": "朋友",
+     "sub": "péngyou",
+     "note": "friend",
+     "face": "img",
+     "say": [
+      "audio/c2c6b2b5285f3c0b.mp3",
+      "audio/6e3eec2040b9cad0.mp3"
+     ],
+     "ask": [
+      "audio/c2c6b2b5285f3c0b.mp3",
+      "audio/6e3eec2040b9cad0.mp3"
+     ],
+     "id": "family-8"
+    },
+    {
+     "img": "img/1f64b.webp",
+     "text": "我",
+     "sub": "wǒ",
+     "note": "me",
+     "face": "img",
+     "say": [
+      "audio/f13dc36ea70ba804.mp3",
+      "audio/9069c9196e46b876.mp3"
+     ],
+     "ask": [
+      "audio/f13dc36ea70ba804.mp3",
+      "audio/9069c9196e46b876.mp3"
+     ],
+     "id": "family-9"
+    }
+   ],
+   "icon": "img/1f46a.webp"
+  },
+  {
+   "id": "go",
+   "section": "words",
+   "kind": "picture",
+   "title": "Things that go",
+   "titleZh": "交通",
+   "items": [
+    {
+     "img": "img/1f697.webp",
+     "text": "汽车",
+     "sub": "qìchē",
+     "note": "car",
+     "face": "img",
+     "say": [
+      "audio/51251f14d20b145c.mp3",
+      "audio/5d69e41877d5804e.mp3"
+     ],
+     "ask": [
+      "audio/51251f14d20b145c.mp3",
+      "audio/5d69e41877d5804e.mp3"
+     ],
+     "id": "go-0"
+    },
+    {
+     "img": "img/1f68c.webp",
+     "text": "公交车",
+     "sub": "gōngjiāochē",
+     "note": "bus",
+     "face": "img",
+     "say": [
+      "audio/5745b1cba8684728.mp3",
+      "audio/fc2e9821c598289e.mp3"
+     ],
+     "ask": [
+      "audio/5745b1cba8684728.mp3",
+      "audio/fc2e9821c598289e.mp3"
+     ],
+     "id": "go-1"
+    },
+    {
+     "img": "img/1f686.webp",
+     "text": "火车",
+     "sub": "huǒchē",
+     "note": "train",
+     "face": "img",
+     "say": [
+      "audio/164a4126b2722029.mp3",
+      "audio/a7bd59186b1e3114.mp3"
+     ],
+     "ask": [
+      "audio/164a4126b2722029.mp3",
+      "audio/a7bd59186b1e3114.mp3"
+     ],
+     "id": "go-2"
+    },
+    {
+     "img": "img/2708.webp",
+     "text": "飞机",
+     "sub": "fēijī",
+     "note": "plane",
+     "face": "img",
+     "say": [
+      "audio/619323fa1585370f.mp3",
+      "audio/e76d2a2bef976fdb.mp3"
+     ],
+     "ask": [
+      "audio/619323fa1585370f.mp3",
+      "audio/e76d2a2bef976fdb.mp3"
+     ],
+     "id": "go-3"
+    },
+    {
+     "img": "img/26f5.webp",
+     "text": "船",
+     "sub": "chuán",
+     "note": "boat",
+     "face": "img",
+     "say": [
+      "audio/e1cc347eef784d24.mp3",
+      "audio/71a11479bd68a521.mp3"
+     ],
+     "ask": [
+      "audio/e1cc347eef784d24.mp3",
+      "audio/71a11479bd68a521.mp3"
+     ],
+     "id": "go-4"
+    },
+    {
+     "img": "img/1f6b2.webp",
+     "text": "自行车",
+     "sub": "zìxíngchē",
+     "note": "bike",
+     "face": "img",
+     "say": [
+      "audio/86d821e922254a21.mp3",
+      "audio/54786ce691f449e3.mp3"
+     ],
+     "ask": [
+      "audio/86d821e922254a21.mp3",
+      "audio/54786ce691f449e3.mp3"
+     ],
+     "id": "go-5"
+    },
+    {
+     "img": "img/1f692.webp",
+     "text": "消防车",
+     "sub": "xiāofángchē",
+     "note": "fire truck",
+     "face": "img",
+     "say": [
+      "audio/84566b6dd718a555.mp3",
+      "audio/e180277a1456618d.mp3"
+     ],
+     "ask": [
+      "audio/84566b6dd718a555.mp3",
+      "audio/e180277a1456618d.mp3"
+     ],
+     "id": "go-6"
+    },
+    {
+     "img": "img/1f693.webp",
+     "text": "警车",
+     "sub": "jǐngchē",
+     "note": "police car",
+     "face": "img",
+     "say": [
+      "audio/7b459b110db64d18.mp3",
+      "audio/b8014565a3b36b79.mp3"
+     ],
+     "ask": [
+      "audio/7b459b110db64d18.mp3",
+      "audio/b8014565a3b36b79.mp3"
+     ],
+     "id": "go-7"
+    },
+    {
+     "img": "img/1f695.webp",
+     "text": "出租车",
+     "sub": "chūzūchē",
+     "note": "taxi",
+     "face": "img",
+     "say": [
+      "audio/84dae62438fe15e2.mp3",
+      "audio/3797f82b836161a7.mp3"
+     ],
+     "ask": [
+      "audio/84dae62438fe15e2.mp3",
+      "audio/3797f82b836161a7.mp3"
+     ],
+     "id": "go-8"
+    },
+    {
+     "img": "img/1f680.webp",
+     "text": "火箭",
+     "sub": "huǒjiàn",
+     "note": "rocket",
+     "face": "img",
+     "say": [
+      "audio/0dd56e51b0151419.mp3",
+      "audio/1651ecd563f12923.mp3"
+     ],
+     "ask": [
+      "audio/0dd56e51b0151419.mp3",
+      "audio/1651ecd563f12923.mp3"
+     ],
+     "id": "go-9"
+    }
+   ],
+   "icon": "img/1f697.webp"
+  },
+  {
+   "id": "letters",
+   "section": "english",
+   "kind": "letter",
+   "title": "ABC",
+   "titleZh": "字母",
+   "items": [
+    {
+     "img": "img/1f34e.webp",
+     "text": "A a",
+     "sub": "apple",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/d031fc8e3d6ab5a1.mp3"
+     ],
+     "ask": [
+      "audio/691387eb113f936d.mp3"
+     ],
+     "id": "letters-0"
+    },
+    {
+     "img": "img/26bd.webp",
+     "text": "B b",
+     "sub": "ball",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/62a198580f7da870.mp3"
+     ],
+     "ask": [
+      "audio/aa46721d2e2baa43.mp3"
+     ],
+     "id": "letters-1"
+    },
+    {
+     "img": "img/1f431.webp",
+     "text": "C c",
+     "sub": "cat",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/5bdcaafd9018a34d.mp3"
+     ],
+     "ask": [
+      "audio/7b4438ba05f65450.mp3"
+     ],
+     "id": "letters-2"
+    },
+    {
+     "img": "img/1f436.webp",
+     "text": "D d",
+     "sub": "dog",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/a045fcf11a24abbf.mp3"
+     ],
+     "ask": [
+      "audio/5a77bb5a21a2ac1d.mp3"
+     ],
+     "id": "letters-3"
+    },
+    {
+     "img": "img/1f95a.webp",
+     "text": "E e",
+     "sub": "egg",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/cd42435a90c2570c.mp3"
+     ],
+     "ask": [
+      "audio/dde7518f9b08ff2e.mp3"
+     ],
+     "id": "letters-4"
+    },
+    {
+     "img": "img/1f41f.webp",
+     "text": "F f",
+     "sub": "fish",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/ac90866635b1c7f0.mp3"
+     ],
+     "ask": [
+      "audio/95f661b1020ca25f.mp3"
+     ],
+     "id": "letters-5"
+    },
+    {
+     "img": "img/1f347.webp",
+     "text": "G g",
+     "sub": "grapes",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/e77a3229dd83eae5.mp3"
+     ],
+     "ask": [
+      "audio/d9ee128e14b682e0.mp3"
+     ],
+     "id": "letters-6"
+    },
+    {
+     "img": "img/1f3a9.webp",
+     "text": "H h",
+     "sub": "hat",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/927c30c6f01c0c7d.mp3"
+     ],
+     "ask": [
+      "audio/a15e5786b3888fe8.mp3"
+     ],
+     "id": "letters-7"
+    },
+    {
+     "img": "img/1f366.webp",
+     "text": "I i",
+     "sub": "ice cream",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/b85e95bb177fa3ca.mp3"
+     ],
+     "ask": [
+      "audio/dbb4a15a27d8e77a.mp3"
+     ],
+     "id": "letters-8"
+    },
+    {
+     "img": "img/1f9c3.webp",
+     "text": "J j",
+     "sub": "juice",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/9e50aa5261615f41.mp3"
+     ],
+     "ask": [
+      "audio/be310f6ad6b071b2.mp3"
+     ],
+     "id": "letters-9"
+    },
+    {
+     "img": "img/1fa81.webp",
+     "text": "K k",
+     "sub": "kite",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/e07de37b6b5278b3.mp3"
+     ],
+     "ask": [
+      "audio/5a68cd936a8a3f6f.mp3"
+     ],
+     "id": "letters-10"
+    },
+    {
+     "img": "img/1f981.webp",
+     "text": "L l",
+     "sub": "lion",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/47fb75fe84bf8504.mp3"
+     ],
+     "ask": [
+      "audio/65d29fd3e5dff5ff.mp3"
+     ],
+     "id": "letters-11"
+    },
+    {
+     "img": "img/1f319.webp",
+     "text": "M m",
+     "sub": "moon",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/b85a7cbc55642363.mp3"
+     ],
+     "ask": [
+      "audio/ee9b21a5ee51f16b.mp3"
+     ],
+     "id": "letters-12"
+    },
+    {
+     "img": "img/1f443.webp",
+     "text": "N n",
+     "sub": "nose",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/c04bbc4c3870c100.mp3"
+     ],
+     "ask": [
+      "audio/e88c160beb686e38.mp3"
+     ],
+     "id": "letters-13"
+    },
+    {
+     "img": "img/1f419.webp",
+     "text": "O o",
+     "sub": "octopus",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/2f104e117ea7b41c.mp3"
+     ],
+     "ask": [
+      "audio/e8ec52f925e207d4.mp3"
+     ],
+     "id": "letters-14"
+    },
+    {
+     "img": "img/1f437.webp",
+     "text": "P p",
+     "sub": "pig",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/eb58b8a1610be165.mp3"
+     ],
+     "ask": [
+      "audio/f141c05786db1db5.mp3"
+     ],
+     "id": "letters-15"
+    },
+    {
+     "img": "img/1f478.webp",
+     "text": "Q q",
+     "sub": "queen",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/2e19b7e443a1b7be.mp3"
+     ],
+     "ask": [
+      "audio/52739a3d9933e065.mp3"
+     ],
+     "id": "letters-16"
+    },
+    {
+     "img": "img/1f430.webp",
+     "text": "R r",
+     "sub": "rabbit",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/2ad10f1622345224.mp3"
+     ],
+     "ask": [
+      "audio/9aa525a1a263cd71.mp3"
+     ],
+     "id": "letters-17"
+    },
+    {
+     "img": "img/2600.webp",
+     "text": "S s",
+     "sub": "sun",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/27c7e35a553eb490.mp3"
+     ],
+     "ask": [
+      "audio/6f6d53e37f6275d0.mp3"
+     ],
+     "id": "letters-18"
+    },
+    {
+     "img": "img/1f333.webp",
+     "text": "T t",
+     "sub": "tree",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/de67ef13e6deb5ba.mp3"
+     ],
+     "ask": [
+      "audio/47b0bbdd19dda898.mp3"
+     ],
+     "id": "letters-19"
+    },
+    {
+     "img": "img/2602.webp",
+     "text": "U u",
+     "sub": "umbrella",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/cbbe58e10387a7ac.mp3"
+     ],
+     "ask": [
+      "audio/8b1097478e957d64.mp3"
+     ],
+     "id": "letters-20"
+    },
+    {
+     "img": "img/1f3bb.webp",
+     "text": "V v",
+     "sub": "violin",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/a37e3d4b2c6c64ed.mp3"
+     ],
+     "ask": [
+      "audio/babd5af0ab147ce0.mp3"
+     ],
+     "id": "letters-21"
+    },
+    {
+     "img": "img/231a.webp",
+     "text": "W w",
+     "sub": "watch",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/09f0ddfdd71f1910.mp3"
+     ],
+     "ask": [
+      "audio/7cd1a8e8f9ca9cbc.mp3"
+     ],
+     "id": "letters-22"
+    },
+    {
+     "img": "img/1f4e6.webp",
+     "text": "X x",
+     "sub": "box",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/806d7624fc05104a.mp3"
+     ],
+     "ask": [
+      "audio/4e820320e29e21ae.mp3"
+     ],
+     "id": "letters-23"
+    },
+    {
+     "img": "img/1fa80.webp",
+     "text": "Y y",
+     "sub": "yo-yo",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/2613c96b588951a4.mp3"
+     ],
+     "ask": [
+      "audio/08be5d1243b20564.mp3"
+     ],
+     "id": "letters-24"
+    },
+    {
+     "img": "img/1f993.webp",
+     "text": "Z z",
+     "sub": "zebra",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/eebcc22fd1ebade8.mp3"
+     ],
+     "ask": [
+      "audio/c8d8dee951355062.mp3"
+     ],
+     "id": "letters-25"
+    }
+   ],
+   "icon": "img/1f524.webp"
+  },
+  {
+   "id": "sight-prek",
+   "section": "english",
+   "kind": "sight",
+   "title": "Words 1",
+   "titleZh": "单词一",
+   "items": [
+    {
+     "text": "a",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/9925ffb78189c9a3.mp3"
+     ],
+     "ask": [
+      "audio/9925ffb78189c9a3.mp3"
+     ],
+     "id": "sight-prek-0"
+    },
+    {
+     "text": "and",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/e9951e1a63dc9b89.mp3"
+     ],
+     "ask": [
+      "audio/e9951e1a63dc9b89.mp3"
+     ],
+     "id": "sight-prek-1"
+    },
+    {
+     "text": "away",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/23c139ea3b457a95.mp3"
+     ],
+     "ask": [
+      "audio/23c139ea3b457a95.mp3"
+     ],
+     "id": "sight-prek-2"
+    },
+    {
+     "img": "img/1f418.webp",
+     "text": "big",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/613e512ff5b75843.mp3"
+     ],
+     "ask": [
+      "audio/613e512ff5b75843.mp3"
+     ],
+     "id": "sight-prek-3"
+    },
+    {
+     "img": "img/1f499.webp",
+     "text": "blue",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/108bf097f1642e4d.mp3"
+     ],
+     "ask": [
+      "audio/108bf097f1642e4d.mp3"
+     ],
+     "id": "sight-prek-4"
+    },
+    {
+     "text": "can",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/f46a50eac678bf99.mp3"
+     ],
+     "ask": [
+      "audio/f46a50eac678bf99.mp3"
+     ],
+     "id": "sight-prek-5"
+    },
+    {
+     "text": "come",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/0a57c52f8f7819f5.mp3"
+     ],
+     "ask": [
+      "audio/0a57c52f8f7819f5.mp3"
+     ],
+     "id": "sight-prek-6"
+    },
+    {
+     "img": "img/2b07.webp",
+     "text": "down",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/cc257a01f2a3f116.mp3"
+     ],
+     "ask": [
+      "audio/cc257a01f2a3f116.mp3"
+     ],
+     "id": "sight-prek-7"
+    },
+    {
+     "text": "find",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/210a2c69e0b41491.mp3"
+     ],
+     "ask": [
+      "audio/210a2c69e0b41491.mp3"
+     ],
+     "id": "sight-prek-8"
+    },
+    {
+     "text": "for",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/1414c13f4d945c46.mp3"
+     ],
+     "ask": [
+      "audio/1414c13f4d945c46.mp3"
+     ],
+     "id": "sight-prek-9"
+    },
+    {
+     "img": "img/1f604.webp",
+     "text": "funny",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/2735acc103e11b6f.mp3"
+     ],
+     "ask": [
+      "audio/2735acc103e11b6f.mp3"
+     ],
+     "id": "sight-prek-10"
+    },
+    {
+     "text": "go",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/e92ee0c00fd63961.mp3"
+     ],
+     "ask": [
+      "audio/e92ee0c00fd63961.mp3"
+     ],
+     "id": "sight-prek-11"
+    },
+    {
+     "text": "help",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/24dd387094f4e292.mp3"
+     ],
+     "ask": [
+      "audio/24dd387094f4e292.mp3"
+     ],
+     "id": "sight-prek-12"
+    },
+    {
+     "text": "here",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/d7d676b99d2ba794.mp3"
+     ],
+     "ask": [
+      "audio/d7d676b99d2ba794.mp3"
+     ],
+     "id": "sight-prek-13"
+    },
+    {
+     "text": "I",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/0276278bd9903a57.mp3"
+     ],
+     "ask": [
+      "audio/0276278bd9903a57.mp3"
+     ],
+     "id": "sight-prek-14"
+    },
+    {
+     "text": "in",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/3ecaf530d1fb461e.mp3"
+     ],
+     "ask": [
+      "audio/3ecaf530d1fb461e.mp3"
+     ],
+     "id": "sight-prek-15"
+    },
+    {
+     "text": "is",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/47e78f5778ba9479.mp3"
+     ],
+     "ask": [
+      "audio/47e78f5778ba9479.mp3"
+     ],
+     "id": "sight-prek-16"
+    },
+    {
+     "text": "it",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/feebedf2c79a9db0.mp3"
+     ],
+     "ask": [
+      "audio/feebedf2c79a9db0.mp3"
+     ],
+     "id": "sight-prek-17"
+    },
+    {
+     "img": "img/1f998.webp",
+     "text": "jump",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/1f47805ead115081.mp3"
+     ],
+     "ask": [
+      "audio/1f47805ead115081.mp3"
+     ],
+     "id": "sight-prek-18"
+    },
+    {
+     "img": "img/1f41c.webp",
+     "text": "little",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/ea819b642dc56cd7.mp3"
+     ],
+     "ask": [
+      "audio/ea819b642dc56cd7.mp3"
+     ],
+     "id": "sight-prek-19"
+    },
+    {
+     "img": "img/1f440.webp",
+     "text": "look",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/d566692dc034409f.mp3"
+     ],
+     "ask": [
+      "audio/d566692dc034409f.mp3"
+     ],
+     "id": "sight-prek-20"
+    },
+    {
+     "text": "make",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/395f9546d5cbb80c.mp3"
+     ],
+     "ask": [
+      "audio/395f9546d5cbb80c.mp3"
+     ],
+     "id": "sight-prek-21"
+    },
+    {
+     "text": "me",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/f13dc36ea70ba804.mp3"
+     ],
+     "ask": [
+      "audio/f13dc36ea70ba804.mp3"
+     ],
+     "id": "sight-prek-22"
+    },
+    {
+     "text": "my",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/3c1872a64bdb73f5.mp3"
+     ],
+     "ask": [
+      "audio/3c1872a64bdb73f5.mp3"
+     ],
+     "id": "sight-prek-23"
+    },
+    {
+     "text": "not",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/d4f1f0ca58b69b67.mp3"
+     ],
+     "ask": [
+      "audio/d4f1f0ca58b69b67.mp3"
+     ],
+     "id": "sight-prek-24"
+    },
+    {
+     "img": "img/0031-fe0f-20e3.webp",
+     "text": "one",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/2067eb4a2dcab585.mp3"
+     ],
+     "ask": [
+      "audio/2067eb4a2dcab585.mp3"
+     ],
+     "id": "sight-prek-25"
+    },
+    {
+     "img": "img/1f9f8.webp",
+     "text": "play",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/04bb150e6b0e916d.mp3"
+     ],
+     "ask": [
+      "audio/04bb150e6b0e916d.mp3"
+     ],
+     "id": "sight-prek-26"
+    },
+    {
+     "img": "img/2764.webp",
+     "text": "red",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/6cb007aad8c6cffa.mp3"
+     ],
+     "ask": [
+      "audio/6cb007aad8c6cffa.mp3"
+     ],
+     "id": "sight-prek-27"
+    },
+    {
+     "img": "img/1f3c3.webp",
+     "text": "run",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/dfffe738ae132aec.mp3"
+     ],
+     "ask": [
+      "audio/dfffe738ae132aec.mp3"
+     ],
+     "id": "sight-prek-28"
+    },
+    {
+     "text": "said",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/3a54c0c27eae0cb6.mp3"
+     ],
+     "ask": [
+      "audio/3a54c0c27eae0cb6.mp3"
+     ],
+     "id": "sight-prek-29"
+    },
+    {
+     "text": "see",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/cc9a4f8f4af960e5.mp3"
+     ],
+     "ask": [
+      "audio/cc9a4f8f4af960e5.mp3"
+     ],
+     "id": "sight-prek-30"
+    },
+    {
+     "text": "the",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/141c66cc5cc1659f.mp3"
+     ],
+     "ask": [
+      "audio/141c66cc5cc1659f.mp3"
+     ],
+     "id": "sight-prek-31"
+    },
+    {
+     "img": "img/0033-fe0f-20e3.webp",
+     "text": "three",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/882a6a7daadf03f5.mp3"
+     ],
+     "ask": [
+      "audio/882a6a7daadf03f5.mp3"
+     ],
+     "id": "sight-prek-32"
+    },
+    {
+     "text": "to",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/e4db84e016c093a1.mp3"
+     ],
+     "ask": [
+      "audio/e4db84e016c093a1.mp3"
+     ],
+     "id": "sight-prek-33"
+    },
+    {
+     "img": "img/0032-fe0f-20e3.webp",
+     "text": "two",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/928e51abf4d4fa30.mp3"
+     ],
+     "ask": [
+      "audio/928e51abf4d4fa30.mp3"
+     ],
+     "id": "sight-prek-34"
+    },
+    {
+     "img": "img/2b06.webp",
+     "text": "up",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/433c8a8586297351.mp3"
+     ],
+     "ask": [
+      "audio/433c8a8586297351.mp3"
+     ],
+     "id": "sight-prek-35"
+    },
+    {
+     "text": "we",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/f34ed953c02902ab.mp3"
+     ],
+     "ask": [
+      "audio/f34ed953c02902ab.mp3"
+     ],
+     "id": "sight-prek-36"
+    },
+    {
+     "text": "where",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/a7a91121ac26941d.mp3"
+     ],
+     "ask": [
+      "audio/a7a91121ac26941d.mp3"
+     ],
+     "id": "sight-prek-37"
+    },
+    {
+     "img": "img/1f49b.webp",
+     "text": "yellow",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/66a0c7ca0a928b55.mp3"
+     ],
+     "ask": [
+      "audio/66a0c7ca0a928b55.mp3"
+     ],
+     "id": "sight-prek-38"
+    },
+    {
+     "text": "you",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/3d2b22de26518cdc.mp3"
+     ],
+     "ask": [
+      "audio/3d2b22de26518cdc.mp3"
+     ],
+     "id": "sight-prek-39"
+    }
+   ],
+   "iconText": "see"
+  },
+  {
+   "id": "sight-k",
+   "section": "english",
+   "kind": "sight",
+   "title": "Words 2",
+   "titleZh": "单词二",
+   "items": [
+    {
+     "text": "all",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/4818dbc128b355cf.mp3"
+     ],
+     "ask": [
+      "audio/4818dbc128b355cf.mp3"
+     ],
+     "id": "sight-k-0"
+    },
+    {
+     "text": "am",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/6b2ea682ba72ad17.mp3"
+     ],
+     "ask": [
+      "audio/6b2ea682ba72ad17.mp3"
+     ],
+     "id": "sight-k-1"
+    },
+    {
+     "text": "are",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/d3a65bd689009f6c.mp3"
+     ],
+     "ask": [
+      "audio/d3a65bd689009f6c.mp3"
+     ],
+     "id": "sight-k-2"
+    },
+    {
+     "text": "at",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/8192d123f570b418.mp3"
+     ],
+     "ask": [
+      "audio/8192d123f570b418.mp3"
+     ],
+     "id": "sight-k-3"
+    },
+    {
+     "text": "ate",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/9699a47f2829905d.mp3"
+     ],
+     "ask": [
+      "audio/9699a47f2829905d.mp3"
+     ],
+     "id": "sight-k-4"
+    },
+    {
+     "text": "be",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/a2f83f6b81045bdd.mp3"
+     ],
+     "ask": [
+      "audio/a2f83f6b81045bdd.mp3"
+     ],
+     "id": "sight-k-5"
+    },
+    {
+     "img": "img/1f5a4.webp",
+     "text": "black",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/162989fa71d0b8ce.mp3"
+     ],
+     "ask": [
+      "audio/162989fa71d0b8ce.mp3"
+     ],
+     "id": "sight-k-6"
+    },
+    {
+     "img": "img/1f90e.webp",
+     "text": "brown",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/748cf00023bebff5.mp3"
+     ],
+     "ask": [
+      "audio/748cf00023bebff5.mp3"
+     ],
+     "id": "sight-k-7"
+    },
+    {
+     "text": "but",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/29b99961b61bb973.mp3"
+     ],
+     "ask": [
+      "audio/29b99961b61bb973.mp3"
+     ],
+     "id": "sight-k-8"
+    },
+    {
+     "text": "came",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/02d76f6704aa63d7.mp3"
+     ],
+     "ask": [
+      "audio/02d76f6704aa63d7.mp3"
+     ],
+     "id": "sight-k-9"
+    },
+    {
+     "text": "did",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/c36b5cc13fe2f375.mp3"
+     ],
+     "ask": [
+      "audio/c36b5cc13fe2f375.mp3"
+     ],
+     "id": "sight-k-10"
+    },
+    {
+     "text": "do",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/eb2f85879ccefe75.mp3"
+     ],
+     "ask": [
+      "audio/eb2f85879ccefe75.mp3"
+     ],
+     "id": "sight-k-11"
+    },
+    {
+     "img": "img/1f37d.webp",
+     "text": "eat",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/26ea3105d9fe7ec7.mp3"
+     ],
+     "ask": [
+      "audio/26ea3105d9fe7ec7.mp3"
+     ],
+     "id": "sight-k-12"
+    },
+    {
+     "img": "img/0034-fe0f-20e3.webp",
+     "text": "four",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/61115245970aa821.mp3"
+     ],
+     "ask": [
+      "audio/61115245970aa821.mp3"
+     ],
+     "id": "sight-k-13"
+    },
+    {
+     "text": "get",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/73b30b6cc7f60e72.mp3"
+     ],
+     "ask": [
+      "audio/73b30b6cc7f60e72.mp3"
+     ],
+     "id": "sight-k-14"
+    },
+    {
+     "text": "good",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/e8be69df54e7adaf.mp3"
+     ],
+     "ask": [
+      "audio/e8be69df54e7adaf.mp3"
+     ],
+     "id": "sight-k-15"
+    },
+    {
+     "text": "have",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/9cecf2e7df39589a.mp3"
+     ],
+     "ask": [
+      "audio/9cecf2e7df39589a.mp3"
+     ],
+     "id": "sight-k-16"
+    },
+    {
+     "text": "he",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/73851c7df7b18ae1.mp3"
+     ],
+     "ask": [
+      "audio/73851c7df7b18ae1.mp3"
+     ],
+     "id": "sight-k-17"
+    },
+    {
+     "text": "into",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/d946e18764c08773.mp3"
+     ],
+     "ask": [
+      "audio/d946e18764c08773.mp3"
+     ],
+     "id": "sight-k-18"
+    },
+    {
+     "text": "like",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/dd56778792a6f519.mp3"
+     ],
+     "ask": [
+      "audio/dd56778792a6f519.mp3"
+     ],
+     "id": "sight-k-19"
+    },
+    {
+     "text": "must",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/40701ab488ed6503.mp3"
+     ],
+     "ask": [
+      "audio/40701ab488ed6503.mp3"
+     ],
+     "id": "sight-k-20"
+    },
+    {
+     "img": "img/1f195.webp",
+     "text": "new",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/e2e0a69f92bb255b.mp3"
+     ],
+     "ask": [
+      "audio/e2e0a69f92bb255b.mp3"
+     ],
+     "id": "sight-k-21"
+    },
+    {
+     "img": "img/1f6ab.webp",
+     "text": "no",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/5eaf59f40623bcfe.mp3"
+     ],
+     "ask": [
+      "audio/5eaf59f40623bcfe.mp3"
+     ],
+     "id": "sight-k-22"
+    },
+    {
+     "text": "now",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/5fcb28f899192cbd.mp3"
+     ],
+     "ask": [
+      "audio/5fcb28f899192cbd.mp3"
+     ],
+     "id": "sight-k-23"
+    },
+    {
+     "text": "on",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/4d310f157e45e766.mp3"
+     ],
+     "ask": [
+      "audio/4d310f157e45e766.mp3"
+     ],
+     "id": "sight-k-24"
+    },
+    {
+     "text": "our",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/4cb0c8d0eabbfcdf.mp3"
+     ],
+     "ask": [
+      "audio/4cb0c8d0eabbfcdf.mp3"
+     ],
+     "id": "sight-k-25"
+    },
+    {
+     "text": "out",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/99749fe07c824746.mp3"
+     ],
+     "ask": [
+      "audio/99749fe07c824746.mp3"
+     ],
+     "id": "sight-k-26"
+    },
+    {
+     "text": "please",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/8fdb7f1ad42adbe6.mp3"
+     ],
+     "ask": [
+      "audio/8fdb7f1ad42adbe6.mp3"
+     ],
+     "id": "sight-k-27"
+    },
+    {
+     "text": "pretty",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/820a84badccd2bd3.mp3"
+     ],
+     "ask": [
+      "audio/820a84badccd2bd3.mp3"
+     ],
+     "id": "sight-k-28"
+    },
+    {
+     "text": "ran",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/446b1cb1b10ddca5.mp3"
+     ],
+     "ask": [
+      "audio/446b1cb1b10ddca5.mp3"
+     ],
+     "id": "sight-k-29"
+    },
+    {
+     "img": "img/1f6b2.webp",
+     "text": "ride",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/df1c8aa52fc4b1b9.mp3"
+     ],
+     "ask": [
+      "audio/df1c8aa52fc4b1b9.mp3"
+     ],
+     "id": "sight-k-30"
+    },
+    {
+     "text": "saw",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/48af9597765e2ac8.mp3"
+     ],
+     "ask": [
+      "audio/48af9597765e2ac8.mp3"
+     ],
+     "id": "sight-k-31"
+    },
+    {
+     "text": "say",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/d0f12c206ef85dd7.mp3"
+     ],
+     "ask": [
+      "audio/d0f12c206ef85dd7.mp3"
+     ],
+     "id": "sight-k-32"
+    },
+    {
+     "text": "she",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/ca248fdcc2cc469e.mp3"
+     ],
+     "ask": [
+      "audio/ca248fdcc2cc469e.mp3"
+     ],
+     "id": "sight-k-33"
+    },
+    {
+     "text": "so",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/4a8015320b809142.mp3"
+     ],
+     "ask": [
+      "audio/4a8015320b809142.mp3"
+     ],
+     "id": "sight-k-34"
+    },
+    {
+     "text": "soon",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/8cf4cb144b9a6bc9.mp3"
+     ],
+     "ask": [
+      "audio/8cf4cb144b9a6bc9.mp3"
+     ],
+     "id": "sight-k-35"
+    },
+    {
+     "text": "that",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/d5a540552a9cf70d.mp3"
+     ],
+     "ask": [
+      "audio/d5a540552a9cf70d.mp3"
+     ],
+     "id": "sight-k-36"
+    },
+    {
+     "text": "there",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/9038f1133f7284ac.mp3"
+     ],
+     "ask": [
+      "audio/9038f1133f7284ac.mp3"
+     ],
+     "id": "sight-k-37"
+    },
+    {
+     "text": "they",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/4937f5cd84e50d14.mp3"
+     ],
+     "ask": [
+      "audio/4937f5cd84e50d14.mp3"
+     ],
+     "id": "sight-k-38"
+    },
+    {
+     "text": "this",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/9c144a5c02e2d6df.mp3"
+     ],
+     "ask": [
+      "audio/9c144a5c02e2d6df.mp3"
+     ],
+     "id": "sight-k-39"
+    },
+    {
+     "text": "too",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/8a14bed96e7daa04.mp3"
+     ],
+     "ask": [
+      "audio/8a14bed96e7daa04.mp3"
+     ],
+     "id": "sight-k-40"
+    },
+    {
+     "text": "under",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/30fd51546db70865.mp3"
+     ],
+     "ask": [
+      "audio/30fd51546db70865.mp3"
+     ],
+     "id": "sight-k-41"
+    },
+    {
+     "text": "want",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/b4da63b8c68161e7.mp3"
+     ],
+     "ask": [
+      "audio/b4da63b8c68161e7.mp3"
+     ],
+     "id": "sight-k-42"
+    },
+    {
+     "text": "was",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/66e0b649a2d5935c.mp3"
+     ],
+     "ask": [
+      "audio/66e0b649a2d5935c.mp3"
+     ],
+     "id": "sight-k-43"
+    },
+    {
+     "text": "well",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/35e6f4835f3ec922.mp3"
+     ],
+     "ask": [
+      "audio/35e6f4835f3ec922.mp3"
+     ],
+     "id": "sight-k-44"
+    },
+    {
+     "text": "went",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/b5b09e5fce6a6cc2.mp3"
+     ],
+     "ask": [
+      "audio/b5b09e5fce6a6cc2.mp3"
+     ],
+     "id": "sight-k-45"
+    },
+    {
+     "text": "what",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/257e93e01cf46371.mp3"
+     ],
+     "ask": [
+      "audio/257e93e01cf46371.mp3"
+     ],
+     "id": "sight-k-46"
+    },
+    {
+     "img": "img/1f90d.webp",
+     "text": "white",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/8206a7c2d6c87f57.mp3"
+     ],
+     "ask": [
+      "audio/8206a7c2d6c87f57.mp3"
+     ],
+     "id": "sight-k-47"
+    },
+    {
+     "text": "who",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/85804aea9bafc058.mp3"
+     ],
+     "ask": [
+      "audio/85804aea9bafc058.mp3"
+     ],
+     "id": "sight-k-48"
+    },
+    {
+     "text": "will",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/67a08b19ce3e6812.mp3"
+     ],
+     "ask": [
+      "audio/67a08b19ce3e6812.mp3"
+     ],
+     "id": "sight-k-49"
+    },
+    {
+     "text": "with",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/d28e8d79c8ecca72.mp3"
+     ],
+     "ask": [
+      "audio/d28e8d79c8ecca72.mp3"
+     ],
+     "id": "sight-k-50"
+    },
+    {
+     "img": "img/2714.webp",
+     "text": "yes",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/0a228210c7d76a5a.mp3"
+     ],
+     "ask": [
+      "audio/0a228210c7d76a5a.mp3"
+     ],
+     "id": "sight-k-51"
+    }
+   ],
+   "iconText": "yes"
+  },
+  {
+   "id": "sight-1",
+   "section": "english",
+   "kind": "sight",
+   "title": "Words 3",
+   "titleZh": "单词三",
+   "items": [
+    {
+     "text": "after",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/1095f8eabc6d8297.mp3"
+     ],
+     "ask": [
+      "audio/1095f8eabc6d8297.mp3"
+     ],
+     "id": "sight-1-0"
+    },
+    {
+     "text": "again",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/27fa1b2ea1a7adbc.mp3"
+     ],
+     "ask": [
+      "audio/27fa1b2ea1a7adbc.mp3"
+     ],
+     "id": "sight-1-1"
+    },
+    {
+     "text": "an",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/3de1942f5b3a90ad.mp3"
+     ],
+     "ask": [
+      "audio/3de1942f5b3a90ad.mp3"
+     ],
+     "id": "sight-1-2"
+    },
+    {
+     "text": "any",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/f93e690b557cf88b.mp3"
+     ],
+     "ask": [
+      "audio/f93e690b557cf88b.mp3"
+     ],
+     "id": "sight-1-3"
+    },
+    {
+     "text": "as",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/8c3f740632b2b8aa.mp3"
+     ],
+     "ask": [
+      "audio/8c3f740632b2b8aa.mp3"
+     ],
+     "id": "sight-1-4"
+    },
+    {
+     "text": "ask",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/51591e13be7598c9.mp3"
+     ],
+     "ask": [
+      "audio/51591e13be7598c9.mp3"
+     ],
+     "id": "sight-1-5"
+    },
+    {
+     "text": "by",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/c15319e34f0d0a4a.mp3"
+     ],
+     "ask": [
+      "audio/c15319e34f0d0a4a.mp3"
+     ],
+     "id": "sight-1-6"
+    },
+    {
+     "text": "could",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/b30026154422dd21.mp3"
+     ],
+     "ask": [
+      "audio/b30026154422dd21.mp3"
+     ],
+     "id": "sight-1-7"
+    },
+    {
+     "text": "every",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/ed3c3009cb955455.mp3"
+     ],
+     "ask": [
+      "audio/ed3c3009cb955455.mp3"
+     ],
+     "id": "sight-1-8"
+    },
+    {
+     "img": "img/2708.webp",
+     "text": "fly",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/e70c276ebc642788.mp3"
+     ],
+     "ask": [
+      "audio/e70c276ebc642788.mp3"
+     ],
+     "id": "sight-1-9"
+    },
+    {
+     "text": "from",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/9789f46e01627881.mp3"
+     ],
+     "ask": [
+      "audio/9789f46e01627881.mp3"
+     ],
+     "id": "sight-1-10"
+    },
+    {
+     "text": "give",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/5e94ecd3dab41814.mp3"
+     ],
+     "ask": [
+      "audio/5e94ecd3dab41814.mp3"
+     ],
+     "id": "sight-1-11"
+    },
+    {
+     "text": "going",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/b2c1274283d17731.mp3"
+     ],
+     "ask": [
+      "audio/b2c1274283d17731.mp3"
+     ],
+     "id": "sight-1-12"
+    },
+    {
+     "text": "had",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/a812c1b7f257deef.mp3"
+     ],
+     "ask": [
+      "audio/a812c1b7f257deef.mp3"
+     ],
+     "id": "sight-1-13"
+    },
+    {
+     "text": "has",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/bd3b2ccba6f84e93.mp3"
+     ],
+     "ask": [
+      "audio/bd3b2ccba6f84e93.mp3"
+     ],
+     "id": "sight-1-14"
+    },
+    {
+     "text": "her",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/ab4e7448663f3762.mp3"
+     ],
+     "ask": [
+      "audio/ab4e7448663f3762.mp3"
+     ],
+     "id": "sight-1-15"
+    },
+    {
+     "text": "him",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/f5f024b279bf2afa.mp3"
+     ],
+     "ask": [
+      "audio/f5f024b279bf2afa.mp3"
+     ],
+     "id": "sight-1-16"
+    },
+    {
+     "text": "his",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/86c5bf3958cf166d.mp3"
+     ],
+     "ask": [
+      "audio/86c5bf3958cf166d.mp3"
+     ],
+     "id": "sight-1-17"
+    },
+    {
+     "text": "how",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/f67f835013acadb0.mp3"
+     ],
+     "ask": [
+      "audio/f67f835013acadb0.mp3"
+     ],
+     "id": "sight-1-18"
+    },
+    {
+     "text": "just",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/4c16b486c898dc31.mp3"
+     ],
+     "ask": [
+      "audio/4c16b486c898dc31.mp3"
+     ],
+     "id": "sight-1-19"
+    },
+    {
+     "text": "know",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/c821069d9ad19424.mp3"
+     ],
+     "ask": [
+      "audio/c821069d9ad19424.mp3"
+     ],
+     "id": "sight-1-20"
+    },
+    {
+     "text": "let",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/3d02b958d7d38b02.mp3"
+     ],
+     "ask": [
+      "audio/3d02b958d7d38b02.mp3"
+     ],
+     "id": "sight-1-21"
+    },
+    {
+     "text": "live",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/2db91f3ae3a76377.mp3"
+     ],
+     "ask": [
+      "audio/2db91f3ae3a76377.mp3"
+     ],
+     "id": "sight-1-22"
+    },
+    {
+     "text": "may",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/17b3d3e12e8591be.mp3"
+     ],
+     "ask": [
+      "audio/17b3d3e12e8591be.mp3"
+     ],
+     "id": "sight-1-23"
+    },
+    {
+     "text": "of",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/7256a2f335f00177.mp3"
+     ],
+     "ask": [
+      "audio/7256a2f335f00177.mp3"
+     ],
+     "id": "sight-1-24"
+    },
+    {
+     "text": "old",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/30f679ebff06d005.mp3"
+     ],
+     "ask": [
+      "audio/30f679ebff06d005.mp3"
+     ],
+     "id": "sight-1-25"
+    },
+    {
+     "text": "once",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/bc9b3537fa8035d2.mp3"
+     ],
+     "ask": [
+      "audio/bc9b3537fa8035d2.mp3"
+     ],
+     "id": "sight-1-26"
+    },
+    {
+     "img": "img/1f513.webp",
+     "text": "open",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/236b680c25f0c5e5.mp3"
+     ],
+     "ask": [
+      "audio/236b680c25f0c5e5.mp3"
+     ],
+     "id": "sight-1-27"
+    },
+    {
+     "text": "over",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/1ee9bc8e64525a8a.mp3"
+     ],
+     "ask": [
+      "audio/1ee9bc8e64525a8a.mp3"
+     ],
+     "id": "sight-1-28"
+    },
+    {
+     "text": "put",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/13018b31acaa5c64.mp3"
+     ],
+     "ask": [
+      "audio/13018b31acaa5c64.mp3"
+     ],
+     "id": "sight-1-29"
+    },
+    {
+     "text": "round",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/ca8520089d28c4d5.mp3"
+     ],
+     "ask": [
+      "audio/ca8520089d28c4d5.mp3"
+     ],
+     "id": "sight-1-30"
+    },
+    {
+     "text": "some",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/65f5631c60eaaf21.mp3"
+     ],
+     "ask": [
+      "audio/65f5631c60eaaf21.mp3"
+     ],
+     "id": "sight-1-31"
+    },
+    {
+     "img": "img/1f6d1.webp",
+     "text": "stop",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/acdf042af6e82817.mp3"
+     ],
+     "ask": [
+      "audio/acdf042af6e82817.mp3"
+     ],
+     "id": "sight-1-32"
+    },
+    {
+     "text": "take",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/b6674678fb8793a3.mp3"
+     ],
+     "ask": [
+      "audio/b6674678fb8793a3.mp3"
+     ],
+     "id": "sight-1-33"
+    },
+    {
+     "img": "img/1f64f.webp",
+     "text": "thank",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/f3ff65162538efd1.mp3"
+     ],
+     "ask": [
+      "audio/f3ff65162538efd1.mp3"
+     ],
+     "id": "sight-1-34"
+    },
+    {
+     "text": "them",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/2fb10b6021c46be2.mp3"
+     ],
+     "ask": [
+      "audio/2fb10b6021c46be2.mp3"
+     ],
+     "id": "sight-1-35"
+    },
+    {
+     "text": "then",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/4524aeb6a67b2bb0.mp3"
+     ],
+     "ask": [
+      "audio/4524aeb6a67b2bb0.mp3"
+     ],
+     "id": "sight-1-36"
+    },
+    {
+     "text": "think",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/1440e32f4e39171e.mp3"
+     ],
+     "ask": [
+      "audio/1440e32f4e39171e.mp3"
+     ],
+     "id": "sight-1-37"
+    },
+    {
+     "img": "img/1f6b6.webp",
+     "text": "walk",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/7567a799b6952988.mp3"
+     ],
+     "ask": [
+      "audio/7567a799b6952988.mp3"
+     ],
+     "id": "sight-1-38"
+    },
+    {
+     "text": "were",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/19b8ce6adcf19559.mp3"
+     ],
+     "ask": [
+      "audio/19b8ce6adcf19559.mp3"
+     ],
+     "id": "sight-1-39"
+    },
+    {
+     "text": "when",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/9b4b2fccb11836a9.mp3"
+     ],
+     "ask": [
+      "audio/9b4b2fccb11836a9.mp3"
+     ],
+     "id": "sight-1-40"
+    }
+   ],
+   "iconText": "fly"
+  },
+  {
+   "id": "nouns",
+   "section": "english",
+   "kind": "sight",
+   "title": "Picture words",
+   "titleZh": "图画单词",
+   "items": [
+    {
+     "img": "img/1f34e.webp",
+     "text": "apple",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/9166f0f0e458d5ec.mp3"
+     ],
+     "ask": [
+      "audio/9166f0f0e458d5ec.mp3"
+     ],
+     "id": "nouns-0"
+    },
+    {
+     "img": "img/1f476.webp",
+     "text": "baby",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/f279d6351528ad67.mp3"
+     ],
+     "ask": [
+      "audio/f279d6351528ad67.mp3"
+     ],
+     "id": "nouns-1"
+    },
+    {
+     "img": "img/26bd.webp",
+     "text": "ball",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/9f1013d516553fa8.mp3"
+     ],
+     "ask": [
+      "audio/9f1013d516553fa8.mp3"
+     ],
+     "id": "nouns-2"
+    },
+    {
+     "img": "img/1f43b.webp",
+     "text": "bear",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/ff5985df6808ccb3.mp3"
+     ],
+     "ask": [
+      "audio/ff5985df6808ccb3.mp3"
+     ],
+     "id": "nouns-3"
+    },
+    {
+     "img": "img/1f6cf.webp",
+     "text": "bed",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/eb98acc9e6692791.mp3"
+     ],
+     "ask": [
+      "audio/eb98acc9e6692791.mp3"
+     ],
+     "id": "nouns-4"
+    },
+    {
+     "img": "img/1f514.webp",
+     "text": "bell",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/03faf5fe65970f94.mp3"
+     ],
+     "ask": [
+      "audio/03faf5fe65970f94.mp3"
+     ],
+     "id": "nouns-5"
+    },
+    {
+     "img": "img/1f426.webp",
+     "text": "bird",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/b83d7fafbd607e4c.mp3"
+     ],
+     "ask": [
+      "audio/b83d7fafbd607e4c.mp3"
+     ],
+     "id": "nouns-6"
+    },
+    {
+     "img": "img/1f382.webp",
+     "text": "birthday",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/8400d1014bfce58b.mp3"
+     ],
+     "ask": [
+      "audio/8400d1014bfce58b.mp3"
+     ],
+     "id": "nouns-7"
+    },
+    {
+     "img": "img/26f5.webp",
+     "text": "boat",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/e1cc347eef784d24.mp3"
+     ],
+     "ask": [
+      "audio/e1cc347eef784d24.mp3"
+     ],
+     "id": "nouns-8"
+    },
+    {
+     "img": "img/1f4e6.webp",
+     "text": "box",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/ad58327479bd6a13.mp3"
+     ],
+     "ask": [
+      "audio/ad58327479bd6a13.mp3"
+     ],
+     "id": "nouns-9"
+    },
+    {
+     "img": "img/1f466.webp",
+     "text": "boy",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/5527a2b2211334eb.mp3"
+     ],
+     "ask": [
+      "audio/5527a2b2211334eb.mp3"
+     ],
+     "id": "nouns-10"
+    },
+    {
+     "img": "img/1f35e.webp",
+     "text": "bread",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/422076ea3fa3c319.mp3"
+     ],
+     "ask": [
+      "audio/422076ea3fa3c319.mp3"
+     ],
+     "id": "nouns-11"
+    },
+    {
+     "img": "img/1f466.webp",
+     "text": "brother",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/a1691936de079320.mp3"
+     ],
+     "ask": [
+      "audio/a1691936de079320.mp3"
+     ],
+     "id": "nouns-12"
+    },
+    {
+     "img": "img/1f370.webp",
+     "text": "cake",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/621028c779c84719.mp3"
+     ],
+     "ask": [
+      "audio/621028c779c84719.mp3"
+     ],
+     "id": "nouns-13"
+    },
+    {
+     "img": "img/1f697.webp",
+     "text": "car",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/51251f14d20b145c.mp3"
+     ],
+     "ask": [
+      "audio/51251f14d20b145c.mp3"
+     ],
+     "id": "nouns-14"
+    },
+    {
+     "img": "img/1f431.webp",
+     "text": "cat",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/595ece084ebe8d66.mp3"
+     ],
+     "ask": [
+      "audio/595ece084ebe8d66.mp3"
+     ],
+     "id": "nouns-15"
+    },
+    {
+     "img": "img/1fa91.webp",
+     "text": "chair",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/e0cd59a36ebb3bf5.mp3"
+     ],
+     "ask": [
+      "audio/e0cd59a36ebb3bf5.mp3"
+     ],
+     "id": "nouns-16"
+    },
+    {
+     "img": "img/1f414.webp",
+     "text": "chicken",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/693c980c480ebd5c.mp3"
+     ],
+     "ask": [
+      "audio/693c980c480ebd5c.mp3"
+     ],
+     "id": "nouns-17"
+    },
+    {
+     "img": "img/1f9e5.webp",
+     "text": "coat",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/a011edcd103e5a86.mp3"
+     ],
+     "ask": [
+      "audio/a011edcd103e5a86.mp3"
+     ],
+     "id": "nouns-18"
+    },
+    {
+     "img": "img/1f42e.webp",
+     "text": "cow",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/56230c7f80bd9f80.mp3"
+     ],
+     "ask": [
+      "audio/56230c7f80bd9f80.mp3"
+     ],
+     "id": "nouns-19"
+    },
+    {
+     "img": "img/1f31e.webp",
+     "text": "day",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/ac18b6a6be920260.mp3"
+     ],
+     "ask": [
+      "audio/ac18b6a6be920260.mp3"
+     ],
+     "id": "nouns-20"
+    },
+    {
+     "img": "img/1f436.webp",
+     "text": "dog",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/cfaa8ae60dfbe7da.mp3"
+     ],
+     "ask": [
+      "audio/cfaa8ae60dfbe7da.mp3"
+     ],
+     "id": "nouns-21"
+    },
+    {
+     "img": "img/1fa86.webp",
+     "text": "doll",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/4dcfca612d3902ef.mp3"
+     ],
+     "ask": [
+      "audio/4dcfca612d3902ef.mp3"
+     ],
+     "id": "nouns-22"
+    },
+    {
+     "img": "img/1f6aa.webp",
+     "text": "door",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/866de65c0840e202.mp3"
+     ],
+     "ask": [
+      "audio/866de65c0840e202.mp3"
+     ],
+     "id": "nouns-23"
+    },
+    {
+     "img": "img/1f986.webp",
+     "text": "duck",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/108f7d4293623167.mp3"
+     ],
+     "ask": [
+      "audio/108f7d4293623167.mp3"
+     ],
+     "id": "nouns-24"
+    },
+    {
+     "img": "img/1f95a.webp",
+     "text": "egg",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/1ef0d172fe3f769b.mp3"
+     ],
+     "ask": [
+      "audio/1ef0d172fe3f769b.mp3"
+     ],
+     "id": "nouns-25"
+    },
+    {
+     "img": "img/1f441.webp",
+     "text": "eye",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/03853b90c4788a2d.mp3"
+     ],
+     "ask": [
+      "audio/03853b90c4788a2d.mp3"
+     ],
+     "id": "nouns-26"
+    },
+    {
+     "img": "img/1f69c.webp",
+     "text": "farm",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/14d467a04f008bef.mp3"
+     ],
+     "ask": [
+      "audio/14d467a04f008bef.mp3"
+     ],
+     "id": "nouns-27"
+    },
+    {
+     "img": "img/1f468.webp",
+     "text": "father",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/899c9def5fbce895.mp3"
+     ],
+     "ask": [
+      "audio/899c9def5fbce895.mp3"
+     ],
+     "id": "nouns-28"
+    },
+    {
+     "img": "img/1f463.webp",
+     "text": "feet",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/d3e682eca0140d76.mp3"
+     ],
+     "ask": [
+      "audio/d3e682eca0140d76.mp3"
+     ],
+     "id": "nouns-29"
+    },
+    {
+     "img": "img/1f525.webp",
+     "text": "fire",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/f65b1d23e96cf8a6.mp3"
+     ],
+     "ask": [
+      "audio/f65b1d23e96cf8a6.mp3"
+     ],
+     "id": "nouns-30"
+    },
+    {
+     "img": "img/1f41f.webp",
+     "text": "fish",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/6651dbe44f36e45d.mp3"
+     ],
+     "ask": [
+      "audio/6651dbe44f36e45d.mp3"
+     ],
+     "id": "nouns-31"
+    },
+    {
+     "img": "img/1f338.webp",
+     "text": "flower",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/3db482782a4594cb.mp3"
+     ],
+     "ask": [
+      "audio/3db482782a4594cb.mp3"
+     ],
+     "id": "nouns-32"
+    },
+    {
+     "img": "img/1f467.webp",
+     "text": "girl",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/5d84cbf0f7ba89ee.mp3"
+     ],
+     "ask": [
+      "audio/5d84cbf0f7ba89ee.mp3"
+     ],
+     "id": "nouns-33"
+    },
+    {
+     "img": "img/1f331.webp",
+     "text": "grass",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/09fa973a0cf007a3.mp3"
+     ],
+     "ask": [
+      "audio/09fa973a0cf007a3.mp3"
+     ],
+     "id": "nouns-34"
+    },
+    {
+     "img": "img/270b.webp",
+     "text": "hand",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/82d8ea218434e20f.mp3"
+     ],
+     "ask": [
+      "audio/82d8ea218434e20f.mp3"
+     ],
+     "id": "nouns-35"
+    },
+    {
+     "img": "img/1f603.webp",
+     "text": "head",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/ba59242b2a14bd4b.mp3"
+     ],
+     "ask": [
+      "audio/ba59242b2a14bd4b.mp3"
+     ],
+     "id": "nouns-36"
+    },
+    {
+     "img": "img/26f0.webp",
+     "text": "hill",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/f4515f3d001f6b59.mp3"
+     ],
+     "ask": [
+      "audio/f4515f3d001f6b59.mp3"
+     ],
+     "id": "nouns-37"
+    },
+    {
+     "img": "img/1f3e0.webp",
+     "text": "home",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/09aa8fce7309e7ce.mp3"
+     ],
+     "ask": [
+      "audio/09aa8fce7309e7ce.mp3"
+     ],
+     "id": "nouns-38"
+    },
+    {
+     "img": "img/1f434.webp",
+     "text": "horse",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/f0d659b75d62c133.mp3"
+     ],
+     "ask": [
+      "audio/f0d659b75d62c133.mp3"
+     ],
+     "id": "nouns-39"
+    },
+    {
+     "img": "img/1f3e1.webp",
+     "text": "house",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/9bcddecc9ee781bb.mp3"
+     ],
+     "ask": [
+      "audio/9bcddecc9ee781bb.mp3"
+     ],
+     "id": "nouns-40"
+    },
+    {
+     "img": "img/1f9b5.webp",
+     "text": "leg",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/f1dc18d2cfe8427a.mp3"
+     ],
+     "ask": [
+      "audio/f1dc18d2cfe8427a.mp3"
+     ],
+     "id": "nouns-41"
+    },
+    {
+     "img": "img/1f9d4.webp",
+     "text": "man",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/ec37af8025b4b2b0.mp3"
+     ],
+     "ask": [
+      "audio/ec37af8025b4b2b0.mp3"
+     ],
+     "id": "nouns-42"
+    },
+    {
+     "img": "img/1f95b.webp",
+     "text": "milk",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/08bf1c7aed13315f.mp3"
+     ],
+     "ask": [
+      "audio/08bf1c7aed13315f.mp3"
+     ],
+     "id": "nouns-43"
+    },
+    {
+     "img": "img/1f4b0.webp",
+     "text": "money",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/bff31008d471bdf9.mp3"
+     ],
+     "ask": [
+      "audio/bff31008d471bdf9.mp3"
+     ],
+     "id": "nouns-44"
+    },
+    {
+     "img": "img/1f305.webp",
+     "text": "morning",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/649eb14641f683eb.mp3"
+     ],
+     "ask": [
+      "audio/649eb14641f683eb.mp3"
+     ],
+     "id": "nouns-45"
+    },
+    {
+     "img": "img/1f469.webp",
+     "text": "mother",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/89a1504859938d79.mp3"
+     ],
+     "ask": [
+      "audio/89a1504859938d79.mp3"
+     ],
+     "id": "nouns-46"
+    },
+    {
+     "img": "img/1faba.webp",
+     "text": "nest",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/944331efca2d10c2.mp3"
+     ],
+     "ask": [
+      "audio/944331efca2d10c2.mp3"
+     ],
+     "id": "nouns-47"
+    },
+    {
+     "img": "img/1f303.webp",
+     "text": "night",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/13bf8788610fa15f.mp3"
+     ],
+     "ask": [
+      "audio/13bf8788610fa15f.mp3"
+     ],
+     "id": "nouns-48"
+    },
+    {
+     "img": "img/1f4c4.webp",
+     "text": "paper",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/6826777e2f8f4e7d.mp3"
+     ],
+     "ask": [
+      "audio/6826777e2f8f4e7d.mp3"
+     ],
+     "id": "nouns-49"
+    },
+    {
+     "img": "img/1f5bc.webp",
+     "text": "picture",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/b72b3ead945f3ca3.mp3"
+     ],
+     "ask": [
+      "audio/b72b3ead945f3ca3.mp3"
+     ],
+     "id": "nouns-50"
+    },
+    {
+     "img": "img/1f437.webp",
+     "text": "pig",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/dea16afcad9d93f5.mp3"
+     ],
+     "ask": [
+      "audio/dea16afcad9d93f5.mp3"
+     ],
+     "id": "nouns-51"
+    },
+    {
+     "img": "img/1f430.webp",
+     "text": "rabbit",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/8602d7134a79c106.mp3"
+     ],
+     "ask": [
+      "audio/8602d7134a79c106.mp3"
+     ],
+     "id": "nouns-52"
+    },
+    {
+     "img": "img/1f327.webp",
+     "text": "rain",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/23f3015d5422ec06.mp3"
+     ],
+     "ask": [
+      "audio/23f3015d5422ec06.mp3"
+     ],
+     "id": "nouns-53"
+    },
+    {
+     "img": "img/1f48d.webp",
+     "text": "ring",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/a38aaa0051e413e1.mp3"
+     ],
+     "ask": [
+      "audio/a38aaa0051e413e1.mp3"
+     ],
+     "id": "nouns-54"
+    },
+    {
+     "img": "img/1f3eb.webp",
+     "text": "school",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/b9fbf28239276fbd.mp3"
+     ],
+     "ask": [
+      "audio/b9fbf28239276fbd.mp3"
+     ],
+     "id": "nouns-55"
+    },
+    {
+     "img": "img/1f411.webp",
+     "text": "sheep",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/fa1f349c62b387ef.mp3"
+     ],
+     "ask": [
+      "audio/fa1f349c62b387ef.mp3"
+     ],
+     "id": "nouns-56"
+    },
+    {
+     "img": "img/1f45f.webp",
+     "text": "shoe",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/fd4bc71fa4e966f8.mp3"
+     ],
+     "ask": [
+      "audio/fd4bc71fa4e966f8.mp3"
+     ],
+     "id": "nouns-57"
+    },
+    {
+     "img": "img/1f467.webp",
+     "text": "sister",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/d690d76d0792fcbf.mp3"
+     ],
+     "ask": [
+      "audio/d690d76d0792fcbf.mp3"
+     ],
+     "id": "nouns-58"
+    },
+    {
+     "img": "img/2744.webp",
+     "text": "snow",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/37cda26e70579f4f.mp3"
+     ],
+     "ask": [
+      "audio/37cda26e70579f4f.mp3"
+     ],
+     "id": "nouns-59"
+    },
+    {
+     "img": "img/1f3b5.webp",
+     "text": "song",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/089cd9902cff9b59.mp3"
+     ],
+     "ask": [
+      "audio/089cd9902cff9b59.mp3"
+     ],
+     "id": "nouns-60"
+    },
+    {
+     "img": "img/2600.webp",
+     "text": "sun",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/9b2d6de4e267678c.mp3"
+     ],
+     "ask": [
+      "audio/9b2d6de4e267678c.mp3"
+     ],
+     "id": "nouns-61"
+    },
+    {
+     "text": "table",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/10a9f4b610b98fe7.mp3"
+     ],
+     "ask": [
+      "audio/10a9f4b610b98fe7.mp3"
+     ],
+     "id": "nouns-62"
+    },
+    {
+     "img": "img/1f9f8.webp",
+     "text": "toy",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/bd948d5fd767a416.mp3"
+     ],
+     "ask": [
+      "audio/bd948d5fd767a416.mp3"
+     ],
+     "id": "nouns-63"
+    },
+    {
+     "img": "img/1f333.webp",
+     "text": "tree",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/8ac6f85fa0c16ad9.mp3"
+     ],
+     "ask": [
+      "audio/8ac6f85fa0c16ad9.mp3"
+     ],
+     "id": "nouns-64"
+    },
+    {
+     "img": "img/1f4a7.webp",
+     "text": "water",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/c61170319e74a25a.mp3"
+     ],
+     "ask": [
+      "audio/c61170319e74a25a.mp3"
+     ],
+     "id": "nouns-65"
+    },
+    {
+     "img": "img/1fa9f.webp",
+     "text": "window",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "say": [
+      "audio/e1803505f8652bd8.mp3"
+     ],
+     "ask": [
+      "audio/e1803505f8652bd8.mp3"
+     ],
+     "id": "nouns-66"
+    }
+   ],
+   "icon": "img/1f5bc.webp"
+  },
+  {
+   "id": "hz-numbers",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Numbers",
+   "titleZh": "数字",
+   "items": [
+    {
+     "img": "img/0031-fe0f-20e3.webp",
+     "text": "一",
+     "sub": "yī",
+     "note": "一个  yí gè  ·  one",
+     "face": "text",
+     "say": [
+      "audio/4897115d191bf8a8.mp3",
+      "audio/2067eb4a2dcab585.mp3"
+     ],
+     "ask": [
+      "audio/4897115d191bf8a8.mp3"
+     ],
+     "id": "hz-numbers-0"
+    },
+    {
+     "img": "img/0032-fe0f-20e3.webp",
+     "text": "二",
+     "sub": "èr",
+     "note": "二月  èr yuè  ·  two",
+     "face": "text",
+     "say": [
+      "audio/2eb627aa01824f9d.mp3",
+      "audio/928e51abf4d4fa30.mp3"
+     ],
+     "ask": [
+      "audio/2eb627aa01824f9d.mp3"
+     ],
+     "id": "hz-numbers-1"
+    },
+    {
+     "img": "img/0033-fe0f-20e3.webp",
+     "text": "三",
+     "sub": "sān",
+     "note": "三岁  sān suì  ·  three",
+     "face": "text",
+     "say": [
+      "audio/ca88abe50447db09.mp3",
+      "audio/882a6a7daadf03f5.mp3"
+     ],
+     "ask": [
+      "audio/ca88abe50447db09.mp3"
+     ],
+     "id": "hz-numbers-2"
+    },
+    {
+     "img": "img/0034-fe0f-20e3.webp",
+     "text": "四",
+     "sub": "sì",
+     "note": "四个  sì gè  ·  four",
+     "face": "text",
+     "say": [
+      "audio/a7aeaf5b9474ebd1.mp3",
+      "audio/61115245970aa821.mp3"
+     ],
+     "ask": [
+      "audio/a7aeaf5b9474ebd1.mp3"
+     ],
+     "id": "hz-numbers-3"
+    },
+    {
+     "img": "img/0035-fe0f-20e3.webp",
+     "text": "五",
+     "sub": "wǔ",
+     "note": "五个  wǔ gè  ·  five",
+     "face": "text",
+     "say": [
+      "audio/68370da2735db5b0.mp3",
+      "audio/c51f22050567bf65.mp3"
+     ],
+     "ask": [
+      "audio/68370da2735db5b0.mp3"
+     ],
+     "id": "hz-numbers-4"
+    },
+    {
+     "img": "img/0036-fe0f-20e3.webp",
+     "text": "六",
+     "sub": "liù",
+     "note": "六个  liù gè  ·  six",
+     "face": "text",
+     "say": [
+      "audio/56929c28b216ae7b.mp3",
+      "audio/83cdd719a0b9cee5.mp3"
+     ],
+     "ask": [
+      "audio/56929c28b216ae7b.mp3"
+     ],
+     "id": "hz-numbers-5"
+    },
+    {
+     "img": "img/0037-fe0f-20e3.webp",
+     "text": "七",
+     "sub": "qī",
+     "note": "七个  qī gè  ·  seven",
+     "face": "text",
+     "say": [
+      "audio/11a6709ce535aede.mp3",
+      "audio/395802cca19d8d68.mp3"
+     ],
+     "ask": [
+      "audio/11a6709ce535aede.mp3"
+     ],
+     "id": "hz-numbers-6"
+    },
+    {
+     "img": "img/0038-fe0f-20e3.webp",
+     "text": "八",
+     "sub": "bā",
+     "note": "八个  bā gè  ·  eight",
+     "face": "text",
+     "say": [
+      "audio/8a8aff11745527c4.mp3",
+      "audio/93411a1ff8e94a8c.mp3"
+     ],
+     "ask": [
+      "audio/8a8aff11745527c4.mp3"
+     ],
+     "id": "hz-numbers-7"
+    },
+    {
+     "img": "img/0039-fe0f-20e3.webp",
+     "text": "九",
+     "sub": "jiǔ",
+     "note": "九个  jiǔ gè  ·  nine",
+     "face": "text",
+     "say": [
+      "audio/63cf294527de4ef4.mp3",
+      "audio/dc9e1b61131ec7b3.mp3"
+     ],
+     "ask": [
+      "audio/63cf294527de4ef4.mp3"
+     ],
+     "id": "hz-numbers-8"
+    },
+    {
+     "img": "img/1f51f.webp",
+     "text": "十",
+     "sub": "shí",
+     "note": "十个  shí gè  ·  ten",
+     "face": "text",
+     "say": [
+      "audio/ebaa0b4a00c141bb.mp3",
+      "audio/7010c2cf6148d328.mp3"
+     ],
+     "ask": [
+      "audio/ebaa0b4a00c141bb.mp3"
+     ],
+     "id": "hz-numbers-9"
+    },
+    {
+     "img": "img/1f4af.webp",
+     "text": "百",
+     "sub": "bǎi",
+     "note": "一百  yì bǎi  ·  hundred",
+     "face": "text",
+     "say": [
+      "audio/8de2e40fd80870d6.mp3",
+      "audio/b1eb7626d8c52fa4.mp3"
+     ],
+     "ask": [
+      "audio/8de2e40fd80870d6.mp3"
+     ],
+     "id": "hz-numbers-10"
+    },
+    {
+     "text": "千",
+     "sub": "qiān",
+     "note": "一千  yì qiān  ·  thousand",
+     "face": "text",
+     "say": [
+      "audio/82f8325b56d37890.mp3",
+      "audio/956a16ac9d343ca9.mp3"
+     ],
+     "ask": [
+      "audio/82f8325b56d37890.mp3"
+     ],
+     "id": "hz-numbers-11"
+    }
+   ],
+   "iconText": "一二三"
+  },
+  {
+   "id": "hz-nature",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Nature",
+   "titleZh": "自然",
+   "items": [
+    {
+     "img": "img/2600.webp",
+     "text": "日",
+     "sub": "rì",
+     "note": "日出  rì chū  ·  sun",
+     "face": "text",
+     "say": [
+      "audio/b513ead59c2e2dbd.mp3",
+      "audio/9b2d6de4e267678c.mp3"
+     ],
+     "ask": [
+      "audio/b513ead59c2e2dbd.mp3"
+     ],
+     "id": "hz-nature-0"
+    },
+    {
+     "img": "img/1f319.webp",
+     "text": "月",
+     "sub": "yuè",
+     "note": "月亮  yuè liang  ·  moon",
+     "face": "text",
+     "say": [
+      "audio/e233a445974d2c91.mp3",
+      "audio/118acd165cc2c230.mp3"
+     ],
+     "ask": [
+      "audio/e233a445974d2c91.mp3"
+     ],
+     "id": "hz-nature-1"
+    },
+    {
+     "img": "img/2b50.webp",
+     "text": "星",
+     "sub": "xīng",
+     "note": "星星  xīng xing  ·  star",
+     "face": "text",
+     "say": [
+      "audio/88656ac9f2e058ab.mp3",
+      "audio/e23bfe80bb1c9761.mp3"
+     ],
+     "ask": [
+      "audio/88656ac9f2e058ab.mp3"
+     ],
+     "id": "hz-nature-2"
+    },
+    {
+     "img": "img/1f324.webp",
+     "text": "天",
+     "sub": "tiān",
+     "note": "天空  tiān kōng  ·  sky",
+     "face": "text",
+     "say": [
+      "audio/9b608b6987921230.mp3",
+      "audio/81f1bc202a19472d.mp3"
+     ],
+     "ask": [
+      "audio/9b608b6987921230.mp3"
+     ],
+     "id": "hz-nature-3"
+    },
+    {
+     "img": "img/1f30d.webp",
+     "text": "地",
+     "sub": "dì",
+     "note": "地球  dì qiú  ·  earth",
+     "face": "text",
+     "say": [
+      "audio/50521e807200d4c9.mp3",
+      "audio/e1b767a57586c9a8.mp3"
+     ],
+     "ask": [
+      "audio/50521e807200d4c9.mp3"
+     ],
+     "id": "hz-nature-4"
+    },
+    {
+     "img": "img/2601.webp",
+     "text": "云",
+     "sub": "yún",
+     "note": "白云  bái yún  ·  cloud",
+     "face": "text",
+     "say": [
+      "audio/336618415df539a4.mp3",
+      "audio/3b92e938c989f194.mp3"
+     ],
+     "ask": [
+      "audio/336618415df539a4.mp3"
+     ],
+     "id": "hz-nature-5"
+    },
+    {
+     "img": "img/1f327.webp",
+     "text": "雨",
+     "sub": "yǔ",
+     "note": "下雨  xià yǔ  ·  rain",
+     "face": "text",
+     "say": [
+      "audio/f7de61bb789eaa3f.mp3",
+      "audio/23f3015d5422ec06.mp3"
+     ],
+     "ask": [
+      "audio/f7de61bb789eaa3f.mp3"
+     ],
+     "id": "hz-nature-6"
+    },
+    {
+     "img": "img/2744.webp",
+     "text": "雪",
+     "sub": "xuě",
+     "note": "雪花  xuě huā  ·  snow",
+     "face": "text",
+     "say": [
+      "audio/8380701a6e45c9e8.mp3",
+      "audio/37cda26e70579f4f.mp3"
+     ],
+     "ask": [
+      "audio/8380701a6e45c9e8.mp3"
+     ],
+     "id": "hz-nature-7"
+    },
+    {
+     "img": "img/1f32c.webp",
+     "text": "风",
+     "sub": "fēng",
+     "note": "大风  dà fēng  ·  wind",
+     "face": "text",
+     "say": [
+      "audio/a03494c9577f8cad.mp3",
+      "audio/61d547360c76e941.mp3"
+     ],
+     "ask": [
+      "audio/a03494c9577f8cad.mp3"
+     ],
+     "id": "hz-nature-8"
+    },
+    {
+     "img": "img/26f0.webp",
+     "text": "山",
+     "sub": "shān",
+     "note": "大山  dà shān  ·  mountain",
+     "face": "text",
+     "say": [
+      "audio/30dfcb309d26055a.mp3",
+      "audio/70d26624feef7766.mp3"
+     ],
+     "ask": [
+      "audio/30dfcb309d26055a.mp3"
+     ],
+     "id": "hz-nature-9"
+    },
+    {
+     "img": "img/1faa8.webp",
+     "text": "石",
+     "sub": "shí",
+     "note": "石头  shí tou  ·  stone",
+     "face": "text",
+     "say": [
+      "audio/03d139169cf445ef.mp3",
+      "audio/d27328ca80f6ff46.mp3"
+     ],
+     "ask": [
+      "audio/03d139169cf445ef.mp3"
+     ],
+     "id": "hz-nature-10"
+    },
+    {
+     "img": "img/1f4a7.webp",
+     "text": "水",
+     "sub": "shuǐ",
+     "note": "喝水  hē shuǐ  ·  water",
+     "face": "text",
+     "say": [
+      "audio/4b2ce61241829e0b.mp3",
+      "audio/c61170319e74a25a.mp3"
+     ],
+     "ask": [
+      "audio/4b2ce61241829e0b.mp3"
+     ],
+     "id": "hz-nature-11"
+    },
+    {
+     "img": "img/1f525.webp",
+     "text": "火",
+     "sub": "huǒ",
+     "note": "大火  dà huǒ  ·  fire",
+     "face": "text",
+     "say": [
+      "audio/044d371434c032a2.mp3",
+      "audio/f65b1d23e96cf8a6.mp3"
+     ],
+     "ask": [
+      "audio/044d371434c032a2.mp3"
+     ],
+     "id": "hz-nature-12"
+    },
+    {
+     "img": "img/1f7eb.webp",
+     "text": "土",
+     "sub": "tǔ",
+     "note": "泥土  ní tǔ  ·  soil",
+     "face": "text",
+     "say": [
+      "audio/093ef3d76ec1365e.mp3",
+      "audio/280d1b7c91b369b0.mp3"
+     ],
+     "ask": [
+      "audio/093ef3d76ec1365e.mp3"
+     ],
+     "id": "hz-nature-13"
+    },
+    {
+     "img": "img/1fab5.webp",
+     "text": "木",
+     "sub": "mù",
+     "note": "木头  mù tou  ·  wood",
+     "face": "text",
+     "say": [
+      "audio/fbb995941633f5a6.mp3",
+      "audio/c2de34e1a40bca6b.mp3"
+     ],
+     "ask": [
+      "audio/fbb995941633f5a6.mp3"
+     ],
+     "id": "hz-nature-14"
+    },
+    {
+     "img": "img/1f33e.webp",
+     "text": "田",
+     "sub": "tián",
+     "note": "田地  tián dì  ·  field",
+     "face": "text",
+     "say": [
+      "audio/39eaa92777c6999f.mp3",
+      "audio/ce1916ff4c94ba7a.mp3"
+     ],
+     "ask": [
+      "audio/39eaa92777c6999f.mp3"
+     ],
+     "id": "hz-nature-15"
+    },
+    {
+     "img": "img/1f3de.webp",
+     "text": "河",
+     "sub": "hé",
+     "note": "小河  xiǎo hé  ·  river",
+     "face": "text",
+     "say": [
+      "audio/a3ee6a5b7743b26c.mp3",
+      "audio/87b9ccf30216ff49.mp3"
+     ],
+     "ask": [
+      "audio/a3ee6a5b7743b26c.mp3"
+     ],
+     "id": "hz-nature-16"
+    },
+    {
+     "img": "img/1f338.webp",
+     "text": "花",
+     "sub": "huā",
+     "note": "花朵  huā duǒ  ·  flower",
+     "face": "text",
+     "say": [
+      "audio/217227123355473a.mp3",
+      "audio/3db482782a4594cb.mp3"
+     ],
+     "ask": [
+      "audio/217227123355473a.mp3"
+     ],
+     "id": "hz-nature-17"
+    },
+    {
+     "img": "img/1f331.webp",
+     "text": "草",
+     "sub": "cǎo",
+     "note": "小草  xiǎo cǎo  ·  grass",
+     "face": "text",
+     "say": [
+      "audio/03978f1fa6dc0c32.mp3",
+      "audio/09fa973a0cf007a3.mp3"
+     ],
+     "ask": [
+      "audio/03978f1fa6dc0c32.mp3"
+     ],
+     "id": "hz-nature-18"
+    },
+    {
+     "img": "img/1f333.webp",
+     "text": "树",
+     "sub": "shù",
+     "note": "大树  dà shù  ·  tree",
+     "face": "text",
+     "say": [
+      "audio/09d8e9f60fb14239.mp3",
+      "audio/8ac6f85fa0c16ad9.mp3"
+     ],
+     "ask": [
+      "audio/09d8e9f60fb14239.mp3"
+     ],
+     "id": "hz-nature-19"
+    },
+    {
+     "img": "img/1f343.webp",
+     "text": "叶",
+     "sub": "yè",
+     "note": "树叶  shù yè  ·  leaf",
+     "face": "text",
+     "say": [
+      "audio/0bf84aff475be3de.mp3",
+      "audio/0443c22a6678c1b2.mp3"
+     ],
+     "ask": [
+      "audio/0bf84aff475be3de.mp3"
+     ],
+     "id": "hz-nature-20"
+    },
+    {
+     "img": "img/1f332.webp",
+     "text": "林",
+     "sub": "lín",
+     "note": "树林  shù lín  ·  woods",
+     "face": "text",
+     "say": [
+      "audio/bb7a466370928199.mp3",
+      "audio/f393ca3f2505997d.mp3"
+     ],
+     "ask": [
+      "audio/bb7a466370928199.mp3"
+     ],
+     "id": "hz-nature-21"
+    },
+    {
+     "img": "img/2728.webp",
+     "text": "光",
+     "sub": "guāng",
+     "note": "阳光  yáng guāng  ·  light",
+     "face": "text",
+     "say": [
+      "audio/c2f942528ab7d232.mp3",
+      "audio/efad44f3cf3164a9.mp3"
+     ],
+     "ask": [
+      "audio/c2f942528ab7d232.mp3"
+     ],
+     "id": "hz-nature-22"
+    },
+    {
+     "img": "img/26a1.webp",
+     "text": "电",
+     "sub": "diàn",
+     "note": "电视  diàn shì  ·  electricity",
+     "face": "text",
+     "say": [
+      "audio/be1bac90c16dc1af.mp3",
+      "audio/a1a2d46026602bcd.mp3"
+     ],
+     "ask": [
+      "audio/be1bac90c16dc1af.mp3"
+     ],
+     "id": "hz-nature-23"
+    }
+   ],
+   "iconText": "日月山"
+  },
+  {
+   "id": "hz-body",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Body",
+   "titleZh": "身体",
+   "items": [
+    {
+     "img": "img/1f9d1.webp",
+     "text": "人",
+     "sub": "rén",
+     "note": "大人  dà rén  ·  person",
+     "face": "text",
+     "say": [
+      "audio/b26ef2186de1926a.mp3",
+      "audio/55a837ea5ae86292.mp3"
+     ],
+     "ask": [
+      "audio/b26ef2186de1926a.mp3"
+     ],
+     "id": "hz-body-0"
+    },
+    {
+     "img": "img/1f444.webp",
+     "text": "口",
+     "sub": "kǒu",
+     "note": "口水  kǒu shuǐ  ·  mouth",
+     "face": "text",
+     "say": [
+      "audio/4bc685cbaaa2d963.mp3",
+      "audio/1539adeba4ee1ebb.mp3"
+     ],
+     "ask": [
+      "audio/4bc685cbaaa2d963.mp3"
+     ],
+     "id": "hz-body-1"
+    },
+    {
+     "img": "img/270b.webp",
+     "text": "手",
+     "sub": "shǒu",
+     "note": "小手  xiǎo shǒu  ·  hand",
+     "face": "text",
+     "say": [
+      "audio/fcbe4bfcae060f6d.mp3",
+      "audio/82d8ea218434e20f.mp3"
+     ],
+     "ask": [
+      "audio/fcbe4bfcae060f6d.mp3"
+     ],
+     "id": "hz-body-2"
+    },
+    {
+     "img": "img/1f9b6.webp",
+     "text": "足",
+     "sub": "zú",
+     "note": "足球  zú qiú  ·  foot",
+     "face": "text",
+     "say": [
+      "audio/0ff16422f0cdf9fe.mp3",
+      "audio/c14c6f79392c2e66.mp3"
+     ],
+     "ask": [
+      "audio/0ff16422f0cdf9fe.mp3"
+     ],
+     "id": "hz-body-3"
+    },
+    {
+     "img": "img/1f441.webp",
+     "text": "目",
+     "sub": "mù",
+     "note": "目光  mù guāng  ·  eye",
+     "face": "text",
+     "say": [
+      "audio/2a09e16c762e5420.mp3",
+      "audio/03853b90c4788a2d.mp3"
+     ],
+     "ask": [
+      "audio/2a09e16c762e5420.mp3"
+     ],
+     "id": "hz-body-4"
+    },
+    {
+     "img": "img/1f442.webp",
+     "text": "耳",
+     "sub": "ěr",
+     "note": "耳朵  ěr duo  ·  ear",
+     "face": "text",
+     "say": [
+      "audio/9e8b37f2961d887e.mp3",
+      "audio/6239fc49e58abc17.mp3"
+     ],
+     "ask": [
+      "audio/9e8b37f2961d887e.mp3"
+     ],
+     "id": "hz-body-5"
+    },
+    {
+     "img": "img/1f603.webp",
+     "text": "头",
+     "sub": "tóu",
+     "note": "头发  tóu fa  ·  head",
+     "face": "text",
+     "say": [
+      "audio/b3cb89879ef51f69.mp3",
+      "audio/ba59242b2a14bd4b.mp3"
+     ],
+     "ask": [
+      "audio/b3cb89879ef51f69.mp3"
+     ],
+     "id": "hz-body-6"
+    },
+    {
+     "img": "img/2764.webp",
+     "text": "心",
+     "sub": "xīn",
+     "note": "开心  kāi xīn  ·  heart",
+     "face": "text",
+     "say": [
+      "audio/ad9ef486fd796048.mp3",
+      "audio/8bab3cdf125b9829.mp3"
+     ],
+     "ask": [
+      "audio/ad9ef486fd796048.mp3"
+     ],
+     "id": "hz-body-7"
+    },
+    {
+     "img": "img/1f9b7.webp",
+     "text": "牙",
+     "sub": "yá",
+     "note": "牙齿  yá chǐ  ·  tooth",
+     "face": "text",
+     "say": [
+      "audio/fff02f8733aab9fd.mp3",
+      "audio/14709baa47149974.mp3"
+     ],
+     "ask": [
+      "audio/fff02f8733aab9fd.mp3"
+     ],
+     "id": "hz-body-8"
+    },
+    {
+     "img": "img/1f445.webp",
+     "text": "舌",
+     "sub": "shé",
+     "note": "舌头  shé tou  ·  tongue",
+     "face": "text",
+     "say": [
+      "audio/a8e2cc2ad7898f9a.mp3",
+      "audio/a0180f374441c86a.mp3"
+     ],
+     "ask": [
+      "audio/a8e2cc2ad7898f9a.mp3"
+     ],
+     "id": "hz-body-9"
+    },
+    {
+     "img": "img/1f443.webp",
+     "text": "鼻",
+     "sub": "bí",
+     "note": "鼻子  bí zi  ·  nose",
+     "face": "text",
+     "say": [
+      "audio/92efd9d08e3139be.mp3",
+      "audio/a7d2f41768846226.mp3"
+     ],
+     "ask": [
+      "audio/92efd9d08e3139be.mp3"
+     ],
+     "id": "hz-body-10"
+    },
+    {
+     "img": "img/1fab6.webp",
+     "text": "毛",
+     "sub": "máo",
+     "note": "羽毛  yǔ máo  ·  hair, fur",
+     "face": "text",
+     "say": [
+      "audio/32e81070f215a943.mp3",
+      "audio/ba9d0870f8d280f8.mp3"
+     ],
+     "ask": [
+      "audio/32e81070f215a943.mp3"
+     ],
+     "id": "hz-body-11"
+    },
+    {
+     "img": "img/1f9cd.webp",
+     "text": "身",
+     "sub": "shēn",
+     "note": "身体  shēn tǐ  ·  body",
+     "face": "text",
+     "say": [
+      "audio/fa28694c6d28e913.mp3",
+      "audio/5a2ba878bbb7275c.mp3"
+     ],
+     "ask": [
+      "audio/fa28694c6d28e913.mp3"
+     ],
+     "id": "hz-body-12"
+    },
+    {
+     "img": "img/1f463.webp",
+     "text": "脚",
+     "sub": "jiǎo",
+     "note": "小脚  xiǎo jiǎo  ·  foot",
+     "face": "text",
+     "say": [
+      "audio/8b8cf9a95ae17ba4.mp3",
+      "audio/c14c6f79392c2e66.mp3"
+     ],
+     "ask": [
+      "audio/8b8cf9a95ae17ba4.mp3"
+     ],
+     "id": "hz-body-13"
+    },
+    {
+     "img": "img/1f440.webp",
+     "text": "眼",
+     "sub": "yǎn",
+     "note": "眼睛  yǎn jing  ·  eye",
+     "face": "text",
+     "say": [
+      "audio/55d4982e390dfbfe.mp3",
+      "audio/03853b90c4788a2d.mp3"
+     ],
+     "ask": [
+      "audio/55d4982e390dfbfe.mp3"
+     ],
+     "id": "hz-body-14"
+    },
+    {
+     "img": "img/1f60a.webp",
+     "text": "脸",
+     "sub": "liǎn",
+     "note": "笑脸  xiào liǎn  ·  face",
+     "face": "text",
+     "say": [
+      "audio/144302db11f18585.mp3",
+      "audio/cc8fc14e93399c39.mp3"
+     ],
+     "ask": [
+      "audio/144302db11f18585.mp3"
+     ],
+     "id": "hz-body-15"
+    }
+   ],
+   "iconText": "人口手"
+  },
+  {
+   "id": "hz-family",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Family",
+   "titleZh": "家人",
+   "items": [
+    {
+     "img": "img/1f468.webp",
+     "text": "爸",
+     "sub": "bà",
+     "note": "爸爸  bà ba  ·  dad",
+     "face": "text",
+     "say": [
+      "audio/012a51c221895e8a.mp3",
+      "audio/8f3dfb205a35a72e.mp3"
+     ],
+     "ask": [
+      "audio/012a51c221895e8a.mp3"
+     ],
+     "id": "hz-family-0"
+    },
+    {
+     "img": "img/1f469.webp",
+     "text": "妈",
+     "sub": "mā",
+     "note": "妈妈  mā ma  ·  mom",
+     "face": "text",
+     "say": [
+      "audio/85ac2dc3c0b422d5.mp3",
+      "audio/77b8775a7dc74196.mp3"
+     ],
+     "ask": [
+      "audio/85ac2dc3c0b422d5.mp3"
+     ],
+     "id": "hz-family-1"
+    },
+    {
+     "img": "img/1f474.webp",
+     "text": "爷",
+     "sub": "yé",
+     "note": "爷爷  yé ye  ·  grandpa",
+     "face": "text",
+     "say": [
+      "audio/7ca341cb17ce7a40.mp3",
+      "audio/9266f5768034db34.mp3"
+     ],
+     "ask": [
+      "audio/7ca341cb17ce7a40.mp3"
+     ],
+     "id": "hz-family-2"
+    },
+    {
+     "img": "img/1f475.webp",
+     "text": "奶",
+     "sub": "nǎi",
+     "note": "奶奶  nǎi nai  ·  grandma",
+     "face": "text",
+     "say": [
+      "audio/55cadeeb6b129a08.mp3",
+      "audio/0fbfba982d6d16e1.mp3"
+     ],
+     "ask": [
+      "audio/55cadeeb6b129a08.mp3"
+     ],
+     "id": "hz-family-3"
+    },
+    {
+     "img": "img/1f466.webp",
+     "text": "哥",
+     "sub": "gē",
+     "note": "哥哥  gē ge  ·  big brother",
+     "face": "text",
+     "say": [
+      "audio/7e8dc18c48272f28.mp3",
+      "audio/f665f236c15cc229.mp3"
+     ],
+     "ask": [
+      "audio/7e8dc18c48272f28.mp3"
+     ],
+     "id": "hz-family-4"
+    },
+    {
+     "img": "img/1f471-200d-2640-fe0f.webp",
+     "text": "姐",
+     "sub": "jiě",
+     "note": "姐姐  jiě jie  ·  big sister",
+     "face": "text",
+     "say": [
+      "audio/2c78ca303f899845.mp3",
+      "audio/dc9047d924ac920b.mp3"
+     ],
+     "ask": [
+      "audio/2c78ca303f899845.mp3"
+     ],
+     "id": "hz-family-5"
+    },
+    {
+     "img": "img/1f9d2.webp",
+     "text": "弟",
+     "sub": "dì",
+     "note": "弟弟  dì di  ·  little brother",
+     "face": "text",
+     "say": [
+      "audio/cb8d0e218e09e523.mp3",
+      "audio/dcefe7b56e760e10.mp3"
+     ],
+     "ask": [
+      "audio/cb8d0e218e09e523.mp3"
+     ],
+     "id": "hz-family-6"
+    },
+    {
+     "img": "img/1f467.webp",
+     "text": "妹",
+     "sub": "mèi",
+     "note": "妹妹  mèi mei  ·  little sister",
+     "face": "text",
+     "say": [
+      "audio/2d5f295bcafbedba.mp3",
+      "audio/d7bcc36efc3c1663.mp3"
+     ],
+     "ask": [
+      "audio/2d5f295bcafbedba.mp3"
+     ],
+     "id": "hz-family-7"
+    },
+    {
+     "img": "img/1f64b.webp",
+     "text": "我",
+     "sub": "wǒ",
+     "note": "我们  wǒ men  ·  I, me",
+     "face": "text",
+     "say": [
+      "audio/135236b5a3b0e0bd.mp3",
+      "audio/9e2cab85b7d09034.mp3"
+     ],
+     "ask": [
+      "audio/135236b5a3b0e0bd.mp3"
+     ],
+     "id": "hz-family-8"
+    },
+    {
+     "img": "img/1faf5.webp",
+     "text": "你",
+     "sub": "nǐ",
+     "note": "你好  nǐ hǎo  ·  you",
+     "face": "text",
+     "say": [
+      "audio/182202ef86a40ea0.mp3",
+      "audio/3d2b22de26518cdc.mp3"
+     ],
+     "ask": [
+      "audio/182202ef86a40ea0.mp3"
+     ],
+     "id": "hz-family-9"
+    },
+    {
+     "img": "img/1f9d4.webp",
+     "text": "他",
+     "sub": "tā",
+     "note": "他们  tā men  ·  he",
+     "face": "text",
+     "say": [
+      "audio/46ff3f2d80662d87.mp3",
+      "audio/73851c7df7b18ae1.mp3"
+     ],
+     "ask": [
+      "audio/46ff3f2d80662d87.mp3"
+     ],
+     "id": "hz-family-10"
+    },
+    {
+     "img": "img/1f469-200d-1f9b0.webp",
+     "text": "她",
+     "sub": "tā",
+     "note": "她们  tā men  ·  she",
+     "face": "text",
+     "say": [
+      "audio/053b8f4c05912671.mp3",
+      "audio/ca248fdcc2cc469e.mp3"
+     ],
+     "ask": [
+      "audio/053b8f4c05912671.mp3"
+     ],
+     "id": "hz-family-11"
+    },
+    {
+     "img": "img/1f468-200d-1f469-200d-1f467-200d-1f466.webp",
+     "text": "们",
+     "sub": "men",
+     "note": "我们  wǒ men  ·  (more than one)",
+     "face": "text",
+     "say": [
+      "audio/5f410ae02d0ab9da.mp3"
+     ],
+     "ask": [
+      "audio/5f410ae02d0ab9da.mp3"
+     ],
+     "id": "hz-family-12"
+    },
+    {
+     "img": "img/1f3e0.webp",
+     "text": "家",
+     "sub": "jiā",
+     "note": "回家  huí jiā  ·  home",
+     "face": "text",
+     "say": [
+      "audio/510101ee0fc8ceae.mp3",
+      "audio/09aa8fce7309e7ce.mp3"
+     ],
+     "ask": [
+      "audio/510101ee0fc8ceae.mp3"
+     ],
+     "id": "hz-family-13"
+    },
+    {
+     "img": "img/1f6b9.webp",
+     "text": "男",
+     "sub": "nán",
+     "note": "男孩  nán hái  ·  boy",
+     "face": "text",
+     "say": [
+      "audio/dd3be1ed6b6e5c10.mp3",
+      "audio/5527a2b2211334eb.mp3"
+     ],
+     "ask": [
+      "audio/dd3be1ed6b6e5c10.mp3"
+     ],
+     "id": "hz-family-14"
+    },
+    {
+     "img": "img/1f6ba.webp",
+     "text": "女",
+     "sub": "nǚ",
+     "note": "女孩  nǚ hái  ·  girl",
+     "face": "text",
+     "say": [
+      "audio/cf1b312d5b0de9fc.mp3",
+      "audio/5d84cbf0f7ba89ee.mp3"
+     ],
+     "ask": [
+      "audio/cf1b312d5b0de9fc.mp3"
+     ],
+     "id": "hz-family-15"
+    }
+   ],
+   "iconText": "爸妈我"
+  },
+  {
+   "id": "hz-animals",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Animals",
+   "titleZh": "动物",
+   "items": [
+    {
+     "img": "img/1f42e.webp",
+     "text": "牛",
+     "sub": "niú",
+     "note": "奶牛  nǎi niú  ·  cow",
+     "face": "text",
+     "say": [
+      "audio/7e60edcffdd1a8ac.mp3",
+      "audio/56230c7f80bd9f80.mp3"
+     ],
+     "ask": [
+      "audio/7e60edcffdd1a8ac.mp3"
+     ],
+     "id": "hz-animals-0"
+    },
+    {
+     "img": "img/1f411.webp",
+     "text": "羊",
+     "sub": "yáng",
+     "note": "小羊  xiǎo yáng  ·  sheep",
+     "face": "text",
+     "say": [
+      "audio/2c7e367df9c2eb99.mp3",
+      "audio/fa1f349c62b387ef.mp3"
+     ],
+     "ask": [
+      "audio/2c7e367df9c2eb99.mp3"
+     ],
+     "id": "hz-animals-1"
+    },
+    {
+     "img": "img/1f434.webp",
+     "text": "马",
+     "sub": "mǎ",
+     "note": "小马  xiǎo mǎ  ·  horse",
+     "face": "text",
+     "say": [
+      "audio/ba9da1feb7294bcf.mp3",
+      "audio/f0d659b75d62c133.mp3"
+     ],
+     "ask": [
+      "audio/ba9da1feb7294bcf.mp3"
+     ],
+     "id": "hz-animals-2"
+    },
+    {
+     "img": "img/1f426.webp",
+     "text": "鸟",
+     "sub": "niǎo",
+     "note": "小鸟  xiǎo niǎo  ·  bird",
+     "face": "text",
+     "say": [
+      "audio/01dff80bab80c434.mp3",
+      "audio/b83d7fafbd607e4c.mp3"
+     ],
+     "ask": [
+      "audio/01dff80bab80c434.mp3"
+     ],
+     "id": "hz-animals-3"
+    },
+    {
+     "img": "img/1f41f.webp",
+     "text": "鱼",
+     "sub": "yú",
+     "note": "小鱼  xiǎo yú  ·  fish",
+     "face": "text",
+     "say": [
+      "audio/b70fabae0fdbea4d.mp3",
+      "audio/6651dbe44f36e45d.mp3"
+     ],
+     "ask": [
+      "audio/b70fabae0fdbea4d.mp3"
+     ],
+     "id": "hz-animals-4"
+    },
+    {
+     "img": "img/1f41b.webp",
+     "text": "虫",
+     "sub": "chóng",
+     "note": "虫子  chóng zi  ·  bug",
+     "face": "text",
+     "say": [
+      "audio/876c805a07fe7316.mp3",
+      "audio/c04afb0c6430e9bc.mp3"
+     ],
+     "ask": [
+      "audio/876c805a07fe7316.mp3"
+     ],
+     "id": "hz-animals-5"
+    },
+    {
+     "img": "img/1f431.webp",
+     "text": "猫",
+     "sub": "māo",
+     "note": "小猫  xiǎo māo  ·  cat",
+     "face": "text",
+     "say": [
+      "audio/976878378efdd7d6.mp3",
+      "audio/595ece084ebe8d66.mp3"
+     ],
+     "ask": [
+      "audio/976878378efdd7d6.mp3"
+     ],
+     "id": "hz-animals-6"
+    },
+    {
+     "img": "img/1f436.webp",
+     "text": "狗",
+     "sub": "gǒu",
+     "note": "小狗  xiǎo gǒu  ·  dog",
+     "face": "text",
+     "say": [
+      "audio/d8c11afc099c87eb.mp3",
+      "audio/cfaa8ae60dfbe7da.mp3"
+     ],
+     "ask": [
+      "audio/d8c11afc099c87eb.mp3"
+     ],
+     "id": "hz-animals-7"
+    },
+    {
+     "img": "img/1f414.webp",
+     "text": "鸡",
+     "sub": "jī",
+     "note": "小鸡  xiǎo jī  ·  chicken",
+     "face": "text",
+     "say": [
+      "audio/0927cbbb28f87aff.mp3",
+      "audio/693c980c480ebd5c.mp3"
+     ],
+     "ask": [
+      "audio/0927cbbb28f87aff.mp3"
+     ],
+     "id": "hz-animals-8"
+    },
+    {
+     "img": "img/1f986.webp",
+     "text": "鸭",
+     "sub": "yā",
+     "note": "小鸭  xiǎo yā  ·  duck",
+     "face": "text",
+     "say": [
+      "audio/cc5700ec265542fd.mp3",
+      "audio/108f7d4293623167.mp3"
+     ],
+     "ask": [
+      "audio/cc5700ec265542fd.mp3"
+     ],
+     "id": "hz-animals-9"
+    },
+    {
+     "img": "img/1f437.webp",
+     "text": "猪",
+     "sub": "zhū",
+     "note": "小猪  xiǎo zhū  ·  pig",
+     "face": "text",
+     "say": [
+      "audio/4b5a5e6526b5d46c.mp3",
+      "audio/dea16afcad9d93f5.mp3"
+     ],
+     "ask": [
+      "audio/4b5a5e6526b5d46c.mp3"
+     ],
+     "id": "hz-animals-10"
+    },
+    {
+     "img": "img/1f430.webp",
+     "text": "兔",
+     "sub": "tù",
+     "note": "兔子  tù zi  ·  rabbit",
+     "face": "text",
+     "say": [
+      "audio/e8a66c73ae20e46b.mp3",
+      "audio/8602d7134a79c106.mp3"
+     ],
+     "ask": [
+      "audio/e8a66c73ae20e46b.mp3"
+     ],
+     "id": "hz-animals-11"
+    },
+    {
+     "img": "img/1f409.webp",
+     "text": "龙",
+     "sub": "lóng",
+     "note": "龙舟  lóng zhōu  ·  dragon",
+     "face": "text",
+     "say": [
+      "audio/fae103ceb2e82872.mp3",
+      "audio/fd72b8d662d2a9bb.mp3"
+     ],
+     "ask": [
+      "audio/fae103ceb2e82872.mp3"
+     ],
+     "id": "hz-animals-12"
+    },
+    {
+     "img": "img/1f42f.webp",
+     "text": "虎",
+     "sub": "hǔ",
+     "note": "老虎  lǎo hǔ  ·  tiger",
+     "face": "text",
+     "say": [
+      "audio/170275e533e11564.mp3",
+      "audio/b9e0ca51503d5a2b.mp3"
+     ],
+     "ask": [
+      "audio/170275e533e11564.mp3"
+     ],
+     "id": "hz-animals-13"
+    },
+    {
+     "img": "img/1f418.webp",
+     "text": "象",
+     "sub": "xiàng",
+     "note": "大象  dà xiàng  ·  elephant",
+     "face": "text",
+     "say": [
+      "audio/94be02036c5f3ed8.mp3",
+      "audio/013f082d171e3f20.mp3"
+     ],
+     "ask": [
+      "audio/94be02036c5f3ed8.mp3"
+     ],
+     "id": "hz-animals-14"
+    },
+    {
+     "img": "img/1f435.webp",
+     "text": "猴",
+     "sub": "hóu",
+     "note": "猴子  hóu zi  ·  monkey",
+     "face": "text",
+     "say": [
+      "audio/02240d73e22ee0d5.mp3",
+      "audio/959b926ad33a3a60.mp3"
+     ],
+     "ask": [
+      "audio/02240d73e22ee0d5.mp3"
+     ],
+     "id": "hz-animals-15"
+    }
+   ],
+   "iconText": "牛羊马"
+  },
+  {
+   "id": "hz-food",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Food",
+   "titleZh": "食物",
+   "items": [
+    {
+     "img": "img/1f359.webp",
+     "text": "米",
+     "sub": "mǐ",
+     "note": "大米  dà mǐ  ·  rice",
+     "face": "text",
+     "say": [
+      "audio/0da476ea05c864c4.mp3",
+      "audio/064300ef10c734d3.mp3"
+     ],
+     "ask": [
+      "audio/0da476ea05c864c4.mp3"
+     ],
+     "id": "hz-food-0"
+    },
+    {
+     "img": "img/1f35a.webp",
+     "text": "饭",
+     "sub": "fàn",
+     "note": "米饭  mǐ fàn  ·  meal",
+     "face": "text",
+     "say": [
+      "audio/b75fdc1051acba81.mp3",
+      "audio/f31453b7a339a034.mp3"
+     ],
+     "ask": [
+      "audio/b75fdc1051acba81.mp3"
+     ],
+     "id": "hz-food-1"
+    },
+    {
+     "img": "img/1f35c.webp",
+     "text": "面",
+     "sub": "miàn",
+     "note": "面条  miàn tiáo  ·  noodles",
+     "face": "text",
+     "say": [
+      "audio/b6eca12c68421796.mp3",
+      "audio/3508d00c202b1d3f.mp3"
+     ],
+     "ask": [
+      "audio/b6eca12c68421796.mp3"
+     ],
+     "id": "hz-food-2"
+    },
+    {
+     "img": "img/1f96c.webp",
+     "text": "菜",
+     "sub": "cài",
+     "note": "青菜  qīng cài  ·  vegetables",
+     "face": "text",
+     "say": [
+      "audio/5ea903c74208edce.mp3",
+      "audio/e0168b531d411662.mp3"
+     ],
+     "ask": [
+      "audio/5ea903c74208edce.mp3"
+     ],
+     "id": "hz-food-3"
+    },
+    {
+     "img": "img/1f34e.webp",
+     "text": "果",
+     "sub": "guǒ",
+     "note": "水果  shuǐ guǒ  ·  fruit",
+     "face": "text",
+     "say": [
+      "audio/8869e9f9a2932ccc.mp3",
+      "audio/e672cf4d9ba41353.mp3"
+     ],
+     "ask": [
+      "audio/8869e9f9a2932ccc.mp3"
+     ],
+     "id": "hz-food-4"
+    },
+    {
+     "img": "img/1f349.webp",
+     "text": "瓜",
+     "sub": "guā",
+     "note": "西瓜  xī guā  ·  melon",
+     "face": "text",
+     "say": [
+      "audio/83e4893d264205a0.mp3",
+      "audio/09f5ca814e35b755.mp3"
+     ],
+     "ask": [
+      "audio/83e4893d264205a0.mp3"
+     ],
+     "id": "hz-food-5"
+    },
+    {
+     "img": "img/1fad8.webp",
+     "text": "豆",
+     "sub": "dòu",
+     "note": "豆子  dòu zi  ·  bean",
+     "face": "text",
+     "say": [
+      "audio/bb6019919889ffa3.mp3",
+      "audio/6797e55f29392c01.mp3"
+     ],
+     "ask": [
+      "audio/bb6019919889ffa3.mp3"
+     ],
+     "id": "hz-food-6"
+    },
+    {
+     "img": "img/1f356.webp",
+     "text": "肉",
+     "sub": "ròu",
+     "note": "吃肉  chī ròu  ·  meat",
+     "face": "text",
+     "say": [
+      "audio/97bb4280977e053e.mp3",
+      "audio/ba140dacf79a80f1.mp3"
+     ],
+     "ask": [
+      "audio/97bb4280977e053e.mp3"
+     ],
+     "id": "hz-food-7"
+    },
+    {
+     "img": "img/1f95a.webp",
+     "text": "蛋",
+     "sub": "dàn",
+     "note": "鸡蛋  jī dàn  ·  egg",
+     "face": "text",
+     "say": [
+      "audio/656176b4e7a9af65.mp3",
+      "audio/1ef0d172fe3f769b.mp3"
+     ],
+     "ask": [
+      "audio/656176b4e7a9af65.mp3"
+     ],
+     "id": "hz-food-8"
+    },
+    {
+     "img": "img/1f36c.webp",
+     "text": "糖",
+     "sub": "táng",
+     "note": "糖果  táng guǒ  ·  candy",
+     "face": "text",
+     "say": [
+      "audio/a4d639e2816f0a78.mp3",
+      "audio/f47c6a4c00c0599a.mp3"
+     ],
+     "ask": [
+      "audio/a4d639e2816f0a78.mp3"
+     ],
+     "id": "hz-food-9"
+    },
+    {
+     "img": "img/1f372.webp",
+     "text": "汤",
+     "sub": "tāng",
+     "note": "喝汤  hē tāng  ·  soup",
+     "face": "text",
+     "say": [
+      "audio/010d6ffe67e13b98.mp3",
+      "audio/6cc04eabfae7e83a.mp3"
+     ],
+     "ask": [
+      "audio/010d6ffe67e13b98.mp3"
+     ],
+     "id": "hz-food-10"
+    },
+    {
+     "img": "img/1f95f.webp",
+     "text": "包",
+     "sub": "bāo",
+     "note": "包子  bāo zi  ·  bun",
+     "face": "text",
+     "say": [
+      "audio/eedaa0e162e7f3d8.mp3",
+      "audio/dbe57feec0e9c095.mp3"
+     ],
+     "ask": [
+      "audio/eedaa0e162e7f3d8.mp3"
+     ],
+     "id": "hz-food-11"
+    }
+   ],
+   "iconText": "米饭面"
+  },
+  {
+   "id": "hz-colors",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Colors",
+   "titleZh": "颜色",
+   "items": [
+    {
+     "img": "img/2764.webp",
+     "text": "红",
+     "sub": "hóng",
+     "note": "红色  hóng sè  ·  red",
+     "face": "text",
+     "say": [
+      "audio/0a111d59f67c5790.mp3",
+      "audio/6cb007aad8c6cffa.mp3"
+     ],
+     "ask": [
+      "audio/0a111d59f67c5790.mp3"
+     ],
+     "id": "hz-colors-0"
+    },
+    {
+     "img": "img/1f49b.webp",
+     "text": "黄",
+     "sub": "huáng",
+     "note": "黄色  huáng sè  ·  yellow",
+     "face": "text",
+     "say": [
+      "audio/749e4c78e5764077.mp3",
+      "audio/66a0c7ca0a928b55.mp3"
+     ],
+     "ask": [
+      "audio/749e4c78e5764077.mp3"
+     ],
+     "id": "hz-colors-1"
+    },
+    {
+     "img": "img/1f499.webp",
+     "text": "蓝",
+     "sub": "lán",
+     "note": "蓝色  lán sè  ·  blue",
+     "face": "text",
+     "say": [
+      "audio/0304dc2326812b7a.mp3",
+      "audio/108bf097f1642e4d.mp3"
+     ],
+     "ask": [
+      "audio/0304dc2326812b7a.mp3"
+     ],
+     "id": "hz-colors-2"
+    },
+    {
+     "img": "img/1f49a.webp",
+     "text": "绿",
+     "sub": "lǜ",
+     "note": "绿色  lǜ sè  ·  green",
+     "face": "text",
+     "say": [
+      "audio/d3cd21c89fa006cf.mp3",
+      "audio/403e9ac41a081245.mp3"
+     ],
+     "ask": [
+      "audio/d3cd21c89fa006cf.mp3"
+     ],
+     "id": "hz-colors-3"
+    },
+    {
+     "img": "img/1f90d.webp",
+     "text": "白",
+     "sub": "bái",
+     "note": "白色  bái sè  ·  white",
+     "face": "text",
+     "say": [
+      "audio/22f6ffecbf89765c.mp3",
+      "audio/8206a7c2d6c87f57.mp3"
+     ],
+     "ask": [
+      "audio/22f6ffecbf89765c.mp3"
+     ],
+     "id": "hz-colors-4"
+    },
+    {
+     "img": "img/1f5a4.webp",
+     "text": "黑",
+     "sub": "hēi",
+     "note": "黑色  hēi sè  ·  black",
+     "face": "text",
+     "say": [
+      "audio/3ad4e7819a358008.mp3",
+      "audio/162989fa71d0b8ce.mp3"
+     ],
+     "ask": [
+      "audio/3ad4e7819a358008.mp3"
+     ],
+     "id": "hz-colors-5"
+    },
+    {
+     "img": "img/1f49c.webp",
+     "text": "紫",
+     "sub": "zǐ",
+     "note": "紫色  zǐ sè  ·  purple",
+     "face": "text",
+     "say": [
+      "audio/f1aa33d9fd6ab5ba.mp3",
+      "audio/21891d9fd6068a13.mp3"
+     ],
+     "ask": [
+      "audio/f1aa33d9fd6ab5ba.mp3"
+     ],
+     "id": "hz-colors-6"
+    },
+    {
+     "img": "img/1f3a8.webp",
+     "text": "色",
+     "sub": "sè",
+     "note": "颜色  yán sè  ·  color",
+     "face": "text",
+     "say": [
+      "audio/9910d384d24bdd9a.mp3",
+      "audio/5cf6f0d8276e5fcd.mp3"
+     ],
+     "ask": [
+      "audio/9910d384d24bdd9a.mp3"
+     ],
+     "id": "hz-colors-7"
+    }
+   ],
+   "iconText": "红黄蓝"
+  },
+  {
+   "id": "hz-place",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Size and place",
+   "titleZh": "大小方位",
+   "items": [
+    {
+     "img": "img/1f418.webp",
+     "text": "大",
+     "sub": "dà",
+     "note": "大小  dà xiǎo  ·  big",
+     "face": "text",
+     "say": [
+      "audio/998100e37aa13cf8.mp3",
+      "audio/613e512ff5b75843.mp3"
+     ],
+     "ask": [
+      "audio/998100e37aa13cf8.mp3"
+     ],
+     "id": "hz-place-0"
+    },
+    {
+     "img": "img/1f41c.webp",
+     "text": "小",
+     "sub": "xiǎo",
+     "note": "小鸟  xiǎo niǎo  ·  small",
+     "face": "text",
+     "say": [
+      "audio/50c935c190bd8ac0.mp3",
+      "audio/50562f4762768a13.mp3"
+     ],
+     "ask": [
+      "audio/50c935c190bd8ac0.mp3"
+     ],
+     "id": "hz-place-1"
+    },
+    {
+     "img": "img/2b06.webp",
+     "text": "上",
+     "sub": "shàng",
+     "note": "上面  shàng miàn  ·  up",
+     "face": "text",
+     "say": [
+      "audio/0a9658057672d652.mp3",
+      "audio/433c8a8586297351.mp3"
+     ],
+     "ask": [
+      "audio/0a9658057672d652.mp3"
+     ],
+     "id": "hz-place-2"
+    },
+    {
+     "img": "img/2b07.webp",
+     "text": "下",
+     "sub": "xià",
+     "note": "下面  xià miàn  ·  down",
+     "face": "text",
+     "say": [
+      "audio/baee688767f40c6f.mp3",
+      "audio/cc257a01f2a3f116.mp3"
+     ],
+     "ask": [
+      "audio/baee688767f40c6f.mp3"
+     ],
+     "id": "hz-place-3"
+    },
+    {
+     "img": "img/1f3af.webp",
+     "text": "中",
+     "sub": "zhōng",
+     "note": "中间  zhōng jiān  ·  middle",
+     "face": "text",
+     "say": [
+      "audio/7174d9611ecb474e.mp3",
+      "audio/c10430fd4c0b4c1a.mp3"
+     ],
+     "ask": [
+      "audio/7174d9611ecb474e.mp3"
+     ],
+     "id": "hz-place-4"
+    },
+    {
+     "img": "img/2b05.webp",
+     "text": "左",
+     "sub": "zuǒ",
+     "note": "左边  zuǒ bian  ·  left",
+     "face": "text",
+     "say": [
+      "audio/6c5a21d49af40ed2.mp3",
+      "audio/c74ac2a0a1a62b3c.mp3"
+     ],
+     "ask": [
+      "audio/6c5a21d49af40ed2.mp3"
+     ],
+     "id": "hz-place-5"
+    },
+    {
+     "img": "img/27a1.webp",
+     "text": "右",
+     "sub": "yòu",
+     "note": "右边  yòu bian  ·  right",
+     "face": "text",
+     "say": [
+      "audio/b40848dc3802658e.mp3",
+      "audio/a7a0bdc95984c69d.mp3"
+     ],
+     "ask": [
+      "audio/b40848dc3802658e.mp3"
+     ],
+     "id": "hz-place-6"
+    },
+    {
+     "text": "前",
+     "sub": "qián",
+     "note": "前面  qián miàn  ·  front",
+     "face": "text",
+     "say": [
+      "audio/afbcdd52893cf1a1.mp3",
+      "audio/e8f305b4f3060a2f.mp3"
+     ],
+     "ask": [
+      "audio/afbcdd52893cf1a1.mp3"
+     ],
+     "id": "hz-place-7"
+    },
+    {
+     "text": "后",
+     "sub": "hòu",
+     "note": "后面  hòu miàn  ·  back",
+     "face": "text",
+     "say": [
+      "audio/34d855b2dec71810.mp3",
+      "audio/2da90145833f8ae1.mp3"
+     ],
+     "ask": [
+      "audio/34d855b2dec71810.mp3"
+     ],
+     "id": "hz-place-8"
+    },
+    {
+     "img": "img/1f4e6.webp",
+     "text": "里",
+     "sub": "lǐ",
+     "note": "里面  lǐ miàn  ·  inside",
+     "face": "text",
+     "say": [
+      "audio/c37b3c50fa44a13a.mp3",
+      "audio/e7ef8ed8db774284.mp3"
+     ],
+     "ask": [
+      "audio/c37b3c50fa44a13a.mp3"
+     ],
+     "id": "hz-place-9"
+    },
+    {
+     "text": "外",
+     "sub": "wài",
+     "note": "外面  wài miàn  ·  outside",
+     "face": "text",
+     "say": [
+      "audio/77db8b8171714fde.mp3",
+      "audio/2fffb68c6143ff1d.mp3"
+     ],
+     "ask": [
+      "audio/77db8b8171714fde.mp3"
+     ],
+     "id": "hz-place-10"
+    },
+    {
+     "img": "img/1f305.webp",
+     "text": "东",
+     "sub": "dōng",
+     "note": "东边  dōng bian  ·  east",
+     "face": "text",
+     "say": [
+      "audio/7573521469c02c99.mp3",
+      "audio/300e338ef132aebc.mp3"
+     ],
+     "ask": [
+      "audio/7573521469c02c99.mp3"
+     ],
+     "id": "hz-place-11"
+    },
+    {
+     "img": "img/1f307.webp",
+     "text": "西",
+     "sub": "xī",
+     "note": "西边  xī bian  ·  west",
+     "face": "text",
+     "say": [
+      "audio/217b98ffaed94fe9.mp3",
+      "audio/4f930534d7701cf1.mp3"
+     ],
+     "ask": [
+      "audio/217b98ffaed94fe9.mp3"
+     ],
+     "id": "hz-place-12"
+    },
+    {
+     "text": "南",
+     "sub": "nán",
+     "note": "南方  nán fāng  ·  south",
+     "face": "text",
+     "say": [
+      "audio/70eacdeb2ef00c13.mp3",
+      "audio/62e33f6932c71380.mp3"
+     ],
+     "ask": [
+      "audio/70eacdeb2ef00c13.mp3"
+     ],
+     "id": "hz-place-13"
+    },
+    {
+     "img": "img/1f9ed.webp",
+     "text": "北",
+     "sub": "běi",
+     "note": "北方  běi fāng  ·  north",
+     "face": "text",
+     "say": [
+      "audio/6640fcb4eb7161ab.mp3",
+      "audio/4e1189fc07f108ba.mp3"
+     ],
+     "ask": [
+      "audio/6640fcb4eb7161ab.mp3"
+     ],
+     "id": "hz-place-14"
+    },
+    {
+     "text": "多",
+     "sub": "duō",
+     "note": "很多  hěn duō  ·  many",
+     "face": "text",
+     "say": [
+      "audio/28b72c9ae0329546.mp3",
+      "audio/d9dfd7f68b9c4333.mp3"
+     ],
+     "ask": [
+      "audio/28b72c9ae0329546.mp3"
+     ],
+     "id": "hz-place-15"
+    },
+    {
+     "text": "少",
+     "sub": "shǎo",
+     "note": "很少  hěn shǎo  ·  few",
+     "face": "text",
+     "say": [
+      "audio/2d38e4357e5e6a56.mp3",
+      "audio/e70f04036b86526a.mp3"
+     ],
+     "ask": [
+      "audio/2d38e4357e5e6a56.mp3"
+     ],
+     "id": "hz-place-16"
+    },
+    {
+     "img": "img/1f992.webp",
+     "text": "高",
+     "sub": "gāo",
+     "note": "很高  hěn gāo  ·  tall",
+     "face": "text",
+     "say": [
+      "audio/a384e951434c43a9.mp3",
+      "audio/2adf366d0273cead.mp3"
+     ],
+     "ask": [
+      "audio/a384e951434c43a9.mp3"
+     ],
+     "id": "hz-place-17"
+    },
+    {
+     "img": "img/1f40d.webp",
+     "text": "长",
+     "sub": "cháng",
+     "note": "长短  cháng duǎn  ·  long",
+     "face": "text",
+     "say": [
+      "audio/4b473ffd703a3e8a.mp3",
+      "audio/4251e480732a6f3d.mp3"
+     ],
+     "ask": [
+      "audio/4b473ffd703a3e8a.mp3"
+     ],
+     "id": "hz-place-18"
+    },
+    {
+     "text": "短",
+     "sub": "duǎn",
+     "note": "长短  cháng duǎn  ·  short",
+     "face": "text",
+     "say": [
+      "audio/649d02e38f336787.mp3",
+      "audio/6c8744e184788b0b.mp3"
+     ],
+     "ask": [
+      "audio/649d02e38f336787.mp3"
+     ],
+     "id": "hz-place-19"
+    }
+   ],
+   "iconText": "大小上"
+  },
+  {
+   "id": "hz-things",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Things",
+   "titleZh": "东西",
+   "items": [
+    {
+     "img": "img/1f6aa.webp",
+     "text": "门",
+     "sub": "mén",
+     "note": "开门  kāi mén  ·  door",
+     "face": "text",
+     "say": [
+      "audio/a9a0f955947e9b44.mp3",
+      "audio/866de65c0840e202.mp3"
+     ],
+     "ask": [
+      "audio/a9a0f955947e9b44.mp3"
+     ],
+     "id": "hz-things-0"
+    },
+    {
+     "img": "img/1f697.webp",
+     "text": "车",
+     "sub": "chē",
+     "note": "汽车  qì chē  ·  car",
+     "face": "text",
+     "say": [
+      "audio/010f1da2d16e6f3f.mp3",
+      "audio/51251f14d20b145c.mp3"
+     ],
+     "ask": [
+      "audio/010f1da2d16e6f3f.mp3"
+     ],
+     "id": "hz-things-1"
+    },
+    {
+     "img": "img/26f5.webp",
+     "text": "船",
+     "sub": "chuán",
+     "note": "小船  xiǎo chuán  ·  boat",
+     "face": "text",
+     "say": [
+      "audio/4abfdf18faa5a75e.mp3",
+      "audio/e1cc347eef784d24.mp3"
+     ],
+     "ask": [
+      "audio/4abfdf18faa5a75e.mp3"
+     ],
+     "id": "hz-things-2"
+    },
+    {
+     "img": "img/1f4d6.webp",
+     "text": "书",
+     "sub": "shū",
+     "note": "看书  kàn shū  ·  book",
+     "face": "text",
+     "say": [
+      "audio/5bed1e2702fe33ff.mp3",
+      "audio/32875cf9155fafcb.mp3"
+     ],
+     "ask": [
+      "audio/5bed1e2702fe33ff.mp3"
+     ],
+     "id": "hz-things-3"
+    },
+    {
+     "img": "img/270f.webp",
+     "text": "笔",
+     "sub": "bǐ",
+     "note": "铅笔  qiān bǐ  ·  pencil",
+     "face": "text",
+     "say": [
+      "audio/1f5857167315dbc7.mp3",
+      "audio/45b1680a757c2d09.mp3"
+     ],
+     "ask": [
+      "audio/1f5857167315dbc7.mp3"
+     ],
+     "id": "hz-things-4"
+    },
+    {
+     "img": "img/1f455.webp",
+     "text": "衣",
+     "sub": "yī",
+     "note": "衣服  yī fu  ·  clothes",
+     "face": "text",
+     "say": [
+      "audio/d359e4424a68f01b.mp3",
+      "audio/1f94b1d022478c03.mp3"
+     ],
+     "ask": [
+      "audio/d359e4424a68f01b.mp3"
+     ],
+     "id": "hz-things-5"
+    },
+    {
+     "img": "img/1f9e2.webp",
+     "text": "帽",
+     "sub": "mào",
+     "note": "帽子  mào zi  ·  hat",
+     "face": "text",
+     "say": [
+      "audio/5c1296f1d17a7314.mp3",
+      "audio/3d61f1cdff0a2845.mp3"
+     ],
+     "ask": [
+      "audio/5c1296f1d17a7314.mp3"
+     ],
+     "id": "hz-things-6"
+    },
+    {
+     "img": "img/1f45f.webp",
+     "text": "鞋",
+     "sub": "xié",
+     "note": "鞋子  xié zi  ·  shoe",
+     "face": "text",
+     "say": [
+      "audio/59cb8aad4f89735c.mp3",
+      "audio/fd4bc71fa4e966f8.mp3"
+     ],
+     "ask": [
+      "audio/59cb8aad4f89735c.mp3"
+     ],
+     "id": "hz-things-7"
+    },
+    {
+     "img": "img/1f6cf.webp",
+     "text": "床",
+     "sub": "chuáng",
+     "note": "起床  qǐ chuáng  ·  bed",
+     "face": "text",
+     "say": [
+      "audio/db80f739dc82baa4.mp3",
+      "audio/eb98acc9e6692791.mp3"
+     ],
+     "ask": [
+      "audio/db80f739dc82baa4.mp3"
+     ],
+     "id": "hz-things-8"
+    },
+    {
+     "img": "img/1f4a1.webp",
+     "text": "灯",
+     "sub": "dēng",
+     "note": "电灯  diàn dēng  ·  lamp",
+     "face": "text",
+     "say": [
+      "audio/de3d22bc18aa7542.mp3",
+      "audio/d32c13596212bc31.mp3"
+     ],
+     "ask": [
+      "audio/de3d22bc18aa7542.mp3"
+     ],
+     "id": "hz-things-9"
+    },
+    {
+     "img": "img/26bd.webp",
+     "text": "球",
+     "sub": "qiú",
+     "note": "皮球  pí qiú  ·  ball",
+     "face": "text",
+     "say": [
+      "audio/da17897cae8fabbf.mp3",
+      "audio/9f1013d516553fa8.mp3"
+     ],
+     "ask": [
+      "audio/da17897cae8fabbf.mp3"
+     ],
+     "id": "hz-things-10"
+    },
+    {
+     "text": "桌",
+     "sub": "zhuō",
+     "note": "桌子  zhuō zi  ·  table",
+     "face": "text",
+     "say": [
+      "audio/ba8633b83b30252d.mp3",
+      "audio/10a9f4b610b98fe7.mp3"
+     ],
+     "ask": [
+      "audio/ba8633b83b30252d.mp3"
+     ],
+     "id": "hz-things-11"
+    },
+    {
+     "img": "img/1fa91.webp",
+     "text": "椅",
+     "sub": "yǐ",
+     "note": "椅子  yǐ zi  ·  chair",
+     "face": "text",
+     "say": [
+      "audio/40080d03cc16760f.mp3",
+      "audio/e0cd59a36ebb3bf5.mp3"
+     ],
+     "ask": [
+      "audio/40080d03cc16760f.mp3"
+     ],
+     "id": "hz-things-12"
+    },
+    {
+     "img": "img/1f964.webp",
+     "text": "杯",
+     "sub": "bēi",
+     "note": "杯子  bēi zi  ·  cup",
+     "face": "text",
+     "say": [
+      "audio/37af8a5eee978012.mp3",
+      "audio/235f85d1acd1a621.mp3"
+     ],
+     "ask": [
+      "audio/37af8a5eee978012.mp3"
+     ],
+     "id": "hz-things-13"
+    },
+    {
+     "img": "img/1f963.webp",
+     "text": "碗",
+     "sub": "wǎn",
+     "note": "饭碗  fàn wǎn  ·  bowl",
+     "face": "text",
+     "say": [
+      "audio/73b61d6ffb531903.mp3",
+      "audio/904c5d8e16fa26b6.mp3"
+     ],
+     "ask": [
+      "audio/73b61d6ffb531903.mp3"
+     ],
+     "id": "hz-things-14"
+    },
+    {
+     "img": "img/2602.webp",
+     "text": "伞",
+     "sub": "sǎn",
+     "note": "雨伞  yǔ sǎn  ·  umbrella",
+     "face": "text",
+     "say": [
+      "audio/e633927208c817a9.mp3",
+      "audio/0ef590834717342e.mp3"
+     ],
+     "ask": [
+      "audio/e633927208c817a9.mp3"
+     ],
+     "id": "hz-things-15"
+    },
+    {
+     "img": "img/1f4c4.webp",
+     "text": "纸",
+     "sub": "zhǐ",
+     "note": "白纸  bái zhǐ  ·  paper",
+     "face": "text",
+     "say": [
+      "audio/aafa69cbdffd9a54.mp3",
+      "audio/6826777e2f8f4e7d.mp3"
+     ],
+     "ask": [
+      "audio/aafa69cbdffd9a54.mp3"
+     ],
+     "id": "hz-things-16"
+    },
+    {
+     "img": "img/1f5bc.webp",
+     "text": "画",
+     "sub": "huà",
+     "note": "画画  huà huà  ·  picture",
+     "face": "text",
+     "say": [
+      "audio/3d60d4d94aab2ae7.mp3",
+      "audio/b72b3ead945f3ca3.mp3"
+     ],
+     "ask": [
+      "audio/3d60d4d94aab2ae7.mp3"
+     ],
+     "id": "hz-things-17"
+    },
+    {
+     "text": "字",
+     "sub": "zì",
+     "note": "汉字  hàn zì  ·  character",
+     "face": "text",
+     "say": [
+      "audio/333ec33638ea01e1.mp3",
+      "audio/dff41e6b77cccafe.mp3"
+     ],
+     "ask": [
+      "audio/333ec33638ea01e1.mp3"
+     ],
+     "id": "hz-things-18"
+    },
+    {
+     "img": "img/1f4d3.webp",
+     "text": "本",
+     "sub": "běn",
+     "note": "本子  běn zi  ·  notebook",
+     "face": "text",
+     "say": [
+      "audio/d0227c53bacfde50.mp3",
+      "audio/c0d8d5dec0f5457a.mp3"
+     ],
+     "ask": [
+      "audio/d0227c53bacfde50.mp3"
+     ],
+     "id": "hz-things-19"
+    }
+   ],
+   "iconText": "门车书"
+  },
+  {
+   "id": "hz-actions",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Actions",
+   "titleZh": "动作",
+   "items": [
+    {
+     "img": "img/1f37d.webp",
+     "text": "吃",
+     "sub": "chī",
+     "note": "吃饭  chī fàn  ·  eat",
+     "face": "text",
+     "say": [
+      "audio/6d70c3d283edf628.mp3",
+      "audio/26ea3105d9fe7ec7.mp3"
+     ],
+     "ask": [
+      "audio/6d70c3d283edf628.mp3"
+     ],
+     "id": "hz-actions-0"
+    },
+    {
+     "img": "img/1f95b.webp",
+     "text": "喝",
+     "sub": "hē",
+     "note": "喝水  hē shuǐ  ·  drink",
+     "face": "text",
+     "say": [
+      "audio/5cd6eb5fd143c930.mp3",
+      "audio/d6f0769482219b5c.mp3"
+     ],
+     "ask": [
+      "audio/5cd6eb5fd143c930.mp3"
+     ],
+     "id": "hz-actions-1"
+    },
+    {
+     "img": "img/1f440.webp",
+     "text": "看",
+     "sub": "kàn",
+     "note": "看书  kàn shū  ·  look",
+     "face": "text",
+     "say": [
+      "audio/02ea1ab0d6ba0d9e.mp3",
+      "audio/d566692dc034409f.mp3"
+     ],
+     "ask": [
+      "audio/02ea1ab0d6ba0d9e.mp3"
+     ],
+     "id": "hz-actions-2"
+    },
+    {
+     "img": "img/1f3a7.webp",
+     "text": "听",
+     "sub": "tīng",
+     "note": "听歌  tīng gē  ·  listen",
+     "face": "text",
+     "say": [
+      "audio/fb7e98cb8b6a229b.mp3",
+      "audio/200f5ce96cd51d5f.mp3"
+     ],
+     "ask": [
+      "audio/fb7e98cb8b6a229b.mp3"
+     ],
+     "id": "hz-actions-3"
+    },
+    {
+     "img": "img/1f5e3.webp",
+     "text": "说",
+     "sub": "shuō",
+     "note": "说话  shuō huà  ·  speak",
+     "face": "text",
+     "say": [
+      "audio/6e57fa0e7be54ebd.mp3",
+      "audio/575aacbe19448083.mp3"
+     ],
+     "ask": [
+      "audio/6e57fa0e7be54ebd.mp3"
+     ],
+     "id": "hz-actions-4"
+    },
+    {
+     "img": "img/1f6b6.webp",
+     "text": "走",
+     "sub": "zǒu",
+     "note": "走路  zǒu lù  ·  walk",
+     "face": "text",
+     "say": [
+      "audio/7354e9c6da227cb8.mp3",
+      "audio/7567a799b6952988.mp3"
+     ],
+     "ask": [
+      "audio/7354e9c6da227cb8.mp3"
+     ],
+     "id": "hz-actions-5"
+    },
+    {
+     "img": "img/1f3c3.webp",
+     "text": "跑",
+     "sub": "pǎo",
+     "note": "跑步  pǎo bù  ·  run",
+     "face": "text",
+     "say": [
+      "audio/b3ec61c482da5209.mp3",
+      "audio/dfffe738ae132aec.mp3"
+     ],
+     "ask": [
+      "audio/b3ec61c482da5209.mp3"
+     ],
+     "id": "hz-actions-6"
+    },
+    {
+     "img": "img/1f998.webp",
+     "text": "跳",
+     "sub": "tiào",
+     "note": "跳舞  tiào wǔ  ·  jump",
+     "face": "text",
+     "say": [
+      "audio/879db7f075cd624d.mp3",
+      "audio/1f47805ead115081.mp3"
+     ],
+     "ask": [
+      "audio/879db7f075cd624d.mp3"
+     ],
+     "id": "hz-actions-7"
+    },
+    {
+     "img": "img/1fa91.webp",
+     "text": "坐",
+     "sub": "zuò",
+     "note": "坐下  zuò xià  ·  sit",
+     "face": "text",
+     "say": [
+      "audio/9b4d5cfb58919e9e.mp3",
+      "audio/82caf07a5e1515e8.mp3"
+     ],
+     "ask": [
+      "audio/9b4d5cfb58919e9e.mp3"
+     ],
+     "id": "hz-actions-8"
+    },
+    {
+     "img": "img/1f9cd.webp",
+     "text": "站",
+     "sub": "zhàn",
+     "note": "站好  zhàn hǎo  ·  stand",
+     "face": "text",
+     "say": [
+      "audio/a7d71006766e9c7d.mp3",
+      "audio/3ed6f4cb6e0461c5.mp3"
+     ],
+     "ask": [
+      "audio/a7d71006766e9c7d.mp3"
+     ],
+     "id": "hz-actions-9"
+    },
+    {
+     "text": "来",
+     "sub": "lái",
+     "note": "过来  guò lái  ·  come",
+     "face": "text",
+     "say": [
+      "audio/b97f0b421844280d.mp3",
+      "audio/0a57c52f8f7819f5.mp3"
+     ],
+     "ask": [
+      "audio/b97f0b421844280d.mp3"
+     ],
+     "id": "hz-actions-10"
+    },
+    {
+     "text": "去",
+     "sub": "qù",
+     "note": "出去  chū qù  ·  go",
+     "face": "text",
+     "say": [
+      "audio/0405cbec8bb4f31b.mp3",
+      "audio/e92ee0c00fd63961.mp3"
+     ],
+     "ask": [
+      "audio/0405cbec8bb4f31b.mp3"
+     ],
+     "id": "hz-actions-11"
+    },
+    {
+     "img": "img/1f513.webp",
+     "text": "开",
+     "sub": "kāi",
+     "note": "开门  kāi mén  ·  open",
+     "face": "text",
+     "say": [
+      "audio/fbf849919cd0edea.mp3",
+      "audio/236b680c25f0c5e5.mp3"
+     ],
+     "ask": [
+      "audio/fbf849919cd0edea.mp3"
+     ],
+     "id": "hz-actions-12"
+    },
+    {
+     "img": "img/1f512.webp",
+     "text": "关",
+     "sub": "guān",
+     "note": "关门  guān mén  ·  close",
+     "face": "text",
+     "say": [
+      "audio/9fa3dd85ea5cd483.mp3",
+      "audio/2ebb9bff3975ab22.mp3"
+     ],
+     "ask": [
+      "audio/9fa3dd85ea5cd483.mp3"
+     ],
+     "id": "hz-actions-13"
+    },
+    {
+     "img": "img/2708.webp",
+     "text": "飞",
+     "sub": "fēi",
+     "note": "飞机  fēi jī  ·  fly",
+     "face": "text",
+     "say": [
+      "audio/9bdba71d14b7ad9f.mp3",
+      "audio/e70c276ebc642788.mp3"
+     ],
+     "ask": [
+      "audio/9bdba71d14b7ad9f.mp3"
+     ],
+     "id": "hz-actions-14"
+    },
+    {
+     "img": "img/1f9f8.webp",
+     "text": "玩",
+     "sub": "wán",
+     "note": "玩具  wán jù  ·  play",
+     "face": "text",
+     "say": [
+      "audio/0656954570aa0352.mp3",
+      "audio/04bb150e6b0e916d.mp3"
+     ],
+     "ask": [
+      "audio/0656954570aa0352.mp3"
+     ],
+     "id": "hz-actions-15"
+    },
+    {
+     "img": "img/1f3a4.webp",
+     "text": "唱",
+     "sub": "chàng",
+     "note": "唱歌  chàng gē  ·  sing",
+     "face": "text",
+     "say": [
+      "audio/21e5e6dc5ee266c8.mp3",
+      "audio/b58274a7e91d070d.mp3"
+     ],
+     "ask": [
+      "audio/21e5e6dc5ee266c8.mp3"
+     ],
+     "id": "hz-actions-16"
+    },
+    {
+     "img": "img/270d.webp",
+     "text": "写",
+     "sub": "xiě",
+     "note": "写字  xiě zì  ·  write",
+     "face": "text",
+     "say": [
+      "audio/f16896c3715cc767.mp3",
+      "audio/0719617acfed2a8a.mp3"
+     ],
+     "ask": [
+      "audio/f16896c3715cc767.mp3"
+     ],
+     "id": "hz-actions-17"
+    },
+    {
+     "img": "img/1f392.webp",
+     "text": "学",
+     "sub": "xué",
+     "note": "上学  shàng xué  ·  learn",
+     "face": "text",
+     "say": [
+      "audio/94bdb2253ad5b3b0.mp3",
+      "audio/37762c4563c40fe4.mp3"
+     ],
+     "ask": [
+      "audio/94bdb2253ad5b3b0.mp3"
+     ],
+     "id": "hz-actions-18"
+    },
+    {
+     "img": "img/1f9fc.webp",
+     "text": "洗",
+     "sub": "xǐ",
+     "note": "洗手  xǐ shǒu  ·  wash",
+     "face": "text",
+     "say": [
+      "audio/278610ba5b0bc1e9.mp3",
+      "audio/761cf9d85a56de00.mp3"
+     ],
+     "ask": [
+      "audio/278610ba5b0bc1e9.mp3"
+     ],
+     "id": "hz-actions-19"
+    },
+    {
+     "img": "img/1f634.webp",
+     "text": "睡",
+     "sub": "shuì",
+     "note": "睡觉  shuì jiào  ·  sleep",
+     "face": "text",
+     "say": [
+      "audio/47b09da6d6f9a9d0.mp3",
+      "audio/0b6da8bb4ee49d17.mp3"
+     ],
+     "ask": [
+      "audio/47b09da6d6f9a9d0.mp3"
+     ],
+     "id": "hz-actions-20"
+    },
+    {
+     "img": "img/1f622.webp",
+     "text": "哭",
+     "sub": "kū",
+     "note": "大哭  dà kū  ·  cry",
+     "face": "text",
+     "say": [
+      "audio/d3be622c0e1d7adc.mp3",
+      "audio/b68a9e85fcec789b.mp3"
+     ],
+     "ask": [
+      "audio/d3be622c0e1d7adc.mp3"
+     ],
+     "id": "hz-actions-21"
+    },
+    {
+     "img": "img/1f604.webp",
+     "text": "笑",
+     "sub": "xiào",
+     "note": "大笑  dà xiào  ·  laugh",
+     "face": "text",
+     "say": [
+      "audio/7e647694be68865d.mp3",
+      "audio/5f5a3296891a4a89.mp3"
+     ],
+     "ask": [
+      "audio/7e647694be68865d.mp3"
+     ],
+     "id": "hz-actions-22"
+    },
+    {
+     "img": "img/1f970.webp",
+     "text": "爱",
+     "sub": "ài",
+     "note": "我爱你  wǒ ài nǐ  ·  love",
+     "face": "text",
+     "say": [
+      "audio/12fd215a4bff3e03.mp3",
+      "audio/199a39070e570885.mp3"
+     ],
+     "ask": [
+      "audio/12fd215a4bff3e03.mp3"
+     ],
+     "id": "hz-actions-23"
+    }
+   ],
+   "iconText": "吃喝看"
+  },
+  {
+   "id": "hz-describe",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Describing",
+   "titleZh": "形容",
+   "items": [
+    {
+     "img": "img/1f44d.webp",
+     "text": "好",
+     "sub": "hǎo",
+     "note": "你好  nǐ hǎo  ·  good",
+     "face": "text",
+     "say": [
+      "audio/980ce3623e56b993.mp3",
+      "audio/e8be69df54e7adaf.mp3"
+     ],
+     "ask": [
+      "audio/980ce3623e56b993.mp3"
+     ],
+     "id": "hz-describe-0"
+    },
+    {
+     "img": "img/1f44e.webp",
+     "text": "坏",
+     "sub": "huài",
+     "note": "坏了  huài le  ·  bad",
+     "face": "text",
+     "say": [
+      "audio/4e68557c19294ac2.mp3",
+      "audio/35642e0c16075724.mp3"
+     ],
+     "ask": [
+      "audio/4e68557c19294ac2.mp3"
+     ],
+     "id": "hz-describe-1"
+    },
+    {
+     "img": "img/1f6ab.webp",
+     "text": "不",
+     "sub": "bù",
+     "note": "不要  bú yào  ·  no, not",
+     "face": "text",
+     "say": [
+      "audio/10e17a058c8ad0e8.mp3",
+      "audio/1ef6be65a2747a8a.mp3"
+     ],
+     "ask": [
+      "audio/10e17a058c8ad0e8.mp3"
+     ],
+     "id": "hz-describe-2"
+    },
+    {
+     "img": "img/2714.webp",
+     "text": "是",
+     "sub": "shì",
+     "note": "是的  shì de  ·  yes, is",
+     "face": "text",
+     "say": [
+      "audio/81fc78bb8c2f0ad6.mp3",
+      "audio/9fe2377bf0f402d5.mp3"
+     ],
+     "ask": [
+      "audio/81fc78bb8c2f0ad6.mp3"
+     ],
+     "id": "hz-describe-3"
+    },
+    {
+     "text": "有",
+     "sub": "yǒu",
+     "note": "我有  wǒ yǒu  ·  have",
+     "face": "text",
+     "say": [
+      "audio/642fc3a38b60c2e3.mp3",
+      "audio/9cecf2e7df39589a.mp3"
+     ],
+     "ask": [
+      "audio/642fc3a38b60c2e3.mp3"
+     ],
+     "id": "hz-describe-4"
+    },
+    {
+     "text": "没",
+     "sub": "méi",
+     "note": "没有  méi yǒu  ·  don't have",
+     "face": "text",
+     "say": [
+      "audio/a3d3d0e5e7e01290.mp3",
+      "audio/9495b32182b0f49d.mp3"
+     ],
+     "ask": [
+      "audio/a3d3d0e5e7e01290.mp3"
+     ],
+     "id": "hz-describe-5"
+    },
+    {
+     "img": "img/1f195.webp",
+     "text": "新",
+     "sub": "xīn",
+     "note": "新年  xīn nián  ·  new",
+     "face": "text",
+     "say": [
+      "audio/b58b8b06e7f5132e.mp3",
+      "audio/e2e0a69f92bb255b.mp3"
+     ],
+     "ask": [
+      "audio/b58b8b06e7f5132e.mp3"
+     ],
+     "id": "hz-describe-6"
+    },
+    {
+     "img": "img/1f474.webp",
+     "text": "老",
+     "sub": "lǎo",
+     "note": "老人  lǎo rén  ·  old",
+     "face": "text",
+     "say": [
+      "audio/138aca1dd61ddc85.mp3",
+      "audio/30f679ebff06d005.mp3"
+     ],
+     "ask": [
+      "audio/138aca1dd61ddc85.mp3"
+     ],
+     "id": "hz-describe-7"
+    },
+    {
+     "img": "img/23f0.webp",
+     "text": "早",
+     "sub": "zǎo",
+     "note": "早上  zǎo shang  ·  morning",
+     "face": "text",
+     "say": [
+      "audio/e171ad46a4308164.mp3",
+      "audio/649eb14641f683eb.mp3"
+     ],
+     "ask": [
+      "audio/e171ad46a4308164.mp3"
+     ],
+     "id": "hz-describe-8"
+    },
+    {
+     "img": "img/1f303.webp",
+     "text": "晚",
+     "sub": "wǎn",
+     "note": "晚上  wǎn shang  ·  evening",
+     "face": "text",
+     "say": [
+      "audio/0ac02b99f148151a.mp3",
+      "audio/26e5e9ae2a27b5c9.mp3"
+     ],
+     "ask": [
+      "audio/0ac02b99f148151a.mp3"
+     ],
+     "id": "hz-describe-9"
+    },
+    {
+     "img": "img/1f407.webp",
+     "text": "快",
+     "sub": "kuài",
+     "note": "很快  hěn kuài  ·  fast",
+     "face": "text",
+     "say": [
+      "audio/a50ea7eec9ab4841.mp3",
+      "audio/b983a7d23cf6d816.mp3"
+     ],
+     "ask": [
+      "audio/a50ea7eec9ab4841.mp3"
+     ],
+     "id": "hz-describe-10"
+    },
+    {
+     "img": "img/1f422.webp",
+     "text": "慢",
+     "sub": "màn",
+     "note": "很慢  hěn màn  ·  slow",
+     "face": "text",
+     "say": [
+      "audio/1eddd5746543dea8.mp3",
+      "audio/e1ea995ca64a0fce.mp3"
+     ],
+     "ask": [
+      "audio/1eddd5746543dea8.mp3"
+     ],
+     "id": "hz-describe-11"
+    },
+    {
+     "img": "img/1f976.webp",
+     "text": "冷",
+     "sub": "lěng",
+     "note": "很冷  hěn lěng  ·  cold",
+     "face": "text",
+     "say": [
+      "audio/605ac3d7f8c3204e.mp3",
+      "audio/3047009b7c82cd22.mp3"
+     ],
+     "ask": [
+      "audio/605ac3d7f8c3204e.mp3"
+     ],
+     "id": "hz-describe-12"
+    },
+    {
+     "img": "img/1f975.webp",
+     "text": "热",
+     "sub": "rè",
+     "note": "很热  hěn rè  ·  hot",
+     "face": "text",
+     "say": [
+      "audio/44eb682959583678.mp3",
+      "audio/c33b524bb0ee6d86.mp3"
+     ],
+     "ask": [
+      "audio/44eb682959583678.mp3"
+     ],
+     "id": "hz-describe-13"
+    }
+   ],
+   "iconText": "好新快"
+  },
+  {
+   "id": "hz-common",
+   "section": "hanzi",
+   "kind": "hanzi",
+   "title": "Common words",
+   "titleZh": "常用",
+   "items": [
+    {
+     "img": "img/1f4c5.webp",
+     "text": "今",
+     "sub": "jīn",
+     "note": "今天  jīn tiān  ·  today",
+     "face": "text",
+     "say": [
+      "audio/404a62849510250e.mp3",
+      "audio/5d879ecd059f5b56.mp3"
+     ],
+     "ask": [
+      "audio/404a62849510250e.mp3"
+     ],
+     "id": "hz-common-0"
+    },
+    {
+     "text": "明",
+     "sub": "míng",
+     "note": "明天  míng tiān  ·  tomorrow",
+     "face": "text",
+     "say": [
+      "audio/1428bdd033701aa2.mp3",
+      "audio/c6d6d4acb08c9ade.mp3"
+     ],
+     "ask": [
+      "audio/1428bdd033701aa2.mp3"
+     ],
+     "id": "hz-common-1"
+    },
+    {
+     "img": "img/1f9e7.webp",
+     "text": "年",
+     "sub": "nián",
+     "note": "新年  xīn nián  ·  year",
+     "face": "text",
+     "say": [
+      "audio/dc13fd5986335bd0.mp3",
+      "audio/60722d1d69a0e337.mp3"
+     ],
+     "ask": [
+      "audio/dc13fd5986335bd0.mp3"
+     ],
+     "id": "hz-common-2"
+    },
+    {
+     "img": "img/1f382.webp",
+     "text": "岁",
+     "sub": "suì",
+     "note": "三岁  sān suì  ·  years old",
+     "face": "text",
+     "say": [
+      "audio/598cfd55d2b16bbe.mp3",
+      "audio/2bbe6b18ac9d0b20.mp3"
+     ],
+     "ask": [
+      "audio/598cfd55d2b16bbe.mp3"
+     ],
+     "id": "hz-common-3"
+    },
+    {
+     "text": "的",
+     "sub": "de",
+     "note": "我的  wǒ de  ·  ('s)",
+     "face": "text",
+     "say": [
+      "audio/7576f0cc8c030d51.mp3"
+     ],
+     "ask": [
+      "audio/7576f0cc8c030d51.mp3"
+     ],
+     "id": "hz-common-4"
+    },
+    {
+     "text": "了",
+     "sub": "le",
+     "note": "好了  hǎo le  ·  (done)",
+     "face": "text",
+     "say": [
+      "audio/1b4fc276c8c7a10b.mp3"
+     ],
+     "ask": [
+      "audio/1b4fc276c8c7a10b.mp3"
+     ],
+     "id": "hz-common-5"
+    },
+    {
+     "text": "在",
+     "sub": "zài",
+     "note": "在家  zài jiā  ·  at",
+     "face": "text",
+     "say": [
+      "audio/6a6042a02dbcad5c.mp3",
+      "audio/8192d123f570b418.mp3"
+     ],
+     "ask": [
+      "audio/6a6042a02dbcad5c.mp3"
+     ],
+     "id": "hz-common-6"
+    },
+    {
+     "text": "和",
+     "sub": "hé",
+     "note": "你和我  nǐ hé wǒ  ·  and",
+     "face": "text",
+     "say": [
+      "audio/968e3076766ed92e.mp3",
+      "audio/e9951e1a63dc9b89.mp3"
+     ],
+     "ask": [
+      "audio/968e3076766ed92e.mp3"
+     ],
+     "id": "hz-common-7"
+    },
+    {
+     "text": "也",
+     "sub": "yě",
+     "note": "我也  wǒ yě  ·  also",
+     "face": "text",
+     "say": [
+      "audio/98e486d00f9019a3.mp3",
+      "audio/ae036f98774b088c.mp3"
+     ],
+     "ask": [
+      "audio/98e486d00f9019a3.mp3"
+     ],
+     "id": "hz-common-8"
+    },
+    {
+     "text": "个",
+     "sub": "gè",
+     "note": "一个  yí gè  ·  (counting word)",
+     "face": "text",
+     "say": [
+      "audio/18f723e8a66dfe9f.mp3"
+     ],
+     "ask": [
+      "audio/18f723e8a66dfe9f.mp3"
+     ],
+     "id": "hz-common-9"
+    },
+    {
+     "img": "img/1f447.webp",
+     "text": "这",
+     "sub": "zhè",
+     "note": "这个  zhè ge  ·  this",
+     "face": "text",
+     "say": [
+      "audio/c346c5650cefd689.mp3",
+      "audio/9c144a5c02e2d6df.mp3"
+     ],
+     "ask": [
+      "audio/c346c5650cefd689.mp3"
+     ],
+     "id": "hz-common-10"
+    },
+    {
+     "img": "img/1f449.webp",
+     "text": "那",
+     "sub": "nà",
+     "note": "那个  nà ge  ·  that",
+     "face": "text",
+     "say": [
+      "audio/a57f9cecc7abf808.mp3",
+      "audio/d5a540552a9cf70d.mp3"
+     ],
+     "ask": [
+      "audio/a57f9cecc7abf808.mp3"
+     ],
+     "id": "hz-common-11"
+    },
+    {
+     "img": "img/2753.webp",
+     "text": "谁",
+     "sub": "shéi",
+     "note": "是谁  shì shéi  ·  who",
+     "face": "text",
+     "say": [
+      "audio/920a8d7f98e7adbc.mp3",
+      "audio/85804aea9bafc058.mp3"
+     ],
+     "ask": [
+      "audio/920a8d7f98e7adbc.mp3"
+     ],
+     "id": "hz-common-12"
+    },
+    {
+     "text": "哪",
+     "sub": "nǎ",
+     "note": "哪里  nǎ lǐ  ·  where",
+     "face": "text",
+     "say": [
+      "audio/b106257bc954a121.mp3",
+      "audio/a7a91121ac26941d.mp3"
+     ],
+     "ask": [
+      "audio/b106257bc954a121.mp3"
+     ],
+     "id": "hz-common-13"
+    },
+    {
+     "text": "什",
+     "sub": "shén",
+     "note": "什么  shén me  ·  (what)",
+     "face": "text",
+     "say": [
+      "audio/adcda753d8aa84e6.mp3"
+     ],
+     "ask": [
+      "audio/adcda753d8aa84e6.mp3"
+     ],
+     "id": "hz-common-14"
+    },
+    {
+     "text": "么",
+     "sub": "me",
+     "note": "什么  shén me  ·  (what)",
+     "face": "text",
+     "say": [
+      "audio/adcda753d8aa84e6.mp3"
+     ],
+     "ask": [
+      "audio/adcda753d8aa84e6.mp3"
+     ],
+     "id": "hz-common-15"
+    },
+    {
+     "img": "img/1f9d2.webp",
+     "text": "子",
+     "sub": "zǐ",
+     "note": "孩子  hái zi  ·  child",
+     "face": "text",
+     "say": [
+      "audio/36e4e7d023da366e.mp3",
+      "audio/7cb96eaafe58f653.mp3"
+     ],
+     "ask": [
+      "audio/36e4e7d023da366e.mp3"
+     ],
+     "id": "hz-common-16"
+    },
+    {
+     "img": "img/1f476.webp",
+     "text": "宝",
+     "sub": "bǎo",
+     "note": "宝宝  bǎo bao  ·  baby",
+     "face": "text",
+     "say": [
+      "audio/62e1a14bb612972e.mp3",
+      "audio/f279d6351528ad67.mp3"
+     ],
+     "ask": [
+      "audio/62e1a14bb612972e.mp3"
+     ],
+     "id": "hz-common-17"
+    }
+   ],
+   "iconText": "今明年"
+  }
+ ],
+ "sfx": {
+  "find": [
+   "audio/86a4bf4f424d2626.mp3",
+   "audio/6b84fc01a2b62c5f.mp3"
+  ],
+  "great": [
+   "audio/ac483aef5a6f5af6.mp3",
+   "audio/da749b0b63b2c43d.mp3"
+  ],
+  "again": [
+   "audio/9c11a01f456d93f5.mp3",
+   "audio/e0b58344b8fda01f.mp3"
+  ],
+  "done": [
+   "audio/02df0cbe81186da6.mp3",
+   "audio/f982cc26f1be45dd.mp3"
+  ]
+ }
+}

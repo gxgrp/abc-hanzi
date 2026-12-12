@@ -1,0 +1,84 @@
+package cc.gaoxun.kidstv
+
+import android.app.Activity
+import android.content.Intent
+import android.os.Bundle
+import android.view.Gravity
+import android.view.View
+import android.view.ViewGroup.LayoutParams.MATCH_PARENT
+import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
+import android.widget.LinearLayout
+import android.widget.ScrollView
+
+// One topic: a Play button and every card as a tile.
+class TopicActivity : Activity() {
+    private lateinit var topic: Topic
+    private val tiles = mutableListOf<View>()
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        topic = Content.get(this).topic(intent.getStringExtra(MainActivity.EXTRA_TOPIC)) ?: return finish()
+
+        val header = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+            addView(label(topic.label, 28f, R.color.on_bg, bold = true).apply { gravity = Gravity.START },
+                LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f).apply { leftMargin = dp(10) })
+            addView(label(getString(R.string.play), 22f, R.color.ink, bold = true).apply {
+                setBackgroundResource(R.drawable.tile_bg)
+                isFocusable = true
+                isClickable = true
+                setPadding(dp(24), dp(12), dp(24), dp(12))
+                zoomOnFocus()
+                setOnClickListener {
+                    startActivity(Intent(this@TopicActivity, QuizActivity::class.java).putExtra(MainActivity.EXTRA_TOPIC, topic.id))
+                }
+            }, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { rightMargin = dp(10) })
+        }
+
+        topic.items.forEachIndexed { index, item ->
+            tiles += cardTile(item).apply {
+                setOnClickListener {
+                    @Suppress("DEPRECATION")
+                    startActivityForResult(
+                        Intent(this@TopicActivity, CardActivity::class.java)
+                            .putExtra(MainActivity.EXTRA_TOPIC, topic.id)
+                            .putExtra(MainActivity.EXTRA_INDEX, index),
+                        REQUEST_CARD,
+                    )
+                }
+            }
+        }
+        val columns = if (topic.kind == Content.KIND_HANZI) 8 else 6
+        val body = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(SAFE_H), dp(SAFE_V), dp(SAFE_H), dp(SAFE_V))
+            addView(header, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
+            addView(grid(tiles, columns, tileHeightDp = if (topic.kind == Content.KIND_HANZI) 110 else 140))
+        }
+        setContentView(ScrollView(this).apply {
+            isFillViewport = true
+            addView(body, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
+        })
+        tiles.firstOrNull()?.focusFirst()
+    }
+
+    private fun cardTile(item: Item): View = when {
+        topic.kind == Content.KIND_HANZI -> tile(null, item.text, 44f, item.sub, sample = 2, picDp = 0)
+        item.img != null -> tile(item.img, null, 0f, if (topic.kind == Content.KIND_PICTURE) "${item.text}  ${item.note}" else item.text, sample = 2, picDp = 72)
+        else -> tile(null, item.text, 34f, null, sample = 2, picDp = 0)
+    }
+
+    @Deprecated("Activity result API needs AndroidX")
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        @Suppress("DEPRECATION")
+        super.onActivityResult(requestCode, resultCode, data)
+        if (requestCode == REQUEST_CARD && data != null) {
+            tiles.getOrNull(data.getIntExtra(MainActivity.EXTRA_INDEX, -1))?.requestFocus()
+        }
+    }
+
+    private companion object {
+        const val REQUEST_CARD = 1
+    }
+}
