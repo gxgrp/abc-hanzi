@@ -12,6 +12,7 @@ import os
 import shutil
 import subprocess
 import sys
+import unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -21,8 +22,9 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 ASSETS = ROOT / "app" / "src" / "main" / "assets"
 EN_VOICE = "en-US-JennyNeural"
-ZH_VOICE = "zh-CN-XiaoxiaoNeural"
-RATE = "-30%"
+# Xiaoyi is livelier than Xiaoxiao; Chinese is slowed less, as slowing flattens the tones.
+ZH_VOICE = "zh-CN-XiaoyiNeural"
+RATE = {"en": "-30%", "zh": "-15%"}
 IMG_SIZE = 320
 QUIZ_ROUNDS = 10
 # English words that sound the same; the game never offers two of a group at once.
@@ -39,6 +41,15 @@ SFX = {
 
 def en_sound(word):
     return next((min(g) for g in HOMOPHONES if word in g), word)
+
+
+def say_one(zh, py):
+    """What the voice reads for a word: one character as its pinyin, since alone it may get the wrong reading or tone."""
+    if len(zh) != 1:
+        return zh
+    if not any(unicodedata.normalize("NFD", py).count(m) for m in "\u0304\u0301\u030c\u0300"):
+        sys.exit(f"{zh} {py}: a character said alone needs a tone mark")
+    return py
 
 
 def rows(name):
@@ -110,19 +121,19 @@ class Voices:
         self.clips = {}
 
     def get(self, lang, text):
-        voice = EN_VOICE if lang == "en" else ZH_VOICE
-        key = hashlib.sha1(f"{voice}|{RATE}|{text}".encode()).hexdigest()[:16]
+        voice, rate = (EN_VOICE if lang == "en" else ZH_VOICE), RATE[lang]
+        key = hashlib.sha1(f"{voice}|{rate}|{text}".encode()).hexdigest()[:16]
         name = f"audio/{key}.mp3"
-        self.clips[name] = (voice, text, self.cache / f"{key}.mp3")
+        self.clips[name] = (voice, rate, text, self.cache / f"{key}.mp3")
         return name
 
     def _make(self, job):
-        voice, text, path = job
+        voice, rate, text, path = job
         if path.is_file() and path.stat().st_size > 0:
             return
         tmp = path.with_suffix(".part")
         for attempt in range(3):
-            r = subprocess.run(["edge-tts", "--voice", voice, f"--rate={RATE}", "--text", text, "--write-media", str(tmp)],
+            r = subprocess.run(["edge-tts", "--voice", voice, f"--rate={rate}", "--text", text, "--write-media", str(tmp)],
                                capture_output=True, text=True)
             if r.returncode == 0 and tmp.is_file() and tmp.stat().st_size > 0:
                 tmp.rename(path)
@@ -133,7 +144,7 @@ class Voices:
         jobs = list(self.clips.values())
         with ThreadPoolExecutor(max_workers=6) as pool:
             list(pool.map(self._make, jobs))
-        for name, (_, _, path) in self.clips.items():
+        for name, (*_, path) in self.clips.items():
             shutil.copyfile(path, out_dir / name)
 
 
@@ -158,7 +169,7 @@ def build(pics, voices):
 
     # An item's fields are for Chinese menus; "en" replaces some of them for English menus.
     for tid, emoji, en, zh, py in rows("words.tsv"):
-        say_zh, say_en = [voices.get("zh", zh)], [voices.get("en", en)]
+        say_zh, say_en = [voices.get("zh", say_one(zh, py))], [voices.get("en", en)]
         add(tid, {"img": pics.get(emoji), "text": zh, "sub": py, "note": "", "face": "img", "sound": py, "say": say_zh, "ask": say_zh,
                   "en": {"text": en, "sub": "", "sound": en_sound(en), "say": say_en, "ask": say_en}})
 
@@ -175,7 +186,7 @@ def build(pics, voices):
         add(tid, {"img": pics.get(emoji), "text": word, "sub": "", "note": "", "face": "text", "sound": en_sound(word), "say": say, "ask": say})
 
     for tid, ch, py, ex, ex_py, en, emoji, mode in rows("hanzi.tsv"):
-        zh = voices.get("zh", ex if mode == "ex" else f"{ch}，{ex}")
+        zh = voices.get("zh", ex if mode == "ex" else f"{say_one(ch, py)}，{ex}")
         # What the game says, as pinyin: 他/她 and 什/么 sound the same and are never offered together.
         sound = ex_py if mode == "ex" else f"{py}|{ex_py}"
         add(tid, {"img": pics.get(emoji), "text": ch, "sub": py, "note": f"{ex}  {ex_py}", "face": "text",

@@ -6,12 +6,12 @@ An English and Chinese learning app for young children (about age 4), made for A
 
 - **Words 词语**: 60 picture words in 6 topics (animals, food, colors, numbers, family, things that go). Each card shows the picture and the word, in Chinese with pinyin or in English, and says it.
 - **English 英语**: the letters A–Z with a picture word each; 124 picture words in 12 topics (body, clothes, toys, at home, weather, feelings, actions, sea animals, bugs, opposites, where words like "on" and "behind", and little words like "yes" and "please"), whose game shows pictures; and 67 picture nouns from the Dolch list.
-- **Characters 汉字**: 351 first characters in 22 groups, including all 300 of the 识字写字教学基本字表. Each card writes the character stroke by stroke in a 田 grid (OK writes it again), with pinyin and an example word, plus its English meaning in English mode. The voice and the game speak only Chinese here, in either mode: it reads the character and the example word; characters with more than one reading (长 了 的 地 和 谁 什 么 子 们 and others) are read only inside the example word, so the voice uses the right reading.
+- **Characters 汉字**: 351 first characters in 22 groups, including all 300 of the 识字写字教学基本字表. Each card writes the character stroke by stroke in a 田 grid (OK writes it again), with pinyin and an example word, plus its English meaning in English mode. The voice and the game speak only Chinese here, in either mode: it reads the character and the example word. The voice reads a character on its own from its pinyin, so characters with more than one reading (长 cháng, 地 dì, 谁 shéi) get the one on the card; those with no tone of their own (的 了 么 们 着) are read only inside the example word.
 - **Play 玩游戏** in every topic: hear a word and pick it from four tiles. Ten rounds, a star for each first-try answer; the best score shows on the topic's tile.
 
 The menus and buttons are in English or Chinese, never both: the 🌐 button at the top of the home screen switches between them, and the choice is kept. The first time, the app follows the device language. The words follow the choice too: in Chinese they show and say 猫 māo, in English "cat". The English topics stay English and the characters Chinese, game prompts included.
 
-Remote: arrows move, OK opens or answers. On a card, ◀ ▶ go to the previous or next card and OK says it again. Back goes back.
+Remote: arrows move, OK opens or answers. On a card, ◀ ▶ go to the previous or next card and OK says it again. Chinese cards (the characters, and the words in Chinese) go on to the next card by themselves; ▲ ▼ or play/pause stops and restarts that (on a touch screen, a long press in the middle). Back goes back.
 
 ## Build
 
@@ -34,7 +34,7 @@ pip3 install --user edge-tts            # voices; Pillow is needed too
 python3 -I tools/build_content.py --openmoji DIR --openmoji-json FILE --strokes GRAPHICS
 ```
 
-`DIR` is the unpacked `openmoji-618x618-color.zip` and `FILE` the `data/openmoji.json` of the same OpenMoji release (17.0). `GRAPHICS` is `graphics.txt` from [Make Me a Hanzi](https://github.com/skishore/makemeahanzi), the stroke order of each character. Voices are Microsoft's neural voices through `edge-tts` (en-US Jenny, zh-CN Xiaoxiao, 30% slower for young children), cached in `~/.cache/kids-tv/tts`. `tools/make_icons.py` makes the launcher icon and the TV banner, and `tools/make_pictures.py --openmoji DIR` the pictures OpenMoji lacks in `content/pictures` (the table, and a ball on, under or behind it for the where words).
+`DIR` is the unpacked `openmoji-618x618-color.zip` and `FILE` the `data/openmoji.json` of the same OpenMoji release (17.0). `GRAPHICS` is `graphics.txt` from [Make Me a Hanzi](https://github.com/skishore/makemeahanzi), the stroke order of each character. Voices are Microsoft's neural voices through `edge-tts` (en-US Jenny 30% slower for young children, zh-CN Xiaoyi 15% slower; slowing Chinese more flattens its tones). A single character is sent as its pinyin, which the voice reads exactly, tone included, cached in `~/.cache/kids-tv/tts`. `tools/make_icons.py` makes the launcher icon and the TV banner, and `tools/make_pictures.py --openmoji DIR` the pictures OpenMoji lacks in `content/pictures` (the table, and a ball on, under or behind it for the where words).
 
 ## Status
 

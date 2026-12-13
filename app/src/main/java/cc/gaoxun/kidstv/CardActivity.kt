@@ -2,6 +2,8 @@ package cc.gaoxun.kidstv
 
 import android.content.Intent
 import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
 import android.view.Gravity
 import android.view.KeyEvent
 import android.view.MotionEvent
@@ -14,6 +16,7 @@ import android.widget.LinearLayout
 import android.widget.TextView
 
 // One big card: left and right move through the topic, OK says it again.
+// Chinese cards go on to the next card by themselves; up, down or play/pause stops and restarts that.
 class CardActivity : LangActivity() {
     private lateinit var topic: Topic
     private lateinit var player: Player
@@ -26,11 +29,18 @@ class CardActivity : LangActivity() {
     private var index = 0
     private var textWidth = 0
     private var sizes = Triple(0f, 0f, 0f)
+    private val main = Handler(Looper.getMainLooper())
+    private val advance = Runnable { move(1) }
+    private var canAutoplay = false
+    private var autoplay = false
+    private var stopped = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         topic = Content.get(this).topic(intent.getStringExtra(MainActivity.EXTRA_TOPIC)) ?: return finish()
         player = Player(this)
+        canAutoplay = topic.section == Content.SECTION_HANZI || (topic.section == Content.SECTION_WORDS && zh)
+        autoplay = canAutoplay
         index = (savedInstanceState?.getInt(MainActivity.EXTRA_INDEX) ?: intent.getIntExtra(MainActivity.EXTRA_INDEX, 0))
             .coerceIn(0, topic.items.size - 1)
 
@@ -69,7 +79,7 @@ class CardActivity : LangActivity() {
             setPadding(dp(SAFE_H), dp(SAFE_V), dp(SAFE_H), dp(SAFE_V))
             addView(row, FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
             addView(position, FrameLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT, Gravity.TOP or Gravity.END))
-            addView(label(getString(R.string.card_hint), 18f, R.color.on_bg_soft),
+            addView(label(getString(if (canAutoplay) R.string.card_hint_auto else R.string.card_hint), 18f, R.color.on_bg_soft),
                 FrameLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT, Gravity.BOTTOM or Gravity.END))
         })
         show()
@@ -93,13 +103,33 @@ class CardActivity : LangActivity() {
         note.text = item.note
         note.fitTo(w, sizes.third)
         note.visibility = if (item.note.isEmpty()) View.GONE else View.VISIBLE
-        position.text = getString(R.string.progress, index + 1, topic.items.size)
-        player.play(item.say)
+        showPosition()
+        say()
+    }
+
+    private fun showPosition() {
+        val p = getString(R.string.progress, index + 1, topic.items.size)
+        position.text = if (canAutoplay && !autoplay) "⏸  $p" else p
+    }
+
+    // Says the card; with autoplay on, the next card follows once the voice and the strokes are done.
+    private fun say() {
+        main.removeCallbacks(advance)
+        player.play(topic.items[index].say) {
+            if (autoplay && index < topic.items.size - 1) main.postDelayed(advance, (grid?.remainingMs() ?: 0L) + AUTO_PAUSE_MS)
+        }
     }
 
     private fun sayAgain() {
-        player.play(topic.items[index].say)
         grid?.replay()
+        say()
+    }
+
+    private fun toggleAutoplay() {
+        if (!canAutoplay) return
+        autoplay = !autoplay
+        showPosition()
+        if (autoplay) move(1) else main.removeCallbacks(advance)
     }
 
     private fun move(delta: Int) {
@@ -114,20 +144,23 @@ class CardActivity : LangActivity() {
         when (keyCode) {
             KeyEvent.KEYCODE_DPAD_LEFT, KeyEvent.KEYCODE_MEDIA_PREVIOUS, KeyEvent.KEYCODE_MEDIA_REWIND -> move(-1)
             KeyEvent.KEYCODE_DPAD_RIGHT, KeyEvent.KEYCODE_MEDIA_NEXT, KeyEvent.KEYCODE_MEDIA_FAST_FORWARD -> move(1)
-            KeyEvent.KEYCODE_DPAD_CENTER, KeyEvent.KEYCODE_ENTER, KeyEvent.KEYCODE_NUMPAD_ENTER,
-            KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE, KeyEvent.KEYCODE_MEDIA_PLAY -> sayAgain()
+            KeyEvent.KEYCODE_DPAD_CENTER, KeyEvent.KEYCODE_ENTER, KeyEvent.KEYCODE_NUMPAD_ENTER -> sayAgain()
+            KeyEvent.KEYCODE_DPAD_UP, KeyEvent.KEYCODE_DPAD_DOWN, KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE -> toggleAutoplay()
+            KeyEvent.KEYCODE_MEDIA_PLAY -> if (autoplay) sayAgain() else toggleAutoplay()
+            KeyEvent.KEYCODE_MEDIA_PAUSE -> if (autoplay) toggleAutoplay()
             else -> return super.onKeyDown(keyCode, event)
         }
         return true
     }
 
-    // Touch screens: tap the left or right third to move, the middle to hear it again.
+    // Touch screens: tap the left or right third to move, the middle to hear it again; a long press there stops or restarts autoplay.
     override fun onTouchEvent(event: MotionEvent): Boolean {
         if (event.action != MotionEvent.ACTION_UP) return true
         val third = window.decorView.width / 3f
         when {
             event.x < third -> move(-1)
             event.x > 2 * third -> move(1)
+            event.eventTime - event.downTime > LONG_PRESS_MS -> toggleAutoplay()
             else -> sayAgain()
         }
         return true
@@ -138,13 +171,26 @@ class CardActivity : LangActivity() {
         outState.putInt(MainActivity.EXTRA_INDEX, index)
     }
 
+    override fun onResume() {
+        super.onResume()
+        if (stopped) say()
+        stopped = false
+    }
+
     override fun onPause() {
         super.onPause()
+        main.removeCallbacks(advance)
         if (::player.isInitialized) player.stop()
+        stopped = true
     }
 
     override fun finish() {
         setResult(RESULT_OK, Intent().putExtra(MainActivity.EXTRA_INDEX, index))
         super.finish()
+    }
+
+    private companion object {
+        const val AUTO_PAUSE_MS = 2000L
+        const val LONG_PRESS_MS = 600L
     }
 }

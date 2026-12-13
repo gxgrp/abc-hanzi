@@ -50,6 +50,9 @@ class StrokeView(ctx: Context) : View(ctx) {
         return strokes.isNotEmpty()
     }
 
+    // Time left until the last stroke is written.
+    fun remainingMs(): Long = maxOf(0L, (strokes.lastOrNull()?.endMs ?: 0L) - (SystemClock.uptimeMillis() - startedAt))
+
     fun replay() {
         startedAt = SystemClock.uptimeMillis()
         invalidate()
