@@ -4,6 +4,9 @@ import android.content.Intent
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
+import android.text.SpannableString
+import android.text.Spanned
+import android.text.style.ForegroundColorSpan
 import android.view.Gravity
 import android.view.KeyEvent
 import android.view.MotionEvent
@@ -24,6 +27,8 @@ class CardActivity : LangActivity() {
     private lateinit var text: TextView
     private lateinit var sub: TextView
     private lateinit var note: TextView
+    private lateinit var word: TextView
+    private lateinit var wordSub: TextView
     private lateinit var position: TextView
     private var grid: StrokeView? = null
     private var index = 0
@@ -34,6 +39,8 @@ class CardActivity : LangActivity() {
     private var canAutoplay = false
     private var autoplay = false
     private var stopped = false
+    private var wordSp = WORD_SP
+    private var wordSubSp = WORD_SUB_SP
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -45,12 +52,17 @@ class CardActivity : LangActivity() {
             .coerceIn(0, topic.items.size - 1)
 
         sizes = when (topic.kind) {
-            Content.KIND_HANZI -> Triple(150f, 56f, 30f)
+            Content.KIND_HANZI -> Triple(150f, 48f, 28f)
             Content.KIND_PICTURE -> Triple(72f, 32f, 44f)
             Content.KIND_LETTER -> Triple(120f, 44f, 26f)
             else -> Triple(110f, 32f, 26f)
         }
         val dm = resources.displayMetrics
+        // Characters: shrink the column beside the grid on short screens (a phone held sideways).
+        val k = if (topic.kind == Content.KIND_HANZI) minOf(1f, (dm.heightPixels - 2 * dp(SAFE_V)) / dm.density / HANZI_COLUMN_DP) else 1f
+        sizes = Triple(sizes.first, sizes.second * k, sizes.third * k)
+        wordSp = WORD_SP * k
+        wordSubSp = WORD_SUB_SP * k
         val width = dm.widthPixels - 2 * dp(SAFE_H)
         val picture = minOf(dp(320), width * 2 / 5, dm.heightPixels - 2 * dp(SAFE_V) - dp(60))
         textWidth = width - picture - dp(40)
@@ -58,15 +70,21 @@ class CardActivity : LangActivity() {
         text = label("", sizes.first, R.color.on_bg, bold = true)
         sub = label("", sizes.second, R.color.focus)
         note = label("", sizes.third, R.color.on_bg)
+        word = label("", wordSp, R.color.on_bg, bold = true)
+        wordSub = label("", wordSubSp, R.color.on_bg)
         position = label("", 18f, R.color.on_bg_soft)
         // Characters: the 田 grid takes the picture's place and the picture moves above the pinyin.
         grid = if (topic.kind == Content.KIND_HANZI) StrokeView(this) else null
         val words = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER
-            if (grid != null) addView(image, LinearLayout.LayoutParams(dp(130), dp(130)).apply { bottomMargin = dp(12) })
+            if (grid != null) addView(image, LinearLayout.LayoutParams(dp((130 * k).toInt()), dp((130 * k).toInt())).apply { bottomMargin = dp(12) })
             addView(text)
             addView(sub)
+            if (grid != null) {
+                addView(word)
+                addView(wordSub)
+            }
             addView(note)
         }
         val row = LinearLayout(this).apply {
@@ -100,6 +118,16 @@ class CardActivity : LangActivity() {
         sub.text = item.sub
         sub.fitTo(w, sizes.second)
         sub.visibility = if (item.sub.isEmpty()) View.GONE else View.VISIBLE
+        // The example word, with the card's character in the pinyin's colour.
+        word.text = SpannableString(item.word).apply {
+            val at = item.word.indexOf(item.text)
+            if (at >= 0) setSpan(ForegroundColorSpan(color(R.color.focus)), at, at + item.text.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+        }
+        word.fitTo(w, wordSp)
+        word.visibility = if (item.word.isEmpty()) View.GONE else View.VISIBLE
+        wordSub.text = item.wordSub
+        wordSub.fitTo(w, wordSubSp)
+        wordSub.visibility = word.visibility
         note.text = item.note
         note.fitTo(w, sizes.third)
         note.visibility = if (item.note.isEmpty()) View.GONE else View.VISIBLE
@@ -192,5 +220,8 @@ class CardActivity : LangActivity() {
     private companion object {
         const val AUTO_PAUSE_MS = 2000L
         const val LONG_PRESS_MS = 600L
+        const val WORD_SP = 96f
+        const val WORD_SUB_SP = 32f
+        const val HANZI_COLUMN_DP = 430f // picture, pinyin, word, its pinyin and the English meaning
     }
 }

@@ -5028,7 +5028,9 @@
      "img": "img/0031-fe0f-20e3.webp",
      "text": "一",
      "sub": "yī",
-     "note": "一个  yí gè",
+     "word": "一个",
+     "wordSub": "yí gè",
+     "note": "",
      "face": "text",
      "sound": "yī|yí gè",
      "say": [
@@ -5038,7 +5040,7 @@
       "audio/c0482e0f640c8dc5.mp3"
      ],
      "en": {
-      "note": "一个  yí gè  ·  one"
+      "note": "one"
      },
      "id": "hz-numbers-0"
     },
@@ -5046,7 +5048,9 @@
      "img": "img/0032-fe0f-20e3.webp",
      "text": "二",
      "sub": "èr",
-     "note": "二月  èr yuè",
+     "word": "二月",
+     "wordSub": "èr yuè",
+     "note": "",
      "face": "text",
      "sound": "èr|èr yuè",
      "say": [
@@ -5056,7 +5060,7 @@
       "audio/4d9533e20e4e2a75.mp3"
      ],
      "en": {
-      "note": "二月  èr yuè  ·  two"
+      "note": "two"
      },
      "id": "hz-numbers-1"
     },
@@ -5064,7 +5068,9 @@
      "img": "img/0033-fe0f-20e3.webp",
      "text": "三",
      "sub": "sān",
-     "note": "三岁  sān suì",
+     "word": "三岁",
+     "wordSub": "sān suì",
+     "note": "",
      "face": "text",
      "sound": "sān|sān suì",
      "say": [
@@ -5074,7 +5080,7 @@
       "audio/720be9d0a842f301.mp3"
      ],
      "en": {
-      "note": "三岁  sān suì  ·  three"
+      "note": "three"
      },
      "id": "hz-numbers-2"
     },
@@ -5082,7 +5088,9 @@
      "img": "img/0034-fe0f-20e3.webp",
      "text": "四",
      "sub": "sì",
-     "note": "四个  sì gè",
+     "word": "四个",
+     "wordSub": "sì gè",
+     "note": "",
      "face": "text",
      "sound": "sì|sì gè",
      "say": [
@@ -5092,7 +5100,7 @@
       "audio/29bd5f4149c81b9f.mp3"
      ],
      "en": {
-      "note": "四个  sì gè  ·  four"
+      "note": "four"
      },
      "id": "hz-numbers-3"
     },
@@ -5100,7 +5108,9 @@
      "img": "img/0035-fe0f-20e3.webp",
      "text": "五",
      "sub": "wǔ",
-     "note": "五个  wǔ gè",
+     "word": "五个",
+     "wordSub": "wǔ gè",
+     "note": "",
      "face": "text",
      "sound": "wǔ|wǔ gè",
      "say": [
@@ -5110,7 +5120,7 @@
       "audio/672ac36a5ffd74c4.mp3"
      ],
      "en": {
-      "note": "五个  wǔ gè  ·  five"
+      "note": "five"
      },
      "id": "hz-numbers-4"
     },
@@ -5118,7 +5128,9 @@
      "img": "img/0036-fe0f-20e3.webp",
      "text": "六",
      "sub": "liù",
-     "note": "六个  liù gè",
+     "word": "六个",
+     "wordSub": "liù gè",
+     "note": "",
      "face": "text",
      "sound": "liù|liù gè",
      "say": [
@@ -5128,7 +5140,7 @@
       "audio/217aa496f4bd4c4d.mp3"
      ],
      "en": {
-      "note": "六个  liù gè  ·  six"
+      "note": "six"
      },
      "id": "hz-numbers-5"
     },
@@ -5136,7 +5148,9 @@
      "img": "img/0037-fe0f-20e3.webp",
      "text": "七",
      "sub": "qī",
-     "note": "七个  qī gè",
+     "word": "七个",
+     "wordSub": "qī gè",
+     "note": "",
      "face": "text",
      "sound": "qī|qī gè",
      "say": [
@@ -5146,7 +5160,7 @@
       "audio/a7318360e075ffca.mp3"
      ],
      "en": {
-      "note": "七个  qī gè  ·  seven"
+      "note": "seven"
      },
      "id": "hz-numbers-6"
     },
@@ -5154,7 +5168,9 @@
      "img": "img/0038-fe0f-20e3.webp",
      "text": "八",
      "sub": "bā",
-     "note": "八个  bā gè",
+     "word": "八个",
+     "wordSub": "bā gè",
+     "note": "",
      "face": "text",
      "sound": "bā|bā gè",
      "say": [
@@ -5164,7 +5180,7 @@
       "audio/70ac0028ecb52152.mp3"
      ],
      "en": {
-      "note": "八个  bā gè  ·  eight"
+      "note": "eight"
      },
      "id": "hz-numbers-7"
     },
@@ -5172,7 +5188,9 @@
      "img": "img/0039-fe0f-20e3.webp",
      "text": "九",
      "sub": "jiǔ",
-     "note": "九个  jiǔ gè",
+     "word": "九个",
+     "wordSub": "jiǔ gè",
+     "note": "",
      "face": "text",
      "sound": "jiǔ|jiǔ gè",
      "say": [
@@ -5182,7 +5200,7 @@
       "audio/3f91c70058ee54b9.mp3"
      ],
      "en": {
-      "note": "九个  jiǔ gè  ·  nine"
+      "note": "nine"
      },
      "id": "hz-numbers-8"
     },
@@ -5190,7 +5208,9 @@
      "img": "img/1f51f.webp",
      "text": "十",
      "sub": "shí",
-     "note": "十个  shí gè",
+     "word": "十个",
+     "wordSub": "shí gè",
+     "note": "",
      "face": "text",
      "sound": "shí|shí gè",
      "say": [
@@ -5200,7 +5220,7 @@
       "audio/a1b81068af859652.mp3"
      ],
      "en": {
-      "note": "十个  shí gè  ·  ten"
+      "note": "ten"
      },
      "id": "hz-numbers-9"
     },
@@ -5208,7 +5228,9 @@
      "img": "img/1f4af.webp",
      "text": "百",
      "sub": "bǎi",
-     "note": "一百  yì bǎi",
+     "word": "一百",
+     "wordSub": "yì bǎi",
+     "note": "",
      "face": "text",
      "sound": "bǎi|yì bǎi",
      "say": [
@@ -5218,7 +5240,7 @@
       "audio/c3139d1369ed654f.mp3"
      ],
      "en": {
-      "note": "一百  yì bǎi  ·  hundred"
+      "note": "hundred"
      },
      "id": "hz-numbers-10"
     },
@@ -5226,7 +5248,9 @@
      "img": "img/1f9ee.webp",
      "text": "千",
      "sub": "qiān",
-     "note": "一千  yì qiān",
+     "word": "一千",
+     "wordSub": "yì qiān",
+     "note": "",
      "face": "text",
      "sound": "qiān|yì qiān",
      "say": [
@@ -5236,7 +5260,7 @@
       "audio/dd472cf96644321d.mp3"
      ],
      "en": {
-      "note": "一千  yì qiān  ·  thousand"
+      "note": "thousand"
      },
      "id": "hz-numbers-11"
     },
@@ -5244,7 +5268,9 @@
      "img": "img/1f317.webp",
      "text": "半",
      "sub": "bàn",
-     "note": "一半  yí bàn",
+     "word": "一半",
+     "wordSub": "yí bàn",
+     "note": "",
      "face": "text",
      "sound": "bàn|yí bàn",
      "say": [
@@ -5254,7 +5280,7 @@
       "audio/250d4f8de49ec25f.mp3"
      ],
      "en": {
-      "note": "一半  yí bàn  ·  half"
+      "note": "half"
      },
      "id": "hz-numbers-12"
     },
@@ -5262,7 +5288,9 @@
      "img": "img/270c.webp",
      "text": "两",
      "sub": "liǎng",
-     "note": "两个  liǎng gè",
+     "word": "两个",
+     "wordSub": "liǎng gè",
+     "note": "",
      "face": "text",
      "sound": "liǎng|liǎng gè",
      "say": [
@@ -5272,7 +5300,7 @@
       "audio/aa9696b6091d2fbd.mp3"
      ],
      "en": {
-      "note": "两个  liǎng gè  ·  two"
+      "note": "two"
      },
      "id": "hz-numbers-13"
     },
@@ -5280,7 +5308,9 @@
      "img": "img/1f9e6.webp",
      "text": "双",
      "sub": "shuāng",
-     "note": "一双  yì shuāng",
+     "word": "一双",
+     "wordSub": "yì shuāng",
+     "note": "",
      "face": "text",
      "sound": "shuāng|yì shuāng",
      "say": [
@@ -5290,7 +5320,7 @@
       "audio/e244f26ed6dd7165.mp3"
      ],
      "en": {
-      "note": "一双  yì shuāng  ·  pair"
+      "note": "pair"
      },
      "id": "hz-numbers-14"
     },
@@ -5298,7 +5328,9 @@
      "img": "img/1f3df.webp",
      "text": "万",
      "sub": "wàn",
-     "note": "一万  yí wàn",
+     "word": "一万",
+     "wordSub": "yí wàn",
+     "note": "",
      "face": "text",
      "sound": "wàn|yí wàn",
      "say": [
@@ -5308,7 +5340,7 @@
       "audio/a7f6ca9d7932c726.mp3"
      ],
      "en": {
-      "note": "一万  yí wàn  ·  ten thousand"
+      "note": "ten thousand"
      },
      "id": "hz-numbers-15"
     },
@@ -5316,7 +5348,9 @@
      "img": "img/1f522.webp",
      "text": "几",
      "sub": "jǐ",
-     "note": "几个  jǐ gè",
+     "word": "几个",
+     "wordSub": "jǐ gè",
+     "note": "",
      "face": "text",
      "sound": "jǐ|jǐ gè",
      "say": [
@@ -5326,7 +5360,7 @@
       "audio/78d3cffa49db987c.mp3"
      ],
      "en": {
-      "note": "几个  jǐ gè  ·  how many"
+      "note": "how many"
      },
      "id": "hz-numbers-16"
     },
@@ -5334,7 +5368,9 @@
      "img": "img/1f7f0.webp",
      "text": "共",
      "sub": "gòng",
-     "note": "一共  yí gòng",
+     "word": "一共",
+     "wordSub": "yí gòng",
+     "note": "",
      "face": "text",
      "sound": "gòng|yí gòng",
      "say": [
@@ -5344,7 +5380,7 @@
       "audio/7b3e25b002b201ef.mp3"
      ],
      "en": {
-      "note": "一共  yí gòng  ·  altogether"
+      "note": "altogether"
      },
      "id": "hz-numbers-17"
     },
@@ -5352,7 +5388,9 @@
      "img": "img/1f41f.webp",
      "text": "条",
      "sub": "tiáo",
-     "note": "一条鱼  yì tiáo yú",
+     "word": "一条鱼",
+     "wordSub": "yì tiáo yú",
+     "note": "",
      "face": "text",
      "sound": "tiáo|yì tiáo yú",
      "say": [
@@ -5362,7 +5400,7 @@
       "audio/822f48bdab13e9ec.mp3"
      ],
      "en": {
-      "note": "一条鱼  yì tiáo yú  ·  (counting word)"
+      "note": "(counting word)"
      },
      "id": "hz-numbers-18"
     }
@@ -5380,7 +5418,9 @@
      "img": "img/2600.webp",
      "text": "日",
      "sub": "rì",
-     "note": "日出  rì chū",
+     "word": "日出",
+     "wordSub": "rì chū",
+     "note": "",
      "face": "text",
      "sound": "rì|rì chū",
      "say": [
@@ -5390,7 +5430,7 @@
       "audio/c36bc0be378de0e8.mp3"
      ],
      "en": {
-      "note": "日出  rì chū  ·  sun"
+      "note": "sun"
      },
      "id": "hz-nature-0"
     },
@@ -5398,7 +5438,9 @@
      "img": "img/1f319.webp",
      "text": "月",
      "sub": "yuè",
-     "note": "月亮  yuè liang",
+     "word": "月亮",
+     "wordSub": "yuè liang",
+     "note": "",
      "face": "text",
      "sound": "yuè|yuè liang",
      "say": [
@@ -5408,7 +5450,7 @@
       "audio/eb8bb568e625d263.mp3"
      ],
      "en": {
-      "note": "月亮  yuè liang  ·  moon"
+      "note": "moon"
      },
      "id": "hz-nature-1"
     },
@@ -5416,7 +5458,9 @@
      "img": "img/2b50.webp",
      "text": "星",
      "sub": "xīng",
-     "note": "星星  xīng xing",
+     "word": "星星",
+     "wordSub": "xīng xing",
+     "note": "",
      "face": "text",
      "sound": "xīng|xīng xing",
      "say": [
@@ -5426,7 +5470,7 @@
       "audio/5932fa3f0cf3cc24.mp3"
      ],
      "en": {
-      "note": "星星  xīng xing  ·  star"
+      "note": "star"
      },
      "id": "hz-nature-2"
     },
@@ -5434,7 +5478,9 @@
      "img": "img/1f324.webp",
      "text": "天",
      "sub": "tiān",
-     "note": "天空  tiān kōng",
+     "word": "天空",
+     "wordSub": "tiān kōng",
+     "note": "",
      "face": "text",
      "sound": "tiān|tiān kōng",
      "say": [
@@ -5444,7 +5490,7 @@
       "audio/8bd1797fc8dabe6d.mp3"
      ],
      "en": {
-      "note": "天空  tiān kōng  ·  sky"
+      "note": "sky"
      },
      "id": "hz-nature-3"
     },
@@ -5452,7 +5498,9 @@
      "img": "img/1f30d.webp",
      "text": "地",
      "sub": "dì",
-     "note": "地球  dì qiú",
+     "word": "地球",
+     "wordSub": "dì qiú",
+     "note": "",
      "face": "text",
      "sound": "dì|dì qiú",
      "say": [
@@ -5462,7 +5510,7 @@
       "audio/17fa98994c9f5501.mp3"
      ],
      "en": {
-      "note": "地球  dì qiú  ·  earth"
+      "note": "earth"
      },
      "id": "hz-nature-4"
     },
@@ -5470,7 +5518,9 @@
      "img": "img/2601.webp",
      "text": "云",
      "sub": "yún",
-     "note": "白云  bái yún",
+     "word": "白云",
+     "wordSub": "bái yún",
+     "note": "",
      "face": "text",
      "sound": "yún|bái yún",
      "say": [
@@ -5480,7 +5530,7 @@
       "audio/995ecd2ce340708b.mp3"
      ],
      "en": {
-      "note": "白云  bái yún  ·  cloud"
+      "note": "cloud"
      },
      "id": "hz-nature-5"
     },
@@ -5488,7 +5538,9 @@
      "img": "img/1f327.webp",
      "text": "雨",
      "sub": "yǔ",
-     "note": "下雨  xià yǔ",
+     "word": "下雨",
+     "wordSub": "xià yǔ",
+     "note": "",
      "face": "text",
      "sound": "yǔ|xià yǔ",
      "say": [
@@ -5498,7 +5550,7 @@
       "audio/58bdc3a517422283.mp3"
      ],
      "en": {
-      "note": "下雨  xià yǔ  ·  rain"
+      "note": "rain"
      },
      "id": "hz-nature-6"
     },
@@ -5506,7 +5558,9 @@
      "img": "img/2744.webp",
      "text": "雪",
      "sub": "xuě",
-     "note": "雪花  xuě huā",
+     "word": "雪花",
+     "wordSub": "xuě huā",
+     "note": "",
      "face": "text",
      "sound": "xuě|xuě huā",
      "say": [
@@ -5516,7 +5570,7 @@
       "audio/9be439537de7f93f.mp3"
      ],
      "en": {
-      "note": "雪花  xuě huā  ·  snow"
+      "note": "snow"
      },
      "id": "hz-nature-7"
     },
@@ -5524,7 +5578,9 @@
      "img": "img/1f32c.webp",
      "text": "风",
      "sub": "fēng",
-     "note": "大风  dà fēng",
+     "word": "大风",
+     "wordSub": "dà fēng",
+     "note": "",
      "face": "text",
      "sound": "fēng|dà fēng",
      "say": [
@@ -5534,7 +5590,7 @@
       "audio/77727628d336faa0.mp3"
      ],
      "en": {
-      "note": "大风  dà fēng  ·  wind"
+      "note": "wind"
      },
      "id": "hz-nature-8"
     },
@@ -5542,7 +5598,9 @@
      "img": "img/26f0.webp",
      "text": "山",
      "sub": "shān",
-     "note": "大山  dà shān",
+     "word": "大山",
+     "wordSub": "dà shān",
+     "note": "",
      "face": "text",
      "sound": "shān|dà shān",
      "say": [
@@ -5552,7 +5610,7 @@
       "audio/3511eb62b74c7a6e.mp3"
      ],
      "en": {
-      "note": "大山  dà shān  ·  mountain"
+      "note": "mountain"
      },
      "id": "hz-nature-9"
     },
@@ -5560,7 +5618,9 @@
      "img": "img/1faa8.webp",
      "text": "石",
      "sub": "shí",
-     "note": "石头  shí tou",
+     "word": "石头",
+     "wordSub": "shí tou",
+     "note": "",
      "face": "text",
      "sound": "shí|shí tou",
      "say": [
@@ -5570,7 +5630,7 @@
       "audio/9b6ad70019c1cae1.mp3"
      ],
      "en": {
-      "note": "石头  shí tou  ·  stone"
+      "note": "stone"
      },
      "id": "hz-nature-10"
     },
@@ -5578,7 +5638,9 @@
      "img": "img/1f4a7.webp",
      "text": "水",
      "sub": "shuǐ",
-     "note": "喝水  hē shuǐ",
+     "word": "喝水",
+     "wordSub": "hē shuǐ",
+     "note": "",
      "face": "text",
      "sound": "shuǐ|hē shuǐ",
      "say": [
@@ -5588,7 +5650,7 @@
       "audio/9bc283fc687e31d1.mp3"
      ],
      "en": {
-      "note": "喝水  hē shuǐ  ·  water"
+      "note": "water"
      },
      "id": "hz-nature-11"
     },
@@ -5596,7 +5658,9 @@
      "img": "img/1f525.webp",
      "text": "火",
      "sub": "huǒ",
-     "note": "大火  dà huǒ",
+     "word": "大火",
+     "wordSub": "dà huǒ",
+     "note": "",
      "face": "text",
      "sound": "huǒ|dà huǒ",
      "say": [
@@ -5606,7 +5670,7 @@
       "audio/c6cf9eab5d504cfe.mp3"
      ],
      "en": {
-      "note": "大火  dà huǒ  ·  fire"
+      "note": "fire"
      },
      "id": "hz-nature-12"
     },
@@ -5614,7 +5678,9 @@
      "img": "img/1f7eb.webp",
      "text": "土",
      "sub": "tǔ",
-     "note": "泥土  ní tǔ",
+     "word": "泥土",
+     "wordSub": "ní tǔ",
+     "note": "",
      "face": "text",
      "sound": "tǔ|ní tǔ",
      "say": [
@@ -5624,7 +5690,7 @@
       "audio/310998ab09c6c353.mp3"
      ],
      "en": {
-      "note": "泥土  ní tǔ  ·  soil"
+      "note": "soil"
      },
      "id": "hz-nature-13"
     },
@@ -5632,7 +5698,9 @@
      "img": "img/1fab5.webp",
      "text": "木",
      "sub": "mù",
-     "note": "木头  mù tou",
+     "word": "木头",
+     "wordSub": "mù tou",
+     "note": "",
      "face": "text",
      "sound": "mù|mù tou",
      "say": [
@@ -5642,7 +5710,7 @@
       "audio/0c9c4a4ed50b2845.mp3"
      ],
      "en": {
-      "note": "木头  mù tou  ·  wood"
+      "note": "wood"
      },
      "id": "hz-nature-14"
     },
@@ -5650,7 +5718,9 @@
      "img": "img/1f33e.webp",
      "text": "田",
      "sub": "tián",
-     "note": "田地  tián dì",
+     "word": "田地",
+     "wordSub": "tián dì",
+     "note": "",
      "face": "text",
      "sound": "tián|tián dì",
      "say": [
@@ -5660,7 +5730,7 @@
       "audio/b1c46280bda43836.mp3"
      ],
      "en": {
-      "note": "田地  tián dì  ·  field"
+      "note": "field"
      },
      "id": "hz-nature-15"
     },
@@ -5668,7 +5738,9 @@
      "img": "img/1f3de.webp",
      "text": "河",
      "sub": "hé",
-     "note": "小河  xiǎo hé",
+     "word": "小河",
+     "wordSub": "xiǎo hé",
+     "note": "",
      "face": "text",
      "sound": "hé|xiǎo hé",
      "say": [
@@ -5678,7 +5750,7 @@
       "audio/c3ab1f2e28f3ebcc.mp3"
      ],
      "en": {
-      "note": "小河  xiǎo hé  ·  river"
+      "note": "river"
      },
      "id": "hz-nature-16"
     },
@@ -5686,7 +5758,9 @@
      "img": "img/1f338.webp",
      "text": "花",
      "sub": "huā",
-     "note": "花朵  huā duǒ",
+     "word": "花朵",
+     "wordSub": "huā duǒ",
+     "note": "",
      "face": "text",
      "sound": "huā|huā duǒ",
      "say": [
@@ -5696,7 +5770,7 @@
       "audio/1a49f58eb5f4381b.mp3"
      ],
      "en": {
-      "note": "花朵  huā duǒ  ·  flower"
+      "note": "flower"
      },
      "id": "hz-nature-17"
     },
@@ -5704,7 +5778,9 @@
      "img": "img/1f331.webp",
      "text": "草",
      "sub": "cǎo",
-     "note": "小草  xiǎo cǎo",
+     "word": "小草",
+     "wordSub": "xiǎo cǎo",
+     "note": "",
      "face": "text",
      "sound": "cǎo|xiǎo cǎo",
      "say": [
@@ -5714,7 +5790,7 @@
       "audio/aa7df1042313a343.mp3"
      ],
      "en": {
-      "note": "小草  xiǎo cǎo  ·  grass"
+      "note": "grass"
      },
      "id": "hz-nature-18"
     },
@@ -5722,7 +5798,9 @@
      "img": "img/1f333.webp",
      "text": "树",
      "sub": "shù",
-     "note": "大树  dà shù",
+     "word": "大树",
+     "wordSub": "dà shù",
+     "note": "",
      "face": "text",
      "sound": "shù|dà shù",
      "say": [
@@ -5732,7 +5810,7 @@
       "audio/a87d35edcbe37aa9.mp3"
      ],
      "en": {
-      "note": "大树  dà shù  ·  tree"
+      "note": "tree"
      },
      "id": "hz-nature-19"
     },
@@ -5740,7 +5818,9 @@
      "img": "img/1f343.webp",
      "text": "叶",
      "sub": "yè",
-     "note": "树叶  shù yè",
+     "word": "树叶",
+     "wordSub": "shù yè",
+     "note": "",
      "face": "text",
      "sound": "yè|shù yè",
      "say": [
@@ -5750,7 +5830,7 @@
       "audio/7a6eaa7ceb17e9c3.mp3"
      ],
      "en": {
-      "note": "树叶  shù yè  ·  leaf"
+      "note": "leaf"
      },
      "id": "hz-nature-20"
     },
@@ -5758,7 +5838,9 @@
      "img": "img/1f332.webp",
      "text": "林",
      "sub": "lín",
-     "note": "树林  shù lín",
+     "word": "树林",
+     "wordSub": "shù lín",
+     "note": "",
      "face": "text",
      "sound": "lín|shù lín",
      "say": [
@@ -5768,7 +5850,7 @@
       "audio/f926a72d346ae7c7.mp3"
      ],
      "en": {
-      "note": "树林  shù lín  ·  woods"
+      "note": "woods"
      },
      "id": "hz-nature-21"
     },
@@ -5776,7 +5858,9 @@
      "img": "img/2728.webp",
      "text": "光",
      "sub": "guāng",
-     "note": "阳光  yáng guāng",
+     "word": "阳光",
+     "wordSub": "yáng guāng",
+     "note": "",
      "face": "text",
      "sound": "guāng|yáng guāng",
      "say": [
@@ -5786,7 +5870,7 @@
       "audio/785d45f98a93ed38.mp3"
      ],
      "en": {
-      "note": "阳光  yáng guāng  ·  light"
+      "note": "light"
      },
      "id": "hz-nature-22"
     },
@@ -5794,7 +5878,9 @@
      "img": "img/26a1.webp",
      "text": "电",
      "sub": "diàn",
-     "note": "电视  diàn shì",
+     "word": "电视",
+     "wordSub": "diàn shì",
+     "note": "",
      "face": "text",
      "sound": "diàn|diàn shì",
      "say": [
@@ -5804,7 +5890,7 @@
       "audio/148960d2cbd19af0.mp3"
      ],
      "en": {
-      "note": "电视  diàn shì  ·  electricity"
+      "note": "electricity"
      },
      "id": "hz-nature-23"
     },
@@ -5812,7 +5898,9 @@
      "img": "img/1f30a.webp",
      "text": "海",
      "sub": "hǎi",
-     "note": "大海  dà hǎi",
+     "word": "大海",
+     "wordSub": "dà hǎi",
+     "note": "",
      "face": "text",
      "sound": "hǎi|dà hǎi",
      "say": [
@@ -5822,7 +5910,7 @@
       "audio/1a031fa3fc49f61b.mp3"
      ],
      "en": {
-      "note": "大海  dà hǎi  ·  sea"
+      "note": "sea"
      },
      "id": "hz-nature-24"
     },
@@ -5830,7 +5918,9 @@
      "img": "img/1f3de.webp",
      "text": "江",
      "sub": "jiāng",
-     "note": "长江  cháng jiāng",
+     "word": "长江",
+     "wordSub": "cháng jiāng",
+     "note": "",
      "face": "text",
      "sound": "jiāng|cháng jiāng",
      "say": [
@@ -5840,7 +5930,7 @@
       "audio/221fcfd8e7621205.mp3"
      ],
      "en": {
-      "note": "长江  cháng jiāng  ·  river"
+      "note": "river"
      },
      "id": "hz-nature-25"
     },
@@ -5848,7 +5938,9 @@
      "img": "img/1f38b.webp",
      "text": "竹",
      "sub": "zhú",
-     "note": "竹子  zhú zi",
+     "word": "竹子",
+     "wordSub": "zhú zi",
+     "note": "",
      "face": "text",
      "sound": "zhú|zhú zi",
      "say": [
@@ -5858,7 +5950,7 @@
       "audio/bb94a33ca94b8d01.mp3"
      ],
      "en": {
-      "note": "竹子  zhú zi  ·  bamboo"
+      "note": "bamboo"
      },
      "id": "hz-nature-26"
     }
@@ -5876,7 +5968,9 @@
      "img": "img/1f338.webp",
      "text": "春",
      "sub": "chūn",
-     "note": "春天  chūn tiān",
+     "word": "春天",
+     "wordSub": "chūn tiān",
+     "note": "",
      "face": "text",
      "sound": "chūn|chūn tiān",
      "say": [
@@ -5886,7 +5980,7 @@
       "audio/bd76728bfd3d4c04.mp3"
      ],
      "en": {
-      "note": "春天  chūn tiān  ·  spring"
+      "note": "spring"
      },
      "id": "hz-time-0"
     },
@@ -5894,7 +5988,9 @@
      "img": "img/1f342.webp",
      "text": "秋",
      "sub": "qiū",
-     "note": "秋天  qiū tiān",
+     "word": "秋天",
+     "wordSub": "qiū tiān",
+     "note": "",
      "face": "text",
      "sound": "qiū|qiū tiān",
      "say": [
@@ -5904,7 +6000,7 @@
       "audio/98fa5f74e09e091f.mp3"
      ],
      "en": {
-      "note": "秋天  qiū tiān  ·  autumn"
+      "note": "autumn"
      },
      "id": "hz-time-1"
     },
@@ -5912,7 +6008,9 @@
      "img": "img/26c4.webp",
      "text": "冬",
      "sub": "dōng",
-     "note": "冬天  dōng tiān",
+     "word": "冬天",
+     "wordSub": "dōng tiān",
+     "note": "",
      "face": "text",
      "sound": "dōng|dōng tiān",
      "say": [
@@ -5922,7 +6020,7 @@
       "audio/3e073f945ffb8886.mp3"
      ],
      "en": {
-      "note": "冬天  dōng tiān  ·  winter"
+      "note": "winter"
      },
      "id": "hz-time-2"
     },
@@ -5930,7 +6028,9 @@
      "img": "img/1f31e.webp",
      "text": "阳",
      "sub": "yáng",
-     "note": "太阳  tài yáng",
+     "word": "太阳",
+     "wordSub": "tài yáng",
+     "note": "",
      "face": "text",
      "sound": "yáng|tài yáng",
      "say": [
@@ -5940,7 +6040,7 @@
       "audio/0e0b906ec76b22fa.mp3"
      ],
      "en": {
-      "note": "太阳  tài yáng  ·  sun"
+      "note": "sun"
      },
      "id": "hz-time-3"
     },
@@ -5948,7 +6048,9 @@
      "img": "img/2601.webp",
      "text": "阴",
      "sub": "yīn",
-     "note": "阴天  yīn tiān",
+     "word": "阴天",
+     "wordSub": "yīn tiān",
+     "note": "",
      "face": "text",
      "sound": "yīn|yīn tiān",
      "say": [
@@ -5958,7 +6060,7 @@
       "audio/eb439b47e6efcf64.mp3"
      ],
      "en": {
-      "note": "阴天  yīn tiān  ·  cloudy"
+      "note": "cloudy"
      },
      "id": "hz-time-4"
     },
@@ -5966,7 +6068,9 @@
      "img": "img/1f326.webp",
      "text": "气",
      "sub": "qì",
-     "note": "天气  tiān qì",
+     "word": "天气",
+     "wordSub": "tiān qì",
+     "note": "",
      "face": "text",
      "sound": "qì|tiān qì",
      "say": [
@@ -5976,7 +6080,7 @@
       "audio/c062d7af5f16d210.mp3"
      ],
      "en": {
-      "note": "天气  tiān qì  ·  weather"
+      "note": "weather"
      },
      "id": "hz-time-5"
     },
@@ -5984,7 +6088,9 @@
      "img": "img/23f1.webp",
      "text": "时",
      "sub": "shí",
-     "note": "时间  shí jiān",
+     "word": "时间",
+     "wordSub": "shí jiān",
+     "note": "",
      "face": "text",
      "sound": "shí|shí jiān",
      "say": [
@@ -5994,7 +6100,7 @@
       "audio/039476a43d2ea19d.mp3"
      ],
      "en": {
-      "note": "时间  shí jiān  ·  time"
+      "note": "time"
      },
      "id": "hz-time-6"
     },
@@ -6002,7 +6108,9 @@
      "img": "img/1f55b.webp",
      "text": "午",
      "sub": "wǔ",
-     "note": "中午  zhōng wǔ",
+     "word": "中午",
+     "wordSub": "zhōng wǔ",
+     "note": "",
      "face": "text",
      "sound": "wǔ|zhōng wǔ",
      "say": [
@@ -6012,7 +6120,7 @@
       "audio/c3d2d50bdf6072be.mp3"
      ],
      "en": {
-      "note": "中午  zhōng wǔ  ·  noon"
+      "note": "noon"
      },
      "id": "hz-time-7"
     },
@@ -6020,7 +6128,9 @@
      "img": "img/231a.webp",
      "text": "现",
      "sub": "xiàn",
-     "note": "现在  xiàn zài",
+     "word": "现在",
+     "wordSub": "xiàn zài",
+     "note": "",
      "face": "text",
      "sound": "xiàn|xiàn zài",
      "say": [
@@ -6030,7 +6140,7 @@
       "audio/2199733d5b85a5bb.mp3"
      ],
      "en": {
-      "note": "现在  xiàn zài  ·  now"
+      "note": "now"
      },
      "id": "hz-time-8"
     },
@@ -6038,7 +6148,9 @@
      "img": "img/1f4c6.webp",
      "text": "每",
      "sub": "měi",
-     "note": "每天  měi tiān",
+     "word": "每天",
+     "wordSub": "měi tiān",
+     "note": "",
      "face": "text",
      "sound": "měi|měi tiān",
      "say": [
@@ -6048,7 +6160,7 @@
       "audio/1bbca623fdc78127.mp3"
      ],
      "en": {
-      "note": "每天  měi tiān  ·  every day"
+      "note": "every day"
      },
      "id": "hz-time-9"
     },
@@ -6056,7 +6168,9 @@
      "img": "img/1f973.webp",
      "text": "生",
      "sub": "shēng",
-     "note": "生日  shēng rì",
+     "word": "生日",
+     "wordSub": "shēng rì",
+     "note": "",
      "face": "text",
      "sound": "shēng|shēng rì",
      "say": [
@@ -6066,7 +6180,7 @@
       "audio/6fdf45fd3604e11d.mp3"
      ],
      "en": {
-      "note": "生日  shēng rì  ·  birthday"
+      "note": "birthday"
      },
      "id": "hz-time-10"
     },
@@ -6074,7 +6188,9 @@
      "img": "img/1f947.webp",
      "text": "先",
      "sub": "xiān",
-     "note": "先后  xiān hòu",
+     "word": "先后",
+     "wordSub": "xiān hòu",
+     "note": "",
      "face": "text",
      "sound": "xiān|xiān hòu",
      "say": [
@@ -6084,7 +6200,7 @@
       "audio/1749097d9793e793.mp3"
      ],
      "en": {
-      "note": "先后  xiān hòu  ·  first"
+      "note": "first"
      },
      "id": "hz-time-11"
     },
@@ -6092,7 +6208,9 @@
      "img": "img/23f3.webp",
      "text": "才",
      "sub": "cái",
-     "note": "刚才  gāng cái",
+     "word": "刚才",
+     "wordSub": "gāng cái",
+     "note": "",
      "face": "text",
      "sound": "cái|gāng cái",
      "say": [
@@ -6102,7 +6220,7 @@
       "audio/36d7479b3343df79.mp3"
      ],
      "en": {
-      "note": "刚才  gāng cái  ·  just now"
+      "note": "just now"
      },
      "id": "hz-time-12"
     },
@@ -6110,7 +6228,9 @@
      "img": "img/1f44b.webp",
      "text": "再",
      "sub": "zài",
-     "note": "再见  zài jiàn",
+     "word": "再见",
+     "wordSub": "zài jiàn",
+     "note": "",
      "face": "text",
      "sound": "zài|zài jiàn",
      "say": [
@@ -6120,7 +6240,7 @@
       "audio/fb07a37d530edca5.mp3"
      ],
      "en": {
-      "note": "再见  zài jiàn  ·  bye"
+      "note": "bye"
      },
      "id": "hz-time-13"
     },
@@ -6128,7 +6248,9 @@
      "img": "img/1f501.webp",
      "text": "又",
      "sub": "yòu",
-     "note": "又来了  yòu lái le",
+     "word": "又来了",
+     "wordSub": "yòu lái le",
+     "note": "",
      "face": "text",
      "sound": "yòu|yòu lái le",
      "say": [
@@ -6138,7 +6260,7 @@
       "audio/f869b19751712aaa.mp3"
      ],
      "en": {
-      "note": "又来了  yòu lái le  ·  again"
+      "note": "again"
      },
      "id": "hz-time-14"
     },
@@ -6146,7 +6268,9 @@
      "img": "img/1f502.webp",
      "text": "次",
      "sub": "cì",
-     "note": "一次  yí cì",
+     "word": "一次",
+     "wordSub": "yí cì",
+     "note": "",
      "face": "text",
      "sound": "cì|yí cì",
      "say": [
@@ -6156,7 +6280,7 @@
       "audio/ec33118ceaf0ab07.mp3"
      ],
      "en": {
-      "note": "一次  yí cì  ·  once"
+      "note": "once"
      },
      "id": "hz-time-15"
     }
@@ -6174,7 +6298,9 @@
      "img": "img/1f9d1.webp",
      "text": "人",
      "sub": "rén",
-     "note": "大人  dà rén",
+     "word": "大人",
+     "wordSub": "dà rén",
+     "note": "",
      "face": "text",
      "sound": "rén|dà rén",
      "say": [
@@ -6184,7 +6310,7 @@
       "audio/1bb8a3ae9a1e994a.mp3"
      ],
      "en": {
-      "note": "大人  dà rén  ·  person"
+      "note": "person"
      },
      "id": "hz-body-0"
     },
@@ -6192,7 +6318,9 @@
      "img": "img/1f444.webp",
      "text": "口",
      "sub": "kǒu",
-     "note": "口水  kǒu shuǐ",
+     "word": "口水",
+     "wordSub": "kǒu shuǐ",
+     "note": "",
      "face": "text",
      "sound": "kǒu|kǒu shuǐ",
      "say": [
@@ -6202,7 +6330,7 @@
       "audio/6e8baf4ce29e785e.mp3"
      ],
      "en": {
-      "note": "口水  kǒu shuǐ  ·  mouth"
+      "note": "mouth"
      },
      "id": "hz-body-1"
     },
@@ -6210,7 +6338,9 @@
      "img": "img/270b.webp",
      "text": "手",
      "sub": "shǒu",
-     "note": "小手  xiǎo shǒu",
+     "word": "小手",
+     "wordSub": "xiǎo shǒu",
+     "note": "",
      "face": "text",
      "sound": "shǒu|xiǎo shǒu",
      "say": [
@@ -6220,7 +6350,7 @@
       "audio/e74ce7bf55fd716b.mp3"
      ],
      "en": {
-      "note": "小手  xiǎo shǒu  ·  hand"
+      "note": "hand"
      },
      "id": "hz-body-2"
     },
@@ -6228,7 +6358,9 @@
      "img": "img/1f9b6.webp",
      "text": "足",
      "sub": "zú",
-     "note": "足球  zú qiú",
+     "word": "足球",
+     "wordSub": "zú qiú",
+     "note": "",
      "face": "text",
      "sound": "zú|zú qiú",
      "say": [
@@ -6238,7 +6370,7 @@
       "audio/afa9d3daafd9da9c.mp3"
      ],
      "en": {
-      "note": "足球  zú qiú  ·  foot"
+      "note": "foot"
      },
      "id": "hz-body-3"
     },
@@ -6246,7 +6378,9 @@
      "img": "img/1f441.webp",
      "text": "目",
      "sub": "mù",
-     "note": "目光  mù guāng",
+     "word": "目光",
+     "wordSub": "mù guāng",
+     "note": "",
      "face": "text",
      "sound": "mù|mù guāng",
      "say": [
@@ -6256,7 +6390,7 @@
       "audio/64796d5cbb5433b3.mp3"
      ],
      "en": {
-      "note": "目光  mù guāng  ·  eye"
+      "note": "eye"
      },
      "id": "hz-body-4"
     },
@@ -6264,7 +6398,9 @@
      "img": "img/1f442.webp",
      "text": "耳",
      "sub": "ěr",
-     "note": "耳朵  ěr duo",
+     "word": "耳朵",
+     "wordSub": "ěr duo",
+     "note": "",
      "face": "text",
      "sound": "ěr|ěr duo",
      "say": [
@@ -6274,7 +6410,7 @@
       "audio/29f778cabd28d53a.mp3"
      ],
      "en": {
-      "note": "耳朵  ěr duo  ·  ear"
+      "note": "ear"
      },
      "id": "hz-body-5"
     },
@@ -6282,7 +6418,9 @@
      "img": "img/1f603.webp",
      "text": "头",
      "sub": "tóu",
-     "note": "头发  tóu fa",
+     "word": "头发",
+     "wordSub": "tóu fa",
+     "note": "",
      "face": "text",
      "sound": "tóu|tóu fa",
      "say": [
@@ -6292,7 +6430,7 @@
       "audio/b131be2d3990262f.mp3"
      ],
      "en": {
-      "note": "头发  tóu fa  ·  head"
+      "note": "head"
      },
      "id": "hz-body-6"
     },
@@ -6300,7 +6438,9 @@
      "img": "img/2764.webp",
      "text": "心",
      "sub": "xīn",
-     "note": "开心  kāi xīn",
+     "word": "开心",
+     "wordSub": "kāi xīn",
+     "note": "",
      "face": "text",
      "sound": "xīn|kāi xīn",
      "say": [
@@ -6310,7 +6450,7 @@
       "audio/02902625b3010608.mp3"
      ],
      "en": {
-      "note": "开心  kāi xīn  ·  heart"
+      "note": "heart"
      },
      "id": "hz-body-7"
     },
@@ -6318,7 +6458,9 @@
      "img": "img/1f9b7.webp",
      "text": "牙",
      "sub": "yá",
-     "note": "牙齿  yá chǐ",
+     "word": "牙齿",
+     "wordSub": "yá chǐ",
+     "note": "",
      "face": "text",
      "sound": "yá|yá chǐ",
      "say": [
@@ -6328,7 +6470,7 @@
       "audio/f2a3a8e344a54b75.mp3"
      ],
      "en": {
-      "note": "牙齿  yá chǐ  ·  tooth"
+      "note": "tooth"
      },
      "id": "hz-body-8"
     },
@@ -6336,7 +6478,9 @@
      "img": "img/1f445.webp",
      "text": "舌",
      "sub": "shé",
-     "note": "舌头  shé tou",
+     "word": "舌头",
+     "wordSub": "shé tou",
+     "note": "",
      "face": "text",
      "sound": "shé|shé tou",
      "say": [
@@ -6346,7 +6490,7 @@
       "audio/a5d03052e6152132.mp3"
      ],
      "en": {
-      "note": "舌头  shé tou  ·  tongue"
+      "note": "tongue"
      },
      "id": "hz-body-9"
     },
@@ -6354,7 +6498,9 @@
      "img": "img/1f443.webp",
      "text": "鼻",
      "sub": "bí",
-     "note": "鼻子  bí zi",
+     "word": "鼻子",
+     "wordSub": "bí zi",
+     "note": "",
      "face": "text",
      "sound": "bí|bí zi",
      "say": [
@@ -6364,7 +6510,7 @@
       "audio/9aedd25971155d5b.mp3"
      ],
      "en": {
-      "note": "鼻子  bí zi  ·  nose"
+      "note": "nose"
      },
      "id": "hz-body-10"
     },
@@ -6372,7 +6518,9 @@
      "img": "img/1fab6.webp",
      "text": "毛",
      "sub": "máo",
-     "note": "羽毛  yǔ máo",
+     "word": "羽毛",
+     "wordSub": "yǔ máo",
+     "note": "",
      "face": "text",
      "sound": "máo|yǔ máo",
      "say": [
@@ -6382,7 +6530,7 @@
       "audio/08000f51313470a8.mp3"
      ],
      "en": {
-      "note": "羽毛  yǔ máo  ·  hair, fur"
+      "note": "hair, fur"
      },
      "id": "hz-body-11"
     },
@@ -6390,7 +6538,9 @@
      "img": "img/1f9cd.webp",
      "text": "身",
      "sub": "shēn",
-     "note": "身体  shēn tǐ",
+     "word": "身体",
+     "wordSub": "shēn tǐ",
+     "note": "",
      "face": "text",
      "sound": "shēn|shēn tǐ",
      "say": [
@@ -6400,7 +6550,7 @@
       "audio/9083c24d6b82a0f3.mp3"
      ],
      "en": {
-      "note": "身体  shēn tǐ  ·  body"
+      "note": "body"
      },
      "id": "hz-body-12"
     },
@@ -6408,7 +6558,9 @@
      "img": "img/1f463.webp",
      "text": "脚",
      "sub": "jiǎo",
-     "note": "小脚  xiǎo jiǎo",
+     "word": "小脚",
+     "wordSub": "xiǎo jiǎo",
+     "note": "",
      "face": "text",
      "sound": "jiǎo|xiǎo jiǎo",
      "say": [
@@ -6418,7 +6570,7 @@
       "audio/ab476e1c6eca43f8.mp3"
      ],
      "en": {
-      "note": "小脚  xiǎo jiǎo  ·  foot"
+      "note": "foot"
      },
      "id": "hz-body-13"
     },
@@ -6426,7 +6578,9 @@
      "img": "img/1f440.webp",
      "text": "眼",
      "sub": "yǎn",
-     "note": "眼睛  yǎn jing",
+     "word": "眼睛",
+     "wordSub": "yǎn jing",
+     "note": "",
      "face": "text",
      "sound": "yǎn|yǎn jing",
      "say": [
@@ -6436,7 +6590,7 @@
       "audio/8e9d0e8d973e0e98.mp3"
      ],
      "en": {
-      "note": "眼睛  yǎn jing  ·  eye"
+      "note": "eye"
      },
      "id": "hz-body-14"
     },
@@ -6444,7 +6598,9 @@
      "img": "img/1f60a.webp",
      "text": "脸",
      "sub": "liǎn",
-     "note": "笑脸  xiào liǎn",
+     "word": "笑脸",
+     "wordSub": "xiào liǎn",
+     "note": "",
      "face": "text",
      "sound": "liǎn|xiào liǎn",
      "say": [
@@ -6454,7 +6610,7 @@
       "audio/f4f2478e4e3807aa.mp3"
      ],
      "en": {
-      "note": "笑脸  xiào liǎn  ·  face"
+      "note": "face"
      },
      "id": "hz-body-15"
     },
@@ -6462,7 +6618,9 @@
      "img": "img/1f91a.webp",
      "text": "皮",
      "sub": "pí",
-     "note": "皮肤  pí fū",
+     "word": "皮肤",
+     "wordSub": "pí fū",
+     "note": "",
      "face": "text",
      "sound": "pí|pí fū",
      "say": [
@@ -6472,7 +6630,7 @@
       "audio/f868114ee123d337.mp3"
      ],
      "en": {
-      "note": "皮肤  pí fū  ·  skin"
+      "note": "skin"
      },
      "id": "hz-body-16"
     },
@@ -6480,7 +6638,9 @@
      "img": "img/1f4aa.webp",
      "text": "力",
      "sub": "lì",
-     "note": "力气  lì qi",
+     "word": "力气",
+     "wordSub": "lì qi",
+     "note": "",
      "face": "text",
      "sound": "lì|lì qi",
      "say": [
@@ -6490,7 +6650,7 @@
       "audio/61b32abe91be5df1.mp3"
      ],
      "en": {
-      "note": "力气  lì qi  ·  strength"
+      "note": "strength"
      },
      "id": "hz-body-17"
     }
@@ -6508,7 +6668,9 @@
      "img": "img/1f468.webp",
      "text": "爸",
      "sub": "bà",
-     "note": "爸爸  bà ba",
+     "word": "爸爸",
+     "wordSub": "bà ba",
+     "note": "",
      "face": "text",
      "sound": "bà|bà ba",
      "say": [
@@ -6518,7 +6680,7 @@
       "audio/da2680f85638ebe4.mp3"
      ],
      "en": {
-      "note": "爸爸  bà ba  ·  dad"
+      "note": "dad"
      },
      "id": "hz-family-0"
     },
@@ -6526,7 +6688,9 @@
      "img": "img/1f469.webp",
      "text": "妈",
      "sub": "mā",
-     "note": "妈妈  mā ma",
+     "word": "妈妈",
+     "wordSub": "mā ma",
+     "note": "",
      "face": "text",
      "sound": "mā|mā ma",
      "say": [
@@ -6536,7 +6700,7 @@
       "audio/3149a6b99b5361a5.mp3"
      ],
      "en": {
-      "note": "妈妈  mā ma  ·  mom"
+      "note": "mom"
      },
      "id": "hz-family-1"
     },
@@ -6544,7 +6708,9 @@
      "img": "img/1f474.webp",
      "text": "爷",
      "sub": "yé",
-     "note": "爷爷  yé ye",
+     "word": "爷爷",
+     "wordSub": "yé ye",
+     "note": "",
      "face": "text",
      "sound": "yé|yé ye",
      "say": [
@@ -6554,7 +6720,7 @@
       "audio/036a87c95840602f.mp3"
      ],
      "en": {
-      "note": "爷爷  yé ye  ·  grandpa"
+      "note": "grandpa"
      },
      "id": "hz-family-2"
     },
@@ -6562,7 +6728,9 @@
      "img": "img/1f475.webp",
      "text": "奶",
      "sub": "nǎi",
-     "note": "奶奶  nǎi nai",
+     "word": "奶奶",
+     "wordSub": "nǎi nai",
+     "note": "",
      "face": "text",
      "sound": "nǎi|nǎi nai",
      "say": [
@@ -6572,7 +6740,7 @@
       "audio/8db2ab6293c27e90.mp3"
      ],
      "en": {
-      "note": "奶奶  nǎi nai  ·  grandma"
+      "note": "grandma"
      },
      "id": "hz-family-3"
     },
@@ -6580,7 +6748,9 @@
      "img": "img/1f466.webp",
      "text": "哥",
      "sub": "gē",
-     "note": "哥哥  gē ge",
+     "word": "哥哥",
+     "wordSub": "gē ge",
+     "note": "",
      "face": "text",
      "sound": "gē|gē ge",
      "say": [
@@ -6590,7 +6760,7 @@
       "audio/bd8cfd501c2b024f.mp3"
      ],
      "en": {
-      "note": "哥哥  gē ge  ·  big brother"
+      "note": "big brother"
      },
      "id": "hz-family-4"
     },
@@ -6598,7 +6768,9 @@
      "img": "img/1f471-200d-2640-fe0f.webp",
      "text": "姐",
      "sub": "jiě",
-     "note": "姐姐  jiě jie",
+     "word": "姐姐",
+     "wordSub": "jiě jie",
+     "note": "",
      "face": "text",
      "sound": "jiě|jiě jie",
      "say": [
@@ -6608,7 +6780,7 @@
       "audio/99c103553046a53e.mp3"
      ],
      "en": {
-      "note": "姐姐  jiě jie  ·  big sister"
+      "note": "big sister"
      },
      "id": "hz-family-5"
     },
@@ -6616,7 +6788,9 @@
      "img": "img/1f9d2.webp",
      "text": "弟",
      "sub": "dì",
-     "note": "弟弟  dì di",
+     "word": "弟弟",
+     "wordSub": "dì di",
+     "note": "",
      "face": "text",
      "sound": "dì|dì di",
      "say": [
@@ -6626,7 +6800,7 @@
       "audio/4c49a0f87fe537cf.mp3"
      ],
      "en": {
-      "note": "弟弟  dì di  ·  little brother"
+      "note": "little brother"
      },
      "id": "hz-family-6"
     },
@@ -6634,7 +6808,9 @@
      "img": "img/1f467.webp",
      "text": "妹",
      "sub": "mèi",
-     "note": "妹妹  mèi mei",
+     "word": "妹妹",
+     "wordSub": "mèi mei",
+     "note": "",
      "face": "text",
      "sound": "mèi|mèi mei",
      "say": [
@@ -6644,7 +6820,7 @@
       "audio/fbe2bfa56c535abc.mp3"
      ],
      "en": {
-      "note": "妹妹  mèi mei  ·  little sister"
+      "note": "little sister"
      },
      "id": "hz-family-7"
     },
@@ -6652,7 +6828,9 @@
      "img": "img/1f64b.webp",
      "text": "我",
      "sub": "wǒ",
-     "note": "我们  wǒ men",
+     "word": "我们",
+     "wordSub": "wǒ men",
+     "note": "",
      "face": "text",
      "sound": "wǒ|wǒ men",
      "say": [
@@ -6662,7 +6840,7 @@
       "audio/cf853b502c336200.mp3"
      ],
      "en": {
-      "note": "我们  wǒ men  ·  I, me"
+      "note": "I, me"
      },
      "id": "hz-family-8"
     },
@@ -6670,7 +6848,9 @@
      "img": "img/1faf5.webp",
      "text": "你",
      "sub": "nǐ",
-     "note": "你好  nǐ hǎo",
+     "word": "你好",
+     "wordSub": "nǐ hǎo",
+     "note": "",
      "face": "text",
      "sound": "nǐ|nǐ hǎo",
      "say": [
@@ -6680,7 +6860,7 @@
       "audio/42a95a00143c0ff2.mp3"
      ],
      "en": {
-      "note": "你好  nǐ hǎo  ·  you"
+      "note": "you"
      },
      "id": "hz-family-9"
     },
@@ -6688,7 +6868,9 @@
      "img": "img/1f9d4.webp",
      "text": "他",
      "sub": "tā",
-     "note": "他们  tā men",
+     "word": "他们",
+     "wordSub": "tā men",
+     "note": "",
      "face": "text",
      "sound": "tā|tā men",
      "say": [
@@ -6698,7 +6880,7 @@
       "audio/b392f34501d684c7.mp3"
      ],
      "en": {
-      "note": "他们  tā men  ·  he"
+      "note": "he"
      },
      "id": "hz-family-10"
     },
@@ -6706,7 +6888,9 @@
      "img": "img/1f469-200d-1f9b0.webp",
      "text": "她",
      "sub": "tā",
-     "note": "她们  tā men",
+     "word": "她们",
+     "wordSub": "tā men",
+     "note": "",
      "face": "text",
      "sound": "tā|tā men",
      "say": [
@@ -6716,7 +6900,7 @@
       "audio/d757b572b60e5422.mp3"
      ],
      "en": {
-      "note": "她们  tā men  ·  she"
+      "note": "she"
      },
      "id": "hz-family-11"
     },
@@ -6724,7 +6908,9 @@
      "img": "img/1f468-200d-1f469-200d-1f467-200d-1f466.webp",
      "text": "们",
      "sub": "men",
-     "note": "我们  wǒ men",
+     "word": "我们",
+     "wordSub": "wǒ men",
+     "note": "",
      "face": "text",
      "sound": "wǒ men",
      "say": [
@@ -6734,7 +6920,7 @@
       "audio/f30584c91bb22176.mp3"
      ],
      "en": {
-      "note": "我们  wǒ men  ·  (more than one)"
+      "note": "(more than one)"
      },
      "id": "hz-family-12"
     },
@@ -6742,7 +6928,9 @@
      "img": "img/1f3e0.webp",
      "text": "家",
      "sub": "jiā",
-     "note": "回家  huí jiā",
+     "word": "回家",
+     "wordSub": "huí jiā",
+     "note": "",
      "face": "text",
      "sound": "jiā|huí jiā",
      "say": [
@@ -6752,7 +6940,7 @@
       "audio/0f0c077f7584d806.mp3"
      ],
      "en": {
-      "note": "回家  huí jiā  ·  home"
+      "note": "home"
      },
      "id": "hz-family-13"
     },
@@ -6760,7 +6948,9 @@
      "img": "img/1f6b9.webp",
      "text": "男",
      "sub": "nán",
-     "note": "男孩  nán hái",
+     "word": "男孩",
+     "wordSub": "nán hái",
+     "note": "",
      "face": "text",
      "sound": "nán|nán hái",
      "say": [
@@ -6770,7 +6960,7 @@
       "audio/35a5ffbecb9d50d3.mp3"
      ],
      "en": {
-      "note": "男孩  nán hái  ·  boy"
+      "note": "boy"
      },
      "id": "hz-family-14"
     },
@@ -6778,7 +6968,9 @@
      "img": "img/1f6ba.webp",
      "text": "女",
      "sub": "nǚ",
-     "note": "女孩  nǚ hái",
+     "word": "女孩",
+     "wordSub": "nǚ hái",
+     "note": "",
      "face": "text",
      "sound": "nǚ|nǚ hái",
      "say": [
@@ -6788,7 +6980,7 @@
       "audio/55dc432c82632bc6.mp3"
      ],
      "en": {
-      "note": "女孩  nǚ hái  ·  girl"
+      "note": "girl"
      },
      "id": "hz-family-15"
     },
@@ -6796,7 +6988,9 @@
      "img": "img/1f466.webp",
      "text": "儿",
      "sub": "ér",
-     "note": "儿子  ér zi",
+     "word": "儿子",
+     "wordSub": "ér zi",
+     "note": "",
      "face": "text",
      "sound": "ér|ér zi",
      "say": [
@@ -6806,7 +7000,7 @@
       "audio/e8027c2a87e9259b.mp3"
      ],
      "en": {
-      "note": "儿子  ér zi  ·  son"
+      "note": "son"
      },
      "id": "hz-family-16"
     }
@@ -6824,7 +7018,9 @@
      "img": "img/1f467.webp",
      "text": "孩",
      "sub": "hái",
-     "note": "女孩  nǚ hái",
+     "word": "女孩",
+     "wordSub": "nǚ hái",
+     "note": "",
      "face": "text",
      "sound": "hái|nǚ hái",
      "say": [
@@ -6834,7 +7030,7 @@
       "audio/aa2d9966ecf3988c.mp3"
      ],
      "en": {
-      "note": "女孩  nǚ hái  ·  girl"
+      "note": "girl"
      },
      "id": "hz-people-0"
     },
@@ -6842,7 +7038,9 @@
      "img": "img/1f91d.webp",
      "text": "朋",
      "sub": "péng",
-     "note": "朋友  péng you",
+     "word": "朋友",
+     "wordSub": "péng you",
+     "note": "",
      "face": "text",
      "sound": "péng|péng you",
      "say": [
@@ -6852,7 +7050,7 @@
       "audio/fabdc33d79a41b6f.mp3"
      ],
      "en": {
-      "note": "朋友  péng you  ·  friend"
+      "note": "friend"
      },
      "id": "hz-people-1"
     },
@@ -6860,7 +7058,9 @@
      "img": "img/1f9d1-200d-1f3eb.webp",
      "text": "师",
      "sub": "shī",
-     "note": "老师  lǎo shī",
+     "word": "老师",
+     "wordSub": "lǎo shī",
+     "note": "",
      "face": "text",
      "sound": "shī|lǎo shī",
      "say": [
@@ -6870,7 +7070,7 @@
       "audio/8e297516bc58dcd3.mp3"
      ],
      "en": {
-      "note": "老师  lǎo shī  ·  teacher"
+      "note": "teacher"
      },
      "id": "hz-people-2"
     },
@@ -6878,7 +7078,9 @@
      "img": "img/1f9d1-200d-2695-fe0f.webp",
      "text": "医",
      "sub": "yī",
-     "note": "医生  yī shēng",
+     "word": "医生",
+     "wordSub": "yī shēng",
+     "note": "",
      "face": "text",
      "sound": "yī|yī shēng",
      "say": [
@@ -6888,7 +7090,7 @@
       "audio/40277410b25f0341.mp3"
      ],
      "en": {
-      "note": "医生  yī shēng  ·  doctor"
+      "note": "doctor"
      },
      "id": "hz-people-3"
     },
@@ -6896,7 +7098,9 @@
      "img": "img/1f477.webp",
      "text": "工",
      "sub": "gōng",
-     "note": "工人  gōng rén",
+     "word": "工人",
+     "wordSub": "gōng rén",
+     "note": "",
      "face": "text",
      "sound": "gōng|gōng rén",
      "say": [
@@ -6906,7 +7110,7 @@
       "audio/01ea8f993ecb2bbb.mp3"
      ],
      "en": {
-      "note": "工人  gōng rén  ·  worker"
+      "note": "worker"
      },
      "id": "hz-people-4"
     },
@@ -6914,7 +7118,9 @@
      "img": "img/1f9d1-200d-1f33e.webp",
      "text": "农",
      "sub": "nóng",
-     "note": "农民  nóng mín",
+     "word": "农民",
+     "wordSub": "nóng mín",
+     "note": "",
      "face": "text",
      "sound": "nóng|nóng mín",
      "say": [
@@ -6924,7 +7130,7 @@
       "audio/6a7a540683f4d18b.mp3"
      ],
      "en": {
-      "note": "农民  nóng mín  ·  farmer"
+      "note": "farmer"
      },
      "id": "hz-people-5"
     },
@@ -6932,7 +7138,9 @@
      "img": "img/1fa96.webp",
      "text": "军",
      "sub": "jūn",
-     "note": "军人  jūn rén",
+     "word": "军人",
+     "wordSub": "jūn rén",
+     "note": "",
      "face": "text",
      "sound": "jūn|jūn rén",
      "say": [
@@ -6942,7 +7150,7 @@
       "audio/638ab137c6921d84.mp3"
      ],
      "en": {
-      "note": "军人  jūn rén  ·  soldier"
+      "note": "soldier"
      },
      "id": "hz-people-6"
     },
@@ -6950,7 +7158,9 @@
      "img": "img/1f934.webp",
      "text": "王",
      "sub": "wáng",
-     "note": "国王  guó wáng",
+     "word": "国王",
+     "wordSub": "guó wáng",
+     "note": "",
      "face": "text",
      "sound": "wáng|guó wáng",
      "say": [
@@ -6960,7 +7170,7 @@
       "audio/23105d31e97d6580.mp3"
      ],
      "en": {
-      "note": "国王  guó wáng  ·  king"
+      "note": "king"
      },
      "id": "hz-people-7"
     },
@@ -6968,7 +7178,9 @@
      "img": "img/1f465.webp",
      "text": "民",
      "sub": "mín",
-     "note": "人民  rén mín",
+     "word": "人民",
+     "wordSub": "rén mín",
+     "note": "",
      "face": "text",
      "sound": "mín|rén mín",
      "say": [
@@ -6978,7 +7190,7 @@
       "audio/1882c44a5c405e39.mp3"
      ],
      "en": {
-      "note": "人民  rén mín  ·  people"
+      "note": "people"
      },
      "id": "hz-people-8"
     },
@@ -6986,7 +7198,9 @@
      "img": "img/1fa9e.webp",
      "text": "自",
      "sub": "zì",
-     "note": "自己  zì jǐ",
+     "word": "自己",
+     "wordSub": "zì jǐ",
+     "note": "",
      "face": "text",
      "sound": "zì|zì jǐ",
      "say": [
@@ -6996,7 +7210,7 @@
       "audio/49c88556b1d2c28e.mp3"
      ],
      "en": {
-      "note": "自己  zì jǐ  ·  myself"
+      "note": "myself"
      },
      "id": "hz-people-9"
     },
@@ -7004,7 +7218,9 @@
      "img": "img/1fa9e.webp",
      "text": "己",
      "sub": "jǐ",
-     "note": "自己  zì jǐ",
+     "word": "自己",
+     "wordSub": "zì jǐ",
+     "note": "",
      "face": "text",
      "sound": "jǐ|zì jǐ",
      "say": [
@@ -7014,7 +7230,7 @@
       "audio/852944f7863cad47.mp3"
      ],
      "en": {
-      "note": "自己  zì jǐ  ·  myself"
+      "note": "myself"
      },
      "id": "hz-people-10"
     },
@@ -7022,7 +7238,9 @@
      "img": "img/1f478.webp",
      "text": "主",
      "sub": "zhǔ",
-     "note": "公主  gōng zhǔ",
+     "word": "公主",
+     "wordSub": "gōng zhǔ",
+     "note": "",
      "face": "text",
      "sound": "zhǔ|gōng zhǔ",
      "say": [
@@ -7032,7 +7250,7 @@
       "audio/441925f4bc79c5c6.mp3"
      ],
      "en": {
-      "note": "公主  gōng zhǔ  ·  princess"
+      "note": "princess"
      },
      "id": "hz-people-11"
     }
@@ -7050,7 +7268,9 @@
      "img": "img/1f42e.webp",
      "text": "牛",
      "sub": "niú",
-     "note": "奶牛  nǎi niú",
+     "word": "奶牛",
+     "wordSub": "nǎi niú",
+     "note": "",
      "face": "text",
      "sound": "niú|nǎi niú",
      "say": [
@@ -7060,7 +7280,7 @@
       "audio/312fdb48ed811d21.mp3"
      ],
      "en": {
-      "note": "奶牛  nǎi niú  ·  cow"
+      "note": "cow"
      },
      "id": "hz-animals-0"
     },
@@ -7068,7 +7288,9 @@
      "img": "img/1f411.webp",
      "text": "羊",
      "sub": "yáng",
-     "note": "小羊  xiǎo yáng",
+     "word": "小羊",
+     "wordSub": "xiǎo yáng",
+     "note": "",
      "face": "text",
      "sound": "yáng|xiǎo yáng",
      "say": [
@@ -7078,7 +7300,7 @@
       "audio/55c69fcd8a95f9c3.mp3"
      ],
      "en": {
-      "note": "小羊  xiǎo yáng  ·  sheep"
+      "note": "sheep"
      },
      "id": "hz-animals-1"
     },
@@ -7086,7 +7308,9 @@
      "img": "img/1f434.webp",
      "text": "马",
      "sub": "mǎ",
-     "note": "小马  xiǎo mǎ",
+     "word": "小马",
+     "wordSub": "xiǎo mǎ",
+     "note": "",
      "face": "text",
      "sound": "mǎ|xiǎo mǎ",
      "say": [
@@ -7096,7 +7320,7 @@
       "audio/9c4f5ad5f2f71a76.mp3"
      ],
      "en": {
-      "note": "小马  xiǎo mǎ  ·  horse"
+      "note": "horse"
      },
      "id": "hz-animals-2"
     },
@@ -7104,7 +7328,9 @@
      "img": "img/1f426.webp",
      "text": "鸟",
      "sub": "niǎo",
-     "note": "小鸟  xiǎo niǎo",
+     "word": "小鸟",
+     "wordSub": "xiǎo niǎo",
+     "note": "",
      "face": "text",
      "sound": "niǎo|xiǎo niǎo",
      "say": [
@@ -7114,7 +7340,7 @@
       "audio/9b7b64b656c05f27.mp3"
      ],
      "en": {
-      "note": "小鸟  xiǎo niǎo  ·  bird"
+      "note": "bird"
      },
      "id": "hz-animals-3"
     },
@@ -7122,7 +7348,9 @@
      "img": "img/1f41f.webp",
      "text": "鱼",
      "sub": "yú",
-     "note": "小鱼  xiǎo yú",
+     "word": "小鱼",
+     "wordSub": "xiǎo yú",
+     "note": "",
      "face": "text",
      "sound": "yú|xiǎo yú",
      "say": [
@@ -7132,7 +7360,7 @@
       "audio/88a2a6d66495c05e.mp3"
      ],
      "en": {
-      "note": "小鱼  xiǎo yú  ·  fish"
+      "note": "fish"
      },
      "id": "hz-animals-4"
     },
@@ -7140,7 +7368,9 @@
      "img": "img/1f41b.webp",
      "text": "虫",
      "sub": "chóng",
-     "note": "虫子  chóng zi",
+     "word": "虫子",
+     "wordSub": "chóng zi",
+     "note": "",
      "face": "text",
      "sound": "chóng|chóng zi",
      "say": [
@@ -7150,7 +7380,7 @@
       "audio/0fdaad02a509b3fc.mp3"
      ],
      "en": {
-      "note": "虫子  chóng zi  ·  bug"
+      "note": "bug"
      },
      "id": "hz-animals-5"
     },
@@ -7158,7 +7388,9 @@
      "img": "img/1f431.webp",
      "text": "猫",
      "sub": "māo",
-     "note": "小猫  xiǎo māo",
+     "word": "小猫",
+     "wordSub": "xiǎo māo",
+     "note": "",
      "face": "text",
      "sound": "māo|xiǎo māo",
      "say": [
@@ -7168,7 +7400,7 @@
       "audio/e6bb2617c1615317.mp3"
      ],
      "en": {
-      "note": "小猫  xiǎo māo  ·  cat"
+      "note": "cat"
      },
      "id": "hz-animals-6"
     },
@@ -7176,7 +7408,9 @@
      "img": "img/1f436.webp",
      "text": "狗",
      "sub": "gǒu",
-     "note": "小狗  xiǎo gǒu",
+     "word": "小狗",
+     "wordSub": "xiǎo gǒu",
+     "note": "",
      "face": "text",
      "sound": "gǒu|xiǎo gǒu",
      "say": [
@@ -7186,7 +7420,7 @@
       "audio/32fe226a4437f323.mp3"
      ],
      "en": {
-      "note": "小狗  xiǎo gǒu  ·  dog"
+      "note": "dog"
      },
      "id": "hz-animals-7"
     },
@@ -7194,7 +7428,9 @@
      "img": "img/1f414.webp",
      "text": "鸡",
      "sub": "jī",
-     "note": "小鸡  xiǎo jī",
+     "word": "小鸡",
+     "wordSub": "xiǎo jī",
+     "note": "",
      "face": "text",
      "sound": "jī|xiǎo jī",
      "say": [
@@ -7204,7 +7440,7 @@
       "audio/ce8b3ecca48d74ba.mp3"
      ],
      "en": {
-      "note": "小鸡  xiǎo jī  ·  chicken"
+      "note": "chicken"
      },
      "id": "hz-animals-8"
     },
@@ -7212,7 +7448,9 @@
      "img": "img/1f986.webp",
      "text": "鸭",
      "sub": "yā",
-     "note": "小鸭  xiǎo yā",
+     "word": "小鸭",
+     "wordSub": "xiǎo yā",
+     "note": "",
      "face": "text",
      "sound": "yā|xiǎo yā",
      "say": [
@@ -7222,7 +7460,7 @@
       "audio/2128a8ae82897039.mp3"
      ],
      "en": {
-      "note": "小鸭  xiǎo yā  ·  duck"
+      "note": "duck"
      },
      "id": "hz-animals-9"
     },
@@ -7230,7 +7468,9 @@
      "img": "img/1f437.webp",
      "text": "猪",
      "sub": "zhū",
-     "note": "小猪  xiǎo zhū",
+     "word": "小猪",
+     "wordSub": "xiǎo zhū",
+     "note": "",
      "face": "text",
      "sound": "zhū|xiǎo zhū",
      "say": [
@@ -7240,7 +7480,7 @@
       "audio/6f9a96ee339686bd.mp3"
      ],
      "en": {
-      "note": "小猪  xiǎo zhū  ·  pig"
+      "note": "pig"
      },
      "id": "hz-animals-10"
     },
@@ -7248,7 +7488,9 @@
      "img": "img/1f430.webp",
      "text": "兔",
      "sub": "tù",
-     "note": "兔子  tù zi",
+     "word": "兔子",
+     "wordSub": "tù zi",
+     "note": "",
      "face": "text",
      "sound": "tù|tù zi",
      "say": [
@@ -7258,7 +7500,7 @@
       "audio/446b5d3536165bc7.mp3"
      ],
      "en": {
-      "note": "兔子  tù zi  ·  rabbit"
+      "note": "rabbit"
      },
      "id": "hz-animals-11"
     },
@@ -7266,7 +7508,9 @@
      "img": "img/1f409.webp",
      "text": "龙",
      "sub": "lóng",
-     "note": "龙舟  lóng zhōu",
+     "word": "龙舟",
+     "wordSub": "lóng zhōu",
+     "note": "",
      "face": "text",
      "sound": "lóng|lóng zhōu",
      "say": [
@@ -7276,7 +7520,7 @@
       "audio/8d23f5ec80e7a8e4.mp3"
      ],
      "en": {
-      "note": "龙舟  lóng zhōu  ·  dragon"
+      "note": "dragon"
      },
      "id": "hz-animals-12"
     },
@@ -7284,7 +7528,9 @@
      "img": "img/1f42f.webp",
      "text": "虎",
      "sub": "hǔ",
-     "note": "老虎  lǎo hǔ",
+     "word": "老虎",
+     "wordSub": "lǎo hǔ",
+     "note": "",
      "face": "text",
      "sound": "hǔ|lǎo hǔ",
      "say": [
@@ -7294,7 +7540,7 @@
       "audio/9ba33825a2c64a6b.mp3"
      ],
      "en": {
-      "note": "老虎  lǎo hǔ  ·  tiger"
+      "note": "tiger"
      },
      "id": "hz-animals-13"
     },
@@ -7302,7 +7548,9 @@
      "img": "img/1f418.webp",
      "text": "象",
      "sub": "xiàng",
-     "note": "大象  dà xiàng",
+     "word": "大象",
+     "wordSub": "dà xiàng",
+     "note": "",
      "face": "text",
      "sound": "xiàng|dà xiàng",
      "say": [
@@ -7312,7 +7560,7 @@
       "audio/1bd0189111963921.mp3"
      ],
      "en": {
-      "note": "大象  dà xiàng  ·  elephant"
+      "note": "elephant"
      },
      "id": "hz-animals-14"
     },
@@ -7320,7 +7568,9 @@
      "img": "img/1f435.webp",
      "text": "猴",
      "sub": "hóu",
-     "note": "猴子  hóu zi",
+     "word": "猴子",
+     "wordSub": "hóu zi",
+     "note": "",
      "face": "text",
      "sound": "hóu|hóu zi",
      "say": [
@@ -7330,7 +7580,7 @@
       "audio/8566a2dd76f352bc.mp3"
      ],
      "en": {
-      "note": "猴子  hóu zi  ·  monkey"
+      "note": "monkey"
      },
      "id": "hz-animals-15"
     },
@@ -7338,7 +7588,9 @@
      "img": "img/1f41a.webp",
      "text": "贝",
      "sub": "bèi",
-     "note": "贝壳  bèi ké",
+     "word": "贝壳",
+     "wordSub": "bèi ké",
+     "note": "",
      "face": "text",
      "sound": "bèi|bèi ké",
      "say": [
@@ -7348,7 +7600,7 @@
       "audio/d3be6e6f7923bb19.mp3"
      ],
      "en": {
-      "note": "贝壳  bèi ké  ·  shell"
+      "note": "shell"
      },
      "id": "hz-animals-16"
     },
@@ -7356,7 +7608,9 @@
      "img": "img/1fab6.webp",
      "text": "羽",
      "sub": "yǔ",
-     "note": "羽毛  yǔ máo",
+     "word": "羽毛",
+     "wordSub": "yǔ máo",
+     "note": "",
      "face": "text",
      "sound": "yǔ|yǔ máo",
      "say": [
@@ -7366,7 +7620,7 @@
       "audio/6df36da6e0deb7df.mp3"
      ],
      "en": {
-      "note": "羽毛  yǔ máo  ·  feather"
+      "note": "feather"
      },
      "id": "hz-animals-17"
     }
@@ -7384,7 +7638,9 @@
      "img": "img/1f359.webp",
      "text": "米",
      "sub": "mǐ",
-     "note": "大米  dà mǐ",
+     "word": "大米",
+     "wordSub": "dà mǐ",
+     "note": "",
      "face": "text",
      "sound": "mǐ|dà mǐ",
      "say": [
@@ -7394,7 +7650,7 @@
       "audio/4f84eb479de4d4bf.mp3"
      ],
      "en": {
-      "note": "大米  dà mǐ  ·  rice"
+      "note": "rice"
      },
      "id": "hz-food-0"
     },
@@ -7402,7 +7658,9 @@
      "img": "img/1f35a.webp",
      "text": "饭",
      "sub": "fàn",
-     "note": "米饭  mǐ fàn",
+     "word": "米饭",
+     "wordSub": "mǐ fàn",
+     "note": "",
      "face": "text",
      "sound": "fàn|mǐ fàn",
      "say": [
@@ -7412,7 +7670,7 @@
       "audio/b848b796ede143b9.mp3"
      ],
      "en": {
-      "note": "米饭  mǐ fàn  ·  meal"
+      "note": "meal"
      },
      "id": "hz-food-1"
     },
@@ -7420,7 +7678,9 @@
      "img": "img/1f35c.webp",
      "text": "面",
      "sub": "miàn",
-     "note": "面条  miàn tiáo",
+     "word": "面条",
+     "wordSub": "miàn tiáo",
+     "note": "",
      "face": "text",
      "sound": "miàn|miàn tiáo",
      "say": [
@@ -7430,7 +7690,7 @@
       "audio/a4605cb23999342b.mp3"
      ],
      "en": {
-      "note": "面条  miàn tiáo  ·  noodles"
+      "note": "noodles"
      },
      "id": "hz-food-2"
     },
@@ -7438,7 +7698,9 @@
      "img": "img/1f96c.webp",
      "text": "菜",
      "sub": "cài",
-     "note": "青菜  qīng cài",
+     "word": "青菜",
+     "wordSub": "qīng cài",
+     "note": "",
      "face": "text",
      "sound": "cài|qīng cài",
      "say": [
@@ -7448,7 +7710,7 @@
       "audio/db18238df5c829dc.mp3"
      ],
      "en": {
-      "note": "青菜  qīng cài  ·  vegetables"
+      "note": "vegetables"
      },
      "id": "hz-food-3"
     },
@@ -7456,7 +7718,9 @@
      "img": "img/1f34e.webp",
      "text": "果",
      "sub": "guǒ",
-     "note": "水果  shuǐ guǒ",
+     "word": "水果",
+     "wordSub": "shuǐ guǒ",
+     "note": "",
      "face": "text",
      "sound": "guǒ|shuǐ guǒ",
      "say": [
@@ -7466,7 +7730,7 @@
       "audio/515835e4f7ceb47a.mp3"
      ],
      "en": {
-      "note": "水果  shuǐ guǒ  ·  fruit"
+      "note": "fruit"
      },
      "id": "hz-food-4"
     },
@@ -7474,7 +7738,9 @@
      "img": "img/1f349.webp",
      "text": "瓜",
      "sub": "guā",
-     "note": "西瓜  xī guā",
+     "word": "西瓜",
+     "wordSub": "xī guā",
+     "note": "",
      "face": "text",
      "sound": "guā|xī guā",
      "say": [
@@ -7484,7 +7750,7 @@
       "audio/a98dfa919e9bfa60.mp3"
      ],
      "en": {
-      "note": "西瓜  xī guā  ·  melon"
+      "note": "melon"
      },
      "id": "hz-food-5"
     },
@@ -7492,7 +7758,9 @@
      "img": "img/1fad8.webp",
      "text": "豆",
      "sub": "dòu",
-     "note": "豆子  dòu zi",
+     "word": "豆子",
+     "wordSub": "dòu zi",
+     "note": "",
      "face": "text",
      "sound": "dòu|dòu zi",
      "say": [
@@ -7502,7 +7770,7 @@
       "audio/4926e84a0effa647.mp3"
      ],
      "en": {
-      "note": "豆子  dòu zi  ·  bean"
+      "note": "bean"
      },
      "id": "hz-food-6"
     },
@@ -7510,7 +7778,9 @@
      "img": "img/1f356.webp",
      "text": "肉",
      "sub": "ròu",
-     "note": "吃肉  chī ròu",
+     "word": "吃肉",
+     "wordSub": "chī ròu",
+     "note": "",
      "face": "text",
      "sound": "ròu|chī ròu",
      "say": [
@@ -7520,7 +7790,7 @@
       "audio/4e74823241ad0f66.mp3"
      ],
      "en": {
-      "note": "吃肉  chī ròu  ·  meat"
+      "note": "meat"
      },
      "id": "hz-food-7"
     },
@@ -7528,7 +7798,9 @@
      "img": "img/1f95a.webp",
      "text": "蛋",
      "sub": "dàn",
-     "note": "鸡蛋  jī dàn",
+     "word": "鸡蛋",
+     "wordSub": "jī dàn",
+     "note": "",
      "face": "text",
      "sound": "dàn|jī dàn",
      "say": [
@@ -7538,7 +7810,7 @@
       "audio/1a35bb60e0571285.mp3"
      ],
      "en": {
-      "note": "鸡蛋  jī dàn  ·  egg"
+      "note": "egg"
      },
      "id": "hz-food-8"
     },
@@ -7546,7 +7818,9 @@
      "img": "img/1f36c.webp",
      "text": "糖",
      "sub": "táng",
-     "note": "糖果  táng guǒ",
+     "word": "糖果",
+     "wordSub": "táng guǒ",
+     "note": "",
      "face": "text",
      "sound": "táng|táng guǒ",
      "say": [
@@ -7556,7 +7830,7 @@
       "audio/33c55489a79b633c.mp3"
      ],
      "en": {
-      "note": "糖果  táng guǒ  ·  candy"
+      "note": "candy"
      },
      "id": "hz-food-9"
     },
@@ -7564,7 +7838,9 @@
      "img": "img/1f372.webp",
      "text": "汤",
      "sub": "tāng",
-     "note": "喝汤  hē tāng",
+     "word": "喝汤",
+     "wordSub": "hē tāng",
+     "note": "",
      "face": "text",
      "sound": "tāng|hē tāng",
      "say": [
@@ -7574,7 +7850,7 @@
       "audio/74cab6381c076834.mp3"
      ],
      "en": {
-      "note": "喝汤  hē tāng  ·  soup"
+      "note": "soup"
      },
      "id": "hz-food-10"
     },
@@ -7582,7 +7858,9 @@
      "img": "img/1f95f.webp",
      "text": "包",
      "sub": "bāo",
-     "note": "包子  bāo zi",
+     "word": "包子",
+     "wordSub": "bāo zi",
+     "note": "",
      "face": "text",
      "sound": "bāo|bāo zi",
      "say": [
@@ -7592,7 +7870,7 @@
       "audio/8b0149d8abad2014.mp3"
      ],
      "en": {
-      "note": "包子  bāo zi  ·  bun"
+      "note": "bun"
      },
      "id": "hz-food-11"
     }
@@ -7610,7 +7888,9 @@
      "img": "img/2764.webp",
      "text": "红",
      "sub": "hóng",
-     "note": "红色  hóng sè",
+     "word": "红色",
+     "wordSub": "hóng sè",
+     "note": "",
      "face": "text",
      "sound": "hóng|hóng sè",
      "say": [
@@ -7620,7 +7900,7 @@
       "audio/77d20eb3249a4ab0.mp3"
      ],
      "en": {
-      "note": "红色  hóng sè  ·  red"
+      "note": "red"
      },
      "id": "hz-colors-0"
     },
@@ -7628,7 +7908,9 @@
      "img": "img/1f49b.webp",
      "text": "黄",
      "sub": "huáng",
-     "note": "黄色  huáng sè",
+     "word": "黄色",
+     "wordSub": "huáng sè",
+     "note": "",
      "face": "text",
      "sound": "huáng|huáng sè",
      "say": [
@@ -7638,7 +7920,7 @@
       "audio/64f04aa5584435b8.mp3"
      ],
      "en": {
-      "note": "黄色  huáng sè  ·  yellow"
+      "note": "yellow"
      },
      "id": "hz-colors-1"
     },
@@ -7646,7 +7928,9 @@
      "img": "img/1f499.webp",
      "text": "蓝",
      "sub": "lán",
-     "note": "蓝色  lán sè",
+     "word": "蓝色",
+     "wordSub": "lán sè",
+     "note": "",
      "face": "text",
      "sound": "lán|lán sè",
      "say": [
@@ -7656,7 +7940,7 @@
       "audio/517d6ad8e4302cbc.mp3"
      ],
      "en": {
-      "note": "蓝色  lán sè  ·  blue"
+      "note": "blue"
      },
      "id": "hz-colors-2"
     },
@@ -7664,7 +7948,9 @@
      "img": "img/1f49a.webp",
      "text": "绿",
      "sub": "lǜ",
-     "note": "绿色  lǜ sè",
+     "word": "绿色",
+     "wordSub": "lǜ sè",
+     "note": "",
      "face": "text",
      "sound": "lǜ|lǜ sè",
      "say": [
@@ -7674,7 +7960,7 @@
       "audio/e54e036aedb53167.mp3"
      ],
      "en": {
-      "note": "绿色  lǜ sè  ·  green"
+      "note": "green"
      },
      "id": "hz-colors-3"
     },
@@ -7682,7 +7968,9 @@
      "img": "img/1f90d.webp",
      "text": "白",
      "sub": "bái",
-     "note": "白色  bái sè",
+     "word": "白色",
+     "wordSub": "bái sè",
+     "note": "",
      "face": "text",
      "sound": "bái|bái sè",
      "say": [
@@ -7692,7 +7980,7 @@
       "audio/b65f3dc4e2e8b2f1.mp3"
      ],
      "en": {
-      "note": "白色  bái sè  ·  white"
+      "note": "white"
      },
      "id": "hz-colors-4"
     },
@@ -7700,7 +7988,9 @@
      "img": "img/1f5a4.webp",
      "text": "黑",
      "sub": "hēi",
-     "note": "黑色  hēi sè",
+     "word": "黑色",
+     "wordSub": "hēi sè",
+     "note": "",
      "face": "text",
      "sound": "hēi|hēi sè",
      "say": [
@@ -7710,7 +8000,7 @@
       "audio/727aae685a407360.mp3"
      ],
      "en": {
-      "note": "黑色  hēi sè  ·  black"
+      "note": "black"
      },
      "id": "hz-colors-5"
     },
@@ -7718,7 +8008,9 @@
      "img": "img/1f49c.webp",
      "text": "紫",
      "sub": "zǐ",
-     "note": "紫色  zǐ sè",
+     "word": "紫色",
+     "wordSub": "zǐ sè",
+     "note": "",
      "face": "text",
      "sound": "zǐ|zǐ sè",
      "say": [
@@ -7728,7 +8020,7 @@
       "audio/5fc83c6309c92f07.mp3"
      ],
      "en": {
-      "note": "紫色  zǐ sè  ·  purple"
+      "note": "purple"
      },
      "id": "hz-colors-6"
     },
@@ -7736,7 +8028,9 @@
      "img": "img/1f3a8.webp",
      "text": "色",
      "sub": "sè",
-     "note": "颜色  yán sè",
+     "word": "颜色",
+     "wordSub": "yán sè",
+     "note": "",
      "face": "text",
      "sound": "sè|yán sè",
      "say": [
@@ -7746,7 +8040,7 @@
       "audio/9e5f966f61042a79.mp3"
      ],
      "en": {
-      "note": "颜色  yán sè  ·  color"
+      "note": "color"
      },
      "id": "hz-colors-7"
     }
@@ -7764,7 +8058,9 @@
      "img": "img/1f418.webp",
      "text": "大",
      "sub": "dà",
-     "note": "大小  dà xiǎo",
+     "word": "大小",
+     "wordSub": "dà xiǎo",
+     "note": "",
      "face": "text",
      "sound": "dà|dà xiǎo",
      "say": [
@@ -7774,7 +8070,7 @@
       "audio/e1112673f55bf68a.mp3"
      ],
      "en": {
-      "note": "大小  dà xiǎo  ·  big"
+      "note": "big"
      },
      "id": "hz-place-0"
     },
@@ -7782,7 +8078,9 @@
      "img": "img/1f41c.webp",
      "text": "小",
      "sub": "xiǎo",
-     "note": "小鸟  xiǎo niǎo",
+     "word": "小鸟",
+     "wordSub": "xiǎo niǎo",
+     "note": "",
      "face": "text",
      "sound": "xiǎo|xiǎo niǎo",
      "say": [
@@ -7792,7 +8090,7 @@
       "audio/bb7259bb40a7a187.mp3"
      ],
      "en": {
-      "note": "小鸟  xiǎo niǎo  ·  small"
+      "note": "small"
      },
      "id": "hz-place-1"
     },
@@ -7800,7 +8098,9 @@
      "img": "img/2b06.webp",
      "text": "上",
      "sub": "shàng",
-     "note": "上面  shàng miàn",
+     "word": "上面",
+     "wordSub": "shàng miàn",
+     "note": "",
      "face": "text",
      "sound": "shàng|shàng miàn",
      "say": [
@@ -7810,7 +8110,7 @@
       "audio/48307d72919779e5.mp3"
      ],
      "en": {
-      "note": "上面  shàng miàn  ·  up"
+      "note": "up"
      },
      "id": "hz-place-2"
     },
@@ -7818,7 +8118,9 @@
      "img": "img/2b07.webp",
      "text": "下",
      "sub": "xià",
-     "note": "下面  xià miàn",
+     "word": "下面",
+     "wordSub": "xià miàn",
+     "note": "",
      "face": "text",
      "sound": "xià|xià miàn",
      "say": [
@@ -7828,7 +8130,7 @@
       "audio/c5f7ebb960cc9ce5.mp3"
      ],
      "en": {
-      "note": "下面  xià miàn  ·  down"
+      "note": "down"
      },
      "id": "hz-place-3"
     },
@@ -7836,7 +8138,9 @@
      "img": "img/1f3af.webp",
      "text": "中",
      "sub": "zhōng",
-     "note": "中间  zhōng jiān",
+     "word": "中间",
+     "wordSub": "zhōng jiān",
+     "note": "",
      "face": "text",
      "sound": "zhōng|zhōng jiān",
      "say": [
@@ -7846,7 +8150,7 @@
       "audio/0e46673a52188677.mp3"
      ],
      "en": {
-      "note": "中间  zhōng jiān  ·  middle"
+      "note": "middle"
      },
      "id": "hz-place-4"
     },
@@ -7854,7 +8158,9 @@
      "img": "img/2b05.webp",
      "text": "左",
      "sub": "zuǒ",
-     "note": "左边  zuǒ bian",
+     "word": "左边",
+     "wordSub": "zuǒ bian",
+     "note": "",
      "face": "text",
      "sound": "zuǒ|zuǒ bian",
      "say": [
@@ -7864,7 +8170,7 @@
       "audio/7f1367ebe306ed8f.mp3"
      ],
      "en": {
-      "note": "左边  zuǒ bian  ·  left"
+      "note": "left"
      },
      "id": "hz-place-5"
     },
@@ -7872,7 +8178,9 @@
      "img": "img/27a1.webp",
      "text": "右",
      "sub": "yòu",
-     "note": "右边  yòu bian",
+     "word": "右边",
+     "wordSub": "yòu bian",
+     "note": "",
      "face": "text",
      "sound": "yòu|yòu bian",
      "say": [
@@ -7882,7 +8190,7 @@
       "audio/b91136c50ad5d9ce.mp3"
      ],
      "en": {
-      "note": "右边  yòu bian  ·  right"
+      "note": "right"
      },
      "id": "hz-place-6"
     },
@@ -7890,7 +8198,9 @@
      "img": "img/23e9.webp",
      "text": "前",
      "sub": "qián",
-     "note": "前面  qián miàn",
+     "word": "前面",
+     "wordSub": "qián miàn",
+     "note": "",
      "face": "text",
      "sound": "qián|qián miàn",
      "say": [
@@ -7900,7 +8210,7 @@
       "audio/c58854a6721e8c6b.mp3"
      ],
      "en": {
-      "note": "前面  qián miàn  ·  front"
+      "note": "front"
      },
      "id": "hz-place-7"
     },
@@ -7908,7 +8218,9 @@
      "img": "img/23ea.webp",
      "text": "后",
      "sub": "hòu",
-     "note": "后面  hòu miàn",
+     "word": "后面",
+     "wordSub": "hòu miàn",
+     "note": "",
      "face": "text",
      "sound": "hòu|hòu miàn",
      "say": [
@@ -7918,7 +8230,7 @@
       "audio/b94bdc950dd8d40a.mp3"
      ],
      "en": {
-      "note": "后面  hòu miàn  ·  back"
+      "note": "back"
      },
      "id": "hz-place-8"
     },
@@ -7926,7 +8238,9 @@
      "img": "img/1f4e6.webp",
      "text": "里",
      "sub": "lǐ",
-     "note": "里面  lǐ miàn",
+     "word": "里面",
+     "wordSub": "lǐ miàn",
+     "note": "",
      "face": "text",
      "sound": "lǐ|lǐ miàn",
      "say": [
@@ -7936,7 +8250,7 @@
       "audio/2af04f2d68c676d8.mp3"
      ],
      "en": {
-      "note": "里面  lǐ miàn  ·  inside"
+      "note": "inside"
      },
      "id": "hz-place-9"
     },
@@ -7944,7 +8258,9 @@
      "img": "img/1f3de.webp",
      "text": "外",
      "sub": "wài",
-     "note": "外面  wài miàn",
+     "word": "外面",
+     "wordSub": "wài miàn",
+     "note": "",
      "face": "text",
      "sound": "wài|wài miàn",
      "say": [
@@ -7954,7 +8270,7 @@
       "audio/4e1c1b824e087516.mp3"
      ],
      "en": {
-      "note": "外面  wài miàn  ·  outside"
+      "note": "outside"
      },
      "id": "hz-place-10"
     },
@@ -7962,7 +8278,9 @@
      "img": "img/1f305.webp",
      "text": "东",
      "sub": "dōng",
-     "note": "东边  dōng bian",
+     "word": "东边",
+     "wordSub": "dōng bian",
+     "note": "",
      "face": "text",
      "sound": "dōng|dōng bian",
      "say": [
@@ -7972,7 +8290,7 @@
       "audio/a12367c0266834f9.mp3"
      ],
      "en": {
-      "note": "东边  dōng bian  ·  east"
+      "note": "east"
      },
      "id": "hz-place-11"
     },
@@ -7980,7 +8298,9 @@
      "img": "img/1f307.webp",
      "text": "西",
      "sub": "xī",
-     "note": "西边  xī bian",
+     "word": "西边",
+     "wordSub": "xī bian",
+     "note": "",
      "face": "text",
      "sound": "xī|xī bian",
      "say": [
@@ -7990,7 +8310,7 @@
       "audio/52965031c17edccf.mp3"
      ],
      "en": {
-      "note": "西边  xī bian  ·  west"
+      "note": "west"
      },
      "id": "hz-place-12"
     },
@@ -7998,7 +8318,9 @@
      "img": "img/1f334.webp",
      "text": "南",
      "sub": "nán",
-     "note": "南方  nán fāng",
+     "word": "南方",
+     "wordSub": "nán fāng",
+     "note": "",
      "face": "text",
      "sound": "nán|nán fāng",
      "say": [
@@ -8008,7 +8330,7 @@
       "audio/58b9d9241c3316fd.mp3"
      ],
      "en": {
-      "note": "南方  nán fāng  ·  south"
+      "note": "south"
      },
      "id": "hz-place-13"
     },
@@ -8016,7 +8338,9 @@
      "img": "img/1f9ed.webp",
      "text": "北",
      "sub": "běi",
-     "note": "北方  běi fāng",
+     "word": "北方",
+     "wordSub": "běi fāng",
+     "note": "",
      "face": "text",
      "sound": "běi|běi fāng",
      "say": [
@@ -8026,7 +8350,7 @@
       "audio/9287c4e6d89f8acb.mp3"
      ],
      "en": {
-      "note": "北方  běi fāng  ·  north"
+      "note": "north"
      },
      "id": "hz-place-14"
     },
@@ -8034,7 +8358,9 @@
      "img": "img/1f347.webp",
      "text": "多",
      "sub": "duō",
-     "note": "很多  hěn duō",
+     "word": "很多",
+     "wordSub": "hěn duō",
+     "note": "",
      "face": "text",
      "sound": "duō|hěn duō",
      "say": [
@@ -8044,7 +8370,7 @@
       "audio/3fae62427afb23b7.mp3"
      ],
      "en": {
-      "note": "很多  hěn duō  ·  many"
+      "note": "many"
      },
      "id": "hz-place-15"
     },
@@ -8052,7 +8378,9 @@
      "img": "img/1f90f.webp",
      "text": "少",
      "sub": "shǎo",
-     "note": "很少  hěn shǎo",
+     "word": "很少",
+     "wordSub": "hěn shǎo",
+     "note": "",
      "face": "text",
      "sound": "shǎo|hěn shǎo",
      "say": [
@@ -8062,7 +8390,7 @@
       "audio/b54f7345b7289750.mp3"
      ],
      "en": {
-      "note": "很少  hěn shǎo  ·  few"
+      "note": "few"
      },
      "id": "hz-place-16"
     },
@@ -8070,7 +8398,9 @@
      "img": "img/1f992.webp",
      "text": "高",
      "sub": "gāo",
-     "note": "很高  hěn gāo",
+     "word": "很高",
+     "wordSub": "hěn gāo",
+     "note": "",
      "face": "text",
      "sound": "gāo|hěn gāo",
      "say": [
@@ -8080,7 +8410,7 @@
       "audio/e8095e0e1cd5359b.mp3"
      ],
      "en": {
-      "note": "很高  hěn gāo  ·  tall"
+      "note": "tall"
      },
      "id": "hz-place-17"
     },
@@ -8088,7 +8418,9 @@
      "img": "img/1f40d.webp",
      "text": "长",
      "sub": "cháng",
-     "note": "长短  cháng duǎn",
+     "word": "长短",
+     "wordSub": "cháng duǎn",
+     "note": "",
      "face": "text",
      "sound": "cháng|cháng duǎn",
      "say": [
@@ -8098,7 +8430,7 @@
       "audio/1ba0ecc5babb9c31.mp3"
      ],
      "en": {
-      "note": "长短  cháng duǎn  ·  long"
+      "note": "long"
      },
      "id": "hz-place-18"
     },
@@ -8106,7 +8438,9 @@
      "img": "img/1fa73.webp",
      "text": "短",
      "sub": "duǎn",
-     "note": "长短  cháng duǎn",
+     "word": "长短",
+     "wordSub": "cháng duǎn",
+     "note": "",
      "face": "text",
      "sound": "duǎn|cháng duǎn",
      "say": [
@@ -8116,7 +8450,7 @@
       "audio/5974c0c48a12f843.mp3"
      ],
      "en": {
-      "note": "长短  cháng duǎn  ·  short"
+      "note": "short"
      },
      "id": "hz-place-19"
     }
@@ -8134,7 +8468,9 @@
      "img": "img/1f30f.webp",
      "text": "国",
      "sub": "guó",
-     "note": "中国  zhōng guó",
+     "word": "中国",
+     "wordSub": "zhōng guó",
+     "note": "",
      "face": "text",
      "sound": "guó|zhōng guó",
      "say": [
@@ -8144,7 +8480,7 @@
       "audio/ea0446cefab1c765.mp3"
      ],
      "en": {
-      "note": "中国  zhōng guó  ·  China"
+      "note": "China"
      },
      "id": "hz-places-0"
     },
@@ -8152,7 +8488,9 @@
      "img": "img/1f3ef.webp",
      "text": "京",
      "sub": "jīng",
-     "note": "北京  běi jīng",
+     "word": "北京",
+     "wordSub": "běi jīng",
+     "note": "",
      "face": "text",
      "sound": "jīng|běi jīng",
      "say": [
@@ -8162,7 +8500,7 @@
       "audio/52bf5188bc8c23be.mp3"
      ],
      "en": {
-      "note": "北京  běi jīng  ·  Beijing"
+      "note": "Beijing"
      },
      "id": "hz-places-1"
     },
@@ -8170,7 +8508,9 @@
      "img": "img/1f3d9.webp",
      "text": "市",
      "sub": "shì",
-     "note": "城市  chéng shì",
+     "word": "城市",
+     "wordSub": "chéng shì",
+     "note": "",
      "face": "text",
      "sound": "shì|chéng shì",
      "say": [
@@ -8180,7 +8520,7 @@
       "audio/ce3ff3903c54ed9f.mp3"
      ],
      "en": {
-      "note": "城市  chéng shì  ·  city"
+      "note": "city"
      },
      "id": "hz-places-2"
     },
@@ -8188,7 +8528,9 @@
      "img": "img/1f333.webp",
      "text": "公",
      "sub": "gōng",
-     "note": "公园  gōng yuán",
+     "word": "公园",
+     "wordSub": "gōng yuán",
+     "note": "",
      "face": "text",
      "sound": "gōng|gōng yuán",
      "say": [
@@ -8198,7 +8540,7 @@
       "audio/f01fe05a192e4b0c.mp3"
      ],
      "en": {
-      "note": "公园  gōng yuán  ·  park"
+      "note": "park"
      },
      "id": "hz-places-3"
     },
@@ -8206,7 +8548,9 @@
      "img": "img/26f2.webp",
      "text": "广",
      "sub": "guǎng",
-     "note": "广场  guǎng chǎng",
+     "word": "广场",
+     "wordSub": "guǎng chǎng",
+     "note": "",
      "face": "text",
      "sound": "guǎng|guǎng chǎng",
      "say": [
@@ -8216,7 +8560,7 @@
       "audio/378d25475c77c92c.mp3"
      ],
      "en": {
-      "note": "广场  guǎng chǎng  ·  square"
+      "note": "square"
      },
      "id": "hz-places-4"
     },
@@ -8224,7 +8568,9 @@
      "img": "img/1f3ed.webp",
      "text": "厂",
      "sub": "chǎng",
-     "note": "工厂  gōng chǎng",
+     "word": "工厂",
+     "wordSub": "gōng chǎng",
+     "note": "",
      "face": "text",
      "sound": "chǎng|gōng chǎng",
      "say": [
@@ -8234,7 +8580,7 @@
       "audio/6c849bc87c67c46c.mp3"
      ],
      "en": {
-      "note": "工厂  gōng chǎng  ·  factory"
+      "note": "factory"
      },
      "id": "hz-places-5"
     },
@@ -8242,7 +8588,9 @@
      "img": "img/1f3ad.webp",
      "text": "台",
      "sub": "tái",
-     "note": "舞台  wǔ tái",
+     "word": "舞台",
+     "wordSub": "wǔ tái",
+     "note": "",
      "face": "text",
      "sound": "tái|wǔ tái",
      "say": [
@@ -8252,7 +8600,7 @@
       "audio/71daebe66b12d92b.mp3"
      ],
      "en": {
-      "note": "舞台  wǔ tái  ·  stage"
+      "note": "stage"
      },
      "id": "hz-places-6"
     },
@@ -8260,7 +8608,9 @@
      "img": "img/2194.webp",
      "text": "边",
      "sub": "biān",
-     "note": "旁边  páng biān",
+     "word": "旁边",
+     "wordSub": "páng biān",
+     "note": "",
      "face": "text",
      "sound": "biān|páng biān",
      "say": [
@@ -8270,7 +8620,7 @@
       "audio/6726b085bc709359.mp3"
      ],
      "en": {
-      "note": "旁边  páng biān  ·  beside"
+      "note": "beside"
      },
      "id": "hz-places-7"
     }
@@ -8288,7 +8638,9 @@
      "img": "img/1f6aa.webp",
      "text": "门",
      "sub": "mén",
-     "note": "开门  kāi mén",
+     "word": "开门",
+     "wordSub": "kāi mén",
+     "note": "",
      "face": "text",
      "sound": "mén|kāi mén",
      "say": [
@@ -8298,7 +8650,7 @@
       "audio/8ad97c6cdce0e2f6.mp3"
      ],
      "en": {
-      "note": "开门  kāi mén  ·  door"
+      "note": "door"
      },
      "id": "hz-things-0"
     },
@@ -8306,7 +8658,9 @@
      "img": "img/1f697.webp",
      "text": "车",
      "sub": "chē",
-     "note": "汽车  qì chē",
+     "word": "汽车",
+     "wordSub": "qì chē",
+     "note": "",
      "face": "text",
      "sound": "chē|qì chē",
      "say": [
@@ -8316,7 +8670,7 @@
       "audio/470546e63747fb8a.mp3"
      ],
      "en": {
-      "note": "汽车  qì chē  ·  car"
+      "note": "car"
      },
      "id": "hz-things-1"
     },
@@ -8324,7 +8678,9 @@
      "img": "img/26f5.webp",
      "text": "船",
      "sub": "chuán",
-     "note": "小船  xiǎo chuán",
+     "word": "小船",
+     "wordSub": "xiǎo chuán",
+     "note": "",
      "face": "text",
      "sound": "chuán|xiǎo chuán",
      "say": [
@@ -8334,7 +8690,7 @@
       "audio/2fe36c7de488aeb9.mp3"
      ],
      "en": {
-      "note": "小船  xiǎo chuán  ·  boat"
+      "note": "boat"
      },
      "id": "hz-things-2"
     },
@@ -8342,7 +8698,9 @@
      "img": "img/1f4d6.webp",
      "text": "书",
      "sub": "shū",
-     "note": "看书  kàn shū",
+     "word": "看书",
+     "wordSub": "kàn shū",
+     "note": "",
      "face": "text",
      "sound": "shū|kàn shū",
      "say": [
@@ -8352,7 +8710,7 @@
       "audio/4474e2535e5ab3dc.mp3"
      ],
      "en": {
-      "note": "看书  kàn shū  ·  book"
+      "note": "book"
      },
      "id": "hz-things-3"
     },
@@ -8360,7 +8718,9 @@
      "img": "img/270f.webp",
      "text": "笔",
      "sub": "bǐ",
-     "note": "铅笔  qiān bǐ",
+     "word": "铅笔",
+     "wordSub": "qiān bǐ",
+     "note": "",
      "face": "text",
      "sound": "bǐ|qiān bǐ",
      "say": [
@@ -8370,7 +8730,7 @@
       "audio/4ddc206c952b24fd.mp3"
      ],
      "en": {
-      "note": "铅笔  qiān bǐ  ·  pencil"
+      "note": "pencil"
      },
      "id": "hz-things-4"
     },
@@ -8378,7 +8738,9 @@
      "img": "img/1f455.webp",
      "text": "衣",
      "sub": "yī",
-     "note": "衣服  yī fu",
+     "word": "衣服",
+     "wordSub": "yī fu",
+     "note": "",
      "face": "text",
      "sound": "yī|yī fu",
      "say": [
@@ -8388,7 +8750,7 @@
       "audio/57f5c34625dfffde.mp3"
      ],
      "en": {
-      "note": "衣服  yī fu  ·  clothes"
+      "note": "clothes"
      },
      "id": "hz-things-5"
     },
@@ -8396,7 +8758,9 @@
      "img": "img/1f9e2.webp",
      "text": "帽",
      "sub": "mào",
-     "note": "帽子  mào zi",
+     "word": "帽子",
+     "wordSub": "mào zi",
+     "note": "",
      "face": "text",
      "sound": "mào|mào zi",
      "say": [
@@ -8406,7 +8770,7 @@
       "audio/cbcfbb754a8cc0a9.mp3"
      ],
      "en": {
-      "note": "帽子  mào zi  ·  hat"
+      "note": "hat"
      },
      "id": "hz-things-6"
     },
@@ -8414,7 +8778,9 @@
      "img": "img/1f45f.webp",
      "text": "鞋",
      "sub": "xié",
-     "note": "鞋子  xié zi",
+     "word": "鞋子",
+     "wordSub": "xié zi",
+     "note": "",
      "face": "text",
      "sound": "xié|xié zi",
      "say": [
@@ -8424,7 +8790,7 @@
       "audio/6db9adae23d1783c.mp3"
      ],
      "en": {
-      "note": "鞋子  xié zi  ·  shoe"
+      "note": "shoe"
      },
      "id": "hz-things-7"
     },
@@ -8432,7 +8798,9 @@
      "img": "img/1f6cf.webp",
      "text": "床",
      "sub": "chuáng",
-     "note": "起床  qǐ chuáng",
+     "word": "起床",
+     "wordSub": "qǐ chuáng",
+     "note": "",
      "face": "text",
      "sound": "chuáng|qǐ chuáng",
      "say": [
@@ -8442,7 +8810,7 @@
       "audio/cb248ffee3c746d6.mp3"
      ],
      "en": {
-      "note": "起床  qǐ chuáng  ·  bed"
+      "note": "bed"
      },
      "id": "hz-things-8"
     },
@@ -8450,7 +8818,9 @@
      "img": "img/1f4a1.webp",
      "text": "灯",
      "sub": "dēng",
-     "note": "电灯  diàn dēng",
+     "word": "电灯",
+     "wordSub": "diàn dēng",
+     "note": "",
      "face": "text",
      "sound": "dēng|diàn dēng",
      "say": [
@@ -8460,7 +8830,7 @@
       "audio/7e2c0f04aaf63fc2.mp3"
      ],
      "en": {
-      "note": "电灯  diàn dēng  ·  lamp"
+      "note": "lamp"
      },
      "id": "hz-things-9"
     },
@@ -8468,7 +8838,9 @@
      "img": "img/26bd.webp",
      "text": "球",
      "sub": "qiú",
-     "note": "皮球  pí qiú",
+     "word": "皮球",
+     "wordSub": "pí qiú",
+     "note": "",
      "face": "text",
      "sound": "qiú|pí qiú",
      "say": [
@@ -8478,7 +8850,7 @@
       "audio/7e27fde1927e57fc.mp3"
      ],
      "en": {
-      "note": "皮球  pí qiú  ·  ball"
+      "note": "ball"
      },
      "id": "hz-things-10"
     },
@@ -8486,7 +8858,9 @@
      "img": "img/table.webp",
      "text": "桌",
      "sub": "zhuō",
-     "note": "桌子  zhuō zi",
+     "word": "桌子",
+     "wordSub": "zhuō zi",
+     "note": "",
      "face": "text",
      "sound": "zhuō|zhuō zi",
      "say": [
@@ -8496,7 +8870,7 @@
       "audio/cab624bba9fccdf1.mp3"
      ],
      "en": {
-      "note": "桌子  zhuō zi  ·  table"
+      "note": "table"
      },
      "id": "hz-things-11"
     },
@@ -8504,7 +8878,9 @@
      "img": "img/1fa91.webp",
      "text": "椅",
      "sub": "yǐ",
-     "note": "椅子  yǐ zi",
+     "word": "椅子",
+     "wordSub": "yǐ zi",
+     "note": "",
      "face": "text",
      "sound": "yǐ|yǐ zi",
      "say": [
@@ -8514,7 +8890,7 @@
       "audio/336b0596d49b5cbd.mp3"
      ],
      "en": {
-      "note": "椅子  yǐ zi  ·  chair"
+      "note": "chair"
      },
      "id": "hz-things-12"
     },
@@ -8522,7 +8898,9 @@
      "img": "img/1f964.webp",
      "text": "杯",
      "sub": "bēi",
-     "note": "杯子  bēi zi",
+     "word": "杯子",
+     "wordSub": "bēi zi",
+     "note": "",
      "face": "text",
      "sound": "bēi|bēi zi",
      "say": [
@@ -8532,7 +8910,7 @@
       "audio/06950c06ccfbef3f.mp3"
      ],
      "en": {
-      "note": "杯子  bēi zi  ·  cup"
+      "note": "cup"
      },
      "id": "hz-things-13"
     },
@@ -8540,7 +8918,9 @@
      "img": "img/1f963.webp",
      "text": "碗",
      "sub": "wǎn",
-     "note": "饭碗  fàn wǎn",
+     "word": "饭碗",
+     "wordSub": "fàn wǎn",
+     "note": "",
      "face": "text",
      "sound": "wǎn|fàn wǎn",
      "say": [
@@ -8550,7 +8930,7 @@
       "audio/8e7e026b7a82beed.mp3"
      ],
      "en": {
-      "note": "饭碗  fàn wǎn  ·  bowl"
+      "note": "bowl"
      },
      "id": "hz-things-14"
     },
@@ -8558,7 +8938,9 @@
      "img": "img/2602.webp",
      "text": "伞",
      "sub": "sǎn",
-     "note": "雨伞  yǔ sǎn",
+     "word": "雨伞",
+     "wordSub": "yǔ sǎn",
+     "note": "",
      "face": "text",
      "sound": "sǎn|yǔ sǎn",
      "say": [
@@ -8568,7 +8950,7 @@
       "audio/168f4cd7df3a1912.mp3"
      ],
      "en": {
-      "note": "雨伞  yǔ sǎn  ·  umbrella"
+      "note": "umbrella"
      },
      "id": "hz-things-15"
     },
@@ -8576,7 +8958,9 @@
      "img": "img/1f4c4.webp",
      "text": "纸",
      "sub": "zhǐ",
-     "note": "白纸  bái zhǐ",
+     "word": "白纸",
+     "wordSub": "bái zhǐ",
+     "note": "",
      "face": "text",
      "sound": "zhǐ|bái zhǐ",
      "say": [
@@ -8586,7 +8970,7 @@
       "audio/988807aa71fffab7.mp3"
      ],
      "en": {
-      "note": "白纸  bái zhǐ  ·  paper"
+      "note": "paper"
      },
      "id": "hz-things-16"
     },
@@ -8594,7 +8978,9 @@
      "img": "img/1f5bc.webp",
      "text": "画",
      "sub": "huà",
-     "note": "画画  huà huà",
+     "word": "画画",
+     "wordSub": "huà huà",
+     "note": "",
      "face": "text",
      "sound": "huà|huà huà",
      "say": [
@@ -8604,7 +8990,7 @@
       "audio/d43c6720f90184f7.mp3"
      ],
      "en": {
-      "note": "画画  huà huà  ·  picture"
+      "note": "picture"
      },
      "id": "hz-things-17"
     },
@@ -8612,7 +8998,9 @@
      "img": "img/1f004.webp",
      "text": "字",
      "sub": "zì",
-     "note": "汉字  hàn zì",
+     "word": "汉字",
+     "wordSub": "hàn zì",
+     "note": "",
      "face": "text",
      "sound": "zì|hàn zì",
      "say": [
@@ -8622,7 +9010,7 @@
       "audio/11d46df84779b5b8.mp3"
      ],
      "en": {
-      "note": "汉字  hàn zì  ·  character"
+      "note": "character"
      },
      "id": "hz-things-18"
     },
@@ -8630,7 +9018,9 @@
      "img": "img/1f4d3.webp",
      "text": "本",
      "sub": "běn",
-     "note": "本子  běn zi",
+     "word": "本子",
+     "wordSub": "běn zi",
+     "note": "",
      "face": "text",
      "sound": "běn|běn zi",
      "say": [
@@ -8640,7 +9030,7 @@
       "audio/110ce007533cea54.mp3"
      ],
      "en": {
-      "note": "本子  běn zi  ·  notebook"
+      "note": "notebook"
      },
      "id": "hz-things-19"
     }
@@ -8658,7 +9048,9 @@
      "img": "img/1f52a.webp",
      "text": "刀",
      "sub": "dāo",
-     "note": "小刀  xiǎo dāo",
+     "word": "小刀",
+     "wordSub": "xiǎo dāo",
+     "note": "",
      "face": "text",
      "sound": "dāo|xiǎo dāo",
      "say": [
@@ -8668,7 +9060,7 @@
       "audio/d31aaf0a38297a8f.mp3"
      ],
      "en": {
-      "note": "小刀  xiǎo dāo  ·  knife"
+      "note": "knife"
      },
      "id": "hz-things2-0"
     },
@@ -8676,7 +9068,9 @@
      "img": "img/1f9e3.webp",
      "text": "巾",
      "sub": "jīn",
-     "note": "围巾  wéi jīn",
+     "word": "围巾",
+     "wordSub": "wéi jīn",
+     "note": "",
      "face": "text",
      "sound": "jīn|wéi jīn",
      "say": [
@@ -8686,7 +9080,7 @@
       "audio/93181f138228a7a4.mp3"
      ],
      "en": {
-      "note": "围巾  wéi jīn  ·  scarf"
+      "note": "scarf"
      },
      "id": "hz-things2-1"
     },
@@ -8694,7 +9088,9 @@
      "img": "img/1f4f1.webp",
      "text": "机",
      "sub": "jī",
-     "note": "手机  shǒu jī",
+     "word": "手机",
+     "wordSub": "shǒu jī",
+     "note": "",
      "face": "text",
      "sound": "jī|shǒu jī",
      "say": [
@@ -8704,7 +9100,7 @@
       "audio/3d9bc9a2d548f11e.mp3"
      ],
      "en": {
-      "note": "手机  shǒu jī  ·  phone"
+      "note": "phone"
      },
      "id": "hz-things2-2"
     },
@@ -8712,7 +9108,9 @@
      "img": "img/1f3be.webp",
      "text": "网",
      "sub": "wǎng",
-     "note": "网球  wǎng qiú",
+     "word": "网球",
+     "wordSub": "wǎng qiú",
+     "note": "",
      "face": "text",
      "sound": "wǎng|wǎng qiú",
      "say": [
@@ -8722,7 +9120,7 @@
       "audio/33b59c377e762348.mp3"
      ],
      "en": {
-      "note": "网球  wǎng qiú  ·  tennis"
+      "note": "tennis"
      },
      "id": "hz-things2-3"
     },
@@ -8730,7 +9128,9 @@
      "img": "img/1f0cf.webp",
      "text": "片",
      "sub": "piàn",
-     "note": "卡片  kǎ piàn",
+     "word": "卡片",
+     "wordSub": "kǎ piàn",
+     "note": "",
      "face": "text",
      "sound": "piàn|kǎ piàn",
      "say": [
@@ -8740,7 +9140,7 @@
       "audio/6c966b146d5773cc.mp3"
      ],
      "en": {
-      "note": "卡片  kǎ piàn  ·  card"
+      "note": "card"
      },
      "id": "hz-things2-4"
     },
@@ -8748,7 +9148,9 @@
      "img": "img/1f3ab.webp",
      "text": "票",
      "sub": "piào",
-     "note": "车票  chē piào",
+     "word": "车票",
+     "wordSub": "chē piào",
+     "note": "",
      "face": "text",
      "sound": "piào|chē piào",
      "say": [
@@ -8758,7 +9160,7 @@
       "audio/9b2e84c1cd485f9c.mp3"
      ],
      "en": {
-      "note": "车票  chē piào  ·  ticket"
+      "note": "ticket"
      },
      "id": "hz-things2-5"
     },
@@ -8766,7 +9168,9 @@
      "img": "img/1fa99.webp",
      "text": "金",
      "sub": "jīn",
-     "note": "金子  jīn zi",
+     "word": "金子",
+     "wordSub": "jīn zi",
+     "note": "",
      "face": "text",
      "sound": "jīn|jīn zi",
      "say": [
@@ -8776,7 +9180,7 @@
       "audio/6992a267d1f2bfb2.mp3"
      ],
      "en": {
-      "note": "金子  jīn zi  ·  gold"
+      "note": "gold"
      },
      "id": "hz-things2-6"
     },
@@ -8784,7 +9188,9 @@
      "img": "img/1fa9f.webp",
      "text": "窗",
      "sub": "chuāng",
-     "note": "窗户  chuāng hu",
+     "word": "窗户",
+     "wordSub": "chuāng hu",
+     "note": "",
      "face": "text",
      "sound": "chuāng|chuāng hu",
      "say": [
@@ -8794,7 +9200,7 @@
       "audio/3f6aef8e4a6be36e.mp3"
      ],
      "en": {
-      "note": "窗户  chuāng hu  ·  window"
+      "note": "window"
      },
      "id": "hz-things2-7"
     },
@@ -8802,7 +9208,9 @@
      "img": "img/1f514.webp",
      "text": "声",
      "sub": "shēng",
-     "note": "声音  shēng yīn",
+     "word": "声音",
+     "wordSub": "shēng yīn",
+     "note": "",
      "face": "text",
      "sound": "shēng|shēng yīn",
      "say": [
@@ -8812,7 +9220,7 @@
       "audio/8364b0e4e18d4c9a.mp3"
      ],
      "en": {
-      "note": "声音  shēng yīn  ·  sound"
+      "note": "sound"
      },
      "id": "hz-things2-8"
     },
@@ -8820,7 +9228,9 @@
      "img": "img/1f4b4.webp",
      "text": "元",
      "sub": "yuán",
-     "note": "一元  yì yuán",
+     "word": "一元",
+     "wordSub": "yì yuán",
+     "note": "",
      "face": "text",
      "sound": "yuán|yì yuán",
      "say": [
@@ -8830,7 +9240,7 @@
       "audio/fff9d60495433855.mp3"
      ],
      "en": {
-      "note": "一元  yì yuán  ·  yuan"
+      "note": "yuan"
      },
      "id": "hz-things2-9"
     },
@@ -8838,7 +9248,9 @@
      "img": "img/1f4d2.webp",
      "text": "业",
      "sub": "yè",
-     "note": "作业  zuò yè",
+     "word": "作业",
+     "wordSub": "zuò yè",
+     "note": "",
      "face": "text",
      "sound": "yè|zuò yè",
      "say": [
@@ -8848,7 +9260,7 @@
       "audio/0358b54ff8a4dd25.mp3"
      ],
      "en": {
-      "note": "作业  zuò yè  ·  homework"
+      "note": "homework"
      },
      "id": "hz-things2-10"
     },
@@ -8856,7 +9268,9 @@
      "img": "img/260e.webp",
      "text": "话",
      "sub": "huà",
-     "note": "电话  diàn huà",
+     "word": "电话",
+     "wordSub": "diàn huà",
+     "note": "",
      "face": "text",
      "sound": "huà|diàn huà",
      "say": [
@@ -8866,7 +9280,7 @@
       "audio/3134d8e469ee44da.mp3"
      ],
      "en": {
-      "note": "电话  diàn huà  ·  telephone"
+      "note": "telephone"
      },
      "id": "hz-things2-11"
     }
@@ -8884,7 +9298,9 @@
      "img": "img/1f3eb.webp",
      "text": "校",
      "sub": "xiào",
-     "note": "学校  xué xiào",
+     "word": "学校",
+     "wordSub": "xué xiào",
+     "note": "",
      "face": "text",
      "sound": "xiào|xué xiào",
      "say": [
@@ -8894,7 +9310,7 @@
       "audio/5c7b5d634b8788dc.mp3"
      ],
      "en": {
-      "note": "学校  xué xiào  ·  school"
+      "note": "school"
      },
      "id": "hz-school-0"
     },
@@ -8902,7 +9318,9 @@
      "img": "img/1f9d1-200d-1f91d-200d-1f9d1.webp",
      "text": "班",
      "sub": "bān",
-     "note": "班级  bān jí",
+     "word": "班级",
+     "wordSub": "bān jí",
+     "note": "",
      "face": "text",
      "sound": "bān|bān jí",
      "say": [
@@ -8912,7 +9330,7 @@
       "audio/a6cf1adbf97361e8.mp3"
      ],
      "en": {
-      "note": "班级  bān jí  ·  class"
+      "note": "class"
      },
      "id": "hz-school-1"
     },
@@ -8920,7 +9338,9 @@
      "img": "img/1f4da.webp",
      "text": "课",
      "sub": "kè",
-     "note": "上课  shàng kè",
+     "word": "上课",
+     "wordSub": "shàng kè",
+     "note": "",
      "face": "text",
      "sound": "kè|shàng kè",
      "say": [
@@ -8930,7 +9350,7 @@
       "audio/c21dd9aec98a5e2e.mp3"
      ],
      "en": {
-      "note": "上课  shàng kè  ·  lesson"
+      "note": "lesson"
      },
      "id": "hz-school-2"
     },
@@ -8938,7 +9358,9 @@
      "img": "img/1f4dd.webp",
      "text": "习",
      "sub": "xí",
-     "note": "学习  xué xí",
+     "word": "学习",
+     "wordSub": "xué xí",
+     "note": "",
      "face": "text",
      "sound": "xí|xué xí",
      "say": [
@@ -8948,7 +9370,7 @@
       "audio/384ad19007258274.mp3"
      ],
      "en": {
-      "note": "学习  xué xí  ·  study"
+      "note": "study"
      },
      "id": "hz-school-3"
     },
@@ -8956,7 +9378,9 @@
      "img": "img/2754.webp",
      "text": "问",
      "sub": "wèn",
-     "note": "问题  wèn tí",
+     "word": "问题",
+     "wordSub": "wèn tí",
+     "note": "",
      "face": "text",
      "sound": "wèn|wèn tí",
      "say": [
@@ -8966,7 +9390,7 @@
       "audio/491c3ad65915c885.mp3"
      ],
      "en": {
-      "note": "问题  wèn tí  ·  question"
+      "note": "question"
      },
      "id": "hz-school-4"
     },
@@ -8974,7 +9398,9 @@
      "img": "img/1f004.webp",
      "text": "文",
      "sub": "wén",
-     "note": "中文  zhōng wén",
+     "word": "中文",
+     "wordSub": "zhōng wén",
+     "note": "",
      "face": "text",
      "sound": "wén|zhōng wén",
      "say": [
@@ -8984,7 +9410,7 @@
       "audio/7aef065de0eebb6b.mp3"
      ],
      "en": {
-      "note": "中文  zhōng wén  ·  Chinese"
+      "note": "Chinese"
      },
      "id": "hz-school-5"
     },
@@ -8992,7 +9418,9 @@
      "img": "img/1f524.webp",
      "text": "语",
      "sub": "yǔ",
-     "note": "英语  yīng yǔ",
+     "word": "英语",
+     "wordSub": "yīng yǔ",
+     "note": "",
      "face": "text",
      "sound": "yǔ|yīng yǔ",
      "say": [
@@ -9002,7 +9430,7 @@
       "audio/c4889ac81b95fd95.mp3"
      ],
      "en": {
-      "note": "英语  yīng yǔ  ·  English"
+      "note": "English"
      },
      "id": "hz-school-6"
     },
@@ -9010,7 +9438,9 @@
      "img": "img/1f3b5.webp",
      "text": "音",
      "sub": "yīn",
-     "note": "音乐  yīn yuè",
+     "word": "音乐",
+     "wordSub": "yīn yuè",
+     "note": "",
      "face": "text",
      "sound": "yīn|yīn yuè",
      "say": [
@@ -9020,7 +9450,7 @@
       "audio/3dea15f520869aff.mp3"
      ],
      "en": {
-      "note": "音乐  yīn yuè  ·  music"
+      "note": "music"
      },
      "id": "hz-school-7"
     },
@@ -9028,7 +9458,9 @@
      "img": "img/1f4d4.webp",
      "text": "册",
      "sub": "cè",
-     "note": "画册  huà cè",
+     "word": "画册",
+     "wordSub": "huà cè",
+     "note": "",
      "face": "text",
      "sound": "cè|huà cè",
      "say": [
@@ -9038,7 +9470,7 @@
       "audio/dffd0d80b248d6ae.mp3"
      ],
      "en": {
-      "note": "画册  huà cè  ·  picture book"
+      "note": "picture book"
      },
      "id": "hz-school-8"
     },
@@ -9046,7 +9478,9 @@
      "img": "img/1f4c3.webp",
      "text": "页",
      "sub": "yè",
-     "note": "一页  yí yè",
+     "word": "一页",
+     "wordSub": "yí yè",
+     "note": "",
      "face": "text",
      "sound": "yè|yí yè",
      "say": [
@@ -9056,7 +9490,7 @@
       "audio/e57b4b01fafab8ca.mp3"
      ],
      "en": {
-      "note": "一页  yí yè  ·  page"
+      "note": "page"
      },
      "id": "hz-school-9"
     },
@@ -9064,7 +9498,9 @@
      "img": "img/1f4cf.webp",
      "text": "尺",
      "sub": "chǐ",
-     "note": "尺子  chǐ zi",
+     "word": "尺子",
+     "wordSub": "chǐ zi",
+     "note": "",
      "face": "text",
      "sound": "chǐ|chǐ zi",
      "say": [
@@ -9074,7 +9510,7 @@
       "audio/6d08de5da7186cc5.mp3"
      ],
      "en": {
-      "note": "尺子  chǐ zi  ·  ruler"
+      "note": "ruler"
      },
      "id": "hz-school-10"
     }
@@ -9092,7 +9528,9 @@
      "img": "img/1f37d.webp",
      "text": "吃",
      "sub": "chī",
-     "note": "吃饭  chī fàn",
+     "word": "吃饭",
+     "wordSub": "chī fàn",
+     "note": "",
      "face": "text",
      "sound": "chī|chī fàn",
      "say": [
@@ -9102,7 +9540,7 @@
       "audio/3375b1213c141d52.mp3"
      ],
      "en": {
-      "note": "吃饭  chī fàn  ·  eat"
+      "note": "eat"
      },
      "id": "hz-actions-0"
     },
@@ -9110,7 +9548,9 @@
      "img": "img/1f95b.webp",
      "text": "喝",
      "sub": "hē",
-     "note": "喝水  hē shuǐ",
+     "word": "喝水",
+     "wordSub": "hē shuǐ",
+     "note": "",
      "face": "text",
      "sound": "hē|hē shuǐ",
      "say": [
@@ -9120,7 +9560,7 @@
       "audio/579417f3b01c9a22.mp3"
      ],
      "en": {
-      "note": "喝水  hē shuǐ  ·  drink"
+      "note": "drink"
      },
      "id": "hz-actions-1"
     },
@@ -9128,7 +9568,9 @@
      "img": "img/1f440.webp",
      "text": "看",
      "sub": "kàn",
-     "note": "看书  kàn shū",
+     "word": "看书",
+     "wordSub": "kàn shū",
+     "note": "",
      "face": "text",
      "sound": "kàn|kàn shū",
      "say": [
@@ -9138,7 +9580,7 @@
       "audio/0235321d36f7bac4.mp3"
      ],
      "en": {
-      "note": "看书  kàn shū  ·  look"
+      "note": "look"
      },
      "id": "hz-actions-2"
     },
@@ -9146,7 +9588,9 @@
      "img": "img/1f3a7.webp",
      "text": "听",
      "sub": "tīng",
-     "note": "听歌  tīng gē",
+     "word": "听歌",
+     "wordSub": "tīng gē",
+     "note": "",
      "face": "text",
      "sound": "tīng|tīng gē",
      "say": [
@@ -9156,7 +9600,7 @@
       "audio/6240a7f3eb7c31e4.mp3"
      ],
      "en": {
-      "note": "听歌  tīng gē  ·  listen"
+      "note": "listen"
      },
      "id": "hz-actions-3"
     },
@@ -9164,7 +9608,9 @@
      "img": "img/1f5e3.webp",
      "text": "说",
      "sub": "shuō",
-     "note": "说话  shuō huà",
+     "word": "说话",
+     "wordSub": "shuō huà",
+     "note": "",
      "face": "text",
      "sound": "shuō|shuō huà",
      "say": [
@@ -9174,7 +9620,7 @@
       "audio/41b4da4b3c47b119.mp3"
      ],
      "en": {
-      "note": "说话  shuō huà  ·  speak"
+      "note": "speak"
      },
      "id": "hz-actions-4"
     },
@@ -9182,7 +9628,9 @@
      "img": "img/1f6b6.webp",
      "text": "走",
      "sub": "zǒu",
-     "note": "走路  zǒu lù",
+     "word": "走路",
+     "wordSub": "zǒu lù",
+     "note": "",
      "face": "text",
      "sound": "zǒu|zǒu lù",
      "say": [
@@ -9192,7 +9640,7 @@
       "audio/30249e547c7ced60.mp3"
      ],
      "en": {
-      "note": "走路  zǒu lù  ·  walk"
+      "note": "walk"
      },
      "id": "hz-actions-5"
     },
@@ -9200,7 +9648,9 @@
      "img": "img/1f3c3.webp",
      "text": "跑",
      "sub": "pǎo",
-     "note": "跑步  pǎo bù",
+     "word": "跑步",
+     "wordSub": "pǎo bù",
+     "note": "",
      "face": "text",
      "sound": "pǎo|pǎo bù",
      "say": [
@@ -9210,7 +9660,7 @@
       "audio/8b7dc955f5e6a605.mp3"
      ],
      "en": {
-      "note": "跑步  pǎo bù  ·  run"
+      "note": "run"
      },
      "id": "hz-actions-6"
     },
@@ -9218,7 +9668,9 @@
      "img": "img/1f998.webp",
      "text": "跳",
      "sub": "tiào",
-     "note": "跳舞  tiào wǔ",
+     "word": "跳舞",
+     "wordSub": "tiào wǔ",
+     "note": "",
      "face": "text",
      "sound": "tiào|tiào wǔ",
      "say": [
@@ -9228,7 +9680,7 @@
       "audio/b25b400cb85f741e.mp3"
      ],
      "en": {
-      "note": "跳舞  tiào wǔ  ·  jump"
+      "note": "jump"
      },
      "id": "hz-actions-7"
     },
@@ -9236,7 +9688,9 @@
      "img": "img/1fa91.webp",
      "text": "坐",
      "sub": "zuò",
-     "note": "坐下  zuò xià",
+     "word": "坐下",
+     "wordSub": "zuò xià",
+     "note": "",
      "face": "text",
      "sound": "zuò|zuò xià",
      "say": [
@@ -9246,7 +9700,7 @@
       "audio/4baee0dc6306038d.mp3"
      ],
      "en": {
-      "note": "坐下  zuò xià  ·  sit"
+      "note": "sit"
      },
      "id": "hz-actions-8"
     },
@@ -9254,7 +9708,9 @@
      "img": "img/1f9cd.webp",
      "text": "站",
      "sub": "zhàn",
-     "note": "站好  zhàn hǎo",
+     "word": "站好",
+     "wordSub": "zhàn hǎo",
+     "note": "",
      "face": "text",
      "sound": "zhàn|zhàn hǎo",
      "say": [
@@ -9264,7 +9720,7 @@
       "audio/ebfa1189e8e5835e.mp3"
      ],
      "en": {
-      "note": "站好  zhàn hǎo  ·  stand"
+      "note": "stand"
      },
      "id": "hz-actions-9"
     },
@@ -9272,7 +9728,9 @@
      "img": "img/1faf4.webp",
      "text": "来",
      "sub": "lái",
-     "note": "过来  guò lái",
+     "word": "过来",
+     "wordSub": "guò lái",
+     "note": "",
      "face": "text",
      "sound": "lái|guò lái",
      "say": [
@@ -9282,7 +9740,7 @@
       "audio/277877a6fec13614.mp3"
      ],
      "en": {
-      "note": "过来  guò lái  ·  come"
+      "note": "come"
      },
      "id": "hz-actions-10"
     },
@@ -9290,7 +9748,9 @@
      "img": "img/1f44b.webp",
      "text": "去",
      "sub": "qù",
-     "note": "出去  chū qù",
+     "word": "出去",
+     "wordSub": "chū qù",
+     "note": "",
      "face": "text",
      "sound": "qù|chū qù",
      "say": [
@@ -9300,7 +9760,7 @@
       "audio/f996c3d34e59a38f.mp3"
      ],
      "en": {
-      "note": "出去  chū qù  ·  go"
+      "note": "go"
      },
      "id": "hz-actions-11"
     },
@@ -9308,7 +9768,9 @@
      "img": "img/1f513.webp",
      "text": "开",
      "sub": "kāi",
-     "note": "开门  kāi mén",
+     "word": "开门",
+     "wordSub": "kāi mén",
+     "note": "",
      "face": "text",
      "sound": "kāi|kāi mén",
      "say": [
@@ -9318,7 +9780,7 @@
       "audio/c0b7d46f35d55abb.mp3"
      ],
      "en": {
-      "note": "开门  kāi mén  ·  open"
+      "note": "open"
      },
      "id": "hz-actions-12"
     },
@@ -9326,7 +9788,9 @@
      "img": "img/1f512.webp",
      "text": "关",
      "sub": "guān",
-     "note": "关门  guān mén",
+     "word": "关门",
+     "wordSub": "guān mén",
+     "note": "",
      "face": "text",
      "sound": "guān|guān mén",
      "say": [
@@ -9336,7 +9800,7 @@
       "audio/006cb387af9d29f7.mp3"
      ],
      "en": {
-      "note": "关门  guān mén  ·  close"
+      "note": "close"
      },
      "id": "hz-actions-13"
     },
@@ -9344,7 +9808,9 @@
      "img": "img/2708.webp",
      "text": "飞",
      "sub": "fēi",
-     "note": "飞机  fēi jī",
+     "word": "飞机",
+     "wordSub": "fēi jī",
+     "note": "",
      "face": "text",
      "sound": "fēi|fēi jī",
      "say": [
@@ -9354,7 +9820,7 @@
       "audio/25d702da8e19d989.mp3"
      ],
      "en": {
-      "note": "飞机  fēi jī  ·  fly"
+      "note": "fly"
      },
      "id": "hz-actions-14"
     },
@@ -9362,7 +9828,9 @@
      "img": "img/1f9f8.webp",
      "text": "玩",
      "sub": "wán",
-     "note": "玩具  wán jù",
+     "word": "玩具",
+     "wordSub": "wán jù",
+     "note": "",
      "face": "text",
      "sound": "wán|wán jù",
      "say": [
@@ -9372,7 +9840,7 @@
       "audio/3f039e55b5fa196d.mp3"
      ],
      "en": {
-      "note": "玩具  wán jù  ·  play"
+      "note": "play"
      },
      "id": "hz-actions-15"
     },
@@ -9380,7 +9848,9 @@
      "img": "img/1f3a4.webp",
      "text": "唱",
      "sub": "chàng",
-     "note": "唱歌  chàng gē",
+     "word": "唱歌",
+     "wordSub": "chàng gē",
+     "note": "",
      "face": "text",
      "sound": "chàng|chàng gē",
      "say": [
@@ -9390,7 +9860,7 @@
       "audio/ce73506cefb991b9.mp3"
      ],
      "en": {
-      "note": "唱歌  chàng gē  ·  sing"
+      "note": "sing"
      },
      "id": "hz-actions-16"
     },
@@ -9398,7 +9868,9 @@
      "img": "img/270d.webp",
      "text": "写",
      "sub": "xiě",
-     "note": "写字  xiě zì",
+     "word": "写字",
+     "wordSub": "xiě zì",
+     "note": "",
      "face": "text",
      "sound": "xiě|xiě zì",
      "say": [
@@ -9408,7 +9880,7 @@
       "audio/d7d9f3a9c0e67c8c.mp3"
      ],
      "en": {
-      "note": "写字  xiě zì  ·  write"
+      "note": "write"
      },
      "id": "hz-actions-17"
     },
@@ -9416,7 +9888,9 @@
      "img": "img/1f392.webp",
      "text": "学",
      "sub": "xué",
-     "note": "上学  shàng xué",
+     "word": "上学",
+     "wordSub": "shàng xué",
+     "note": "",
      "face": "text",
      "sound": "xué|shàng xué",
      "say": [
@@ -9426,7 +9900,7 @@
       "audio/631ad35b72055897.mp3"
      ],
      "en": {
-      "note": "上学  shàng xué  ·  learn"
+      "note": "learn"
      },
      "id": "hz-actions-18"
     },
@@ -9434,7 +9908,9 @@
      "img": "img/1f9fc.webp",
      "text": "洗",
      "sub": "xǐ",
-     "note": "洗手  xǐ shǒu",
+     "word": "洗手",
+     "wordSub": "xǐ shǒu",
+     "note": "",
      "face": "text",
      "sound": "xǐ|xǐ shǒu",
      "say": [
@@ -9444,7 +9920,7 @@
       "audio/34618fbfa81608f3.mp3"
      ],
      "en": {
-      "note": "洗手  xǐ shǒu  ·  wash"
+      "note": "wash"
      },
      "id": "hz-actions-19"
     },
@@ -9452,7 +9928,9 @@
      "img": "img/1f634.webp",
      "text": "睡",
      "sub": "shuì",
-     "note": "睡觉  shuì jiào",
+     "word": "睡觉",
+     "wordSub": "shuì jiào",
+     "note": "",
      "face": "text",
      "sound": "shuì|shuì jiào",
      "say": [
@@ -9462,7 +9940,7 @@
       "audio/2245d2563fc8d279.mp3"
      ],
      "en": {
-      "note": "睡觉  shuì jiào  ·  sleep"
+      "note": "sleep"
      },
      "id": "hz-actions-20"
     },
@@ -9470,7 +9948,9 @@
      "img": "img/1f622.webp",
      "text": "哭",
      "sub": "kū",
-     "note": "大哭  dà kū",
+     "word": "大哭",
+     "wordSub": "dà kū",
+     "note": "",
      "face": "text",
      "sound": "kū|dà kū",
      "say": [
@@ -9480,7 +9960,7 @@
       "audio/fc93d073923a8a82.mp3"
      ],
      "en": {
-      "note": "大哭  dà kū  ·  cry"
+      "note": "cry"
      },
      "id": "hz-actions-21"
     },
@@ -9488,7 +9968,9 @@
      "img": "img/1f604.webp",
      "text": "笑",
      "sub": "xiào",
-     "note": "大笑  dà xiào",
+     "word": "大笑",
+     "wordSub": "dà xiào",
+     "note": "",
      "face": "text",
      "sound": "xiào|dà xiào",
      "say": [
@@ -9498,7 +9980,7 @@
       "audio/3a79d7576440c11e.mp3"
      ],
      "en": {
-      "note": "大笑  dà xiào  ·  laugh"
+      "note": "laugh"
      },
      "id": "hz-actions-22"
     },
@@ -9506,7 +9988,9 @@
      "img": "img/1f970.webp",
      "text": "爱",
      "sub": "ài",
-     "note": "我爱你  wǒ ài nǐ",
+     "word": "我爱你",
+     "wordSub": "wǒ ài nǐ",
+     "note": "",
      "face": "text",
      "sound": "ài|wǒ ài nǐ",
      "say": [
@@ -9516,7 +10000,7 @@
       "audio/6775fa5752918d8c.mp3"
      ],
      "en": {
-      "note": "我爱你  wǒ ài nǐ  ·  love"
+      "note": "love"
      },
      "id": "hz-actions-23"
     }
@@ -9534,7 +10018,9 @@
      "img": "img/1f3d3.webp",
      "text": "打",
      "sub": "dǎ",
-     "note": "打球  dǎ qiú",
+     "word": "打球",
+     "wordSub": "dǎ qiú",
+     "note": "",
      "face": "text",
      "sound": "dǎ|dǎ qiú",
      "say": [
@@ -9544,7 +10030,7 @@
       "audio/f9b2e4a7463c85bb.mp3"
      ],
      "en": {
-      "note": "打球  dǎ qiú  ·  play ball"
+      "note": "play ball"
      },
      "id": "hz-actions2-0"
     },
@@ -9552,7 +10038,9 @@
      "img": "img/1f423.webp",
      "text": "出",
      "sub": "chū",
-     "note": "出来  chū lái",
+     "word": "出来",
+     "wordSub": "chū lái",
+     "note": "",
      "face": "text",
      "sound": "chū|chū lái",
      "say": [
@@ -9562,7 +10050,7 @@
       "audio/f0b0b39e959e91c3.mp3"
      ],
      "en": {
-      "note": "出来  chū lái  ·  come out"
+      "note": "come out"
      },
      "id": "hz-actions2-1"
     },
@@ -9570,7 +10058,9 @@
      "img": "img/1f6aa.webp",
      "text": "进",
      "sub": "jìn",
-     "note": "进来  jìn lái",
+     "word": "进来",
+     "wordSub": "jìn lái",
+     "note": "",
      "face": "text",
      "sound": "jìn|jìn lái",
      "say": [
@@ -9580,7 +10070,7 @@
       "audio/60f3d08ebb3f17cc.mp3"
      ],
      "en": {
-      "note": "进来  jìn lái  ·  come in"
+      "note": "come in"
      },
      "id": "hz-actions2-2"
     },
@@ -9588,7 +10078,9 @@
      "img": "img/1f3e1.webp",
      "text": "回",
      "sub": "huí",
-     "note": "回家  huí jiā",
+     "word": "回家",
+     "wordSub": "huí jiā",
+     "note": "",
      "face": "text",
      "sound": "huí|huí jiā",
      "say": [
@@ -9598,7 +10090,7 @@
       "audio/5b6eb1b49a78f247.mp3"
      ],
      "en": {
-      "note": "回家  huí jiā  ·  go home"
+      "note": "go home"
      },
      "id": "hz-actions2-3"
     },
@@ -9606,7 +10098,9 @@
      "img": "img/1f4cd.webp",
      "text": "到",
      "sub": "dào",
-     "note": "到了  dào le",
+     "word": "到了",
+     "wordSub": "dào le",
+     "note": "",
      "face": "text",
      "sound": "dào|dào le",
      "say": [
@@ -9616,7 +10110,7 @@
       "audio/c949fbd76b4037a0.mp3"
      ],
      "en": {
-      "note": "到了  dào le  ·  arrive"
+      "note": "arrive"
      },
      "id": "hz-actions2-4"
     },
@@ -9624,7 +10118,9 @@
      "img": "img/1f309.webp",
      "text": "过",
      "sub": "guò",
-     "note": "过河  guò hé",
+     "word": "过河",
+     "wordSub": "guò hé",
+     "note": "",
      "face": "text",
      "sound": "guò|guò hé",
      "say": [
@@ -9634,7 +10130,7 @@
       "audio/c38273dd36812719.mp3"
      ],
      "en": {
-      "note": "过河  guò hé  ·  cross"
+      "note": "cross"
      },
      "id": "hz-actions2-5"
     },
@@ -9642,7 +10138,9 @@
      "img": "img/1f971.webp",
      "text": "起",
      "sub": "qǐ",
-     "note": "起来  qǐ lái",
+     "word": "起来",
+     "wordSub": "qǐ lái",
+     "note": "",
      "face": "text",
      "sound": "qǐ|qǐ lái",
      "say": [
@@ -9652,7 +10150,7 @@
       "audio/3d2b9050a7b9557d.mp3"
      ],
      "en": {
-      "note": "起来  qǐ lái  ·  get up"
+      "note": "get up"
      },
      "id": "hz-actions2-6"
     },
@@ -9660,7 +10158,9 @@
      "img": "img/1f9e5.webp",
      "text": "穿",
      "sub": "chuān",
-     "note": "穿衣  chuān yī",
+     "word": "穿衣",
+     "wordSub": "chuān yī",
+     "note": "",
      "face": "text",
      "sound": "chuān|chuān yī",
      "say": [
@@ -9670,7 +10170,7 @@
       "audio/63296b224b06992f.mp3"
      ],
      "en": {
-      "note": "穿衣  chuān yī  ·  get dressed"
+      "note": "get dressed"
      },
      "id": "hz-actions2-7"
     },
@@ -9678,7 +10178,9 @@
      "img": "img/1f680.webp",
      "text": "发",
      "sub": "fā",
-     "note": "出发  chū fā",
+     "word": "出发",
+     "wordSub": "chū fā",
+     "note": "",
      "face": "text",
      "sound": "fā|chū fā",
      "say": [
@@ -9688,7 +10190,7 @@
       "audio/d79b451a78218279.mp3"
      ],
      "en": {
-      "note": "出发  chū fā  ·  set off"
+      "note": "set off"
      },
      "id": "hz-actions2-8"
     },
@@ -9696,7 +10198,9 @@
      "img": "img/1fa81.webp",
      "text": "放",
      "sub": "fàng",
-     "note": "放风筝  fàng fēng zheng",
+     "word": "放风筝",
+     "wordSub": "fàng fēng zheng",
+     "note": "",
      "face": "text",
      "sound": "fàng|fàng fēng zheng",
      "say": [
@@ -9706,7 +10210,7 @@
       "audio/c5912ac012b6a380.mp3"
      ],
      "en": {
-      "note": "放风筝  fàng fēng zheng  ·  fly (a kite)"
+      "note": "fly (a kite)"
      },
      "id": "hz-actions2-9"
     },
@@ -9714,7 +10218,9 @@
      "img": "img/1f932.webp",
      "text": "给",
      "sub": "gěi",
-     "note": "给你  gěi nǐ",
+     "word": "给你",
+     "wordSub": "gěi nǐ",
+     "note": "",
      "face": "text",
      "sound": "gěi|gěi nǐ",
      "say": [
@@ -9724,7 +10230,7 @@
       "audio/f975dec834afecba.mp3"
      ],
      "en": {
-      "note": "给你  gěi nǐ  ·  give"
+      "note": "give"
      },
      "id": "hz-actions2-10"
     },
@@ -9732,7 +10238,9 @@
      "img": "img/2795.webp",
      "text": "加",
      "sub": "jiā",
-     "note": "加一  jiā yī",
+     "word": "加一",
+     "wordSub": "jiā yī",
+     "note": "",
      "face": "text",
      "sound": "jiā|jiā yī",
      "say": [
@@ -9742,7 +10250,7 @@
       "audio/1d2b8d224c6763fc.mp3"
      ],
      "en": {
-      "note": "加一  jiā yī  ·  add"
+      "note": "add"
      },
      "id": "hz-actions2-11"
     },
@@ -9750,7 +10258,9 @@
      "img": "img/1f441.webp",
      "text": "见",
      "sub": "jiàn",
-     "note": "看见  kàn jiàn",
+     "word": "看见",
+     "wordSub": "kàn jiàn",
+     "note": "",
      "face": "text",
      "sound": "jiàn|kàn jiàn",
      "say": [
@@ -9760,7 +10270,7 @@
       "audio/6a6873d7e0775e95.mp3"
      ],
      "en": {
-      "note": "看见  kàn jiàn  ·  see"
+      "note": "see"
      },
      "id": "hz-actions2-12"
     },
@@ -9768,7 +10278,9 @@
      "img": "img/1f4e3.webp",
      "text": "叫",
      "sub": "jiào",
-     "note": "叫我  jiào wǒ",
+     "word": "叫我",
+     "wordSub": "jiào wǒ",
+     "note": "",
      "face": "text",
      "sound": "jiào|jiào wǒ",
      "say": [
@@ -9778,7 +10290,7 @@
       "audio/5f62ffc4b2d9fe91.mp3"
      ],
      "en": {
-      "note": "叫我  jiào wǒ  ·  call"
+      "note": "call"
      },
      "id": "hz-actions2-13"
     },
@@ -9786,7 +10298,9 @@
      "img": "img/1f917.webp",
      "text": "交",
      "sub": "jiāo",
-     "note": "交朋友  jiāo péng you",
+     "word": "交朋友",
+     "wordSub": "jiāo péng you",
+     "note": "",
      "face": "text",
      "sound": "jiāo|jiāo péng you",
      "say": [
@@ -9796,7 +10310,7 @@
       "audio/fabda01cc02be970.mp3"
      ],
      "en": {
-      "note": "交朋友  jiāo péng you  ·  make friends"
+      "note": "make friends"
      },
      "id": "hz-actions2-14"
     }
@@ -9814,7 +10328,9 @@
      "img": "img/1f373.webp",
      "text": "做",
      "sub": "zuò",
-     "note": "做饭  zuò fàn",
+     "word": "做饭",
+     "wordSub": "zuò fàn",
+     "note": "",
      "face": "text",
      "sound": "zuò|zuò fàn",
      "say": [
@@ -9824,7 +10340,7 @@
       "audio/7da6cd7df5d230f3.mp3"
      ],
      "en": {
-      "note": "做饭  zuò fàn  ·  cook"
+      "note": "cook"
      },
      "id": "hz-actions3-0"
     },
@@ -9832,7 +10348,9 @@
      "img": "img/1f4bc.webp",
      "text": "作",
      "sub": "zuò",
-     "note": "工作  gōng zuò",
+     "word": "工作",
+     "wordSub": "gōng zuò",
+     "note": "",
      "face": "text",
      "sound": "zuò|gōng zuò",
      "say": [
@@ -9842,7 +10360,7 @@
       "audio/c7e39aa95ea45db7.mp3"
      ],
      "en": {
-      "note": "工作  gōng zuò  ·  work"
+      "note": "work"
      },
      "id": "hz-actions3-1"
     },
@@ -9850,7 +10368,9 @@
      "img": "img/1f9f9.webp",
      "text": "干",
      "sub": "gàn",
-     "note": "干活  gàn huó",
+     "word": "干活",
+     "wordSub": "gàn huó",
+     "note": "",
      "face": "text",
      "sound": "gàn|gàn huó",
      "say": [
@@ -9860,7 +10380,7 @@
       "audio/9ecb7504c9ac947f.mp3"
      ],
      "en": {
-      "note": "干活  gàn huó  ·  do work"
+      "note": "do work"
      },
      "id": "hz-actions3-2"
     },
@@ -9868,7 +10388,9 @@
      "img": "img/1f6e0.webp",
      "text": "办",
      "sub": "bàn",
-     "note": "办法  bàn fǎ",
+     "word": "办法",
+     "wordSub": "bàn fǎ",
+     "note": "",
      "face": "text",
      "sound": "bàn|bàn fǎ",
      "say": [
@@ -9878,7 +10400,7 @@
       "audio/a37260bdb275f800.mp3"
      ],
      "en": {
-      "note": "办法  bàn fǎ  ·  way (to do it)"
+      "note": "way (to do it)"
      },
      "id": "hz-actions3-3"
     },
@@ -9886,7 +10408,9 @@
      "img": "img/1f58a.webp",
      "text": "用",
      "sub": "yòng",
-     "note": "用笔  yòng bǐ",
+     "word": "用笔",
+     "wordSub": "yòng bǐ",
+     "note": "",
      "face": "text",
      "sound": "yòng|yòng bǐ",
      "say": [
@@ -9896,7 +10420,7 @@
       "audio/05ffb167762e2012.mp3"
      ],
      "en": {
-      "note": "用笔  yòng bǐ  ·  use"
+      "note": "use"
      },
      "id": "hz-actions3-4"
     },
@@ -9904,7 +10428,9 @@
      "img": "img/1f526.webp",
      "text": "找",
      "sub": "zhǎo",
-     "note": "找到  zhǎo dào",
+     "word": "找到",
+     "wordSub": "zhǎo dào",
+     "note": "",
      "face": "text",
      "sound": "zhǎo|zhǎo dào",
      "say": [
@@ -9914,7 +10440,7 @@
       "audio/f3711ddc1384aea3.mp3"
      ],
      "en": {
-      "note": "找到  zhǎo dào  ·  find"
+      "note": "find"
      },
      "id": "hz-actions3-5"
     },
@@ -9922,7 +10448,9 @@
      "img": "img/1f36d.webp",
      "text": "要",
      "sub": "yào",
-     "note": "我要  wǒ yào",
+     "word": "我要",
+     "wordSub": "wǒ yào",
+     "note": "",
      "face": "text",
      "sound": "yào|wǒ yào",
      "say": [
@@ -9932,7 +10460,7 @@
       "audio/f06af0a4547e50ed.mp3"
      ],
      "en": {
-      "note": "我要  wǒ yào  ·  want"
+      "note": "want"
      },
      "id": "hz-actions3-6"
     },
@@ -9940,7 +10468,9 @@
      "img": "img/1f9e0.webp",
      "text": "知",
      "sub": "zhī",
-     "note": "知道  zhī dao",
+     "word": "知道",
+     "wordSub": "zhī dao",
+     "note": "",
      "face": "text",
      "sound": "zhī|zhī dao",
      "say": [
@@ -9950,7 +10480,7 @@
       "audio/fcbcea52b0984132.mp3"
      ],
      "en": {
-      "note": "知道  zhī dao  ·  know"
+      "note": "know"
      },
      "id": "hz-actions3-7"
     },
@@ -9958,7 +10488,9 @@
      "img": "img/1f3d8.webp",
      "text": "住",
      "sub": "zhù",
-     "note": "住在  zhù zài",
+     "word": "住在",
+     "wordSub": "zhù zài",
+     "note": "",
      "face": "text",
      "sound": "zhù|zhù zài",
      "say": [
@@ -9968,7 +10500,7 @@
       "audio/25e6aa47f8b2ca99.mp3"
      ],
      "en": {
-      "note": "住在  zhù zài  ·  live"
+      "note": "live"
      },
      "id": "hz-actions3-8"
     },
@@ -9976,7 +10508,9 @@
      "img": "img/1f482.webp",
      "text": "立",
      "sub": "lì",
-     "note": "立正  lì zhèng",
+     "word": "立正",
+     "wordSub": "lì zhèng",
+     "note": "",
      "face": "text",
      "sound": "lì|lì zhèng",
      "say": [
@@ -9986,7 +10520,7 @@
       "audio/a8ea90bb48f73501.mp3"
      ],
      "en": {
-      "note": "立正  lì zhèng  ·  stand straight"
+      "note": "stand straight"
      },
      "id": "hz-actions3-9"
     },
@@ -9994,7 +10528,9 @@
      "img": "img/1f938.webp",
      "text": "动",
      "sub": "dòng",
-     "note": "运动  yùn dòng",
+     "word": "运动",
+     "wordSub": "yùn dòng",
+     "note": "",
      "face": "text",
      "sound": "dòng|yùn dòng",
      "say": [
@@ -10004,7 +10540,7 @@
       "audio/4078ba3c63ed16d5.mp3"
      ],
      "en": {
-      "note": "运动  yùn dòng  ·  exercise"
+      "note": "exercise"
      },
      "id": "hz-actions3-10"
     },
@@ -10012,7 +10548,9 @@
      "img": "img/1f4d5.webp",
      "text": "合",
      "sub": "hé",
-     "note": "合上  hé shàng",
+     "word": "合上",
+     "wordSub": "hé shàng",
+     "note": "",
      "face": "text",
      "sound": "hé|hé shàng",
      "say": [
@@ -10022,7 +10560,7 @@
       "audio/d2ef2390d74b77a2.mp3"
      ],
      "en": {
-      "note": "合上  hé shàng  ·  close"
+      "note": "close"
      },
      "id": "hz-actions3-11"
     },
@@ -10030,7 +10568,9 @@
      "img": "img/2702.webp",
      "text": "分",
      "sub": "fēn",
-     "note": "分开  fēn kāi",
+     "word": "分开",
+     "wordSub": "fēn kāi",
+     "note": "",
      "face": "text",
      "sound": "fēn|fēn kāi",
      "say": [
@@ -10040,7 +10580,7 @@
       "audio/bf0c150fd4727d0a.mp3"
      ],
      "en": {
-      "note": "分开  fēn kāi  ·  split"
+      "note": "split"
      },
      "id": "hz-actions3-12"
     },
@@ -10048,7 +10588,9 @@
      "img": "img/1f4ba.webp",
      "text": "让",
      "sub": "ràng",
-     "note": "让座  ràng zuò",
+     "word": "让座",
+     "wordSub": "ràng zuò",
+     "note": "",
      "face": "text",
      "sound": "ràng|ràng zuò",
      "say": [
@@ -10058,7 +10600,7 @@
       "audio/16cd447210a2d8bf.mp3"
      ],
      "en": {
-      "note": "让座  ràng zuò  ·  give a seat"
+      "note": "give a seat"
      },
      "id": "hz-actions3-13"
     },
@@ -10066,7 +10608,9 @@
      "img": "img/1f3c6.webp",
      "text": "成",
      "sub": "chéng",
-     "note": "成功  chéng gōng",
+     "word": "成功",
+     "wordSub": "chéng gōng",
+     "note": "",
      "face": "text",
      "sound": "chéng|chéng gōng",
      "say": [
@@ -10076,7 +10620,7 @@
       "audio/2211b8d9796c5ee4.mp3"
      ],
      "en": {
-      "note": "成功  chéng gōng  ·  succeed"
+      "note": "succeed"
      },
      "id": "hz-actions3-14"
     },
@@ -10084,7 +10628,9 @@
      "img": "img/1f643.webp",
      "text": "反",
      "sub": "fǎn",
-     "note": "反面  fǎn miàn",
+     "word": "反面",
+     "wordSub": "fǎn miàn",
+     "note": "",
      "face": "text",
      "sound": "fǎn|fǎn miàn",
      "say": [
@@ -10094,7 +10640,7 @@
       "audio/5c9fb9fb9ee1f79d.mp3"
      ],
      "en": {
-      "note": "反面  fǎn miàn  ·  back side"
+      "note": "back side"
      },
      "id": "hz-actions3-15"
     }
@@ -10112,7 +10658,9 @@
      "img": "img/1f44d.webp",
      "text": "好",
      "sub": "hǎo",
-     "note": "你好  nǐ hǎo",
+     "word": "你好",
+     "wordSub": "nǐ hǎo",
+     "note": "",
      "face": "text",
      "sound": "hǎo|nǐ hǎo",
      "say": [
@@ -10122,7 +10670,7 @@
       "audio/c29f95aea693d4f3.mp3"
      ],
      "en": {
-      "note": "你好  nǐ hǎo  ·  good"
+      "note": "good"
      },
      "id": "hz-describe-0"
     },
@@ -10130,7 +10678,9 @@
      "img": "img/1f44e.webp",
      "text": "坏",
      "sub": "huài",
-     "note": "坏了  huài le",
+     "word": "坏了",
+     "wordSub": "huài le",
+     "note": "",
      "face": "text",
      "sound": "huài|huài le",
      "say": [
@@ -10140,7 +10690,7 @@
       "audio/4d0cadf7b0d8c15f.mp3"
      ],
      "en": {
-      "note": "坏了  huài le  ·  bad"
+      "note": "bad"
      },
      "id": "hz-describe-1"
     },
@@ -10148,7 +10698,9 @@
      "img": "img/1f6ab.webp",
      "text": "不",
      "sub": "bù",
-     "note": "不要  bú yào",
+     "word": "不要",
+     "wordSub": "bú yào",
+     "note": "",
      "face": "text",
      "sound": "bù|bú yào",
      "say": [
@@ -10158,7 +10710,7 @@
       "audio/43db1a12a55dc70c.mp3"
      ],
      "en": {
-      "note": "不要  bú yào  ·  no, not"
+      "note": "no, not"
      },
      "id": "hz-describe-2"
     },
@@ -10166,7 +10718,9 @@
      "img": "img/2714.webp",
      "text": "是",
      "sub": "shì",
-     "note": "是的  shì de",
+     "word": "是的",
+     "wordSub": "shì de",
+     "note": "",
      "face": "text",
      "sound": "shì|shì de",
      "say": [
@@ -10176,7 +10730,7 @@
       "audio/e639b6176eba475d.mp3"
      ],
      "en": {
-      "note": "是的  shì de  ·  yes, is"
+      "note": "yes, is"
      },
      "id": "hz-describe-3"
     },
@@ -10184,7 +10738,9 @@
      "img": "img/1f381.webp",
      "text": "有",
      "sub": "yǒu",
-     "note": "我有  wǒ yǒu",
+     "word": "我有",
+     "wordSub": "wǒ yǒu",
+     "note": "",
      "face": "text",
      "sound": "yǒu|wǒ yǒu",
      "say": [
@@ -10194,7 +10750,7 @@
       "audio/4d7ab58d1cef141a.mp3"
      ],
      "en": {
-      "note": "我有  wǒ yǒu  ·  have"
+      "note": "have"
      },
      "id": "hz-describe-4"
     },
@@ -10202,7 +10758,9 @@
      "img": "img/1f937.webp",
      "text": "没",
      "sub": "méi",
-     "note": "没有  méi yǒu",
+     "word": "没有",
+     "wordSub": "méi yǒu",
+     "note": "",
      "face": "text",
      "sound": "méi|méi yǒu",
      "say": [
@@ -10212,7 +10770,7 @@
       "audio/e25969f789c1fec1.mp3"
      ],
      "en": {
-      "note": "没有  méi yǒu  ·  don't have"
+      "note": "don't have"
      },
      "id": "hz-describe-5"
     },
@@ -10220,7 +10778,9 @@
      "img": "img/1f195.webp",
      "text": "新",
      "sub": "xīn",
-     "note": "新年  xīn nián",
+     "word": "新年",
+     "wordSub": "xīn nián",
+     "note": "",
      "face": "text",
      "sound": "xīn|xīn nián",
      "say": [
@@ -10230,7 +10790,7 @@
       "audio/d956fe14ba3ef453.mp3"
      ],
      "en": {
-      "note": "新年  xīn nián  ·  new"
+      "note": "new"
      },
      "id": "hz-describe-6"
     },
@@ -10238,7 +10798,9 @@
      "img": "img/1f474.webp",
      "text": "老",
      "sub": "lǎo",
-     "note": "老人  lǎo rén",
+     "word": "老人",
+     "wordSub": "lǎo rén",
+     "note": "",
      "face": "text",
      "sound": "lǎo|lǎo rén",
      "say": [
@@ -10248,7 +10810,7 @@
       "audio/e515b2d6e3605a59.mp3"
      ],
      "en": {
-      "note": "老人  lǎo rén  ·  old"
+      "note": "old"
      },
      "id": "hz-describe-7"
     },
@@ -10256,7 +10818,9 @@
      "img": "img/23f0.webp",
      "text": "早",
      "sub": "zǎo",
-     "note": "早上  zǎo shang",
+     "word": "早上",
+     "wordSub": "zǎo shang",
+     "note": "",
      "face": "text",
      "sound": "zǎo|zǎo shang",
      "say": [
@@ -10266,7 +10830,7 @@
       "audio/65861d8fe8b91961.mp3"
      ],
      "en": {
-      "note": "早上  zǎo shang  ·  morning"
+      "note": "morning"
      },
      "id": "hz-describe-8"
     },
@@ -10274,7 +10838,9 @@
      "img": "img/1f303.webp",
      "text": "晚",
      "sub": "wǎn",
-     "note": "晚上  wǎn shang",
+     "word": "晚上",
+     "wordSub": "wǎn shang",
+     "note": "",
      "face": "text",
      "sound": "wǎn|wǎn shang",
      "say": [
@@ -10284,7 +10850,7 @@
       "audio/aefaa7ba0f0bd688.mp3"
      ],
      "en": {
-      "note": "晚上  wǎn shang  ·  evening"
+      "note": "evening"
      },
      "id": "hz-describe-9"
     },
@@ -10292,7 +10858,9 @@
      "img": "img/1f407.webp",
      "text": "快",
      "sub": "kuài",
-     "note": "很快  hěn kuài",
+     "word": "很快",
+     "wordSub": "hěn kuài",
+     "note": "",
      "face": "text",
      "sound": "kuài|hěn kuài",
      "say": [
@@ -10302,7 +10870,7 @@
       "audio/a6796e0d60cf2274.mp3"
      ],
      "en": {
-      "note": "很快  hěn kuài  ·  fast"
+      "note": "fast"
      },
      "id": "hz-describe-10"
     },
@@ -10310,7 +10878,9 @@
      "img": "img/1f422.webp",
      "text": "慢",
      "sub": "màn",
-     "note": "很慢  hěn màn",
+     "word": "很慢",
+     "wordSub": "hěn màn",
+     "note": "",
      "face": "text",
      "sound": "màn|hěn màn",
      "say": [
@@ -10320,7 +10890,7 @@
       "audio/f81cebefce90ba3a.mp3"
      ],
      "en": {
-      "note": "很慢  hěn màn  ·  slow"
+      "note": "slow"
      },
      "id": "hz-describe-11"
     },
@@ -10328,7 +10898,9 @@
      "img": "img/1f976.webp",
      "text": "冷",
      "sub": "lěng",
-     "note": "很冷  hěn lěng",
+     "word": "很冷",
+     "wordSub": "hěn lěng",
+     "note": "",
      "face": "text",
      "sound": "lěng|hěn lěng",
      "say": [
@@ -10338,7 +10910,7 @@
       "audio/2d1c13932e3a3955.mp3"
      ],
      "en": {
-      "note": "很冷  hěn lěng  ·  cold"
+      "note": "cold"
      },
      "id": "hz-describe-12"
     },
@@ -10346,7 +10918,9 @@
      "img": "img/1f975.webp",
      "text": "热",
      "sub": "rè",
-     "note": "很热  hěn rè",
+     "word": "很热",
+     "wordSub": "hěn rè",
+     "note": "",
      "face": "text",
      "sound": "rè|hěn rè",
      "say": [
@@ -10356,7 +10930,7 @@
       "audio/dd5ee23b9fa026f3.mp3"
      ],
      "en": {
-      "note": "很热  hěn rè  ·  hot"
+      "note": "hot"
      },
      "id": "hz-describe-13"
     }
@@ -10374,7 +10948,9 @@
      "img": "img/1f33a.webp",
      "text": "美",
      "sub": "měi",
-     "note": "美丽  měi lì",
+     "word": "美丽",
+     "wordSub": "měi lì",
+     "note": "",
      "face": "text",
      "sound": "měi|měi lì",
      "say": [
@@ -10384,7 +10960,7 @@
       "audio/6a6e460b2f0baa57.mp3"
      ],
      "en": {
-      "note": "美丽  měi lì  ·  beautiful"
+      "note": "beautiful"
      },
      "id": "hz-describe2-0"
     },
@@ -10392,7 +10968,9 @@
      "img": "img/1f506.webp",
      "text": "亮",
      "sub": "liàng",
-     "note": "明亮  míng liàng",
+     "word": "明亮",
+     "wordSub": "míng liàng",
+     "note": "",
      "face": "text",
      "sound": "liàng|míng liàng",
      "say": [
@@ -10402,7 +10980,7 @@
       "audio/d69c8662a0b6fbb1.mp3"
      ],
      "en": {
-      "note": "明亮  míng liàng  ·  bright"
+      "note": "bright"
      },
      "id": "hz-describe2-1"
     },
@@ -10410,7 +10988,9 @@
      "img": "img/1f33f.webp",
      "text": "青",
      "sub": "qīng",
-     "note": "青草  qīng cǎo",
+     "word": "青草",
+     "wordSub": "qīng cǎo",
+     "note": "",
      "face": "text",
      "sound": "qīng|qīng cǎo",
      "say": [
@@ -10420,7 +11000,7 @@
       "audio/32377f8e45b6cbdb.mp3"
      ],
      "en": {
-      "note": "青草  qīng cǎo  ·  green"
+      "note": "green"
      },
      "id": "hz-describe2-2"
     },
@@ -10428,7 +11008,9 @@
      "img": "img/1f43c.webp",
      "text": "胖",
      "sub": "pàng",
-     "note": "胖胖  pàng pàng",
+     "word": "胖胖",
+     "wordSub": "pàng pàng",
+     "note": "",
      "face": "text",
      "sound": "pàng|pàng pàng",
      "say": [
@@ -10438,7 +11020,7 @@
       "audio/f060ff6c52fc2599.mp3"
      ],
      "en": {
-      "note": "胖胖  pàng pàng  ·  chubby"
+      "note": "chubby"
      },
      "id": "hz-describe2-3"
     },
@@ -10446,7 +11028,9 @@
      "img": "img/1f60b.webp",
      "text": "饱",
      "sub": "bǎo",
-     "note": "吃饱  chī bǎo",
+     "word": "吃饱",
+     "wordSub": "chī bǎo",
+     "note": "",
      "face": "text",
      "sound": "bǎo|chī bǎo",
      "say": [
@@ -10456,7 +11040,7 @@
       "audio/cffbaed849f01911.mp3"
      ],
      "en": {
-      "note": "吃饱  chī bǎo  ·  full"
+      "note": "full"
      },
      "id": "hz-describe2-4"
     },
@@ -10464,7 +11048,9 @@
      "img": "img/1f50a.webp",
      "text": "吵",
      "sub": "chǎo",
-     "note": "吵闹  chǎo nào",
+     "word": "吵闹",
+     "wordSub": "chǎo nào",
+     "note": "",
      "face": "text",
      "sound": "chǎo|chǎo nào",
      "say": [
@@ -10474,7 +11060,7 @@
       "audio/10285cdc9957ce81.mp3"
      ],
      "en": {
-      "note": "吵闹  chǎo nào  ·  noisy"
+      "note": "noisy"
      },
      "id": "hz-describe2-5"
     },
@@ -10482,7 +11068,9 @@
      "img": "img/1f389.webp",
      "text": "乐",
      "sub": "lè",
-     "note": "快乐  kuài lè",
+     "word": "快乐",
+     "wordSub": "kuài lè",
+     "note": "",
      "face": "text",
      "sound": "lè|kuài lè",
      "say": [
@@ -10492,7 +11080,7 @@
       "audio/e534cc208b637044.mp3"
      ],
      "en": {
-      "note": "快乐  kuài lè  ·  happy"
+      "note": "happy"
      },
      "id": "hz-describe2-6"
     },
@@ -10500,7 +11088,9 @@
      "img": "img/1f60a.webp",
      "text": "兴",
      "sub": "xìng",
-     "note": "高兴  gāo xìng",
+     "word": "高兴",
+     "wordSub": "gāo xìng",
+     "note": "",
      "face": "text",
      "sound": "xìng|gāo xìng",
      "say": [
@@ -10510,7 +11100,7 @@
       "audio/d4420c0df67aed6d.mp3"
      ],
      "en": {
-      "note": "高兴  gāo xìng  ·  glad"
+      "note": "glad"
      },
      "id": "hz-describe2-7"
     },
@@ -10518,7 +11108,9 @@
      "img": "img/1f928.webp",
      "text": "奇",
      "sub": "qí",
-     "note": "奇怪  qí guài",
+     "word": "奇怪",
+     "wordSub": "qí guài",
+     "note": "",
      "face": "text",
      "sound": "qí|qí guài",
      "say": [
@@ -10528,7 +11120,7 @@
       "audio/34d9a314ad6b6252.mp3"
      ],
      "en": {
-      "note": "奇怪  qí guài  ·  strange"
+      "note": "strange"
      },
      "id": "hz-describe2-8"
     },
@@ -10536,7 +11128,9 @@
      "img": "img/1f929.webp",
      "text": "真",
      "sub": "zhēn",
-     "note": "真棒  zhēn bàng",
+     "word": "真棒",
+     "wordSub": "zhēn bàng",
+     "note": "",
      "face": "text",
      "sound": "zhēn|zhēn bàng",
      "say": [
@@ -10546,7 +11140,7 @@
       "audio/22106410c93172cd.mp3"
      ],
      "en": {
-      "note": "真棒  zhēn bàng  ·  great"
+      "note": "great"
      },
      "id": "hz-describe2-9"
     },
@@ -10554,7 +11148,9 @@
      "img": "img/1f44c.webp",
      "text": "正",
      "sub": "zhèng",
-     "note": "正好  zhèng hǎo",
+     "word": "正好",
+     "wordSub": "zhèng hǎo",
+     "note": "",
      "face": "text",
      "sound": "zhèng|zhèng hǎo",
      "say": [
@@ -10564,7 +11160,7 @@
       "audio/442b5337721930be.mp3"
      ],
      "en": {
-      "note": "正好  zhèng hǎo  ·  just right"
+      "note": "just right"
      },
      "id": "hz-describe2-10"
     },
@@ -10572,7 +11168,9 @@
      "img": "img/2b06.webp",
      "text": "直",
      "sub": "zhí",
-     "note": "一直  yì zhí",
+     "word": "一直",
+     "wordSub": "yì zhí",
+     "note": "",
      "face": "text",
      "sound": "zhí|yì zhí",
      "say": [
@@ -10582,7 +11180,7 @@
       "audio/83a9ed03c5baffd6.mp3"
      ],
      "en": {
-      "note": "一直  yì zhí  ·  straight on"
+      "note": "straight on"
      },
      "id": "hz-describe2-11"
     },
@@ -10590,7 +11188,9 @@
      "img": "img/1f95e.webp",
      "text": "平",
      "sub": "píng",
-     "note": "平地  píng dì",
+     "word": "平地",
+     "wordSub": "píng dì",
+     "note": "",
      "face": "text",
      "sound": "píng|píng dì",
      "say": [
@@ -10600,7 +11200,7 @@
       "audio/1b6b9621ecf57319.mp3"
      ],
      "en": {
-      "note": "平地  píng dì  ·  flat"
+      "note": "flat"
      },
      "id": "hz-describe2-12"
     },
@@ -10608,7 +11208,9 @@
      "img": "img/1f4af.webp",
      "text": "全",
      "sub": "quán",
-     "note": "全部  quán bù",
+     "word": "全部",
+     "wordSub": "quán bù",
+     "note": "",
      "face": "text",
      "sound": "quán|quán bù",
      "say": [
@@ -10618,7 +11220,7 @@
       "audio/91cf56eac44eefc8.mp3"
      ],
      "en": {
-      "note": "全部  quán bù  ·  all"
+      "note": "all"
      },
      "id": "hz-describe2-13"
     },
@@ -10626,7 +11228,9 @@
      "img": "img/1f9fd.webp",
      "text": "卫",
      "sub": "wèi",
-     "note": "卫生  wèi shēng",
+     "word": "卫生",
+     "wordSub": "wèi shēng",
+     "note": "",
      "face": "text",
      "sound": "wèi|wèi shēng",
      "say": [
@@ -10636,7 +11240,7 @@
       "audio/5065d72aa273b217.mp3"
      ],
      "en": {
-      "note": "卫生  wèi shēng  ·  clean"
+      "note": "clean"
      },
      "id": "hz-describe2-14"
     }
@@ -10654,7 +11258,9 @@
      "img": "img/1f4c5.webp",
      "text": "今",
      "sub": "jīn",
-     "note": "今天  jīn tiān",
+     "word": "今天",
+     "wordSub": "jīn tiān",
+     "note": "",
      "face": "text",
      "sound": "jīn|jīn tiān",
      "say": [
@@ -10664,7 +11270,7 @@
       "audio/22dafea2a62aa6c0.mp3"
      ],
      "en": {
-      "note": "今天  jīn tiān  ·  today"
+      "note": "today"
      },
      "id": "hz-common-0"
     },
@@ -10672,7 +11278,9 @@
      "img": "img/1f304.webp",
      "text": "明",
      "sub": "míng",
-     "note": "明天  míng tiān",
+     "word": "明天",
+     "wordSub": "míng tiān",
+     "note": "",
      "face": "text",
      "sound": "míng|míng tiān",
      "say": [
@@ -10682,7 +11290,7 @@
       "audio/0cd6a8512ae10d0f.mp3"
      ],
      "en": {
-      "note": "明天  míng tiān  ·  tomorrow"
+      "note": "tomorrow"
      },
      "id": "hz-common-1"
     },
@@ -10690,7 +11298,9 @@
      "img": "img/1f9e7.webp",
      "text": "年",
      "sub": "nián",
-     "note": "新年  xīn nián",
+     "word": "新年",
+     "wordSub": "xīn nián",
+     "note": "",
      "face": "text",
      "sound": "nián|xīn nián",
      "say": [
@@ -10700,7 +11310,7 @@
       "audio/56cf004dee71aa97.mp3"
      ],
      "en": {
-      "note": "新年  xīn nián  ·  year"
+      "note": "year"
      },
      "id": "hz-common-2"
     },
@@ -10708,7 +11318,9 @@
      "img": "img/1f382.webp",
      "text": "岁",
      "sub": "suì",
-     "note": "三岁  sān suì",
+     "word": "三岁",
+     "wordSub": "sān suì",
+     "note": "",
      "face": "text",
      "sound": "suì|sān suì",
      "say": [
@@ -10718,7 +11330,7 @@
       "audio/a024167ee8942e27.mp3"
      ],
      "en": {
-      "note": "三岁  sān suì  ·  years old"
+      "note": "years old"
      },
      "id": "hz-common-3"
     },
@@ -10726,7 +11338,9 @@
      "img": "img/1f3f7.webp",
      "text": "的",
      "sub": "de",
-     "note": "我的  wǒ de",
+     "word": "我的",
+     "wordSub": "wǒ de",
+     "note": "",
      "face": "text",
      "sound": "wǒ de",
      "say": [
@@ -10736,7 +11350,7 @@
       "audio/f8562a13edf295aa.mp3"
      ],
      "en": {
-      "note": "我的  wǒ de  ·  ('s)"
+      "note": "('s)"
      },
      "id": "hz-common-4"
     },
@@ -10744,7 +11358,9 @@
      "img": "img/2705.webp",
      "text": "了",
      "sub": "le",
-     "note": "好了  hǎo le",
+     "word": "好了",
+     "wordSub": "hǎo le",
+     "note": "",
      "face": "text",
      "sound": "hǎo le",
      "say": [
@@ -10754,7 +11370,7 @@
       "audio/fa3863d9ae21b05a.mp3"
      ],
      "en": {
-      "note": "好了  hǎo le  ·  (done)"
+      "note": "(done)"
      },
      "id": "hz-common-5"
     },
@@ -10762,7 +11378,9 @@
      "img": "img/1f3e0.webp",
      "text": "在",
      "sub": "zài",
-     "note": "在家  zài jiā",
+     "word": "在家",
+     "wordSub": "zài jiā",
+     "note": "",
      "face": "text",
      "sound": "zài|zài jiā",
      "say": [
@@ -10772,7 +11390,7 @@
       "audio/8538b2a9b613b30e.mp3"
      ],
      "en": {
-      "note": "在家  zài jiā  ·  at"
+      "note": "at"
      },
      "id": "hz-common-6"
     },
@@ -10780,7 +11398,9 @@
      "img": "img/1f9d1-200d-1f91d-200d-1f9d1.webp",
      "text": "和",
      "sub": "hé",
-     "note": "你和我  nǐ hé wǒ",
+     "word": "你和我",
+     "wordSub": "nǐ hé wǒ",
+     "note": "",
      "face": "text",
      "sound": "hé|nǐ hé wǒ",
      "say": [
@@ -10790,7 +11410,7 @@
       "audio/6f6f70cbbac11abb.mp3"
      ],
      "en": {
-      "note": "你和我  nǐ hé wǒ  ·  and"
+      "note": "and"
      },
      "id": "hz-common-7"
     },
@@ -10798,7 +11418,9 @@
      "img": "img/1f64b.webp",
      "text": "也",
      "sub": "yě",
-     "note": "我也  wǒ yě",
+     "word": "我也",
+     "wordSub": "wǒ yě",
+     "note": "",
      "face": "text",
      "sound": "yě|wǒ yě",
      "say": [
@@ -10808,7 +11430,7 @@
       "audio/e286adcd0481e45a.mp3"
      ],
      "en": {
-      "note": "我也  wǒ yě  ·  also"
+      "note": "also"
      },
      "id": "hz-common-8"
     },
@@ -10816,7 +11438,9 @@
      "img": "img/261d.webp",
      "text": "个",
      "sub": "gè",
-     "note": "一个  yí gè",
+     "word": "一个",
+     "wordSub": "yí gè",
+     "note": "",
      "face": "text",
      "sound": "gè|yí gè",
      "say": [
@@ -10826,7 +11450,7 @@
       "audio/3e3e62781c764f61.mp3"
      ],
      "en": {
-      "note": "一个  yí gè  ·  (counting word)"
+      "note": "(counting word)"
      },
      "id": "hz-common-9"
     },
@@ -10834,7 +11458,9 @@
      "img": "img/1f447.webp",
      "text": "这",
      "sub": "zhè",
-     "note": "这个  zhè ge",
+     "word": "这个",
+     "wordSub": "zhè ge",
+     "note": "",
      "face": "text",
      "sound": "zhè|zhè ge",
      "say": [
@@ -10844,7 +11470,7 @@
       "audio/473aaae32953fd30.mp3"
      ],
      "en": {
-      "note": "这个  zhè ge  ·  this"
+      "note": "this"
      },
      "id": "hz-common-10"
     },
@@ -10852,7 +11478,9 @@
      "img": "img/1f449.webp",
      "text": "那",
      "sub": "nà",
-     "note": "那个  nà ge",
+     "word": "那个",
+     "wordSub": "nà ge",
+     "note": "",
      "face": "text",
      "sound": "nà|nà ge",
      "say": [
@@ -10862,7 +11490,7 @@
       "audio/f36695d2fabda8d2.mp3"
      ],
      "en": {
-      "note": "那个  nà ge  ·  that"
+      "note": "that"
      },
      "id": "hz-common-11"
     },
@@ -10870,7 +11498,9 @@
      "img": "img/2753.webp",
      "text": "谁",
      "sub": "shéi",
-     "note": "是谁  shì shéi",
+     "word": "是谁",
+     "wordSub": "shì shéi",
+     "note": "",
      "face": "text",
      "sound": "shéi|shì shéi",
      "say": [
@@ -10880,7 +11510,7 @@
       "audio/c9091d476afdcb25.mp3"
      ],
      "en": {
-      "note": "是谁  shì shéi  ·  who"
+      "note": "who"
      },
      "id": "hz-common-12"
     },
@@ -10888,7 +11518,9 @@
      "img": "img/1f50d.webp",
      "text": "哪",
      "sub": "nǎ",
-     "note": "哪里  nǎ lǐ",
+     "word": "哪里",
+     "wordSub": "nǎ lǐ",
+     "note": "",
      "face": "text",
      "sound": "nǎ|nǎ lǐ",
      "say": [
@@ -10898,7 +11530,7 @@
       "audio/a79dc08785093904.mp3"
      ],
      "en": {
-      "note": "哪里  nǎ lǐ  ·  where"
+      "note": "where"
      },
      "id": "hz-common-13"
     },
@@ -10906,7 +11538,9 @@
      "img": "img/1f914.webp",
      "text": "什",
      "sub": "shén",
-     "note": "什么  shén me",
+     "word": "什么",
+     "wordSub": "shén me",
+     "note": "",
      "face": "text",
      "sound": "shén|shén me",
      "say": [
@@ -10916,7 +11550,7 @@
       "audio/04e3a15dfbe5f204.mp3"
      ],
      "en": {
-      "note": "什么  shén me  ·  (what)"
+      "note": "(what)"
      },
      "id": "hz-common-14"
     },
@@ -10924,7 +11558,9 @@
      "img": "img/1f914.webp",
      "text": "么",
      "sub": "me",
-     "note": "什么  shén me",
+     "word": "什么",
+     "wordSub": "shén me",
+     "note": "",
      "face": "text",
      "sound": "shén me",
      "say": [
@@ -10934,7 +11570,7 @@
       "audio/84676c080bc16b69.mp3"
      ],
      "en": {
-      "note": "什么  shén me  ·  (what)"
+      "note": "(what)"
      },
      "id": "hz-common-15"
     },
@@ -10942,7 +11578,9 @@
      "img": "img/1f9d2.webp",
      "text": "子",
      "sub": "zǐ",
-     "note": "孩子  hái zi",
+     "word": "孩子",
+     "wordSub": "hái zi",
+     "note": "",
      "face": "text",
      "sound": "zǐ|hái zi",
      "say": [
@@ -10952,7 +11590,7 @@
       "audio/d94fd96288114407.mp3"
      ],
      "en": {
-      "note": "孩子  hái zi  ·  child"
+      "note": "child"
      },
      "id": "hz-common-16"
     },
@@ -10960,7 +11598,9 @@
      "img": "img/1f476.webp",
      "text": "宝",
      "sub": "bǎo",
-     "note": "宝宝  bǎo bao",
+     "word": "宝宝",
+     "wordSub": "bǎo bao",
+     "note": "",
      "face": "text",
      "sound": "bǎo|bǎo bao",
      "say": [
@@ -10970,7 +11610,7 @@
       "audio/941e499d44255d29.mp3"
      ],
      "en": {
-      "note": "宝宝  bǎo bao  ·  baby"
+      "note": "baby"
      },
      "id": "hz-common-17"
     }
@@ -10988,7 +11628,9 @@
      "img": "img/2b55.webp",
      "text": "对",
      "sub": "duì",
-     "note": "对了  duì le",
+     "word": "对了",
+     "wordSub": "duì le",
+     "note": "",
      "face": "text",
      "sound": "duì|duì le",
      "say": [
@@ -10998,7 +11640,7 @@
       "audio/40784af74797da7c.mp3"
      ],
      "en": {
-      "note": "对了  duì le  ·  right"
+      "note": "right"
      },
      "id": "hz-common2-0"
     },
@@ -11006,7 +11648,9 @@
      "img": "img/26d4.webp",
      "text": "别",
      "sub": "bié",
-     "note": "别动  bié dòng",
+     "word": "别动",
+     "wordSub": "bié dòng",
+     "note": "",
      "face": "text",
      "sound": "bié|bié dòng",
      "say": [
@@ -11016,7 +11660,7 @@
       "audio/68365b5fc4cc4d44.mp3"
      ],
      "en": {
-      "note": "别动  bié dòng  ·  don't"
+      "note": "don't"
      },
      "id": "hz-common2-1"
     },
@@ -11024,7 +11668,9 @@
      "img": "img/1f197.webp",
      "text": "可",
      "sub": "kě",
-     "note": "可以  kě yǐ",
+     "word": "可以",
+     "wordSub": "kě yǐ",
+     "note": "",
      "face": "text",
      "sound": "kě|kě yǐ",
      "say": [
@@ -11034,7 +11680,7 @@
       "audio/6ce28f236ad2bce5.mp3"
      ],
      "en": {
-      "note": "可以  kě yǐ  ·  can"
+      "note": "can"
      },
      "id": "hz-common2-2"
     },
@@ -11042,7 +11688,9 @@
      "img": "img/1f9b8.webp",
      "text": "会",
      "sub": "huì",
-     "note": "我会  wǒ huì",
+     "word": "我会",
+     "wordSub": "wǒ huì",
+     "note": "",
      "face": "text",
      "sound": "huì|wǒ huì",
      "say": [
@@ -11052,7 +11700,7 @@
       "audio/39522d13ce657b5a.mp3"
      ],
      "en": {
-      "note": "我会  wǒ huì  ·  can do"
+      "note": "can do"
      },
      "id": "hz-common2-3"
     },
@@ -11060,7 +11708,9 @@
      "img": "img/1f64c.webp",
      "text": "都",
      "sub": "dōu",
-     "note": "都是  dōu shì",
+     "word": "都是",
+     "wordSub": "dōu shì",
+     "note": "",
      "face": "text",
      "sound": "dōu|dōu shì",
      "say": [
@@ -11070,7 +11720,7 @@
       "audio/9231cdbb6fb34c26.mp3"
      ],
      "en": {
-      "note": "都是  dōu shì  ·  all"
+      "note": "all"
      },
      "id": "hz-common2-4"
     },
@@ -11078,7 +11728,9 @@
      "img": "img/2795.webp",
      "text": "还",
      "sub": "hái",
-     "note": "还有  hái yǒu",
+     "word": "还有",
+     "wordSub": "hái yǒu",
+     "note": "",
      "face": "text",
      "sound": "hái|hái yǒu",
      "say": [
@@ -11088,7 +11740,7 @@
       "audio/297d05e4ba1a9666.mp3"
      ],
      "en": {
-      "note": "还有  hái yǒu  ·  also"
+      "note": "also"
      },
      "id": "hz-common2-5"
     },
@@ -11096,7 +11748,9 @@
      "img": "img/1f3c1.webp",
      "text": "比",
      "sub": "bǐ",
-     "note": "比赛  bǐ sài",
+     "word": "比赛",
+     "wordSub": "bǐ sài",
+     "note": "",
      "face": "text",
      "sound": "bǐ|bǐ sài",
      "say": [
@@ -11106,7 +11760,7 @@
       "audio/e8eed7231af6fdd4.mp3"
      ],
      "en": {
-      "note": "比赛  bǐ sài  ·  race"
+      "note": "race"
      },
      "id": "hz-common2-6"
     },
@@ -11114,7 +11768,9 @@
      "img": "img/1f3f0.webp",
      "text": "从",
      "sub": "cóng",
-     "note": "从前  cóng qián",
+     "word": "从前",
+     "wordSub": "cóng qián",
+     "note": "",
      "face": "text",
      "sound": "cóng|cóng qián",
      "say": [
@@ -11124,7 +11780,7 @@
       "audio/d0276e633b135a68.mp3"
      ],
      "en": {
-      "note": "从前  cóng qián  ·  long ago"
+      "note": "long ago"
      },
      "id": "hz-common2-7"
     },
@@ -11132,7 +11788,9 @@
      "img": "img/1f500.webp",
      "text": "但",
      "sub": "dàn",
-     "note": "但是  dàn shì",
+     "word": "但是",
+     "wordSub": "dàn shì",
+     "note": "",
      "face": "text",
      "sound": "dàn|dàn shì",
      "say": [
@@ -11142,7 +11800,7 @@
       "audio/d155eee6c7921332.mp3"
      ],
      "en": {
-      "note": "但是  dàn shì  ·  but"
+      "note": "but"
      },
      "id": "hz-common2-8"
     },
@@ -11150,7 +11808,9 @@
      "img": "img/1f646.webp",
      "text": "当",
      "sub": "dāng",
-     "note": "当然  dāng rán",
+     "word": "当然",
+     "wordSub": "dāng rán",
+     "note": "",
      "face": "text",
      "sound": "dāng|dāng rán",
      "say": [
@@ -11160,7 +11820,7 @@
       "audio/eec966e912687227.mp3"
      ],
      "en": {
-      "note": "当然  dāng rán  ·  of course"
+      "note": "of course"
      },
      "id": "hz-common2-9"
     },
@@ -11168,7 +11828,9 @@
      "img": "img/1f6e3.webp",
      "text": "道",
      "sub": "dào",
-     "note": "道路  dào lù",
+     "word": "道路",
+     "wordSub": "dào lù",
+     "note": "",
      "face": "text",
      "sound": "dào|dào lù",
      "say": [
@@ -11178,7 +11840,7 @@
       "audio/8ee08aca7f47fd24.mp3"
      ],
      "en": {
-      "note": "道路  dào lù  ·  road"
+      "note": "road"
      },
      "id": "hz-common2-10"
     },
@@ -11186,7 +11848,9 @@
      "img": "img/1f7e5.webp",
      "text": "方",
      "sub": "fāng",
-     "note": "方形  fāng xíng",
+     "word": "方形",
+     "wordSub": "fāng xíng",
+     "note": "",
      "face": "text",
      "sound": "fāng|fāng xíng",
      "say": [
@@ -11196,7 +11860,7 @@
       "audio/5dff316cf9b7f44a.mp3"
      ],
      "en": {
-      "note": "方形  fāng xíng  ·  square"
+      "note": "square"
      },
      "id": "hz-common2-11"
     },
@@ -11204,7 +11868,9 @@
      "img": "img/1f6cf.webp",
      "text": "被",
      "sub": "bèi",
-     "note": "被子  bèi zi",
+     "word": "被子",
+     "wordSub": "bèi zi",
+     "note": "",
      "face": "text",
      "sound": "bèi|bèi zi",
      "say": [
@@ -11214,7 +11880,7 @@
       "audio/700fb2c9eacc84a3.mp3"
      ],
      "en": {
-      "note": "被子  bèi zi  ·  quilt"
+      "note": "quilt"
      },
      "id": "hz-common2-12"
     },
@@ -11222,7 +11888,9 @@
      "img": "img/2602.webp",
      "text": "把",
      "sub": "bǎ",
-     "note": "一把伞  yì bǎ sǎn",
+     "word": "一把伞",
+     "wordSub": "yì bǎ sǎn",
+     "note": "",
      "face": "text",
      "sound": "bǎ|yì bǎ sǎn",
      "say": [
@@ -11232,7 +11900,7 @@
       "audio/9365a8bf6b1db10c.mp3"
      ],
      "en": {
-      "note": "一把伞  yì bǎ sǎn  ·  (counting word)"
+      "note": "(counting word)"
      },
      "id": "hz-common2-13"
     },
@@ -11240,7 +11908,9 @@
      "img": "img/1f3af.webp",
      "text": "就",
      "sub": "jiù",
-     "note": "就是  jiù shì",
+     "word": "就是",
+     "wordSub": "jiù shì",
+     "note": "",
      "face": "text",
      "sound": "jiù|jiù shì",
      "say": [
@@ -11250,7 +11920,7 @@
       "audio/6c75fd7081144467.mp3"
      ],
      "en": {
-      "note": "就是  jiù shì  ·  exactly"
+      "note": "exactly"
      },
      "id": "hz-common2-14"
     }
@@ -11268,7 +11938,9 @@
      "img": "img/2049.webp",
      "text": "为",
      "sub": "wèi",
-     "note": "为什么  wèi shén me",
+     "word": "为什么",
+     "wordSub": "wèi shén me",
+     "note": "",
      "face": "text",
      "sound": "wèi|wèi shén me",
      "say": [
@@ -11278,7 +11950,7 @@
       "audio/bd397c15a53c96b9.mp3"
      ],
      "en": {
-      "note": "为什么  wèi shén me  ·  why"
+      "note": "why"
      },
      "id": "hz-common3-0"
     },
@@ -11286,7 +11958,9 @@
      "img": "img/1f4ad.webp",
      "text": "因",
      "sub": "yīn",
-     "note": "因为  yīn wèi",
+     "word": "因为",
+     "wordSub": "yīn wèi",
+     "note": "",
      "face": "text",
      "sound": "yīn|yīn wèi",
      "say": [
@@ -11296,7 +11970,7 @@
       "audio/1a7528f60487ead1.mp3"
      ],
      "en": {
-      "note": "因为  yīn wèi  ·  because"
+      "note": "because"
      },
      "id": "hz-common3-1"
     },
@@ -11304,7 +11978,9 @@
      "img": "img/23ed.webp",
      "text": "然",
      "sub": "rán",
-     "note": "然后  rán hòu",
+     "word": "然后",
+     "wordSub": "rán hòu",
+     "note": "",
      "face": "text",
      "sound": "rán|rán hòu",
      "say": [
@@ -11314,7 +11990,7 @@
       "audio/e69a8fb1f204298f.mp3"
      ],
      "en": {
-      "note": "然后  rán hòu  ·  then"
+      "note": "then"
      },
      "id": "hz-common3-2"
     },
@@ -11322,7 +11998,9 @@
      "img": "img/1f51c.webp",
      "text": "以",
      "sub": "yǐ",
-     "note": "以后  yǐ hòu",
+     "word": "以后",
+     "wordSub": "yǐ hòu",
+     "note": "",
      "face": "text",
      "sound": "yǐ|yǐ hòu",
      "say": [
@@ -11332,7 +12010,7 @@
       "audio/69e01b7ee6fdcc18.mp3"
      ],
      "en": {
-      "note": "以后  yǐ hòu  ·  later"
+      "note": "later"
      },
      "id": "hz-common3-3"
     },
@@ -11340,7 +12018,9 @@
      "img": "img/2611.webp",
      "text": "经",
      "sub": "jīng",
-     "note": "已经  yǐ jīng",
+     "word": "已经",
+     "wordSub": "yǐ jīng",
+     "note": "",
      "face": "text",
      "sound": "jīng|yǐ jīng",
      "say": [
@@ -11350,7 +12030,7 @@
       "audio/909ae9bd33dc9411.mp3"
      ],
      "en": {
-      "note": "已经  yǐ jīng  ·  already"
+      "note": "already"
      },
      "id": "hz-common3-4"
     },
@@ -11358,7 +12038,9 @@
      "img": "img/261d.webp",
      "text": "只",
      "sub": "zhǐ",
-     "note": "只有  zhǐ yǒu",
+     "word": "只有",
+     "wordSub": "zhǐ yǒu",
+     "note": "",
      "face": "text",
      "sound": "zhǐ|zhǐ yǒu",
      "say": [
@@ -11368,7 +12050,7 @@
       "audio/e9fd181d00347c21.mp3"
      ],
      "en": {
-      "note": "只有  zhǐ yǒu  ·  only"
+      "note": "only"
      },
      "id": "hz-common3-5"
     },
@@ -11376,7 +12058,9 @@
      "img": "img/1fad8.webp",
      "text": "些",
      "sub": "xiē",
-     "note": "一些  yì xiē",
+     "word": "一些",
+     "wordSub": "yì xiē",
+     "note": "",
      "face": "text",
      "sound": "xiē|yì xiē",
      "say": [
@@ -11386,7 +12070,7 @@
       "audio/b8246568feb3f163.mp3"
      ],
      "en": {
-      "note": "一些  yì xiē  ·  some"
+      "note": "some"
      },
      "id": "hz-common3-6"
     },
@@ -11394,7 +12078,9 @@
      "img": "img/1f46f.webp",
      "text": "样",
      "sub": "yàng",
-     "note": "一样  yí yàng",
+     "word": "一样",
+     "wordSub": "yí yàng",
+     "note": "",
      "face": "text",
      "sound": "yàng|yí yàng",
      "say": [
@@ -11404,7 +12090,7 @@
       "audio/9f8604307d4b3c6d.mp3"
      ],
      "en": {
-      "note": "一样  yí yàng  ·  same"
+      "note": "same"
      },
      "id": "hz-common3-7"
     },
@@ -11412,7 +12098,9 @@
      "img": "img/1f46b.webp",
      "text": "同",
      "sub": "tóng",
-     "note": "同学  tóng xué",
+     "word": "同学",
+     "wordSub": "tóng xué",
+     "note": "",
      "face": "text",
      "sound": "tóng|tóng xué",
      "say": [
@@ -11422,7 +12110,7 @@
       "audio/c786fb41198726ac.mp3"
      ],
      "en": {
-      "note": "同学  tóng xué  ·  classmate"
+      "note": "classmate"
      },
      "id": "hz-common3-8"
     },
@@ -11430,7 +12118,9 @@
      "img": "img/1f995.webp",
      "text": "太",
      "sub": "tài",
-     "note": "太大了  tài dà le",
+     "word": "太大了",
+     "wordSub": "tài dà le",
+     "note": "",
      "face": "text",
      "sound": "tài|tài dà le",
      "say": [
@@ -11440,7 +12130,7 @@
       "audio/7c94ac56566a0cba.mp3"
      ],
      "en": {
-      "note": "太大了  tài dà le  ·  too (big)"
+      "note": "too (big)"
      },
      "id": "hz-common3-9"
     },
@@ -11448,7 +12138,9 @@
      "img": "img/1f4c8.webp",
      "text": "更",
      "sub": "gèng",
-     "note": "更好  gèng hǎo",
+     "word": "更好",
+     "wordSub": "gèng hǎo",
+     "note": "",
      "face": "text",
      "sound": "gèng|gèng hǎo",
      "say": [
@@ -11458,7 +12150,7 @@
       "audio/5ef6a324d5d44161.mp3"
      ],
      "en": {
-      "note": "更好  gèng hǎo  ·  even better"
+      "note": "even better"
      },
      "id": "hz-common3-10"
     },
@@ -11466,7 +12158,9 @@
      "img": "img/27a1.webp",
      "text": "向",
      "sub": "xiàng",
-     "note": "向前  xiàng qián",
+     "word": "向前",
+     "wordSub": "xiàng qián",
+     "note": "",
      "face": "text",
      "sound": "xiàng|xiàng qián",
      "say": [
@@ -11476,7 +12170,7 @@
       "audio/b58912ceef4265ff.mp3"
      ],
      "en": {
-      "note": "向前  xiàng qián  ·  toward"
+      "note": "toward"
      },
      "id": "hz-common3-11"
     },
@@ -11484,7 +12178,9 @@
      "img": "img/1f6b2.webp",
      "text": "行",
      "sub": "xíng",
-     "note": "自行车  zì xíng chē",
+     "word": "自行车",
+     "wordSub": "zì xíng chē",
+     "note": "",
      "face": "text",
      "sound": "xíng|zì xíng chē",
      "say": [
@@ -11494,7 +12190,7 @@
       "audio/980dab1b306fd7eb.mp3"
      ],
      "en": {
-      "note": "自行车  zì xíng chē  ·  bike"
+      "note": "bike"
      },
      "id": "hz-common3-12"
     },
@@ -11502,7 +12198,9 @@
      "img": "img/1f9c1.webp",
      "text": "点",
      "sub": "diǎn",
-     "note": "点心  diǎn xin",
+     "word": "点心",
+     "wordSub": "diǎn xin",
+     "note": "",
      "face": "text",
      "sound": "diǎn|diǎn xin",
      "say": [
@@ -11512,7 +12210,7 @@
       "audio/1a30f522687ec544.mp3"
      ],
      "en": {
-      "note": "点心  diǎn xin  ·  snack"
+      "note": "snack"
      },
      "id": "hz-common3-13"
     },
@@ -11520,7 +12218,9 @@
      "img": "img/1f440.webp",
      "text": "着",
      "sub": "zhe",
-     "note": "看着  kàn zhe",
+     "word": "看着",
+     "wordSub": "kàn zhe",
+     "note": "",
      "face": "text",
      "sound": "kàn zhe",
      "say": [
@@ -11530,7 +12230,7 @@
       "audio/425b55b20129a284.mp3"
      ],
      "en": {
-      "note": "看着  kàn zhe  ·  (-ing)"
+      "note": "(-ing)"
      },
      "id": "hz-common3-14"
     },
@@ -11538,7 +12238,9 @@
      "img": "img/1f31f.webp",
      "text": "很",
      "sub": "hěn",
-     "note": "很好  hěn hǎo",
+     "word": "很好",
+     "wordSub": "hěn hǎo",
+     "note": "",
      "face": "text",
      "sound": "hěn|hěn hǎo",
      "say": [
@@ -11548,7 +12250,7 @@
       "audio/8e2b517b9accb09b.mp3"
      ],
      "en": {
-      "note": "很好  hěn hǎo  ·  very (good)"
+      "note": "very (good)"
      },
      "id": "hz-common3-15"
     }
