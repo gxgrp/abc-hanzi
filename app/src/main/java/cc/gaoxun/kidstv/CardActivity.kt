@@ -35,7 +35,7 @@ class CardActivity : LangActivity() {
     private var textWidth = 0
     private var sizes = Triple(0f, 0f, 0f)
     private val main = Handler(Looper.getMainLooper())
-    private val advance = Runnable { move(1) }
+    private val advance = Runnable { next() }
     private var canAutoplay = false
     private var autoplay = false
     private var stopped = false
@@ -140,12 +140,17 @@ class CardActivity : LangActivity() {
         position.text = if (canAutoplay && !autoplay) "⏸  $p" else p
     }
 
-    // Says the card; with autoplay on, the next card follows once the voice and the strokes are done.
+    // Says the card; with autoplay on, the next card follows once the voice and the strokes are done, and the last goes back to the first.
     private fun say() {
         main.removeCallbacks(advance)
         player.play(topic.items[index].say) {
-            if (autoplay && index < topic.items.size - 1) main.postDelayed(advance, (grid?.remainingMs() ?: 0L) + AUTO_PAUSE_MS)
+            if (autoplay) main.postDelayed(advance, (grid?.remainingMs() ?: 0L) + AUTO_PAUSE_MS)
         }
+    }
+
+    private fun next() {
+        index = (index + 1) % topic.items.size
+        show()
     }
 
     private fun sayAgain() {
@@ -157,7 +162,7 @@ class CardActivity : LangActivity() {
         if (!canAutoplay) return
         autoplay = !autoplay
         showPosition()
-        if (autoplay) move(1) else main.removeCallbacks(advance)
+        if (autoplay) next() else main.removeCallbacks(advance)
     }
 
     private fun move(delta: Int) {
