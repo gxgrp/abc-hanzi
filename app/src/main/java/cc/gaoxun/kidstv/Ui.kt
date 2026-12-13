@@ -56,6 +56,14 @@ fun View.zoomOnFocus() {
     }
 }
 
+fun Context.button(text: String, sp: Float): TextView = label(text, sp, R.color.ink, bold = true).apply {
+    setBackgroundResource(R.drawable.tile_bg)
+    isFocusable = true
+    isClickable = true
+    setPadding(dp(28), dp(14), dp(28), dp(14))
+    zoomOnFocus()
+}
+
 // A focusable rounded tile with a picture or big text, and an optional caption.
 fun Context.tile(img: String?, bigText: String?, bigSp: Float, caption: String?, sample: Int, picDp: Int): LinearLayout =
     LinearLayout(this).apply {

@@ -5,6 +5,8 @@
     <string name="section_hanzi">汉字</string>
     <string name="play">▶  玩游戏</string>
     <string name="play_again">再玩一次</string>
+    <string name="again">🔁  再看一遍</string>
+    <string name="next_group">▶  下一组：%1$s</string>
     <string name="back">返回</string>
     <string name="switch_language">🌐  English</string>
     <string name="credits">图片：OpenMoji（openmoji.org），CC BY-SA 4.0　·　笔顺：Make Me a Hanzi，Arphic Public License</string>

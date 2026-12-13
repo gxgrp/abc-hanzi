@@ -105,14 +105,6 @@ class QuizActivity : LangActivity() {
         start()
     }
 
-    private fun button(text: String, sp: Float): TextView = label(text, sp, R.color.ink, bold = true).apply {
-        setBackgroundResource(R.drawable.tile_bg)
-        isFocusable = true
-        isClickable = true
-        setPadding(dp(28), dp(14), dp(28), dp(14))
-        zoomOnFocus()
-    }
-
     // Characters are studied in Chinese only and English topics in English only; words follow the menu language.
     private val zhPrompts: Boolean get() = when (topic.section) {
         Content.SECTION_HANZI -> true

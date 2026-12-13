@@ -20,6 +20,7 @@ import android.widget.TextView
 
 // One big card: left and right move through the topic, OK says it again.
 // Chinese cards go on to the next card by themselves; up, down or play/pause stops and restarts that.
+// After the last card: Again, or the next group of the section, which follows by itself during autoplay.
 class CardActivity : LangActivity() {
     private lateinit var topic: Topic
     private lateinit var player: Player
@@ -41,10 +42,21 @@ class CardActivity : LangActivity() {
     private var stopped = false
     private var wordSp = WORD_SP
     private var wordSubSp = WORD_SUB_SP
+    private lateinit var row: View
+    private lateinit var hint: View
+    private lateinit var end: View
+    private lateinit var nextButton: TextView
+    private var nextTopic: Topic? = null
+    private var chosenTopic: String? = null
+    private var countdown = 0
+    private val tick = Runnable { countDown() }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        topic = Content.get(this).topic(intent.getStringExtra(MainActivity.EXTRA_TOPIC)) ?: return finish()
+        val content = Content.get(this)
+        topic = content.topic(intent.getStringExtra(MainActivity.EXTRA_TOPIC)) ?: return finish()
+        val group = content.topics.filter { it.section == topic.section }
+        nextTopic = group[(group.indexOf(topic) + 1) % group.size].takeIf { it != topic }
         player = Player(this)
         canAutoplay = topic.section == Content.SECTION_HANZI || (topic.section == Content.SECTION_WORDS && zh)
         autoplay = canAutoplay
@@ -87,7 +99,7 @@ class CardActivity : LangActivity() {
             }
             addView(note)
         }
-        val row = LinearLayout(this).apply {
+        row = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER
             addView(grid ?: image, LinearLayout.LayoutParams(picture, picture).apply { rightMargin = dp(40) })
@@ -96,11 +108,73 @@ class CardActivity : LangActivity() {
         setContentView(FrameLayout(this).apply {
             setPadding(dp(SAFE_H), dp(SAFE_V), dp(SAFE_H), dp(SAFE_V))
             addView(row, FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
+            addView(endScreen(), FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
             addView(position, FrameLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT, Gravity.TOP or Gravity.END))
-            addView(label(getString(if (canAutoplay) R.string.card_hint_auto else R.string.card_hint), 18f, R.color.on_bg_soft),
-                FrameLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT, Gravity.BOTTOM or Gravity.END))
+            hint = label(getString(if (canAutoplay) R.string.card_hint_auto else R.string.card_hint), 18f, R.color.on_bg_soft)
+            addView(hint, FrameLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT, Gravity.BOTTOM or Gravity.END))
         })
         show()
+    }
+
+    private fun endScreen(): View {
+        val again = button(getString(R.string.again), 30f).apply { setOnClickListener { playAgain() } }
+        nextButton = button("", 30f).apply { setOnClickListener { goNext() } }
+        end = LinearLayout(this).apply {
+            clipChildren = false
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER
+            visibility = View.GONE
+            isClickable = true // taps between the buttons don't reach the card
+            addView(again, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { setMargins(dp(20), 0, dp(20), 0) })
+            addView(nextButton, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { setMargins(dp(20), 0, dp(20), 0) })
+        }
+        return end
+    }
+
+    private val ending: Boolean get() = end.visibility == View.VISIBLE
+
+    private fun showEnd(auto: Boolean) {
+        main.removeCallbacks(advance)
+        player.stop()
+        for (v in listOf(row, position, hint)) v.visibility = View.INVISIBLE
+        end.visibility = View.VISIBLE
+        countdown = if (auto) COUNTDOWN_S else 0
+        showCountdown()
+        nextButton.requestFocus()
+        if (auto) main.postDelayed(tick, 1000)
+    }
+
+    private fun showCountdown() {
+        val label = getString(R.string.next_group, nextTopic?.title(zh) ?: "")
+        nextButton.text = if (countdown > 0) getString(R.string.countdown, label, countdown) else label
+    }
+
+    private fun countDown() {
+        countdown--
+        if (countdown <= 0) return goNext()
+        showCountdown()
+        main.postDelayed(tick, 1000)
+    }
+
+    private fun stopCountdown() {
+        main.removeCallbacks(tick)
+        countdown = 0
+        showCountdown()
+    }
+
+    private fun playAgain() {
+        main.removeCallbacks(tick)
+        end.visibility = View.GONE
+        for (v in listOf(row, position, hint)) v.visibility = View.VISIBLE
+        index = 0
+        show()
+    }
+
+    // The topic screen behind this one opens the next group's first card.
+    private fun goNext() {
+        main.removeCallbacks(tick)
+        chosenTopic = nextTopic?.id
+        finish()
     }
 
     private fun show() {
@@ -149,6 +223,7 @@ class CardActivity : LangActivity() {
     }
 
     private fun next() {
+        if (index == topic.items.size - 1 && nextTopic != null) return showEnd(auto = true)
         index = (index + 1) % topic.items.size
         show()
     }
@@ -170,10 +245,19 @@ class CardActivity : LangActivity() {
         if (next in topic.items.indices) {
             index = next
             show()
+        } else if (next == topic.items.size && nextTopic != null) {
+            showEnd(auto = false)
         }
     }
 
+    // Any key on the end screen stops its countdown, so a child can choose.
+    override fun dispatchKeyEvent(event: KeyEvent): Boolean {
+        if (ending && countdown > 0 && event.action == KeyEvent.ACTION_DOWN && event.keyCode != KeyEvent.KEYCODE_BACK) stopCountdown()
+        return super.dispatchKeyEvent(event)
+    }
+
     override fun onKeyDown(keyCode: Int, event: KeyEvent): Boolean {
+        if (ending) return super.onKeyDown(keyCode, event)
         when (keyCode) {
             KeyEvent.KEYCODE_DPAD_LEFT, KeyEvent.KEYCODE_MEDIA_PREVIOUS, KeyEvent.KEYCODE_MEDIA_REWIND -> move(-1)
             KeyEvent.KEYCODE_DPAD_RIGHT, KeyEvent.KEYCODE_MEDIA_NEXT, KeyEvent.KEYCODE_MEDIA_FAST_FORWARD -> move(1)
@@ -188,7 +272,7 @@ class CardActivity : LangActivity() {
 
     // Touch screens: tap the left or right third to move, the middle to hear it again; a long press there stops or restarts autoplay.
     override fun onTouchEvent(event: MotionEvent): Boolean {
-        if (event.action != MotionEvent.ACTION_UP) return true
+        if (event.action != MotionEvent.ACTION_UP || ending) return true
         val third = window.decorView.width / 3f
         when {
             event.x < third -> move(-1)
@@ -206,27 +290,30 @@ class CardActivity : LangActivity() {
 
     override fun onResume() {
         super.onResume()
-        if (stopped) say()
+        if (stopped && !ending) say()
         stopped = false
     }
 
     override fun onPause() {
         super.onPause()
         main.removeCallbacks(advance)
+        if (::end.isInitialized && ending && countdown > 0) stopCountdown()
         if (::player.isInitialized) player.stop()
         stopped = true
     }
 
     override fun finish() {
-        setResult(RESULT_OK, Intent().putExtra(MainActivity.EXTRA_INDEX, index))
+        setResult(RESULT_OK, Intent().putExtra(MainActivity.EXTRA_INDEX, index).putExtra(EXTRA_NEXT_TOPIC, chosenTopic))
         super.finish()
     }
 
-    private companion object {
-        const val AUTO_PAUSE_MS = 2000L
-        const val LONG_PRESS_MS = 600L
-        const val WORD_SP = 96f
-        const val WORD_SUB_SP = 32f
-        const val HANZI_COLUMN_DP = 430f // picture, pinyin, word, its pinyin and the English meaning
+    companion object {
+        const val EXTRA_NEXT_TOPIC = "nextTopic"
+        private const val COUNTDOWN_S = 10
+        private const val AUTO_PAUSE_MS = 2000L
+        private const val LONG_PRESS_MS = 600L
+        private const val WORD_SP = 96f
+        private const val WORD_SUB_SP = 32f
+        private const val HANZI_COLUMN_DP = 430f // picture, pinyin, word, its pinyin and the English meaning
     }
 }

@@ -38,17 +38,7 @@ class TopicActivity : LangActivity() {
         }
 
         topic.items.forEachIndexed { index, item ->
-            tiles += cardTile(item).apply {
-                setOnClickListener {
-                    @Suppress("DEPRECATION")
-                    startActivityForResult(
-                        Intent(this@TopicActivity, CardActivity::class.java)
-                            .putExtra(MainActivity.EXTRA_TOPIC, topic.id)
-                            .putExtra(MainActivity.EXTRA_INDEX, index),
-                        REQUEST_CARD,
-                    )
-                }
-            }
+            tiles += cardTile(item).apply { setOnClickListener { openCard(index) } }
         }
         val columns = if (topic.kind == Content.KIND_HANZI) 8 else 6
         val body = LinearLayout(this).apply {
@@ -59,6 +49,17 @@ class TopicActivity : LangActivity() {
         }
         setContentView(scroller(body))
         tiles.firstOrNull()?.focusFirst()
+        if (savedInstanceState == null && intent.getBooleanExtra(EXTRA_PLAY, false)) openCard(0)
+    }
+
+    private fun openCard(index: Int) {
+        @Suppress("DEPRECATION")
+        startActivityForResult(
+            Intent(this, CardActivity::class.java)
+                .putExtra(MainActivity.EXTRA_TOPIC, topic.id)
+                .putExtra(MainActivity.EXTRA_INDEX, index),
+            REQUEST_CARD,
+        )
     }
 
     private fun cardTile(item: Item): View = when {
@@ -71,12 +72,21 @@ class TopicActivity : LangActivity() {
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         @Suppress("DEPRECATION")
         super.onActivityResult(requestCode, resultCode, data)
-        if (requestCode == REQUEST_CARD && data != null) {
+        if (requestCode != REQUEST_CARD || data == null) return
+        // The card chose the next group: this screen gives way to that group's, which opens its first card.
+        val next = data.getStringExtra(CardActivity.EXTRA_NEXT_TOPIC)
+        if (next != null) {
+            startActivity(Intent(this, TopicActivity::class.java).putExtra(MainActivity.EXTRA_TOPIC, next).putExtra(EXTRA_PLAY, true))
+            @Suppress("DEPRECATION")
+            overridePendingTransition(0, 0)
+            finish()
+        } else {
             tiles.getOrNull(data.getIntExtra(MainActivity.EXTRA_INDEX, -1))?.requestFocus()
         }
     }
 
     private companion object {
         const val REQUEST_CARD = 1
+        const val EXTRA_PLAY = "play"
     }
 }
