@@ -2258,6 +2258,256 @@
    "iconText": "cat"
   },
   {
+   "id": "cvc2",
+   "section": "english",
+   "kind": "picture",
+   "title": "More CVC words",
+   "titleZh": "CVC 单词二",
+   "items": [
+    {
+     "img": "img/1f3a9.webp",
+     "text": "hat",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "hat",
+     "say": [
+      "audio/bc8f7c71a28beba5.mp3"
+     ],
+     "ask": [
+      "audio/bc8f7c71a28beba5.mp3"
+     ],
+     "id": "cvc2-0"
+    },
+    {
+     "img": "img/1f9e2.webp",
+     "text": "cap",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "cap",
+     "say": [
+      "audio/73ebf8259270db64.mp3"
+     ],
+     "ask": [
+      "audio/73ebf8259270db64.mp3"
+     ],
+     "id": "cvc2-1"
+    },
+    {
+     "img": "img/1f45c.webp",
+     "text": "bag",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "bag",
+     "say": [
+      "audio/3bfdd35e1fec727c.mp3"
+     ],
+     "ask": [
+      "audio/3bfdd35e1fec727c.mp3"
+     ],
+     "id": "cvc2-2"
+    },
+    {
+     "img": "img/1f690.webp",
+     "text": "van",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "van",
+     "say": [
+      "audio/5c663dd71f326899.mp3"
+     ],
+     "ask": [
+      "audio/5c663dd71f326899.mp3"
+     ],
+     "id": "cvc2-3"
+    },
+    {
+     "img": "img/1f945.webp",
+     "text": "net",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "net",
+     "say": [
+      "audio/9cca82fb307f06c8.mp3"
+     ],
+     "ask": [
+      "audio/9cca82fb307f06c8.mp3"
+     ],
+     "id": "cvc2-4"
+    },
+    {
+     "img": "img/1f9b5.webp",
+     "text": "leg",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "leg",
+     "say": [
+      "audio/3019fc99f24a81c0.mp3"
+     ],
+     "ask": [
+      "audio/3019fc99f24a81c0.mp3"
+     ],
+     "id": "cvc2-5"
+    },
+    {
+     "img": "img/1f51f.webp",
+     "text": "ten",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "ten",
+     "say": [
+      "audio/49eefe81cc1d30ab.mp3"
+     ],
+     "ask": [
+      "audio/49eefe81cc1d30ab.mp3"
+     ],
+     "id": "cvc2-6"
+    },
+    {
+     "img": "img/1f58a.webp",
+     "text": "pen",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "pen",
+     "say": [
+      "audio/8db780cdcee25e57.mp3"
+     ],
+     "ask": [
+      "audio/8db780cdcee25e57.mp3"
+     ],
+     "id": "cvc2-7"
+    },
+    {
+     "img": "img/1f9d2.webp",
+     "text": "kid",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "kid",
+     "say": [
+      "audio/d71f8c7cfe0aeed1.mp3"
+     ],
+     "ask": [
+      "audio/d71f8c7cfe0aeed1.mp3"
+     ],
+     "id": "cvc2-8"
+    },
+    {
+     "img": "img/1f5d1.webp",
+     "text": "bin",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "bin",
+     "say": [
+      "audio/570e39f8e783a314.mp3"
+     ],
+     "ask": [
+      "audio/570e39f8e783a314.mp3"
+     ],
+     "id": "cvc2-9"
+    },
+    {
+     "img": "img/1f32b.webp",
+     "text": "fog",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "fog",
+     "say": [
+      "audio/c746f80cfe6af07c.mp3"
+     ],
+     "ask": [
+      "audio/c746f80cfe6af07c.mp3"
+     ],
+     "id": "cvc2-10"
+    },
+    {
+     "img": "img/1fab5.webp",
+     "text": "log",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "log",
+     "say": [
+      "audio/a79a607f552f6ab4.mp3"
+     ],
+     "ask": [
+      "audio/a79a607f552f6ab4.mp3"
+     ],
+     "id": "cvc2-11"
+    },
+    {
+     "img": "img/1f95c.webp",
+     "text": "nut",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "nut",
+     "say": [
+      "audio/9b11b5277431876a.mp3"
+     ],
+     "ask": [
+      "audio/9b11b5277431876a.mp3"
+     ],
+     "id": "cvc2-12"
+    },
+    {
+     "img": "img/1fac2.webp",
+     "text": "hug",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "hug",
+     "say": [
+      "audio/f8507cb6b765e373.mp3"
+     ],
+     "ask": [
+      "audio/f8507cb6b765e373.mp3"
+     ],
+     "id": "cvc2-13"
+    },
+    {
+     "img": "img/1f6d6.webp",
+     "text": "hut",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "hut",
+     "say": [
+      "audio/60eefd513e07a166.mp3"
+     ],
+     "ask": [
+      "audio/60eefd513e07a166.mp3"
+     ],
+     "id": "cvc2-14"
+    },
+    {
+     "img": "img/2615.webp",
+     "text": "mug",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "mug",
+     "say": [
+      "audio/6d25e3407cc2f0a9.mp3"
+     ],
+     "ask": [
+      "audio/6d25e3407cc2f0a9.mp3"
+     ],
+     "id": "cvc2-15"
+    }
+   ],
+   "iconText": "hat"
+  },
+  {
    "id": "cvcc",
    "section": "english",
    "kind": "picture",
@@ -2493,6 +2743,256 @@
    "iconText": "fish"
   },
   {
+   "id": "cvcc2",
+   "section": "english",
+   "kind": "picture",
+   "title": "More CVCC words",
+   "titleZh": "CVCC 单词二",
+   "items": [
+    {
+     "img": "img/1f3d5.webp",
+     "text": "camp",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "camp",
+     "say": [
+      "audio/66a590c8901d524f.mp3"
+     ],
+     "ask": [
+      "audio/66a590c8901d524f.mp3"
+     ],
+     "id": "cvcc2-0"
+    },
+    {
+     "img": "img/1f637.webp",
+     "text": "mask",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "mask",
+     "say": [
+      "audio/a7295be89b914d62.mp3"
+     ],
+     "ask": [
+      "audio/a7295be89b914d62.mp3"
+     ],
+     "id": "cvcc2-1"
+    },
+    {
+     "img": "img/1f4b5.webp",
+     "text": "cash",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "cash",
+     "say": [
+      "audio/86738d3b901b0640.mp3"
+     ],
+     "ask": [
+      "audio/86738d3b901b0640.mp3"
+     ],
+     "id": "cvcc2-2"
+    },
+    {
+     "img": "img/1f3e6.webp",
+     "text": "bank",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "bank",
+     "say": [
+      "audio/d38f5e26ed4cd053.mp3"
+     ],
+     "ask": [
+      "audio/d38f5e26ed4cd053.mp3"
+     ],
+     "id": "cvcc2-3"
+    },
+    {
+     "img": "img/1fa94.webp",
+     "text": "lamp",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "lamp",
+     "say": [
+      "audio/3c1bbe3e1a1a49fa.mp3"
+     ],
+     "ask": [
+      "audio/3c1bbe3e1a1a49fa.mp3"
+     ],
+     "id": "cvcc2-4"
+    },
+    {
+     "img": "img/1f9ba.webp",
+     "text": "vest",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "vest",
+     "say": [
+      "audio/bfbd92619dfcca2a.mp3"
+     ],
+     "ask": [
+      "audio/bfbd92619dfcca2a.mp3"
+     ],
+     "id": "cvcc2-5"
+    },
+    {
+     "img": "img/2b05.webp",
+     "text": "left",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "left",
+     "say": [
+      "audio/df0086ee5f3fb40b.mp3"
+     ],
+     "ask": [
+      "audio/df0086ee5f3fb40b.mp3"
+     ],
+     "id": "cvcc2-6"
+    },
+    {
+     "img": "img/1fae0.webp",
+     "text": "melt",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "melt",
+     "say": [
+      "audio/4bd29f6dea988ffd.mp3"
+     ],
+     "ask": [
+      "audio/4bd29f6dea988ffd.mp3"
+     ],
+     "id": "cvcc2-7"
+    },
+    {
+     "img": "img/270a.webp",
+     "text": "fist",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "fist",
+     "say": [
+      "audio/092ff8e2714d7f7b.mp3"
+     ],
+     "ask": [
+      "audio/092ff8e2714d7f7b.mp3"
+     ],
+     "id": "cvcc2-8"
+    },
+    {
+     "img": "img/1f609.webp",
+     "text": "wink",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "wink",
+     "say": [
+      "audio/e7c059e79a74a2eb.mp3"
+     ],
+     "ask": [
+      "audio/e7c059e79a74a2eb.mp3"
+     ],
+     "id": "cvcc2-9"
+    },
+    {
+     "img": "img/1fa77.webp",
+     "text": "pink",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "pink",
+     "say": [
+      "audio/61e62d5958e6c0f1.mp3"
+     ],
+     "ask": [
+      "audio/61e62d5958e6c0f1.mp3"
+     ],
+     "id": "cvcc2-10"
+    },
+    {
+     "img": "img/1f48a.webp",
+     "text": "pill",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "pill",
+     "say": [
+      "audio/9d7dbb65967a29bf.mp3"
+     ],
+     "ask": [
+      "audio/9d7dbb65967a29bf.mp3"
+     ],
+     "id": "cvcc2-11"
+    },
+    {
+     "img": "img/1f48b.webp",
+     "text": "kiss",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "kiss",
+     "say": [
+      "audio/211fa1d2cea503fd.mp3"
+     ],
+     "ask": [
+      "audio/211fa1d2cea503fd.mp3"
+     ],
+     "id": "cvcc2-12"
+    },
+    {
+     "img": "img/1f912.webp",
+     "text": "sick",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "sick",
+     "say": [
+      "audio/29bbc9e6ed39bb7c.mp3"
+     ],
+     "ask": [
+      "audio/29bbc9e6ed39bb7c.mp3"
+     ],
+     "id": "cvcc2-13"
+    },
+    {
+     "img": "img/26f3.webp",
+     "text": "golf",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "golf",
+     "say": [
+      "audio/def2aef5abd27162.mp3"
+     ],
+     "ask": [
+      "audio/def2aef5abd27162.mp3"
+     ],
+     "id": "cvcc2-14"
+    },
+    {
+     "img": "img/1f340.webp",
+     "text": "luck",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "luck",
+     "say": [
+      "audio/2b8a2223ea56abff.mp3"
+     ],
+     "ask": [
+      "audio/2b8a2223ea56abff.mp3"
+     ],
+     "id": "cvcc2-15"
+    }
+   ],
+   "iconText": "vest"
+  },
+  {
    "id": "cvvcc",
    "section": "english",
    "kind": "picture",
@@ -2666,6 +3166,181 @@
     }
    ],
    "iconText": "beach"
+  },
+  {
+   "id": "cvvcc2",
+   "section": "english",
+   "kind": "picture",
+   "title": "More CVVCC words",
+   "titleZh": "CVVCC 单词二",
+   "items": [
+    {
+     "img": "img/26f5.webp",
+     "text": "sails",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "sails",
+     "say": [
+      "audio/eede5670a09da8c1.mp3"
+     ],
+     "ask": [
+      "audio/eede5670a09da8c1.mp3"
+     ],
+     "id": "cvvcc2-0"
+    },
+    {
+     "img": "img/1f6e4.webp",
+     "text": "rails",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "rails",
+     "say": [
+      "audio/8dcf8233e2af34ef.mp3"
+     ],
+     "ask": [
+      "audio/8dcf8233e2af34ef.mp3"
+     ],
+     "id": "cvvcc2-1"
+    },
+    {
+     "img": "img/1f9ad.webp",
+     "text": "seals",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "seals",
+     "say": [
+      "audio/9e685377666fb396.mp3"
+     ],
+     "ask": [
+      "audio/9e685377666fb396.mp3"
+     ],
+     "id": "cvvcc2-2"
+    },
+    {
+     "img": "img/1f456.webp",
+     "text": "jeans",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "jeans",
+     "say": [
+      "audio/58e1a84e5ce141a1.mp3"
+     ],
+     "ask": [
+      "audio/58e1a84e5ce141a1.mp3"
+     ],
+     "id": "cvvcc2-3"
+    },
+    {
+     "img": "img/1f460.webp",
+     "text": "heels",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "heels",
+     "say": [
+      "audio/8f7cfea70725d5ec.mp3"
+     ],
+     "ask": [
+      "audio/8f7cfea70725d5ec.mp3"
+     ],
+     "id": "cvvcc2-4"
+    },
+    {
+     "img": "img/1f3d4.webp",
+     "text": "peaks",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "peaks",
+     "say": [
+      "audio/5e5dab3abdcd5be9.mp3"
+     ],
+     "ask": [
+      "audio/5e5dab3abdcd5be9.mp3"
+     ],
+     "id": "cvvcc2-5"
+    },
+    {
+     "img": "img/1f410.webp",
+     "text": "goats",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "goats",
+     "say": [
+      "audio/7ecb2284eb5d698b.mp3"
+     ],
+     "ask": [
+      "audio/7ecb2284eb5d698b.mp3"
+     ],
+     "id": "cvvcc2-6"
+    },
+    {
+     "img": "img/1f6e3.webp",
+     "text": "roads",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "roads",
+     "say": [
+      "audio/0bdddd6999a66a98.mp3"
+     ],
+     "ask": [
+      "audio/0bdddd6999a66a98.mp3"
+     ],
+     "id": "cvvcc2-7"
+    },
+    {
+     "img": "img/1f9f0.webp",
+     "text": "tools",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "tools",
+     "say": [
+      "audio/546e4da7feb42822.mp3"
+     ],
+     "ask": [
+      "audio/546e4da7feb42822.mp3"
+     ],
+     "id": "cvvcc2-8"
+    },
+    {
+     "img": "img/27bf.webp",
+     "text": "loops",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "loops",
+     "say": [
+      "audio/86c44abafd94a1eb.mp3"
+     ],
+     "ask": [
+      "audio/86c44abafd94a1eb.mp3"
+     ],
+     "id": "cvvcc2-9"
+    },
+    {
+     "img": "img/1f50a.webp",
+     "text": "sound",
+     "sub": "",
+     "note": "",
+     "face": "img",
+     "sound": "sound",
+     "say": [
+      "audio/3f63b3f2d1f226d8.mp3"
+     ],
+     "ask": [
+      "audio/3f63b3f2d1f226d8.mp3"
+     ],
+     "id": "cvvcc2-10"
+    }
+   ],
+   "iconText": "jeans"
   },
   {
    "id": "body",
