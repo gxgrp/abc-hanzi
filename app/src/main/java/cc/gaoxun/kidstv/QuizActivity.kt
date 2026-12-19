@@ -13,11 +13,12 @@ import android.widget.TextView
 import kotlin.random.Random
 
 // "Find it": hear a word, pick it from four tiles. A star for each first-try answer.
+// The game survives a restart; a tile counts only once the word has been heard, so held-down OK can't answer for the child.
 class QuizActivity : LangActivity() {
     private lateinit var topic: Topic
     private lateinit var content: Content
     private lateinit var player: Player
-    private lateinit var rounds: List<Round>
+    private lateinit var state: QuizState
     private lateinit var progress: TextView
     private lateinit var stars: TextView
     private lateinit var replay: TextView
@@ -27,11 +28,8 @@ class QuizActivity : LangActivity() {
     private lateinit var again: TextView
     private val options = mutableListOf<LinearLayout>()
     private var optionWidth = 0
-    private var round = 0
-    private var score = 0
-    private var firstTry = true
-    private var locked = false
-    private var pendingNext = false
+    // Play again works once "All done!" has been said, so a held OK doesn't start a new game.
+    private var resultReady = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -39,7 +37,10 @@ class QuizActivity : LangActivity() {
         topic = content.topic(intent.getStringExtra(MainActivity.EXTRA_TOPIC)) ?: return finish()
         player = Player(this)
 
-        replay = button(getString(R.string.replay), 34f).apply { setOnClickListener { askAgain() } }
+        replay = button(getString(R.string.replay), 34f).apply {
+            contentDescription = getString(R.string.replay_description)
+            setOnClickListener { askAgain() }
+        }
         progress = label("", 22f, R.color.on_bg_soft)
         stars = label("", 28f, R.color.focus)
         val top = LinearLayout(this).apply {
@@ -80,7 +81,7 @@ class QuizActivity : LangActivity() {
         }
 
         resultText = label("", 72f, R.color.focus, bold = true)
-        again = button(getString(R.string.play_again), 26f).apply { setOnClickListener { start() } }
+        again = button(getString(R.string.play_again), 26f).apply { setOnClickListener { if (resultReady) start() } }
         val back = button(getString(R.string.back), 26f).apply { setOnClickListener { finish() } }
         result = LinearLayout(this).apply {
             clipChildren = false
@@ -102,7 +103,11 @@ class QuizActivity : LangActivity() {
             addView(play, FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
             addView(result, FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
         })
-        start()
+        // The question is asked in onResume, so it is asked once at the start and again after an interruption.
+        state = savedInstanceState?.takeIf { it.getString(KEY_TOPIC) == topic.id }
+            ?.let { QuizState.restore(it.getIntArray(KEY_STATE), topic.items.size, OPTIONS) }
+            ?: newGame()
+        render()
     }
 
     // Characters are studied in Chinese only and English topics in English only; words follow the menu language.
@@ -112,36 +117,49 @@ class QuizActivity : LangActivity() {
         else -> zh
     }
 
-    private fun current(): Round = rounds[round.coerceAtMost(rounds.size - 1)]
+    private fun newGame() = QuizState(Quiz.plan(topic.items.map { it.sound }, content.quizRounds, OPTIONS, Random.Default))
 
     private fun start() {
-        rounds = Quiz.plan(topic.items.map { it.sound }, content.quizRounds, OPTIONS, Random.Default)
-        round = 0
-        score = 0
-        result.visibility = View.GONE
-        play.visibility = View.VISIBLE
-        showRound(intro = true)
+        state = newGame()
+        render()
+        ask(intro())
     }
 
-    private fun showRound(intro: Boolean) {
-        val r = current()
-        firstTry = true
-        locked = false
-        progress.text = getString(R.string.progress, round + 1, rounds.size)
-        stars.text = "⭐".repeat(score)
+    private fun render() {
+        val done = state.phase == QuizState.Phase.DONE
+        play.visibility = if (done) View.GONE else View.VISIBLE
+        result.visibility = if (done) View.VISIBLE else View.GONE
+        if (done) {
+            resultText.text = getString(R.string.result, state.score, state.rounds.size)
+            again.focusFirst()
+        } else {
+            showRound()
+        }
+    }
+
+    private fun showRound() {
+        val r = state.current
+        progress.text = getString(R.string.progress, state.round + 1, state.rounds.size)
+        stars.text = "⭐".repeat(state.score)
         options.forEachIndexed { i, view ->
             view.removeAllViews()
             val idx = r.options.getOrNull(i)
             view.visibility = if (idx == null) View.GONE else View.VISIBLE
             if (idx == null) return@forEachIndexed
             val item = topic.items[idx]
-            view.setBackgroundResource(R.drawable.tile_bg)
-            view.alpha = 1f
+            val wrong = i in state.wrong
+            val right = state.phase == QuizState.Phase.PRAISE && idx == r.target
+            view.setBackgroundResource(if (wrong) R.drawable.tile_wrong else if (right) R.drawable.tile_right else R.drawable.tile_bg)
+            view.alpha = if (wrong) 0.5f else 1f
             view.animate().cancel()
             view.translationX = 0f
+            view.contentDescription = null
             if (item.faceIsImage && item.img != null) {
+                // A picture tile is read out as the word the picture shows, as a written tile would be.
+                view.contentDescription = item.text
                 view.addView(ImageView(this).apply {
                     scaleType = ImageView.ScaleType.FIT_CENTER
+                    importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
                     Images.into(this, item.img)
                 }, LinearLayout.LayoutParams(minOf(dp(170), optionWidth), minOf(dp(170), optionWidth)))
             } else {
@@ -154,58 +172,64 @@ class QuizActivity : LangActivity() {
                 view.addView(label(item.text, sp, R.color.ink, bold = true).apply { fitTo(optionWidth, sp) })
             }
         }
-        options.first().focusFirst()
-        val ask = topic.items[r.target].ask
-        player.play(if (intro) content.sfx("find", zhPrompts) + ask else ask)
+        (options.indices.firstOrNull { it !in state.wrong && options[it].visibility == View.VISIBLE }?.let { options[it] } ?: options.first()).focusFirst()
     }
+
+    // Asks the round's question after `before`; answers count once it has been said.
+    private fun ask(before: List<String> = emptyList()) {
+        if (state.phase != QuizState.Phase.ASKING) return
+        state.startAsking()
+        player.play(before + topic.items[state.current.target].ask) { state.markHeard() }
+    }
+
+    // "Find it!" before the first question of a game.
+    private fun intro(): List<String> = if (state.round == 0 && state.firstTry) content.sfx("find", zhPrompts) else emptyList()
 
     private fun choose(i: Int) {
-        if (locked) return
-        val r = current()
-        val idx = r.options.getOrNull(i) ?: return
         val view = options[i]
-        if (idx == r.target) {
-            locked = true
-            if (firstTry) score++
-            stars.text = "⭐".repeat(score)
-            view.setBackgroundResource(R.drawable.tile_right)
-            pendingNext = true
-            player.play(content.sfx("great", zhPrompts) + topic.items[idx].say) {
-                pendingNext = false
-                if (!isFinishing) next()
+        when (state.answer(i)) {
+            QuizState.Answer.IGNORED -> return
+            QuizState.Answer.RIGHT -> {
+                stars.text = "⭐".repeat(state.score)
+                view.setBackgroundResource(R.drawable.tile_right)
+                player.play(content.sfx("great", zhPrompts) + topic.items[state.current.target].say) {
+                    if (!isFinishing) next()
+                }
             }
-        } else {
-            firstTry = false
-            view.setBackgroundResource(R.drawable.tile_wrong)
-            view.animate().cancel()
-            view.translationX = 0f
-            view.alpha = 0.5f
-            view.animate().translationX(dp(12).toFloat()).setDuration(60).withEndAction {
-                view.animate().translationX(-dp(12).toFloat()).setDuration(60).withEndAction {
-                    view.animate().translationX(0f).setDuration(60).start()
-                }.start()
-            }.start()
-            player.play(content.sfx("again", zhPrompts) + topic.items[r.target].ask)
+            QuizState.Answer.WRONG -> wrong(view)
         }
     }
 
-    // Not while the praise plays: restarting the player would drop the move to the next round.
-    private fun askAgain() {
-        if (play.visibility == View.VISIBLE && !locked) player.play(topic.items[current().target].ask)
+    private fun wrong(view: View) {
+        view.setBackgroundResource(R.drawable.tile_wrong)
+        view.animate().cancel()
+        view.translationX = 0f
+        view.alpha = 0.5f
+        view.animate().translationX(dp(12).toFloat()).setDuration(60).withEndAction {
+            view.animate().translationX(-dp(12).toFloat()).setDuration(60).withEndAction {
+                view.animate().translationX(0f).setDuration(60).start()
+            }.start()
+        }.start()
+        ask(content.sfx("again", zhPrompts))
     }
 
+    // Not while the praise plays (the state is not ASKING then): restarting the player would drop the move to the next round.
+    private fun askAgain() {
+        ask()
+    }
+
+    // After the praise, once: the next round, or the score.
     private fun next() {
-        round++
-        if (round < rounds.size) {
-            showRound(intro = false)
+        if (state.phase != QuizState.Phase.PRAISE) return
+        if (!state.advance()) {
+            showRound()
+            ask()
             return
         }
-        Scores(this).record(topic.id, score, rounds.size)
-        play.visibility = View.GONE
-        result.visibility = View.VISIBLE
-        resultText.text = getString(R.string.result, score, rounds.size)
-        again.focusFirst()
-        player.play(content.sfx("done", zhPrompts))
+        Scores(this).record(topic.id, state.score, state.rounds.size)
+        render()
+        resultReady = false
+        player.play(content.sfx("done", zhPrompts)) { resultReady = true }
     }
 
     override fun onKeyDown(keyCode: Int, event: KeyEvent): Boolean {
@@ -218,11 +242,19 @@ class QuizActivity : LangActivity() {
 
     override fun onResume() {
         super.onResume()
-        // The praise was cut off by a pause: move on instead of leaving the round locked.
-        if (pendingNext) {
-            pendingNext = false
-            next()
+        if (!::state.isInitialized) return
+        when (state.phase) {
+            QuizState.Phase.ASKING -> ask(intro()) // the question again, as a pause cut it off
+            QuizState.Phase.PRAISE -> next() // the praise was cut off: move on instead of leaving the round locked
+            QuizState.Phase.DONE -> resultReady = true
         }
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        if (!::state.isInitialized) return
+        outState.putString(KEY_TOPIC, topic.id)
+        outState.putIntArray(KEY_STATE, state.save())
     }
 
     override fun onPause() {
@@ -232,5 +264,7 @@ class QuizActivity : LangActivity() {
 
     private companion object {
         const val OPTIONS = 4
+        const val KEY_TOPIC = "quizTopic"
+        const val KEY_STATE = "quizState"
     }
 }

@@ -20,7 +20,8 @@ import android.widget.TextView
 
 // One big card: left and right move through the topic, OK says it again.
 // Chinese cards go on to the next card by themselves; up, down or play/pause stops and restarts that.
-// After the last card: Again, or the next group of the section, which follows by itself during autoplay.
+// After the last card: Again, or the next group of the section, which follows by itself during autoplay
+// except after the section's last group, where autoplay stops.
 class CardActivity : LangActivity() {
     private lateinit var topic: Topic
     private lateinit var player: Player
@@ -47,6 +48,7 @@ class CardActivity : LangActivity() {
     private lateinit var end: View
     private lateinit var nextButton: TextView
     private var nextTopic: Topic? = null
+    private var autoNext = false
     private var chosenTopic: String? = null
     private var countdown = 0
     private val tick = Runnable { countDown() }
@@ -55,11 +57,13 @@ class CardActivity : LangActivity() {
         super.onCreate(savedInstanceState)
         val content = Content.get(this)
         topic = content.topic(intent.getStringExtra(MainActivity.EXTRA_TOPIC)) ?: return finish()
-        val group = content.topics.filter { it.section == topic.section }
-        nextTopic = group[(group.indexOf(topic) + 1) % group.size].takeIf { it != topic }
+        content.nextInSection(topic).let { (next, auto) ->
+            nextTopic = next
+            autoNext = auto
+        }
         player = Player(this)
         canAutoplay = topic.section == Content.SECTION_HANZI || (topic.section == Content.SECTION_WORDS && zh)
-        autoplay = canAutoplay
+        autoplay = canAutoplay && savedInstanceState?.getBoolean(KEY_AUTOPLAY, true) != false
         index = (savedInstanceState?.getInt(MainActivity.EXTRA_INDEX) ?: intent.getIntExtra(MainActivity.EXTRA_INDEX, 0))
             .coerceIn(0, topic.items.size - 1)
 
@@ -113,7 +117,8 @@ class CardActivity : LangActivity() {
             hint = label(getString(if (canAutoplay) R.string.card_hint_auto else R.string.card_hint), 18f, R.color.on_bg_soft)
             addView(hint, FrameLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT, Gravity.BOTTOM or Gravity.END))
         })
-        show()
+        // Back on the end screen after a restart, without its countdown (a pause stops that too).
+        if (savedInstanceState?.getBoolean(KEY_ENDING) == true && nextTopic != null) showEnd(auto = false) else show()
     }
 
     private fun endScreen(): View {
@@ -214,7 +219,7 @@ class CardActivity : LangActivity() {
         position.text = if (canAutoplay && !autoplay) "⏸  $p" else p
     }
 
-    // Says the card; with autoplay on, the next card follows once the voice and the strokes are done, and the last goes back to the first.
+    // Says the card; with autoplay on, the next card follows once the voice and the strokes are done.
     private fun say() {
         main.removeCallbacks(advance)
         player.play(topic.items[index].say) {
@@ -222,10 +227,17 @@ class CardActivity : LangActivity() {
         }
     }
 
+    // After the last card, the end screen; it counts down to the next group, but not past the section's end.
     private fun next() {
-        if (index == topic.items.size - 1 && nextTopic != null) return showEnd(auto = true)
-        index = (index + 1) % topic.items.size
-        show()
+        if (index < topic.items.size - 1) {
+            index++
+            show()
+        } else if (nextTopic != null) {
+            showEnd(auto = autoNext)
+        } else {
+            autoplay = false // a section of one group: stop instead of starting it again
+            showPosition()
+        }
     }
 
     private fun sayAgain() {
@@ -286,6 +298,8 @@ class CardActivity : LangActivity() {
     override fun onSaveInstanceState(outState: Bundle) {
         super.onSaveInstanceState(outState)
         outState.putInt(MainActivity.EXTRA_INDEX, index)
+        outState.putBoolean(KEY_AUTOPLAY, autoplay)
+        outState.putBoolean(KEY_ENDING, ::end.isInitialized && ending)
     }
 
     override fun onResume() {
@@ -309,6 +323,8 @@ class CardActivity : LangActivity() {
 
     companion object {
         const val EXTRA_NEXT_TOPIC = "nextTopic"
+        private const val KEY_AUTOPLAY = "autoplay"
+        private const val KEY_ENDING = "ending"
         private const val COUNTDOWN_S = 10
         private const val AUTO_PAUSE_MS = 2000L
         private const val LONG_PRESS_MS = 600L

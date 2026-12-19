@@ -12,6 +12,7 @@
     <!-- Names the other language, so a reader of only that one can find it. -->
     <string name="switch_language">🌐  中文</string>
     <string name="replay" translatable="false">🔊</string>
+    <string name="replay_description">Hear the word again</string>
     <string name="card_hint" translatable="false">◀ ▶   OK 🔊</string>
     <string name="card_hint_auto" translatable="false">◀ ▶   OK 🔊   ▲▼ ⏯</string>
     <string name="best" translatable="false">⭐ %1$d / %2$d</string>

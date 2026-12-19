@@ -36,6 +36,13 @@ class Content(val topics: List<Topic>, val quizRounds: Int, val sfx: Map<String,
     fun topic(id: String?): Topic? = topics.firstOrNull { it.id == id }
     fun sfx(name: String, zh: Boolean): List<String> = sfx[name]?.get(if (zh) "zh" else "en").orEmpty()
 
+    // The group after a topic in its section (the first after the last) and whether autoplay goes on to it: not past the section's end.
+    fun nextInSection(topic: Topic): Pair<Topic?, Boolean> {
+        val group = topics.filter { it.section == topic.section }
+        val at = group.indexOf(topic)
+        return group[(at + 1) % group.size].takeIf { it != topic } to (at < group.size - 1)
+    }
+
     companion object {
         const val SECTION_WORDS = "words"
         const val SECTION_ENGLISH = "english"

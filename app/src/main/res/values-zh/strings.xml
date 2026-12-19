@@ -8,6 +8,7 @@
     <string name="again">🔁  再看一遍</string>
     <string name="next_group">▶  下一组：%1$s</string>
     <string name="back">返回</string>
+    <string name="replay_description">再听一遍</string>
     <string name="switch_language">🌐  English</string>
     <string name="credits">图片：OpenMoji（openmoji.org），CC BY-SA 4.0　·　笔顺：Make Me a Hanzi，Arphic Public License</string>
 </resources>

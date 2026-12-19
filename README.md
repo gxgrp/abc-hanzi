@@ -5,13 +5,13 @@ An English and Chinese learning app for young children (about age 4), made for A
 ## What's in it
 
 - **Words 词语**: 60 picture words in 6 topics (animals, food, colors, numbers, family, things that go). Each card shows the picture and the word, in Chinese with pinyin or in English, and says it.
-- **English 英语**: the letters A–Z with a picture word each; 150 short words to sound out, in three topics each of CVC (cat), CVCC (fish) and CVVCC (beach) words; 124 picture words in 12 topics (body, clothes, toys, at home, weather, feelings, actions, sea animals, bugs, opposites, where words like "on" and "behind", and little words like "yes" and "please"), whose game shows pictures; and 67 picture nouns from the Dolch list.
+- **English 英语**: the letters A–Z with a picture word each; 150 short words to sound out, in three topics each of CVC (cat), CVCC (fish) and CVVCC (beach) words, named by their letters rather than their sounds (the sh of fish is one sound, the ea of beach one vowel), whose game shows the written words, so the child reads to answer; 124 picture words in 12 topics (body, clothes, toys, at home, weather, feelings, actions, sea animals, bugs, opposites, where words like "on" and "behind", and little words like "yes" and "please"), whose game shows pictures; and 67 picture nouns from the Dolch list.
 - **Characters 汉字**: 351 first characters in 22 groups, including all 300 of the 识字写字教学基本字表. Each card writes the character stroke by stroke in a 田 grid (OK writes it again); beside it are its pinyin and a whole example word in big type with its pinyin (太阳 tài yáng, the card's character in yellow), plus the English meaning in English mode. The voice and the game speak only Chinese here, in either mode: it reads the character and the example word. The voice reads a character on its own from its pinyin, so characters with more than one reading (长 cháng, 地 dì, 谁 shéi) get the one on the card; those with no tone of their own (的 了 么 们 着) are read only inside the example word.
-- **Play 玩游戏** in every topic: hear a word and pick it from four tiles. Ten rounds, a star for each first-try answer; the best score shows on the topic's tile.
+- **Play 玩游戏** in every topic: hear a word and pick it from four tiles. Ten rounds, a star for each first-try answer; the best score shows on the topic's tile. A tile counts only once the word has been said, so a held OK can't answer round after round. A game that is interrupted, or whose screen Android restarts, goes on where it was and asks the question again. The best scores of the games of the words to sound out, made with pictures before they showed written words, are cleared once on updating.
 
 The menus and buttons are in English or Chinese, never both: the 🌐 button at the top of the home screen switches between them, and the choice is kept. The first time, the app follows the device language. The words follow the choice too: in Chinese they show and say 猫 māo, in English "cat". The English topics stay English and the characters Chinese, game prompts included.
 
-Remote: arrows move, OK opens or answers. On a card, ◀ ▶ go to the previous or next card and OK says it again. Chinese cards (the characters, and the words in Chinese) go on to the next card by themselves; ▲ ▼ or play/pause stops and restarts that (on a touch screen, a long press in the middle). After the last card of a group (by itself, or with ▶) the screen offers Again and the next group of the section; during autoplay the next group starts after 10 seconds unless a key is pressed. Back goes back.
+Remote: arrows move, OK opens or answers. On a card, ◀ ▶ go to the previous or next card and OK says it again. Chinese cards (the characters, and the words in Chinese) go on to the next card by themselves; ▲ ▼ or play/pause stops and restarts that (on a touch screen, a long press in the middle). After the last card of a group (by itself, or with ▶) the screen offers Again and the next group of the section; during autoplay the next group starts after 10 seconds unless a key is pressed. Autoplay stops after the last group of a section; Next there goes back to the section's first group. Back goes back.
 
 ## Build
 
@@ -21,13 +21,20 @@ JDK 21 and the Android SDK (on the pod: `~/tools/jdk-21`, `~/tools/android-sdk`)
 JAVA_HOME=~/tools/jdk-21 ANDROID_HOME=~/tools/android-sdk ./gradlew assembleDebug lintDebug testDebugUnitTest
 ```
 
-The APK is `app/build/outputs/apk/debug/app-debug.apk`. A release build is signed when `KIDS_KEYSTORE`, `KIDS_KEYSTORE_PASSWORD` and `KIDS_KEY_ALIAS` are set; the version comes from `KIDS_VERSION_CODE` and `KIDS_VERSION_NAME`.
+The APK is `app/build/outputs/apk/debug/app-debug.apk`. The content checks need only Python 3, no downloads:
+
+```
+python3 -I tools/test_content.py     # tests of the content tools
+python3 -I tools/check_content.py    # the committed assets: in step with content/*.tsv, every file there, the games fair
+```
+
+CI (`.github/workflows/ci.yml`) runs both and the Gradle line above on each push and pull request; it doesn't sign or publish anything. A release build is signed when `KIDS_KEYSTORE`, `KIDS_KEYSTORE_PASSWORD` and `KIDS_KEY_ALIAS` are set; the version comes from `KIDS_VERSION_CODE` and `KIDS_VERSION_NAME`.
 
 Install on the TV: download `abc-hanzi-<version>.apk` from the [releases](https://github.com/gxgrp/abc-hanzi/releases), copy it to a USB stick and open it with a file manager on the TV (allow installs from that app once), or `adb install` over the network with the TV's developer options on.
 
 ## Content
 
-The word lists are in `content/*.tsv`. `tools/build_content.py` turns them into `app/src/main/assets` (`content.json`, pictures and voice clips), which are committed so the app builds offline. After changing a list:
+The word lists are in `content/*.tsv`. `tools/build_content.py` turns them into `app/src/main/assets` (`content.json`, pictures and voice clips), which are committed so the app builds offline. It checks each line and names the file and line of a mistake; the new assets are made in `build/assets-new` and replace the old ones only when all of them are made. A swap cut off part way (a full disk, a killed run) is undone, by that run or the next, from the old assets kept in `build/assets-new/old`; two runs at once are refused. After changing a list:
 
 ```
 pip3 install --user edge-tts            # voices; Pillow is needed too
@@ -38,6 +45,7 @@ python3 -I tools/build_content.py --openmoji DIR --openmoji-json FILE --strokes 
 
 ## Status
 
+- [~] Next: the games of the words to sound out show written words; a game survives an interruption or a restart and takes answers only once the word is said; the old picture best scores of those games are cleared once; autoplay stops at a section's end; content checks, CI, and spoken labels for the 🔊 button and picture tiles. Debug build, lint (no errors, 6 warnings), Kotlin unit tests and content tests and check pass, run here offline. Device testing of these changes is unverified. Remote navigation, autoplay at a section boundary, speakers, TalkBack, a real TV, a 32-bit box and the oldest supported Android version remain unchecked.
 - [~] 1.0.0: built, lint clean, unit tests pass; reviewed by Antigravity and its findings fixed; tried with remote key presses on the arm64 Android 14 test devices, as a phone and in TV mode at 1920x1080 (home, topic, card, game, result). Not yet tried on a real Android TV or a 32-bit box, and the sound on a TV box is unchecked. The voice clips haven't been listened to one by one.
 
 ## Credits
