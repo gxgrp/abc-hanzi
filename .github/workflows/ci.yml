@@ -1,0 +1,31 @@
+# Checks the content offline, then builds, lints and unit-tests the debug app. No signing, no publishing.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - name: Content tests and check
+        run: |
+          python3 -I tools/test_content.py
+          python3 -I tools/check_content.py
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: gradle
+      - name: Build, lint and unit tests
+        # The runner's preinstalled SDK (ANDROID_HOME) is used; Gradle fetches platform 36 if it's missing.
+        run: ./gradlew assembleDebug lintDebug testDebugUnitTest

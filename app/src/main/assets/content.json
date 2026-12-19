@@ -2034,7 +2034,7 @@
      "text": "cat",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "cat",
      "say": [
       "audio/1ff6b3485b9d6017.mp3"
@@ -2049,7 +2049,7 @@
      "text": "bat",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "bat",
      "say": [
       "audio/b5524008bea7bcd1.mp3"
@@ -2064,7 +2064,7 @@
      "text": "map",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "map",
      "say": [
       "audio/4837f62d07c81fb6.mp3"
@@ -2079,7 +2079,7 @@
      "text": "hen",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "hen",
      "say": [
       "audio/17a10d5800f4cf10.mp3"
@@ -2094,7 +2094,7 @@
      "text": "bed",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "bed",
      "say": [
       "audio/7f0083107f2f1e58.mp3"
@@ -2109,7 +2109,7 @@
      "text": "web",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "web",
      "say": [
       "audio/8bb37700c8c9a8d1.mp3"
@@ -2124,7 +2124,7 @@
      "text": "pig",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "pig",
      "say": [
       "audio/51ac6b188d83753a.mp3"
@@ -2139,7 +2139,7 @@
      "text": "pin",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "pin",
      "say": [
       "audio/211cfedc94ce9fb7.mp3"
@@ -2154,7 +2154,7 @@
      "text": "six",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "six",
      "say": [
       "audio/af63d37a7bdcdfb4.mp3"
@@ -2169,7 +2169,7 @@
      "text": "dog",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "dog",
      "say": [
       "audio/c657eda3130d0a44.mp3"
@@ -2184,7 +2184,7 @@
      "text": "fox",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "fox",
      "say": [
       "audio/07a4e30b67e1525f.mp3"
@@ -2199,7 +2199,7 @@
      "text": "box",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "box",
      "say": [
       "audio/1fbfdc991aa2ba67.mp3"
@@ -2214,7 +2214,7 @@
      "text": "sun",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "sun",
      "say": [
       "audio/34b6cd50294870cf.mp3"
@@ -2229,7 +2229,7 @@
      "text": "bus",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "bus",
      "say": [
       "audio/30dce5cce4b047d7.mp3"
@@ -2244,7 +2244,7 @@
      "text": "bug",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "bug",
      "say": [
       "audio/764a04287380cd8c.mp3"
@@ -2259,7 +2259,7 @@
      "text": "rat",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "rat",
      "say": [
       "audio/40d0abc5cceffec2.mp3"
@@ -2274,7 +2274,7 @@
      "text": "cup",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "cup",
      "say": [
       "audio/821b7de1ba7b8339.mp3"
@@ -2299,7 +2299,7 @@
      "text": "hat",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "hat",
      "say": [
       "audio/bc8f7c71a28beba5.mp3"
@@ -2314,7 +2314,7 @@
      "text": "cap",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "cap",
      "say": [
       "audio/73ebf8259270db64.mp3"
@@ -2329,7 +2329,7 @@
      "text": "bag",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "bag",
      "say": [
       "audio/3bfdd35e1fec727c.mp3"
@@ -2344,7 +2344,7 @@
      "text": "van",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "van",
      "say": [
       "audio/5c663dd71f326899.mp3"
@@ -2359,7 +2359,7 @@
      "text": "net",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "net",
      "say": [
       "audio/9cca82fb307f06c8.mp3"
@@ -2374,7 +2374,7 @@
      "text": "leg",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "leg",
      "say": [
       "audio/3019fc99f24a81c0.mp3"
@@ -2389,7 +2389,7 @@
      "text": "ten",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "ten",
      "say": [
       "audio/49eefe81cc1d30ab.mp3"
@@ -2404,7 +2404,7 @@
      "text": "pen",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "pen",
      "say": [
       "audio/8db780cdcee25e57.mp3"
@@ -2419,7 +2419,7 @@
      "text": "kid",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "kid",
      "say": [
       "audio/d71f8c7cfe0aeed1.mp3"
@@ -2434,7 +2434,7 @@
      "text": "bin",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "bin",
      "say": [
       "audio/570e39f8e783a314.mp3"
@@ -2449,7 +2449,7 @@
      "text": "fog",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "fog",
      "say": [
       "audio/c746f80cfe6af07c.mp3"
@@ -2464,7 +2464,7 @@
      "text": "log",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "log",
      "say": [
       "audio/a79a607f552f6ab4.mp3"
@@ -2479,7 +2479,7 @@
      "text": "nut",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "nut",
      "say": [
       "audio/9b11b5277431876a.mp3"
@@ -2494,7 +2494,7 @@
      "text": "hug",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "hug",
      "say": [
       "audio/f8507cb6b765e373.mp3"
@@ -2509,7 +2509,7 @@
      "text": "hut",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "hut",
      "say": [
       "audio/60eefd513e07a166.mp3"
@@ -2524,7 +2524,7 @@
      "text": "mug",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "mug",
      "say": [
       "audio/6d25e3407cc2f0a9.mp3"
@@ -2539,7 +2539,7 @@
      "text": "red",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "read",
      "say": [
       "audio/449fcadd87165f92.mp3"
@@ -2564,7 +2564,7 @@
      "text": "ram",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "ram",
      "say": [
       "audio/900234612e602d9d.mp3"
@@ -2579,7 +2579,7 @@
      "text": "can",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "can",
      "say": [
       "audio/d5538f1e3c546eea.mp3"
@@ -2594,7 +2594,7 @@
      "text": "cab",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "cab",
      "say": [
       "audio/b8c5d1cea212e010.mp3"
@@ -2609,7 +2609,7 @@
      "text": "nap",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "nap",
      "say": [
       "audio/1479096700d7bc46.mp3"
@@ -2624,7 +2624,7 @@
      "text": "sad",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "sad",
      "say": [
       "audio/f11ff2df0bfc9831.mp3"
@@ -2639,7 +2639,7 @@
      "text": "mad",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "mad",
      "say": [
       "audio/96c5247df584a5a7.mp3"
@@ -2654,7 +2654,7 @@
      "text": "jet",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "jet",
      "say": [
       "audio/b3a70122e5598e55.mp3"
@@ -2669,7 +2669,7 @@
      "text": "wet",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "wet",
      "say": [
       "audio/9402b76610ffee71.mp3"
@@ -2684,7 +2684,7 @@
      "text": "win",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "win",
      "say": [
       "audio/820d8bca50f01f13.mp3"
@@ -2699,7 +2699,7 @@
      "text": "big",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "big",
      "say": [
       "audio/d495c021ce226adb.mp3"
@@ -2714,7 +2714,7 @@
      "text": "hot",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "hot",
      "say": [
       "audio/c44020b08878bcd2.mp3"
@@ -2729,7 +2729,7 @@
      "text": "pod",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "pod",
      "say": [
       "audio/8bf30e7bb7f8ca52.mp3"
@@ -2744,7 +2744,7 @@
      "text": "hog",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "hog",
      "say": [
       "audio/2580b7ab5f8a4b89.mp3"
@@ -2759,7 +2759,7 @@
      "text": "cop",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "cop",
      "say": [
       "audio/a895ddb310e540c2.mp3"
@@ -2774,7 +2774,7 @@
      "text": "rod",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "rod",
      "say": [
       "audio/56ddaee39820cdb4.mp3"
@@ -2789,7 +2789,7 @@
      "text": "cut",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "cut",
      "say": [
       "audio/30f6d6ba1a854a1e.mp3"
@@ -2814,7 +2814,7 @@
      "text": "hand",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "hand",
      "say": [
       "audio/a0b56fc656df8c35.mp3"
@@ -2829,7 +2829,7 @@
      "text": "bath",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "bath",
      "say": [
       "audio/4511705c5ef75bdb.mp3"
@@ -2844,7 +2844,7 @@
      "text": "bell",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "bell",
      "say": [
       "audio/eeef5528aff8bd1c.mp3"
@@ -2859,7 +2859,7 @@
      "text": "tent",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "tent",
      "say": [
       "audio/f0f57a62c329bde1.mp3"
@@ -2874,7 +2874,7 @@
      "text": "nest",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "nest",
      "say": [
       "audio/e30be0f125ad6521.mp3"
@@ -2889,7 +2889,7 @@
      "text": "fish",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "fish",
      "say": [
       "audio/9580da45b69dc61e.mp3"
@@ -2904,7 +2904,7 @@
      "text": "ring",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "ring",
      "say": [
       "audio/b39ebbad5ae92222.mp3"
@@ -2919,7 +2919,7 @@
      "text": "gift",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "gift",
      "say": [
       "audio/ebed1012ff6e9d9c.mp3"
@@ -2934,7 +2934,7 @@
      "text": "milk",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "milk",
      "say": [
       "audio/6a90aed631cb2f56.mp3"
@@ -2949,7 +2949,7 @@
      "text": "wing",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "wing",
      "say": [
       "audio/e311abb8d9a84c15.mp3"
@@ -2964,7 +2964,7 @@
      "text": "sock",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "sock",
      "say": [
       "audio/bc8bb5d5f2b51c94.mp3"
@@ -2979,7 +2979,7 @@
      "text": "rock",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "rock",
      "say": [
       "audio/bebc84ded5a830b9.mp3"
@@ -2994,7 +2994,7 @@
      "text": "lock",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "lock",
      "say": [
       "audio/f22084c3c5d9ff6d.mp3"
@@ -3009,7 +3009,7 @@
      "text": "duck",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "duck",
      "say": [
       "audio/ee01838881efa860.mp3"
@@ -3024,7 +3024,7 @@
      "text": "bulb",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "bulb",
      "say": [
       "audio/6f216d6adf5d669b.mp3"
@@ -3039,7 +3039,7 @@
      "text": "doll",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "doll",
      "say": [
       "audio/a37fb2999f61274e.mp3"
@@ -3054,7 +3054,7 @@
      "text": "wind",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "wind",
      "say": [
       "audio/354468663c5beca3.mp3"
@@ -3079,7 +3079,7 @@
      "text": "camp",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "camp",
      "say": [
       "audio/66a590c8901d524f.mp3"
@@ -3094,7 +3094,7 @@
      "text": "mask",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "mask",
      "say": [
       "audio/a7295be89b914d62.mp3"
@@ -3109,7 +3109,7 @@
      "text": "cash",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "cash",
      "say": [
       "audio/86738d3b901b0640.mp3"
@@ -3124,7 +3124,7 @@
      "text": "bank",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "bank",
      "say": [
       "audio/d38f5e26ed4cd053.mp3"
@@ -3139,7 +3139,7 @@
      "text": "lamp",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "lamp",
      "say": [
       "audio/3c1bbe3e1a1a49fa.mp3"
@@ -3154,7 +3154,7 @@
      "text": "vest",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "vest",
      "say": [
       "audio/bfbd92619dfcca2a.mp3"
@@ -3169,7 +3169,7 @@
      "text": "left",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "left",
      "say": [
       "audio/df0086ee5f3fb40b.mp3"
@@ -3184,7 +3184,7 @@
      "text": "melt",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "melt",
      "say": [
       "audio/4bd29f6dea988ffd.mp3"
@@ -3199,7 +3199,7 @@
      "text": "fist",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "fist",
      "say": [
       "audio/092ff8e2714d7f7b.mp3"
@@ -3214,7 +3214,7 @@
      "text": "wink",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "wink",
      "say": [
       "audio/e7c059e79a74a2eb.mp3"
@@ -3229,7 +3229,7 @@
      "text": "pink",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "pink",
      "say": [
       "audio/61e62d5958e6c0f1.mp3"
@@ -3244,7 +3244,7 @@
      "text": "pill",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "pill",
      "say": [
       "audio/9d7dbb65967a29bf.mp3"
@@ -3259,7 +3259,7 @@
      "text": "kiss",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "kiss",
      "say": [
       "audio/211fa1d2cea503fd.mp3"
@@ -3274,7 +3274,7 @@
      "text": "sick",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "sick",
      "say": [
       "audio/29bbc9e6ed39bb7c.mp3"
@@ -3289,7 +3289,7 @@
      "text": "golf",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "golf",
      "say": [
       "audio/def2aef5abd27162.mp3"
@@ -3304,7 +3304,7 @@
      "text": "luck",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "luck",
      "say": [
       "audio/2b8a2223ea56abff.mp3"
@@ -3319,7 +3319,7 @@
      "text": "best",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "best",
      "say": [
       "audio/0fade472693b5175.mp3"
@@ -3344,7 +3344,7 @@
      "text": "film",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "film",
      "say": [
       "audio/dc344954ba6cf9cd.mp3"
@@ -3359,7 +3359,7 @@
      "text": "link",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "link",
      "say": [
       "audio/15e9cde1157ebce9.mp3"
@@ -3374,7 +3374,7 @@
      "text": "lift",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "lift",
      "say": [
       "audio/c9cf3dea897cb437.mp3"
@@ -3389,7 +3389,7 @@
      "text": "rink",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "rink",
      "say": [
       "audio/0892b56e1d35ac13.mp3"
@@ -3404,7 +3404,7 @@
      "text": "disk",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "disk",
      "say": [
       "audio/26aaa26bede02c0f.mp3"
@@ -3419,7 +3419,7 @@
      "text": "list",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "list",
      "say": [
       "audio/1afb380efa0d07d5.mp3"
@@ -3434,7 +3434,7 @@
      "text": "wish",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "wish",
      "say": [
       "audio/56344664a22ec197.mp3"
@@ -3449,7 +3449,7 @@
      "text": "pack",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "pack",
      "say": [
       "audio/5737a35220f139a2.mp3"
@@ -3464,7 +3464,7 @@
      "text": "sack",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "sack",
      "say": [
       "audio/799ecf67deb01722.mp3"
@@ -3479,7 +3479,7 @@
      "text": "jazz",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "jazz",
      "say": [
       "audio/c58a91c2a0ecc7b9.mp3"
@@ -3494,7 +3494,7 @@
      "text": "puck",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "puck",
      "say": [
       "audio/c614cafac2aed043.mp3"
@@ -3509,7 +3509,7 @@
      "text": "hump",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "hump",
      "say": [
       "audio/3752e03eab751d5b.mp3"
@@ -3524,7 +3524,7 @@
      "text": "buzz",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "buzz",
      "say": [
       "audio/f997b47e2671aa6e.mp3"
@@ -3539,7 +3539,7 @@
      "text": "dusk",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "dusk",
      "say": [
       "audio/f027fe5cb78b294e.mp3"
@@ -3554,7 +3554,7 @@
      "text": "help",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "help",
      "say": [
       "audio/c0188690ed18da87.mp3"
@@ -3569,7 +3569,7 @@
      "text": "yell",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "yell",
      "say": [
       "audio/4ccd87e01f7416d5.mp3"
@@ -3594,7 +3594,7 @@
      "text": "paint",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "paint",
      "say": [
       "audio/745f96305d7d17bc.mp3"
@@ -3609,7 +3609,7 @@
      "text": "nails",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "nails",
      "say": [
       "audio/a74e37d940070ac9.mp3"
@@ -3624,7 +3624,7 @@
      "text": "peach",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "peach",
      "say": [
       "audio/bc533de70a638d64.mp3"
@@ -3639,7 +3639,7 @@
      "text": "beach",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "beach",
      "say": [
       "audio/870fce1b6c23b0f7.mp3"
@@ -3654,7 +3654,7 @@
      "text": "beans",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "beans",
      "say": [
       "audio/c35105e26e6fbb4d.mp3"
@@ -3669,7 +3669,7 @@
      "text": "teeth",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "teeth",
      "say": [
       "audio/90f03415ad45f9df.mp3"
@@ -3684,7 +3684,7 @@
      "text": "beads",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "beads",
      "say": [
       "audio/5baa5db0b577b472.mp3"
@@ -3699,7 +3699,7 @@
      "text": "coins",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "coins",
      "say": [
       "audio/574956a30a4bc0d6.mp3"
@@ -3714,7 +3714,7 @@
      "text": "boots",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "boots",
      "say": [
       "audio/cbb2bf57202ec6cb.mp3"
@@ -3729,7 +3729,7 @@
      "text": "mouth",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "mouth",
      "say": [
       "audio/0fa65cbfe63206e9.mp3"
@@ -3744,7 +3744,7 @@
      "text": "couch",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "couch",
      "say": [
       "audio/cb9b56977f0e7b8d.mp3"
@@ -3759,7 +3759,7 @@
      "text": "books",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "books",
      "say": [
       "audio/9d51c287653dc666.mp3"
@@ -3774,7 +3774,7 @@
      "text": "hooks",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "hooks",
      "say": [
       "audio/5e93dc5be0ba4cd3.mp3"
@@ -3789,7 +3789,7 @@
      "text": "moons",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "moons",
      "say": [
       "audio/f2941ad1c32fcd0c.mp3"
@@ -3804,7 +3804,7 @@
      "text": "boats",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "boats",
      "say": [
       "audio/c4c5ccc836c72ecf.mp3"
@@ -3819,7 +3819,7 @@
      "text": "coats",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "coats",
      "say": [
       "audio/b9cc3bd1f896067f.mp3"
@@ -3834,7 +3834,7 @@
      "text": "soaps",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "soaps",
      "say": [
       "audio/5cbf6d1b7d511be2.mp3"
@@ -3859,7 +3859,7 @@
      "text": "sails",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "sails",
      "say": [
       "audio/eede5670a09da8c1.mp3"
@@ -3874,7 +3874,7 @@
      "text": "rails",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "rails",
      "say": [
       "audio/8dcf8233e2af34ef.mp3"
@@ -3889,7 +3889,7 @@
      "text": "seals",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "seals",
      "say": [
       "audio/9e685377666fb396.mp3"
@@ -3904,7 +3904,7 @@
      "text": "jeans",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "jeans",
      "say": [
       "audio/58e1a84e5ce141a1.mp3"
@@ -3919,7 +3919,7 @@
      "text": "heels",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "heels",
      "say": [
       "audio/8f7cfea70725d5ec.mp3"
@@ -3934,7 +3934,7 @@
      "text": "peaks",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "peaks",
      "say": [
       "audio/5e5dab3abdcd5be9.mp3"
@@ -3949,7 +3949,7 @@
      "text": "goats",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "goats",
      "say": [
       "audio/7ecb2284eb5d698b.mp3"
@@ -3964,7 +3964,7 @@
      "text": "roads",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "roads",
      "say": [
       "audio/0bdddd6999a66a98.mp3"
@@ -3979,7 +3979,7 @@
      "text": "tools",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "tools",
      "say": [
       "audio/546e4da7feb42822.mp3"
@@ -3994,7 +3994,7 @@
      "text": "loops",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "loops",
      "say": [
       "audio/86c44abafd94a1eb.mp3"
@@ -4009,7 +4009,7 @@
      "text": "sound",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "sound",
      "say": [
       "audio/3f63b3f2d1f226d8.mp3"
@@ -4024,7 +4024,7 @@
      "text": "seats",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "seats",
      "say": [
       "audio/ed7d28543a8e65db.mp3"
@@ -4039,7 +4039,7 @@
      "text": "meats",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "meats",
      "say": [
       "audio/84adaa7057179898.mp3"
@@ -4054,7 +4054,7 @@
      "text": "jeeps",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "jeeps",
      "say": [
       "audio/c9775bd655106ff9.mp3"
@@ -4069,7 +4069,7 @@
      "text": "pails",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "pails",
      "say": [
       "audio/a6620f0d0cf609a5.mp3"
@@ -4084,7 +4084,7 @@
      "text": "rains",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "rains",
      "say": [
       "audio/04240843e3bdb7d2.mp3"
@@ -4099,7 +4099,7 @@
      "text": "bowls",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "bowls",
      "say": [
       "audio/c282cb0d78a9e837.mp3"
@@ -4124,7 +4124,7 @@
      "text": "gowns",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "gowns",
      "say": [
       "audio/a7e87a6276952b07.mp3"
@@ -4139,7 +4139,7 @@
      "text": "yawns",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "yawns",
      "say": [
       "audio/ce68703742177128.mp3"
@@ -4154,7 +4154,7 @@
      "text": "towns",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "towns",
      "say": [
       "audio/c171b6e118332817.mp3"
@@ -4169,7 +4169,7 @@
      "text": "howls",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "howls",
      "say": [
       "audio/c8755175070de6c7.mp3"
@@ -4184,7 +4184,7 @@
      "text": "pouch",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "pouch",
      "say": [
       "audio/6ef0d7e2b42a8840.mp3"
@@ -4199,7 +4199,7 @@
      "text": "roach",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "roach",
      "say": [
       "audio/6193608a18862a2f.mp3"
@@ -4214,7 +4214,7 @@
      "text": "teach",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "teach",
      "say": [
       "audio/9c912f1c3c2abe0c.mp3"
@@ -4229,7 +4229,7 @@
      "text": "faint",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "faint",
      "say": [
       "audio/fbcc455b17335b71.mp3"
@@ -4244,7 +4244,7 @@
      "text": "point",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "point",
      "say": [
       "audio/beddd02a18667041.mp3"
@@ -4259,7 +4259,7 @@
      "text": "round",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "round",
      "say": [
       "audio/f75f8e6d4ab434cc.mp3"
@@ -4274,7 +4274,7 @@
      "text": "reads",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "reads",
      "say": [
       "audio/18b58df619c47ed0.mp3"
@@ -4289,7 +4289,7 @@
      "text": "woods",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "woods",
      "say": [
       "audio/64ef960547221589.mp3"
@@ -4304,7 +4304,7 @@
      "text": "looks",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "looks",
      "say": [
       "audio/e0c2ff743f484ebc.mp3"
@@ -4319,7 +4319,7 @@
      "text": "cooks",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "cooks",
      "say": [
       "audio/2e109cc11c1bc443.mp3"
@@ -4334,7 +4334,7 @@
      "text": "meals",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "meals",
      "say": [
       "audio/ba95a238857c07ee.mp3"
@@ -4349,7 +4349,7 @@
      "text": "feeds",
      "sub": "",
      "note": "",
-     "face": "img",
+     "face": "text",
      "sound": "feeds",
      "say": [
       "audio/816b3537ef96728b.mp3"
