@@ -35,9 +35,19 @@ class MainActivity : LangActivity() {
                 recreate()
             }
         }
+        // For touch screens and remotes without a Menu key.
+        val settings = label(getString(R.string.settings_button), 18f, R.color.ink, bold = true).apply {
+            setBackgroundResource(R.drawable.tile_bg)
+            isFocusable = true
+            isClickable = true
+            setPadding(dp(20), dp(8), dp(20), dp(8))
+            zoomOnFocus()
+            setOnClickListener { openSettings() }
+        }
         column.addView(LinearLayout(this).apply {
             clipChildren = false
             gravity = android.view.Gravity.END
+            addView(settings, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { rightMargin = dp(10) })
             addView(language, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { rightMargin = dp(10) })
         }, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
         var first: View? = null

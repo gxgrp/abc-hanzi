@@ -11,4 +11,8 @@
     <string name="replay_description">再听一遍</string>
     <string name="switch_language">🌐  English</string>
     <string name="credits">图片：OpenMoji（openmoji.org），CC BY-SA 4.0　·　笔顺：Make Me a Hanzi，Arphic Public License</string>
+    <string name="settings">设置</string>
+    <string name="settings_button">⚙  设置</string>
+    <string name="auto_say_on">🔊  自动朗读：开</string>
+    <string name="auto_say_off">🔇  自动朗读：关</string>
 </resources>

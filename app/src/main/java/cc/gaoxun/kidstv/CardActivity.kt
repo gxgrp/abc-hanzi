@@ -40,6 +40,7 @@ class CardActivity : LangActivity() {
     private val advance = Runnable { next() }
     private var canAutoplay = false
     private var autoplay = false
+    private var autoSay = true
     private var stopped = false
     private var wordSp = WORD_SP
     private var wordSubSp = WORD_SUB_SP
@@ -63,7 +64,8 @@ class CardActivity : LangActivity() {
         }
         player = Player(this)
         canAutoplay = topic.section == Content.SECTION_HANZI || (topic.section == Content.SECTION_WORDS && zh)
-        autoplay = canAutoplay && savedInstanceState?.getBoolean(KEY_AUTOPLAY, true) != false
+        autoSay = AutoSay.isOn(this)
+        autoplay = canAutoplay && (savedInstanceState?.getBoolean(KEY_AUTOPLAY) ?: autoSay) // silent cards start paused
         index = (savedInstanceState?.getInt(MainActivity.EXTRA_INDEX) ?: intent.getIntExtra(MainActivity.EXTRA_INDEX, 0))
             .coerceIn(0, topic.items.size - 1)
 
@@ -211,7 +213,7 @@ class CardActivity : LangActivity() {
         note.fitTo(w, sizes.third)
         note.visibility = if (item.note.isEmpty()) View.GONE else View.VISIBLE
         showPosition()
-        say()
+        sayIfOn()
     }
 
     private fun showPosition() {
@@ -225,6 +227,13 @@ class CardActivity : LangActivity() {
         player.play(topic.items[index].say) {
             if (autoplay) main.postDelayed(advance, (grid?.remainingMs() ?: 0L) + AUTO_PAUSE_MS)
         }
+    }
+
+    // Autoplay always speaks; otherwise the card speaks only if the setting is on.
+    private fun sayIfOn() {
+        if (autoSay || autoplay) return say()
+        main.removeCallbacks(advance)
+        player.stop()
     }
 
     // After the last card, the end screen; it counts down to the next group, but not past the section's end.
@@ -304,7 +313,8 @@ class CardActivity : LangActivity() {
 
     override fun onResume() {
         super.onResume()
-        if (stopped && !ending) say()
+        autoSay = AutoSay.isOn(this) // the settings may have changed it
+        if (stopped && !ending && !relaunching) sayIfOn()
         stopped = false
     }
 

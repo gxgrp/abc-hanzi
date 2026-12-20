@@ -242,7 +242,7 @@ class QuizActivity : LangActivity() {
 
     override fun onResume() {
         super.onResume()
-        if (!::state.isInitialized) return
+        if (!::state.isInitialized || relaunching) return
         when (state.phase) {
             QuizState.Phase.ASKING -> ask(intro()) // the question again, as a pause cut it off
             QuizState.Phase.PRAISE -> next() // the praise was cut off: move on instead of leaving the round locked

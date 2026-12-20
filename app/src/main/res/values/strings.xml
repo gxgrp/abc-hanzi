@@ -20,4 +20,9 @@
     <string name="progress" translatable="false">%1$d / %2$d</string>
     <string name="result" translatable="false">⭐ %1$d / %2$d</string>
     <string name="credits">Pictures: OpenMoji (openmoji.org), CC BY-SA 4.0  ·  Stroke order: Make Me a Hanzi, Arphic Public License</string>
+    <string name="settings">Settings</string>
+    <string name="settings_button">⚙  Settings</string>
+    <!-- Whether a card says itself when it appears. -->
+    <string name="auto_say_on">🔊  Auto sound: on</string>
+    <string name="auto_say_off">🔇  Auto sound: off</string>
 </resources>

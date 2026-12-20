@@ -24,6 +24,7 @@
         </activity>
         <activity android:name=".TopicActivity" android:configChanges="keyboard|keyboardHidden|navigation" android:exported="false" android:screenOrientation="landscape" />
         <activity android:name=".CardActivity" android:configChanges="keyboard|keyboardHidden|navigation" android:exported="false" android:screenOrientation="landscape" />
+        <activity android:name=".SettingsActivity" android:configChanges="keyboard|keyboardHidden|navigation" android:exported="false" android:screenOrientation="landscape" android:theme="@style/PanelTheme" />
         <activity android:name=".QuizActivity" android:configChanges="keyboard|keyboardHidden|navigation" android:exported="false" android:screenOrientation="landscape" />
     </application>
 </manifest>

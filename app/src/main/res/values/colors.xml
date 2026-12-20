@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="bg">#FF23395B</color>
+    <color name="panel">#FF1A2C47</color>
+    <color name="scrim">#99000000</color>
     <color name="tile">#FFF3F6FB</color>
     <color name="focus">#FFFFC83D</color>
     <color name="ink">#FF1F2933</color>
