@@ -29,18 +29,6 @@ object Lang {
     }
 }
 
-// Whether a card says itself when it appears; OK says it either way.
-object AutoSay {
-    private const val KEY = "autoSay"
-
-    fun isOn(ctx: Context): Boolean =
-        ctx.applicationContext.getSharedPreferences(Lang.PREFS, Context.MODE_PRIVATE).getBoolean(KEY, true)
-
-    fun set(ctx: Context, on: Boolean) {
-        ctx.applicationContext.getSharedPreferences(Lang.PREFS, Context.MODE_PRIVATE).edit().putBoolean(KEY, on).apply()
-    }
-}
-
 // Every screen reads its strings in the chosen language, is made again when coming back after a change, and opens the settings on Menu.
 open class LangActivity : Activity() {
     private var createdZh = false

@@ -15,4 +15,12 @@
     <string name="settings_button">⚙  设置</string>
     <string name="auto_say_on">🔊  自动朗读：开</string>
     <string name="auto_say_off">🔇  自动朗读：关</string>
+    <string name="move_on_on">▶  自动翻页：开</string>
+    <string name="move_on_off">⏸  自动翻页：关</string>
+    <string name="pause_setting">⏱  翻页间隔：%1$d 秒</string>
+    <string name="countdown_setting">⏭  下一组倒计时：%1$d 秒</string>
+    <string name="countdown_off">⏭  下一组：等待选择</string>
+    <string name="reset_scores">🗑  清除最高分</string>
+    <string name="reset_confirm">再按一次确认清除</string>
+    <string name="reset_done">✓  最高分已清除</string>
 </resources>

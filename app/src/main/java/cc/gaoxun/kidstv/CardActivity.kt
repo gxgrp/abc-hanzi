@@ -19,7 +19,7 @@ import android.widget.LinearLayout
 import android.widget.TextView
 
 // One big card: left and right move through the topic, OK says it again.
-// Chinese cards go on to the next card by themselves; up, down or play/pause stops and restarts that.
+// Chinese cards go on to the next card by themselves if the settings say so; up, down or play/pause stops and restarts that.
 // After the last card: Again, or the next group of the section, which follows by itself during autoplay
 // except after the section's last group, where autoplay stops.
 class CardActivity : LangActivity() {
@@ -41,6 +41,9 @@ class CardActivity : LangActivity() {
     private var canAutoplay = false
     private var autoplay = false
     private var autoSay = true
+    private var moveOn = true
+    private var pauseMs = 0L
+    private var countdownS = 0
     private var stopped = false
     private var wordSp = WORD_SP
     private var wordSubSp = WORD_SUB_SP
@@ -64,8 +67,8 @@ class CardActivity : LangActivity() {
         }
         player = Player(this)
         canAutoplay = topic.section == Content.SECTION_HANZI || (topic.section == Content.SECTION_WORDS && zh)
-        autoSay = AutoSay.isOn(this)
-        autoplay = canAutoplay && (savedInstanceState?.getBoolean(KEY_AUTOPLAY) ?: autoSay) // silent cards start paused
+        readSettings()
+        autoplay = canAutoplay && (savedInstanceState?.getBoolean(KEY_AUTOPLAY) ?: moveOn)
         index = (savedInstanceState?.getInt(MainActivity.EXTRA_INDEX) ?: intent.getIntExtra(MainActivity.EXTRA_INDEX, 0))
             .coerceIn(0, topic.items.size - 1)
 
@@ -145,10 +148,10 @@ class CardActivity : LangActivity() {
         player.stop()
         for (v in listOf(row, position, hint)) v.visibility = View.INVISIBLE
         end.visibility = View.VISIBLE
-        countdown = if (auto) COUNTDOWN_S else 0
+        countdown = if (auto) countdownS else 0
         showCountdown()
         nextButton.requestFocus()
-        if (auto) main.postDelayed(tick, 1000)
+        if (countdown > 0) main.postDelayed(tick, 1000)
     }
 
     private fun showCountdown() {
@@ -213,7 +216,7 @@ class CardActivity : LangActivity() {
         note.fitTo(w, sizes.third)
         note.visibility = if (item.note.isEmpty()) View.GONE else View.VISIBLE
         showPosition()
-        sayIfOn()
+        present()
     }
 
     private fun showPosition() {
@@ -225,15 +228,26 @@ class CardActivity : LangActivity() {
     private fun say() {
         main.removeCallbacks(advance)
         player.play(topic.items[index].say) {
-            if (autoplay) main.postDelayed(advance, (grid?.remainingMs() ?: 0L) + AUTO_PAUSE_MS)
+            if (autoplay) main.postDelayed(advance, (grid?.remainingMs() ?: 0L) + pauseMs)
         }
     }
 
-    // Autoplay always speaks; otherwise the card speaks only if the setting is on.
-    private fun sayIfOn() {
-        if (autoSay || autoplay) return say()
+    // A new card: said if Auto sound is on; during autoplay a silent card stays a little longer instead.
+    private fun present() {
+        if (autoSay) return say()
         main.removeCallbacks(advance)
         player.stop()
+        if (autoplay) main.postDelayed(advance, (grid?.remainingMs() ?: 0L) + SILENT_MS + pauseMs)
+    }
+
+    // A change of "moving on" in the settings applies to this screen too; ▲ ▼ change only this screen.
+    private fun readSettings() {
+        autoSay = Settings.autoSay(this)
+        pauseMs = Settings.pauseS(this) * 1000L
+        countdownS = Settings.countdownS(this)
+        val m = Settings.moveOn(this)
+        if (m != moveOn) autoplay = canAutoplay && m
+        moveOn = m
     }
 
     // After the last card, the end screen; it counts down to the next group, but not past the section's end.
@@ -313,8 +327,9 @@ class CardActivity : LangActivity() {
 
     override fun onResume() {
         super.onResume()
-        autoSay = AutoSay.isOn(this) // the settings may have changed it
-        if (stopped && !ending && !relaunching) sayIfOn()
+        readSettings() // the settings panel may have changed them
+        if (::position.isInitialized) showPosition()
+        if (stopped && !ending && !relaunching) present()
         stopped = false
     }
 
@@ -335,8 +350,7 @@ class CardActivity : LangActivity() {
         const val EXTRA_NEXT_TOPIC = "nextTopic"
         private const val KEY_AUTOPLAY = "autoplay"
         private const val KEY_ENDING = "ending"
-        private const val COUNTDOWN_S = 10
-        private const val AUTO_PAUSE_MS = 2000L
+        private const val SILENT_MS = 1500L // a silent card's time in place of its voice
         private const val LONG_PRESS_MS = 600L
         private const val WORD_SP = 96f
         private const val WORD_SUB_SP = 32f

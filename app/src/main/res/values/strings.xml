@@ -25,4 +25,13 @@
     <!-- Whether a card says itself when it appears. -->
     <string name="auto_say_on">🔊  Auto sound: on</string>
     <string name="auto_say_off">🔇  Auto sound: off</string>
+    <!-- Whether Chinese cards go on to the next card by themselves. -->
+    <string name="move_on_on">▶  Cards move on: on</string>
+    <string name="move_on_off">⏸  Cards move on: off</string>
+    <string name="pause_setting">⏱  Pause between cards: %1$d s</string>
+    <string name="countdown_setting">⏭  Next group in: %1$d s</string>
+    <string name="countdown_off">⏭  Next group: wait</string>
+    <string name="reset_scores">🗑  Reset best scores</string>
+    <string name="reset_confirm">Press again to reset</string>
+    <string name="reset_done">✓  Best scores reset</string>
 </resources>

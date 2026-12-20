@@ -13,7 +13,6 @@ import android.widget.TextView
 class MainActivity : LangActivity() {
     private val scoreLabels = mutableMapOf<String, TextView>()
     private lateinit var scores: Scores
-    private var focusLanguage = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -22,18 +21,6 @@ class MainActivity : LangActivity() {
         val column = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(SAFE_H), dp(SAFE_V), dp(SAFE_H), dp(SAFE_V))
-        }
-        val language = label(getString(R.string.switch_language), 18f, R.color.ink, bold = true).apply {
-            setBackgroundResource(R.drawable.tile_bg)
-            isFocusable = true
-            isClickable = true
-            setPadding(dp(20), dp(8), dp(20), dp(8))
-            zoomOnFocus()
-            setOnClickListener {
-                Lang.set(this@MainActivity, !zh)
-                focusLanguage = true
-                recreate()
-            }
         }
         // For touch screens and remotes without a Menu key.
         val settings = label(getString(R.string.settings_button), 18f, R.color.ink, bold = true).apply {
@@ -48,7 +35,6 @@ class MainActivity : LangActivity() {
             clipChildren = false
             gravity = android.view.Gravity.END
             addView(settings, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { rightMargin = dp(10) })
-            addView(language, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { rightMargin = dp(10) })
         }, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
         var first: View? = null
         val sections = listOf(
@@ -76,12 +62,7 @@ class MainActivity : LangActivity() {
         }
         column.addView(label(getString(R.string.credits), 12f, R.color.on_bg_soft).apply { setPadding(0, dp(16), 0, 0) })
         setContentView(scroller(column))
-        if (savedInstanceState?.getBoolean(KEY_FOCUS_LANGUAGE) == true) language.focusFirst() else first?.focusFirst()
-    }
-
-    override fun onSaveInstanceState(outState: Bundle) {
-        super.onSaveInstanceState(outState)
-        outState.putBoolean(KEY_FOCUS_LANGUAGE, focusLanguage)
+        first?.focusFirst()
     }
 
     override fun onResume() {
@@ -95,6 +76,5 @@ class MainActivity : LangActivity() {
     companion object {
         const val EXTRA_TOPIC = "topic"
         const val EXTRA_INDEX = "index"
-        private const val KEY_FOCUS_LANGUAGE = "focusLanguage"
     }
 }

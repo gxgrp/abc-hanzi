@@ -27,6 +27,11 @@ class Scores(ctx: Context) {
         }
     }
 
+    // Drops every best score, keeping the version so nothing is moved again.
+    fun clear() {
+        prefs.edit().clear().putInt(KEY_VERSION, VERSION).apply()
+    }
+
     companion object {
         const val VERSION = 1
         private const val KEY_VERSION = "version"
