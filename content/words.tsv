@@ -17,7 +17,7 @@ food	🍉	watermelon	西瓜	xīguā
 food	🍚	rice	米饭	mǐfàn
 food	🍜	noodles	面条	miàntiáo
 food	🥚	egg	鸡蛋	jīdàn
-food	🥛	milk	牛奶	niúnǎi
+food	pic:milk	milk	牛奶	niúnǎi
 food	🍞	bread	面包	miànbāo
 colors	❤️	red	红色	hóngsè
 colors	💛	yellow	黄色	huángsè
@@ -39,8 +39,8 @@ numbers	7️⃣	seven	七	qī
 numbers	8️⃣	eight	八	bā
 numbers	9️⃣	nine	九	jiǔ
 numbers	🔟	ten	十	shí
-family	👩	mom	妈妈	māma
-family	👨	dad	爸爸	bàba
+family	👩‍🦱	mom	妈妈	māma
+family	🧔	dad	爸爸	bàba
 family	👴	grandpa	爷爷	yéye
 family	👵	grandma	奶奶	nǎinai
 family	👦	brother	哥哥	gēge

@@ -488,7 +488,7 @@
      "id": "food-7"
     },
     {
-     "img": "img/1f95b.webp",
+     "img": "img/milk.webp",
      "text": "牛奶",
      "sub": "niúnǎi",
      "note": "",
@@ -1090,7 +1090,7 @@
    "titleZh": "家人",
    "items": [
     {
-     "img": "img/1f469.webp",
+     "img": "img/1f469-200d-1f9b1.webp",
      "text": "妈妈",
      "sub": "māma",
      "note": "",
@@ -1116,7 +1116,7 @@
      "id": "family-0"
     },
     {
-     "img": "img/1f468.webp",
+     "img": "img/1f9d4.webp",
      "text": "爸爸",
      "sub": "bàba",
      "note": "",
@@ -2520,17 +2520,17 @@
      "id": "cvc2-14"
     },
     {
-     "img": "img/2615.webp",
-     "text": "mug",
+     "img": "img/1f6c1.webp",
+     "text": "tub",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "mug",
+     "sound": "tub",
      "say": [
-      "audio/6d25e3407cc2f0a9.mp3"
+      "audio/a8113e0c2d05c414.mp3"
      ],
      "ask": [
-      "audio/6d25e3407cc2f0a9.mp3"
+      "audio/a8113e0c2d05c414.mp3"
      ],
      "id": "cvc2-15"
     },
@@ -2650,7 +2650,7 @@
      "id": "cvc3-5"
     },
     {
-     "img": "img/1f6e9.webp",
+     "img": "img/2708.webp",
      "text": "jet",
      "sub": "",
      "note": "",
@@ -2930,7 +2930,7 @@
      "id": "cvcc-7"
     },
     {
-     "img": "img/1f95b.webp",
+     "img": "img/milk.webp",
      "text": "milk",
      "sub": "",
      "note": "",
@@ -3135,17 +3135,17 @@
      "id": "cvcc2-3"
     },
     {
-     "img": "img/1fa94.webp",
-     "text": "lamp",
+     "img": "img/1f934.webp",
+     "text": "king",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "lamp",
+     "sound": "king",
      "say": [
-      "audio/3c1bbe3e1a1a49fa.mp3"
+      "audio/fd696aeb58216610.mp3"
      ],
      "ask": [
-      "audio/3c1bbe3e1a1a49fa.mp3"
+      "audio/fd696aeb58216610.mp3"
      ],
      "id": "cvcc2-4"
     },
@@ -3385,17 +3385,17 @@
      "id": "cvcc3-2"
     },
     {
-     "img": "img/26f8.webp",
-     "text": "rink",
+     "img": "img/1f33d.webp",
+     "text": "corn",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "rink",
+     "sound": "corn",
      "say": [
-      "audio/0892b56e1d35ac13.mp3"
+      "audio/b2d6906bde002139.mp3"
      ],
      "ask": [
-      "audio/0892b56e1d35ac13.mp3"
+      "audio/b2d6906bde002139.mp3"
      ],
      "id": "cvcc3-3"
     },
@@ -3505,17 +3505,17 @@
      "id": "cvcc3-10"
     },
     {
-     "img": "img/1f42b.webp",
-     "text": "hump",
+     "img": "img/1f9f6.webp",
+     "text": "yarn",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "hump",
+     "sound": "yarn",
      "say": [
-      "audio/3752e03eab751d5b.mp3"
+      "audio/eee7d2e0594f8396.mp3"
      ],
      "ask": [
-      "audio/3752e03eab751d5b.mp3"
+      "audio/eee7d2e0594f8396.mp3"
      ],
      "id": "cvcc3-11"
     },
@@ -3665,7 +3665,7 @@
      "id": "cvvcc-4"
     },
     {
-     "img": "img/1f9b7.webp",
+     "img": "img/teeth.webp",
      "text": "teeth",
      "sub": "",
      "note": "",
@@ -3695,7 +3695,7 @@
      "id": "cvvcc-6"
     },
     {
-     "img": "img/1fa99.webp",
+     "img": "img/coins.webp",
      "text": "coins",
      "sub": "",
      "note": "",
@@ -3710,7 +3710,7 @@
      "id": "cvvcc-7"
     },
     {
-     "img": "img/1f462.webp",
+     "img": "img/boots.webp",
      "text": "boots",
      "sub": "",
      "note": "",
@@ -3770,7 +3770,7 @@
      "id": "cvvcc-11"
     },
     {
-     "img": "img/1fa9d.webp",
+     "img": "img/hooks.webp",
      "text": "hooks",
      "sub": "",
      "note": "",
@@ -3800,7 +3800,7 @@
      "id": "cvvcc-13"
     },
     {
-     "img": "img/1f6a4.webp",
+     "img": "img/boats.webp",
      "text": "boats",
      "sub": "",
      "note": "",
@@ -3815,7 +3815,7 @@
      "id": "cvvcc-14"
     },
     {
-     "img": "img/1f9e5.webp",
+     "img": "img/coats.webp",
      "text": "coats",
      "sub": "",
      "note": "",
@@ -3830,17 +3830,17 @@
      "id": "cvvcc-15"
     },
     {
-     "img": "img/1f9fc.webp",
-     "text": "soaps",
+     "img": "img/1f9ae.webp",
+     "text": "leash",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "soaps",
+     "sound": "leash",
      "say": [
-      "audio/5cbf6d1b7d511be2.mp3"
+      "audio/ecbe7ffac6907d22.mp3"
      ],
      "ask": [
-      "audio/5cbf6d1b7d511be2.mp3"
+      "audio/ecbe7ffac6907d22.mp3"
      ],
      "id": "cvvcc-16"
     }
@@ -3885,7 +3885,7 @@
      "id": "cvvcc2-1"
     },
     {
-     "img": "img/1f9ad.webp",
+     "img": "img/seals.webp",
      "text": "seals",
      "sub": "",
      "note": "",
@@ -3915,7 +3915,7 @@
      "id": "cvvcc2-3"
     },
     {
-     "img": "img/1f460.webp",
+     "img": "img/heels.webp",
      "text": "heels",
      "sub": "",
      "note": "",
@@ -3945,7 +3945,7 @@
      "id": "cvvcc2-5"
     },
     {
-     "img": "img/1f410.webp",
+     "img": "img/goats.webp",
      "text": "goats",
      "sub": "",
      "note": "",
@@ -3960,7 +3960,7 @@
      "id": "cvvcc2-6"
     },
     {
-     "img": "img/1f6e3.webp",
+     "img": "img/roads.webp",
      "text": "roads",
      "sub": "",
      "note": "",
@@ -4020,7 +4020,7 @@
      "id": "cvvcc2-10"
     },
     {
-     "img": "img/1f4ba.webp",
+     "img": "img/seats.webp",
      "text": "seats",
      "sub": "",
      "note": "",
@@ -4035,22 +4035,22 @@
      "id": "cvvcc2-11"
     },
     {
-     "img": "img/1f356.webp",
-     "text": "meats",
+     "img": "img/1f357.webp",
+     "text": "roast",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "meats",
+     "sound": "roast",
      "say": [
-      "audio/84adaa7057179898.mp3"
+      "audio/49389e742d1cecc4.mp3"
      ],
      "ask": [
-      "audio/84adaa7057179898.mp3"
+      "audio/49389e742d1cecc4.mp3"
      ],
      "id": "cvvcc2-12"
     },
     {
-     "img": "img/1f699.webp",
+     "img": "img/jeeps.webp",
      "text": "jeeps",
      "sub": "",
      "note": "",
@@ -4065,7 +4065,7 @@
      "id": "cvvcc2-13"
     },
     {
-     "img": "img/1faa3.webp",
+     "img": "img/pails.webp",
      "text": "pails",
      "sub": "",
      "note": "",
@@ -4080,22 +4080,22 @@
      "id": "cvvcc2-14"
     },
     {
-     "img": "img/1f327.webp",
-     "text": "rains",
+     "img": "img/1f3dd.webp",
+     "text": "coast",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "rains",
+     "sound": "coast",
      "say": [
-      "audio/04240843e3bdb7d2.mp3"
+      "audio/601283ea52bc0ac4.mp3"
      ],
      "ask": [
-      "audio/04240843e3bdb7d2.mp3"
+      "audio/601283ea52bc0ac4.mp3"
      ],
      "id": "cvvcc2-15"
     },
     {
-     "img": "img/1f963.webp",
+     "img": "img/bowls.webp",
      "text": "bowls",
      "sub": "",
      "note": "",
@@ -4120,7 +4120,7 @@
    "titleZh": "CVVCC 单词三",
    "items": [
     {
-     "img": "img/1f457.webp",
+     "img": "img/gowns.webp",
      "text": "gowns",
      "sub": "",
      "note": "",
@@ -4135,17 +4135,17 @@
      "id": "cvvcc3-0"
     },
     {
-     "img": "img/1f971.webp",
-     "text": "yawns",
+     "img": "img/1f9d4.webp",
+     "text": "beard",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "yawns",
+     "sound": "beard",
      "say": [
-      "audio/ce68703742177128.mp3"
+      "audio/b6cfa2f11f671b13.mp3"
      ],
      "ask": [
-      "audio/ce68703742177128.mp3"
+      "audio/b6cfa2f11f671b13.mp3"
      ],
      "id": "cvvcc3-1"
     },
@@ -4165,17 +4165,17 @@
      "id": "cvvcc3-2"
     },
     {
-     "img": "img/1f43a.webp",
-     "text": "howls",
+     "img": "img/1f415.webp",
+     "text": "hound",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "howls",
+     "sound": "hound",
      "say": [
-      "audio/c8755175070de6c7.mp3"
+      "audio/3d3eeac0157d010b.mp3"
      ],
      "ask": [
-      "audio/c8755175070de6c7.mp3"
+      "audio/3d3eeac0157d010b.mp3"
      ],
      "id": "cvvcc3-3"
     },
@@ -4270,22 +4270,22 @@
      "id": "cvvcc3-9"
     },
     {
-     "img": "img/1f4d6.webp",
-     "text": "reads",
+     "img": "img/1f522.webp",
+     "text": "count",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "reads",
+     "sound": "count",
      "say": [
-      "audio/18b58df619c47ed0.mp3"
+      "audio/caa1440498dee294.mp3"
      ],
      "ask": [
-      "audio/18b58df619c47ed0.mp3"
+      "audio/caa1440498dee294.mp3"
      ],
      "id": "cvvcc3-10"
     },
     {
-     "img": "img/1f332.webp",
+     "img": "img/woods.webp",
      "text": "woods",
      "sub": "",
      "note": "",
@@ -4300,22 +4300,22 @@
      "id": "cvvcc3-11"
     },
     {
-     "img": "img/1f440.webp",
-     "text": "looks",
+     "img": "img/2764.webp",
+     "text": "heart",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "looks",
+     "sound": "heart",
      "say": [
-      "audio/e0c2ff743f484ebc.mp3"
+      "audio/79181ac2a6dd6a15.mp3"
      ],
      "ask": [
-      "audio/e0c2ff743f484ebc.mp3"
+      "audio/79181ac2a6dd6a15.mp3"
      ],
      "id": "cvvcc3-12"
     },
     {
-     "img": "img/1f9d1-200d-1f373.webp",
+     "img": "img/cooks.webp",
      "text": "cooks",
      "sub": "",
      "note": "",
@@ -4330,7 +4330,7 @@
      "id": "cvvcc3-13"
     },
     {
-     "img": "img/1f371.webp",
+     "img": "img/meals.webp",
      "text": "meals",
      "sub": "",
      "note": "",
@@ -4345,17 +4345,17 @@
      "id": "cvvcc3-14"
     },
     {
-     "img": "img/1f37c.webp",
-     "text": "feeds",
+     "img": "img/1f482.webp",
+     "text": "guard",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "feeds",
+     "sound": "guard",
      "say": [
-      "audio/816b3537ef96728b.mp3"
+      "audio/aca7a9433c8957a9.mp3"
      ],
      "ask": [
-      "audio/816b3537ef96728b.mp3"
+      "audio/aca7a9433c8957a9.mp3"
      ],
      "id": "cvvcc3-15"
     }
@@ -4605,7 +4605,7 @@
      "id": "clothes-4"
     },
     {
-     "img": "img/1f9e6.webp",
+     "img": "img/socks.webp",
      "text": "socks",
      "sub": "",
      "note": "",
@@ -4620,7 +4620,7 @@
      "id": "clothes-5"
     },
     {
-     "img": "img/1f45f.webp",
+     "img": "img/shoes.webp",
      "text": "shoes",
      "sub": "",
      "note": "",
@@ -4651,16 +4651,16 @@
     },
     {
      "img": "img/1f9e4.webp",
-     "text": "gloves",
+     "text": "mittens",
      "sub": "",
      "note": "",
      "face": "img",
-     "sound": "gloves",
+     "sound": "mittens",
      "say": [
-      "audio/0a35728e796cbe72.mp3"
+      "audio/c6f021c4f657cae6.mp3"
      ],
      "ask": [
-      "audio/0a35728e796cbe72.mp3"
+      "audio/c6f021c4f657cae6.mp3"
      ],
      "id": "clothes-8"
     },
@@ -6770,7 +6770,7 @@
      "id": "nouns-27"
     },
     {
-     "img": "img/1f468.webp",
+     "img": "img/1f9d4.webp",
      "text": "father",
      "sub": "",
      "note": "",
@@ -6980,7 +6980,7 @@
      "id": "nouns-41"
     },
     {
-     "img": "img/1f9d4.webp",
+     "img": "img/1f468.webp",
      "text": "man",
      "sub": "",
      "note": "",
@@ -6995,7 +6995,7 @@
      "id": "nouns-42"
     },
     {
-     "img": "img/1f95b.webp",
+     "img": "img/milk.webp",
      "text": "milk",
      "sub": "",
      "note": "",
@@ -7040,7 +7040,7 @@
      "id": "nouns-45"
     },
     {
-     "img": "img/1f469.webp",
+     "img": "img/1f469-200d-1f9b1.webp",
      "text": "mother",
      "sub": "",
      "note": "",
@@ -7645,7 +7645,7 @@
      "id": "hz-numbers-13"
     },
     {
-     "img": "img/1f9e6.webp",
+     "img": "img/socks.webp",
      "text": "双",
      "sub": "shuāng",
      "word": "一双",
@@ -8175,7 +8175,7 @@
      "id": "hz-nature-20"
     },
     {
-     "img": "img/1f332.webp",
+     "img": "img/woods.webp",
      "text": "林",
      "sub": "lín",
      "word": "树林",
@@ -8658,16 +8658,16 @@
      "img": "img/1f444.webp",
      "text": "口",
      "sub": "kǒu",
-     "word": "口水",
-     "wordSub": "kǒu shuǐ",
+     "word": "张口",
+     "wordSub": "zhāng kǒu",
      "note": "",
      "face": "text",
-     "sound": "kǒu|kǒu shuǐ",
+     "sound": "kǒu|zhāng kǒu",
      "say": [
-      "audio/6e8baf4ce29e785e.mp3"
+      "audio/32253b08d2d9948d.mp3"
      ],
      "ask": [
-      "audio/6e8baf4ce29e785e.mp3"
+      "audio/32253b08d2d9948d.mp3"
      ],
      "en": {
       "note": "mouth"
@@ -9005,7 +9005,7 @@
    "titleZh": "家人",
    "items": [
     {
-     "img": "img/1f468.webp",
+     "img": "img/1f9d4.webp",
      "text": "爸",
      "sub": "bà",
      "word": "爸爸",
@@ -9025,7 +9025,7 @@
      "id": "hz-family-0"
     },
     {
-     "img": "img/1f469.webp",
+     "img": "img/1f469-200d-1f9b1.webp",
      "text": "妈",
      "sub": "mā",
      "word": "妈妈",
@@ -9205,7 +9205,7 @@
      "id": "hz-family-9"
     },
     {
-     "img": "img/1f9d4.webp",
+     "img": "img/1f468.webp",
      "text": "他",
      "sub": "tā",
      "word": "他们",
@@ -9975,7 +9975,7 @@
    "titleZh": "食物",
    "items": [
     {
-     "img": "img/1f359.webp",
+     "img": "img/1f33e.webp",
      "text": "米",
      "sub": "mǐ",
      "word": "大米",
@@ -10195,22 +10195,22 @@
      "id": "hz-food-10"
     },
     {
-     "img": "img/1f95f.webp",
+     "img": "img/1f35e.webp",
      "text": "包",
      "sub": "bāo",
-     "word": "包子",
-     "wordSub": "bāo zi",
+     "word": "面包",
+     "wordSub": "miàn bāo",
      "note": "",
      "face": "text",
-     "sound": "bāo|bāo zi",
+     "sound": "bāo|miàn bāo",
      "say": [
-      "audio/8b0149d8abad2014.mp3"
+      "audio/bd2afedd3f7cc9e1.mp3"
      ],
      "ask": [
-      "audio/8b0149d8abad2014.mp3"
+      "audio/bd2afedd3f7cc9e1.mp3"
      ],
      "en": {
-      "note": "bun"
+      "note": "bread"
      },
      "id": "hz-food-11"
     }
@@ -10805,7 +10805,7 @@
    "titleZh": "地方",
    "items": [
     {
-     "img": "img/1f30f.webp",
+     "img": "img/1f1e8-1f1f3.webp",
      "text": "国",
      "sub": "guó",
      "word": "中国",
@@ -10825,7 +10825,7 @@
      "id": "hz-places-0"
     },
     {
-     "img": "img/1f3ef.webp",
+     "img": "img/beijing.webp",
      "text": "京",
      "sub": "jīng",
      "word": "北京",
@@ -11445,22 +11445,22 @@
      "id": "hz-things2-2"
     },
     {
-     "img": "img/1f3be.webp",
+     "img": "img/1f945.webp",
      "text": "网",
      "sub": "wǎng",
-     "word": "网球",
-     "wordSub": "wǎng qiú",
+     "word": "球网",
+     "wordSub": "qiú wǎng",
      "note": "",
      "face": "text",
-     "sound": "wǎng|wǎng qiú",
+     "sound": "wǎng|qiú wǎng",
      "say": [
-      "audio/33b59c377e762348.mp3"
+      "audio/91e8e40dfe1e7956.mp3"
      ],
      "ask": [
-      "audio/33b59c377e762348.mp3"
+      "audio/91e8e40dfe1e7956.mp3"
      ],
      "en": {
-      "note": "tennis"
+      "note": "net"
      },
      "id": "hz-things2-3"
     },
@@ -12555,7 +12555,7 @@
      "id": "hz-actions2-9"
     },
     {
-     "img": "img/1f932.webp",
+     "img": "img/1f381.webp",
      "text": "给",
      "sub": "gěi",
      "word": "给你",
@@ -13965,7 +13965,7 @@
    "titleZh": "常用二",
    "items": [
     {
-     "img": "img/2b55.webp",
+     "img": "img/2705.webp",
      "text": "对",
      "sub": "duì",
      "word": "对了",
@@ -14415,7 +14415,7 @@
      "id": "hz-common3-6"
     },
     {
-     "img": "img/1f46f.webp",
+     "img": "img/same.webp",
      "text": "样",
      "sub": "yàng",
      "word": "一样",

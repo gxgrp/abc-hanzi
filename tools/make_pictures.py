@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Makes content/pictures/*.png: pictures OpenMoji lacks (a table) and scenes for where-words (a ball on the table) and words like long and few.
+"""Makes content/pictures/*.png: pictures OpenMoji lacks (a table) and scenes for where-words (a ball on the table), words like long and few, and several of a thing for plurals.
 
 Usage: python3 -I tools/make_pictures.py --openmoji DIR
 """
@@ -20,8 +20,18 @@ ORANGE = (241, 179, 22, 255)
 WOOD = (234, 198, 150, 255)
 PINK = (234, 90, 71, 255)
 GREY = (154, 154, 154, 255)
+BLUE = (146, 211, 245, 255)
+WHITE = (255, 255, 255, 255)
 PEEL = (232, 128, 32, 255)
 FLESH = (252, 196, 92, 255)
+
+# Plurals OpenMoji draws as one: name -> (hexcode, how many)
+PLURALS = {
+    "coins": ("1FA99", 3), "boots": ("1F462", 2), "hooks": ("1FA9D", 3), "boats": ("1F6A4", 2), "coats": ("1F9E5", 2),
+    "teeth": ("1F9B7", 3), "seals": ("1F9AD", 2), "heels": ("1F460", 2), "goats": ("1F410", 3), "roads": ("1F6E3", 2),
+    "seats": ("1F4BA", 2), "jeeps": ("1F699", 2), "pails": ("1FAA3", 2), "bowls": ("1F963", 2), "gowns": ("1F457", 2),
+    "meals": ("1F371", 2), "woods": ("1F332", 3), "cooks": ("1F9D1-200D-1F373", 2), "socks": ("1F9E6", 2), "shoes": ("1F45F", 2),
+}
 
 
 def table(img, left, top, right, bottom):
@@ -88,6 +98,59 @@ class Moji:
 def put(img, part, cx, bottom):
     """Pastes `part` centered at x = cx with its bottom at y = bottom."""
     img.alpha_composite(part, (round(cx - part.width / 2), round(bottom - part.height)))
+
+
+def several(moji, hexcode, n):
+    """Two of a thing side by side (one above the other if it is wide), or three with one above two."""
+    im = layer()
+    part = moji.get(hexcode, 1000)
+    if n == 3:
+        f = min(285 / part.width, 285 / part.height)
+        spots = ((S / 2, 300), (S / 4, 600), (S * 3 / 4, 600))
+    elif part.width > part.height * 1.15:
+        f = min(420 / part.width, 285 / part.height)
+        spots = ((S / 2 - 80, 300), (S / 2 + 80, 600))
+    else:
+        f = min(285 / part.width, 520 / part.height)
+        spots = ((S / 4, S / 2 + part.height * f / 2), (S * 3 / 4, S / 2 + part.height * f / 2))
+    part = part.resize((round(part.width * f), round(part.height * f)), Image.LANCZOS)
+    for cx, bottom in spots:
+        put(im, part, cx, bottom)
+    return im
+
+
+def milk_glass():
+    """A glass nearly full of milk; OpenMoji's looks empty."""
+    im = layer()
+    d = ImageDraw.Draw(im)
+    side = lambda y: 150 + (y - 60) * 50 / 500  # the left side's x at height y
+    glass = ((side(60), 60), (S - side(60), 60), (S - side(560), 560), (side(560), 560))
+    d.polygon(glass, fill=BLUE)
+    d.polygon(((side(170), 170), (S - side(170), 170), glass[2], glass[3]), fill=WHITE)
+    d.line((side(170), 170, S - side(170), 170), fill=BLACK, width=LINE)
+    d.line((*glass, glass[0]), fill=BLACK, width=LINE, joint="curve")
+    return im
+
+
+def beijing_gate():
+    """A red gate tower with two yellow roofs, after Tiananmen; OpenMoji's castle is Japanese."""
+    im = layer()
+    d = ImageDraw.Draw(im)
+    red, roof = (210, 47, 39, 255), (241, 179, 22, 255)
+    box = lambda *xy, fill: d.rectangle(xy, fill=fill, outline=BLACK, width=LINE)
+    eaves = lambda top, bottom, inset, left: d.polygon(
+        ((left + inset, top), (S - left - inset, top), (S - left, bottom), (left, bottom)), fill=roof, outline=BLACK, width=LINE)
+    box(170, 130, S - 170, 210, fill=red)
+    eaves(60, 145, 70, 110)
+    box(120, 270, S - 120, 370, fill=red)
+    for x in (200, 273, 345, 418):
+        d.line((x, 275, x, 365), fill=BLACK, width=10)
+    eaves(200, 285, 60, 60)
+    box(30, 360, S - 30, 560, fill=red)
+    for cx, w, top in ((S / 2, 50, 410), (170, 34, 445), (S - 170, 34, 445)):
+        d.pieslice((cx - w, top, cx + w, top + 2 * w), 180, 360, fill=BLACK)
+        d.rectangle((cx - w, top + w, cx + w, 555), fill=BLACK)
+    return im
 
 
 def main():
@@ -179,6 +242,19 @@ def main():
     im.alpha_composite(faded(other))
     orange_half(im, S / 2, 340, 250, False)
     pics["half"] = im
+
+    im = Image.new("RGBA", (S, S))
+    put(im, apple(230), 125, 430)
+    put(im, apple(230), S - 125, 430)
+    d = ImageDraw.Draw(im)
+    for y in (285, 335):
+        d.rounded_rectangle((S / 2 - 48, y, S / 2 + 48, y + 22), radius=8, fill=BLACK)
+    pics["same"] = im
+
+    pics["milk"] = milk_glass()
+    pics["beijing"] = beijing_gate()
+    for name, (hexcode, n) in PLURALS.items():
+        pics[name] = several(moji, hexcode, n)
 
     OUT.mkdir(parents=True, exist_ok=True)
     for name, im in pics.items():
