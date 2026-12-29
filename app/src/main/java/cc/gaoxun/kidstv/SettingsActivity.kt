@@ -44,6 +44,15 @@ class SettingsActivity : LangActivity() {
             Settings.setVoiceSpeed(this, Settings.next(Settings.VOICE_SPEEDS, Settings.voiceSpeed(this)))
         }
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) speed.visibility = View.GONE
+        val gap = row({ getString(R.string.word_gap, (Settings.wordGapMs(this) / 1000f).toString().removeSuffix(".0")) }) {
+            Settings.setWordGapMs(this, Settings.next(Settings.WORD_GAPS_MS, Settings.wordGapMs(this)))
+        }
+        fun showGap() { gap.visibility = if (Settings.sayBoth(this)) View.VISIBLE else View.GONE }
+        showGap()
+        val both = row({ getString(if (Settings.sayBoth(this)) R.string.say_both_on else R.string.say_both_off) }) {
+            Settings.setSayBoth(this, !Settings.sayBoth(this))
+            showGap()
+        }
         val moveOn = row({ getString(if (Settings.moveOn(this)) R.string.move_on_on else R.string.move_on_off) }) {
             Settings.setMoveOn(this, !Settings.moveOn(this))
         }
@@ -81,7 +90,7 @@ class SettingsActivity : LangActivity() {
             setPadding(dp(SAFE_H), dp(SAFE_V), dp(32), dp(SAFE_V))
             addView(label(getString(R.string.settings), 28f, R.color.on_bg, bold = true).apply { gravity = Gravity.START },
                 LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT).apply { bottomMargin = dp(12) })
-            for (b in listOf(sound, speed, moveOn, pause, countdown, language, reset)) {
+            for (b in listOf(sound, speed, both, gap, moveOn, pause, countdown, language, reset)) {
                 addView(b, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT).apply { setMargins(0, dp(6), 0, dp(6)) })
             }
         }

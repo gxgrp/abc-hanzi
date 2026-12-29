@@ -16,6 +16,7 @@ class Item(
     val sound: String,
     val say: List<String>,
     val ask: List<String>,
+    val sayOther: List<String>, // the word in the other language; empty where there is none
 )
 
 class Topic(
@@ -91,6 +92,9 @@ class Content(val topics: List<Topic>, val quizRounds: Int, val sfx: Map<String,
                             sound = str("sound").ifEmpty { id },
                             say = strings(arr("say")),
                             ask = strings(arr("ask")),
+                            sayOther = base.optJSONObject("en")?.optJSONArray("say").let { enSay ->
+                                if (zh || enSay == null) strings(enSay) else strings(base.optJSONArray("say"))
+                            },
                         )
                     }
                     Topic(

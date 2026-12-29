@@ -15,6 +15,14 @@ class SettingsTest {
     }
 
     @Test
+    fun theGapBetweenLanguagesIsTheSameAtAnyVoiceSpeed() {
+        assertEquals(550L + 500, Player.nextStartMs(2000, 100, 500))
+        assertEquals(440L + 500, Player.nextStartMs(2000, 125, 500))
+        assertEquals(733L + 2000, Player.nextStartMs(2000, 75, 2000))
+        assertEquals(0L, Player.nextStartMs(500, 100, 500))
+    }
+
+    @Test
     fun anUnknownValueStartsAtTheFirstChoice() {
         assertEquals(2, Settings.next(Settings.PAUSES_S, 3))
     }

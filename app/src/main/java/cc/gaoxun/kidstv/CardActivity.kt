@@ -44,6 +44,8 @@ class CardActivity : LangActivity() {
     private var autoSay = true
     private var moveOn = true
     private var pauseMs = 0L
+    private var sayBoth = false
+    private var wordGapMs = 0
     private var countdownS = 0
     private var stopped = false
     private var wordSp = WORD_SP
@@ -239,7 +241,9 @@ class CardActivity : LangActivity() {
     private fun say() {
         main.removeCallbacks(advance)
         speaking = true
-        player.play(topic.items[index].say) {
+        val item = topic.items[index]
+        val both = sayBoth && item.sayOther.isNotEmpty()
+        player.play(if (both) item.say + item.sayOther else item.say, if (both) wordGapMs else null) {
             speaking = false
             if (autoplay) main.postDelayed(advance, (grid?.remainingMs() ?: 0L) + pauseMs)
         }
@@ -259,6 +263,8 @@ class CardActivity : LangActivity() {
         autoSay = Settings.autoSay(this)
         pauseMs = Settings.pauseS(this) * 1000L
         countdownS = Settings.countdownS(this)
+        sayBoth = Settings.sayBoth(this)
+        wordGapMs = Settings.wordGapMs(this)
         val m = Settings.moveOn(this)
         if (m != moveOn) autoplay = canAutoplay && m
         moveOn = m

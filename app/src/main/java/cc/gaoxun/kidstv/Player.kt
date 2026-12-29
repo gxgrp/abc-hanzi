@@ -13,28 +13,29 @@ class Player(ctx: Context) {
     private val app = ctx.applicationContext
     private val assets = app.assets
     private val main = Handler(Looper.getMainLooper())
-    private var current: MediaPlayer? = null
+    private val playing = mutableListOf<MediaPlayer>()
     private var gen = 0
 
-    fun play(clips: List<String>, onDone: (() -> Unit)? = null) {
+    // gapMs: the silence to hear between clips, not counting the clips' own; null plays each to its end.
+    fun play(clips: List<String>, gapMs: Int? = null, onDone: (() -> Unit)? = null) {
         stop()
-        next(clips, 0, gen, onDone)
+        next(clips, 0, gen, gapMs, onDone)
     }
 
     fun stop() {
         gen++
         main.removeCallbacksAndMessages(null)
-        current?.let {
+        for (mp in playing) {
             try {
-                it.stop()
+                mp.stop()
             } catch (_: IllegalStateException) {
             }
-            it.release()
+            mp.release()
         }
-        current = null
+        playing.clear()
     }
 
-    private fun next(clips: List<String>, i: Int, g: Int, onDone: (() -> Unit)?) {
+    private fun next(clips: List<String>, i: Int, g: Int, gapMs: Int?, onDone: (() -> Unit)?) {
         if (g != gen) return
         if (i >= clips.size) {
             onDone?.invoke()
@@ -42,13 +43,16 @@ class Player(ctx: Context) {
         }
         val mp = MediaPlayer()
         var done = false
-        val advance = {
+        var timed = false
+        val advance = { waitMs: Long ->
             if (!done) {
                 done = true
-                mp.release()
-                if (current === mp) current = null
-                if (g == gen) main.postDelayed({ next(clips, i + 1, g, onDone) }, GAP_MS)
+                if (g == gen) main.postDelayed({ next(clips, i + 1, g, gapMs, onDone) }, waitMs)
             }
+        }
+        val release = {
+            mp.release()
+            playing.remove(mp)
         }
         try {
             assets.openFd(clips[i]).use { fd -> mp.setDataSource(fd.fileDescriptor, fd.startOffset, fd.length) }
@@ -58,29 +62,45 @@ class Player(ctx: Context) {
                     .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
                     .build()
             )
-            mp.setOnCompletionListener { advance() }
-            mp.setOnErrorListener { _, _, _ -> advance(); true }
+            mp.setOnCompletionListener {
+                release()
+                if (!timed) advance(GAP_MS)
+            }
+            mp.setOnErrorListener { _, _, _ -> release(); advance(GAP_MS); true }
             mp.prepare()
-            current = mp
-            setSpeed(mp)
+            playing += mp
+            val percent = setSpeed(mp)
             mp.start()
+            if (gapMs != null && i < clips.size - 1 && mp.duration > 0) {
+                // The next clip may start during this one's silent end.
+                timed = true
+                main.postDelayed({ advance(0) }, nextStartMs(mp.duration, percent, gapMs))
+            }
         } catch (_: Exception) {
-            advance()
+            release()
+            advance(GAP_MS)
         }
     }
 
-    // Same pitch at any speed; a device that refuses plays the clip at its own speed.
-    private fun setSpeed(mp: MediaPlayer) {
+    // Same pitch at any speed; a device that refuses plays the clip at its own speed. Returns the percent in use.
+    private fun setSpeed(mp: MediaPlayer): Int {
         val percent = Settings.voiceSpeed(app)
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M || percent == 100) return
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M || percent == 100) return 100
         try {
             mp.playbackParams = PlaybackParams().setSpeed(percent / 100f).setPitch(1f)
+            return percent
         } catch (_: IllegalArgumentException) {
         } catch (_: IllegalStateException) {
         }
+        return 100
     }
 
-    private companion object {
-        const val GAP_MS = 250L
+    companion object {
+        private const val GAP_MS = 250L
+        private const val CLIP_SILENCE_MS = 1450 // a word clip's silent end plus the next one's silent start, on average
+
+        // When the next clip starts, from this one's start, for gapMs of silence between the words.
+        fun nextStartMs(durationMs: Int, percent: Int, gapMs: Int): Long =
+            maxOf(0L, (durationMs - CLIP_SILENCE_MS) * 100L / percent + gapMs)
     }
 }

@@ -17,6 +17,8 @@ Menu on the remote, on any screen, or the ⚙ button on the home screen opens th
 
 - **Auto sound**: whether a card says itself as it appears. Off, cards are silent and OK says them; cards that go on by themselves still do, staying 1.5 seconds longer.
 - **Voice speed**: normal, fast (a quarter faster) or slow (a quarter slower), for both languages at the same pitch. Android 6 and later; not shown on Android 5.
+- **Say both languages**: a Words card says its word in the menu language, then in the other (off at first). The card still shows one language, and the game speaks one.
+- **Gap between languages**: about 0.5, 1 or 2 seconds of silence between the two; shown when both are said.
 - **Cards move on**: whether Chinese cards go on by themselves when a group opens (on at first).
 - **Pause between cards**: 2, 4 or 8 seconds after a card's voice and strokes.
 - **Next group in**: the end screen's countdown, 5, 10 or 20 seconds, or none (it waits for a choice).
