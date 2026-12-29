@@ -4,6 +4,8 @@ import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import android.view.Gravity
+import android.view.KeyEvent
+import android.view.MotionEvent
 import android.view.View
 import android.view.ViewGroup.LayoutParams.MATCH_PARENT
 import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
@@ -25,7 +27,8 @@ class SettingsActivity : LangActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val width = minOf(dp(560), resources.displayMetrics.widthPixels / 2)
+        val dm = resources.displayMetrics
+        val width = minOf(dp(560), if (dm.heightPixels > dm.widthPixels) dm.widthPixels * 4 / 5 else dm.widthPixels / 2)
         buttonWidth = width - dp(SAFE_H) - dp(32) - 2 * dp(BUTTON_PAD)
         val sound = row({ getString(if (Settings.autoSay(this)) R.string.auto_say_on else R.string.auto_say_off) }) {
             Settings.setAutoSay(this, !Settings.autoSay(this))
@@ -116,6 +119,10 @@ class SettingsActivity : LangActivity() {
     }
 
     override fun openSettings() = close()
+
+    override fun dispatchKeyEvent(event: KeyEvent): Boolean = if (closing) true else super.dispatchKeyEvent(event)
+
+    override fun dispatchTouchEvent(ev: MotionEvent): Boolean = if (closing) true else super.dispatchTouchEvent(ev)
 
     override fun onDestroy() {
         main.removeCallbacks(disarm)

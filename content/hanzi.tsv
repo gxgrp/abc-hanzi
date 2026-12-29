@@ -13,7 +13,7 @@ hz-numbers	百	bǎi	一百	yì bǎi	hundred	💯
 hz-numbers	千	qiān	一千	yì qiān	thousand	🧮	
 hz-numbers	半	bàn	一半	yí bàn	half	pic:half	
 hz-numbers	两	liǎng	两个	liǎng gè	two	✌️	
-hz-numbers	双	shuāng	一双	yì shuāng	pair	pic:socks	
+hz-numbers	双	shuāng	一双	yì shuāng	pair	🧦	
 hz-numbers	万	wàn	一万	yí wàn	ten thousand	🏟️	
 hz-numbers	几	jǐ	几个	jǐ gè	how many	🔢	
 hz-numbers	共	gòng	一共	yí gòng	altogether	🟰	
@@ -43,7 +43,7 @@ hz-nature	林	lín	树林	shù lín	woods	pic:woods
 hz-nature	光	guāng	阳光	yáng guāng	light	✨	
 hz-nature	电	diàn	电视	diàn shì	electricity	⚡	
 hz-nature	海	hǎi	大海	dà hǎi	sea	🌊	
-hz-nature	江	jiāng	长江	cháng jiāng	river	🏞️	
+hz-nature	江	jiāng	长江	cháng jiāng	big river	🏞️	
 hz-nature	竹	zhú	竹子	zhú zi	bamboo	🎋	
 hz-time	春	chūn	春天	chūn tiān	spring	🌸	
 hz-time	秋	qiū	秋天	qiū tiān	autumn	🍂	
@@ -224,7 +224,7 @@ hz-actions	听	tīng	听歌	tīng gē	listen	🎧
 hz-actions	说	shuō	说话	shuō huà	speak	🗣️	
 hz-actions	走	zǒu	走路	zǒu lù	walk	🚶	
 hz-actions	跑	pǎo	跑步	pǎo bù	run	🏃	
-hz-actions	跳	tiào	跳舞	tiào wǔ	jump	🦘	
+hz-actions	跳	tiào	跳高	tiào gāo	jump	🦘	
 hz-actions	坐	zuò	坐下	zuò xià	sit	🪑	
 hz-actions	站	zhàn	站好	zhàn hǎo	stand	🧍	
 hz-actions	来	lái	过来	guò lái	come	🫴	

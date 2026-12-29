@@ -3,6 +3,7 @@ package cc.gaoxun.kidstv
 import android.content.Context
 import android.graphics.Typeface
 import android.os.Build
+import android.text.TextUtils
 import android.util.TypedValue
 import android.view.Gravity
 import android.view.View
@@ -41,6 +42,7 @@ fun View.focusFirst() {
 // Shrinks a one-line label until it fits the width.
 fun TextView.fitTo(widthPx: Int, maxSp: Float) {
     maxLines = 1
+    ellipsize = TextUtils.TruncateAt.END
     var sp = maxSp
     setTextSize(TypedValue.COMPLEX_UNIT_SP, sp)
     while (sp > 12f && paint.measureText(text.toString()) > widthPx) {
@@ -99,6 +101,8 @@ fun Context.scroller(content: View): ScrollView = object : ScrollView(this) {
     override fun getSolidColor() = color(R.color.bg)
 }.apply {
     isFillViewport = true
+    clipChildren = false
+    clipToPadding = false
     isVerticalFadingEdgeEnabled = true
     setFadingEdgeLength(dp(SAFE_V + 20))
     addView(content, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
@@ -107,9 +111,15 @@ fun Context.scroller(content: View): ScrollView = object : ScrollView(this) {
 // Lays tiles out in rows of `columns`, padding the last row so tiles keep the same width.
 fun Context.grid(tiles: List<View>, columns: Int, tileHeightDp: Int): LinearLayout = LinearLayout(this).apply {
     orientation = LinearLayout.VERTICAL
+    clipChildren = false
+    clipToPadding = false
     val gap = dp(10)
     tiles.chunked(columns).forEach { row ->
-        val line = LinearLayout(context).apply { orientation = LinearLayout.HORIZONTAL }
+        val line = LinearLayout(context).apply {
+            orientation = LinearLayout.HORIZONTAL
+            clipChildren = false
+            clipToPadding = false
+        }
         row.forEach { t ->
             line.addView(t, LinearLayout.LayoutParams(0, dp(tileHeightDp), 1f).apply { setMargins(gap, gap, gap, gap) })
         }

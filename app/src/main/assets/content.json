@@ -4095,17 +4095,17 @@
      "id": "cvvcc2-15"
     },
     {
-     "img": "img/bowls.webp",
-     "text": "bowls",
+     "img": "img/doors.webp",
+     "text": "doors",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "bowls",
+     "sound": "doors",
      "say": [
-      "audio/c282cb0d78a9e837.mp3"
+      "audio/5ea9048e08b8c3f2.mp3"
      ],
      "ask": [
-      "audio/c282cb0d78a9e837.mp3"
+      "audio/5ea9048e08b8c3f2.mp3"
      ],
      "id": "cvvcc2-16"
     }
@@ -4120,17 +4120,17 @@
    "titleZh": "CVVCC 单词三",
    "items": [
     {
-     "img": "img/gowns.webp",
-     "text": "gowns",
+     "img": "img/pears.webp",
+     "text": "pears",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "gowns",
+     "sound": "pears",
      "say": [
-      "audio/a7e87a6276952b07.mp3"
+      "audio/e043ab7a54497720.mp3"
      ],
      "ask": [
-      "audio/a7e87a6276952b07.mp3"
+      "audio/e043ab7a54497720.mp3"
      ],
      "id": "cvvcc3-0"
     },
@@ -4150,17 +4150,17 @@
      "id": "cvvcc3-1"
     },
     {
-     "img": "img/1f3d8.webp",
-     "text": "towns",
+     "img": "img/1f9b7.webp",
+     "text": "tooth",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "towns",
+     "sound": "tooth",
      "say": [
-      "audio/c171b6e118332817.mp3"
+      "audio/d0ed4ce541ded744.mp3"
      ],
      "ask": [
-      "audio/c171b6e118332817.mp3"
+      "audio/d0ed4ce541ded744.mp3"
      ],
      "id": "cvvcc3-2"
     },
@@ -4605,7 +4605,7 @@
      "id": "clothes-4"
     },
     {
-     "img": "img/socks.webp",
+     "img": "img/1f9e6.webp",
      "text": "socks",
      "sub": "",
      "note": "",
@@ -7645,7 +7645,7 @@
      "id": "hz-numbers-13"
     },
     {
-     "img": "img/socks.webp",
+     "img": "img/1f9e6.webp",
      "text": "双",
      "sub": "shuāng",
      "word": "一双",
@@ -8270,7 +8270,7 @@
       "audio/221fcfd8e7621205.mp3"
      ],
      "en": {
-      "note": "river"
+      "note": "big river"
      },
      "id": "hz-nature-25"
     },
@@ -12008,16 +12008,16 @@
      "img": "img/1f998.webp",
      "text": "跳",
      "sub": "tiào",
-     "word": "跳舞",
-     "wordSub": "tiào wǔ",
+     "word": "跳高",
+     "wordSub": "tiào gāo",
      "note": "",
      "face": "text",
-     "sound": "tiào|tiào wǔ",
+     "sound": "tiào|tiào gāo",
      "say": [
-      "audio/b25b400cb85f741e.mp3"
+      "audio/e679e02a3d66cbb6.mp3"
      ],
      "ask": [
-      "audio/b25b400cb85f741e.mp3"
+      "audio/e679e02a3d66cbb6.mp3"
      ],
      "en": {
       "note": "jump"

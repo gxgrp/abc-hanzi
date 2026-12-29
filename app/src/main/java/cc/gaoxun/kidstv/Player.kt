@@ -38,10 +38,14 @@ class Player(ctx: Context) {
             return
         }
         val mp = MediaPlayer()
+        var done = false
         val advance = {
-            mp.release()
-            if (current === mp) current = null
-            if (g == gen) main.postDelayed({ next(clips, i + 1, g, onDone) }, GAP_MS)
+            if (!done) {
+                done = true
+                mp.release()
+                if (current === mp) current = null
+                if (g == gen) main.postDelayed({ next(clips, i + 1, g, onDone) }, GAP_MS)
+            }
         }
         try {
             assets.openFd(clips[i]).use { fd -> mp.setDataSource(fd.fileDescriptor, fd.startOffset, fd.length) }

@@ -98,6 +98,17 @@ class Lists(unittest.TestCase):
         self.append("english.tsv", "cvc\t🐈\tcat")
         self.assertIn("topic cvc (zh) has two items that look the same", exit_message(self.build))
 
+    def test_phonics_word_must_match_topic_letter_pattern(self):
+        n = self.append("english.tsv", "cvvcc\t🥣\tbowls")
+        self.assertEqual(f"content/english.tsv:{n}: 'bowls' does not match CVVCC", exit_message(self.build))
+
+    def test_offline_is_emoji_ignores_punctuation_and_spaces_in_icon_text(self):
+        pics = cc.OfflinePictures()
+        for text in ("cat", "一二三", "1+2", "a b", "CVC words"):
+            self.assertFalse(pics.is_emoji(text), text)
+        for emoji in ("🐼", "📍", "↕️", "🖼️", "1️⃣", "pic:milk"):
+            self.assertTrue(pics.is_emoji(emoji), emoji)
+
 
 class Assets(unittest.TestCase):
     """The checks of the committed assets, on a copy made of links to them."""

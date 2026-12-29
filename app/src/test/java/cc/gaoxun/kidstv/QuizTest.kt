@@ -47,4 +47,9 @@ class QuizTest {
     fun oneItemIsNotAQuiz() {
         Quiz.plan(distinct(1), rounds = 10, optionCount = 4, rnd = Random(1))
     }
+
+    @Test(expected = IllegalArgumentException::class)
+    fun onlyOneDistinctSoundIsNotAQuiz() {
+        Quiz.plan(listOf("same", "same"), rounds = 10, optionCount = 4, rnd = Random(1))
+    }
 }

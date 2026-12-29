@@ -40,6 +40,7 @@ class CardActivity : LangActivity() {
     private val advance = Runnable { next() }
     private var canAutoplay = false
     private var autoplay = false
+    private var speaking = false
     private var autoSay = true
     private var moveOn = true
     private var pauseMs = 0L
@@ -68,7 +69,7 @@ class CardActivity : LangActivity() {
         player = Player(this)
         canAutoplay = topic.section == Content.SECTION_HANZI || (topic.section == Content.SECTION_WORDS && zh)
         readSettings()
-        autoplay = canAutoplay && (savedInstanceState?.getBoolean(KEY_AUTOPLAY) ?: moveOn)
+        autoplay = canAutoplay && if (savedInstanceState?.containsKey(KEY_AUTOPLAY) == true) savedInstanceState.getBoolean(KEY_AUTOPLAY) else moveOn
         index = (savedInstanceState?.getInt(MainActivity.EXTRA_INDEX) ?: intent.getIntExtra(MainActivity.EXTRA_INDEX, 0))
             .coerceIn(0, topic.items.size - 1)
 
@@ -79,14 +80,16 @@ class CardActivity : LangActivity() {
             else -> Triple(110f, 32f, 26f)
         }
         val dm = resources.displayMetrics
-        // Characters: shrink the column beside the grid on short screens (a phone held sideways).
-        val k = if (topic.kind == Content.KIND_HANZI) minOf(1f, (dm.heightPixels - 2 * dp(SAFE_V)) / dm.density / HANZI_COLUMN_DP) else 1f
+        val portrait = dm.heightPixels > dm.widthPixels
+        val width = dm.widthPixels - 2 * dp(SAFE_H)
+        val height = dm.heightPixels - 2 * dp(SAFE_V)
+        // Characters: shrink the column beside/below the grid on short screens (a phone held sideways).
+        val k = if (topic.kind == Content.KIND_HANZI) minOf(1f, (if (portrait) height / 2 else height) / dm.density / HANZI_COLUMN_DP) else 1f
         sizes = Triple(sizes.first, sizes.second * k, sizes.third * k)
         wordSp = WORD_SP * k
         wordSubSp = WORD_SUB_SP * k
-        val width = dm.widthPixels - 2 * dp(SAFE_H)
-        val picture = minOf(dp(320), width * 2 / 5, dm.heightPixels - 2 * dp(SAFE_V) - dp(60))
-        textWidth = width - picture - dp(40)
+        val picture = if (portrait) minOf(dp(320), width * 4 / 5, height * 2 / 5) else minOf(dp(320), width * 2 / 5, height - dp(60))
+        textWidth = if (portrait) width else width - picture - dp(40)
         image = ImageView(this).apply { scaleType = ImageView.ScaleType.FIT_CENTER }
         text = label("", sizes.first, R.color.on_bg, bold = true)
         sub = label("", sizes.second, R.color.focus)
@@ -109,10 +112,12 @@ class CardActivity : LangActivity() {
             addView(note)
         }
         row = LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL
+            orientation = if (portrait) LinearLayout.VERTICAL else LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER
-            addView(grid ?: image, LinearLayout.LayoutParams(picture, picture).apply { rightMargin = dp(40) })
-            addView(words, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
+            addView(grid ?: image, LinearLayout.LayoutParams(picture, picture).apply {
+                if (portrait) bottomMargin = dp(24) else rightMargin = dp(40)
+            })
+            addView(words, if (portrait) LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT) else LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
         }
         setContentView(FrameLayout(this).apply {
             setPadding(dp(SAFE_H), dp(SAFE_V), dp(SAFE_H), dp(SAFE_V))
@@ -145,12 +150,13 @@ class CardActivity : LangActivity() {
 
     private fun showEnd(auto: Boolean) {
         main.removeCallbacks(advance)
+        speaking = false
         player.stop()
         for (v in listOf(row, position, hint)) v.visibility = View.INVISIBLE
         end.visibility = View.VISIBLE
         countdown = if (auto) countdownS else 0
         showCountdown()
-        nextButton.requestFocus()
+        nextButton.focusFirst()
         if (countdown > 0) main.postDelayed(tick, 1000)
     }
 
@@ -202,10 +208,15 @@ class CardActivity : LangActivity() {
         sub.text = item.sub
         sub.fitTo(w, sizes.second)
         sub.visibility = if (item.sub.isEmpty()) View.GONE else View.VISIBLE
-        // The example word, with the card's character in the pinyin's colour.
+        // The example word, with every occurrence of the card's character in the pinyin's colour.
         word.text = SpannableString(item.word).apply {
-            val at = item.word.indexOf(item.text)
-            if (at >= 0) setSpan(ForegroundColorSpan(color(R.color.focus)), at, at + item.text.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            var from = 0
+            while (true) {
+                val at = item.word.indexOf(item.text, from)
+                if (at < 0) break
+                setSpan(ForegroundColorSpan(color(R.color.focus)), at, at + item.text.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+                from = at + item.text.length
+            }
         }
         word.fitTo(w, wordSp)
         word.visibility = if (item.word.isEmpty()) View.GONE else View.VISIBLE
@@ -227,7 +238,9 @@ class CardActivity : LangActivity() {
     // Says the card; with autoplay on, the next card follows once the voice and the strokes are done.
     private fun say() {
         main.removeCallbacks(advance)
+        speaking = true
         player.play(topic.items[index].say) {
+            speaking = false
             if (autoplay) main.postDelayed(advance, (grid?.remainingMs() ?: 0L) + pauseMs)
         }
     }
@@ -236,6 +249,7 @@ class CardActivity : LangActivity() {
     private fun present() {
         if (autoSay) return say()
         main.removeCallbacks(advance)
+        speaking = false
         player.stop()
         if (autoplay) main.postDelayed(advance, (grid?.remainingMs() ?: 0L) + SILENT_MS + pauseMs)
     }
@@ -272,7 +286,11 @@ class CardActivity : LangActivity() {
         if (!canAutoplay) return
         autoplay = !autoplay
         showPosition()
-        if (autoplay) next() else main.removeCallbacks(advance)
+        if (!autoplay) {
+            main.removeCallbacks(advance)
+        } else if (!speaking) {
+            main.postDelayed(advance, (grid?.remainingMs() ?: 0L) + (if (autoSay) 0L else SILENT_MS) + pauseMs)
+        }
     }
 
     private fun move(delta: Int) {
@@ -285,9 +303,9 @@ class CardActivity : LangActivity() {
         }
     }
 
-    // Any key on the end screen stops its countdown, so a child can choose.
+    // Any key on the end screen stops its countdown, so a child can choose; volume keys leave it running.
     override fun dispatchKeyEvent(event: KeyEvent): Boolean {
-        if (ending && countdown > 0 && event.action == KeyEvent.ACTION_DOWN && event.keyCode != KeyEvent.KEYCODE_BACK) stopCountdown()
+        if (ending && countdown > 0 && event.action == KeyEvent.ACTION_DOWN && event.keyCode !in IGNORED_COUNTDOWN_KEYS) stopCountdown()
         return super.dispatchKeyEvent(event)
     }
 
@@ -321,7 +339,7 @@ class CardActivity : LangActivity() {
     override fun onSaveInstanceState(outState: Bundle) {
         super.onSaveInstanceState(outState)
         outState.putInt(MainActivity.EXTRA_INDEX, index)
-        outState.putBoolean(KEY_AUTOPLAY, autoplay)
+        if (canAutoplay) outState.putBoolean(KEY_AUTOPLAY, autoplay)
         outState.putBoolean(KEY_ENDING, ::end.isInitialized && ending)
     }
 
@@ -329,13 +347,18 @@ class CardActivity : LangActivity() {
         super.onResume()
         readSettings() // the settings panel may have changed them
         if (::position.isInitialized) showPosition()
-        if (stopped && !ending && !relaunching) present()
+        if (stopped && !ending && !relaunching) {
+            grid?.resume()
+            present()
+        }
         stopped = false
     }
 
     override fun onPause() {
         super.onPause()
         main.removeCallbacks(advance)
+        speaking = false
+        grid?.pause()
         if (::end.isInitialized && ending && countdown > 0) stopCountdown()
         if (::player.isInitialized) player.stop()
         stopped = true
@@ -355,5 +378,11 @@ class CardActivity : LangActivity() {
         private const val WORD_SP = 96f
         private const val WORD_SUB_SP = 32f
         private const val HANZI_COLUMN_DP = 430f // picture, pinyin, word, its pinyin and the English meaning
+        private val IGNORED_COUNTDOWN_KEYS = setOf(
+            KeyEvent.KEYCODE_BACK,
+            KeyEvent.KEYCODE_VOLUME_UP,
+            KeyEvent.KEYCODE_VOLUME_DOWN,
+            KeyEvent.KEYCODE_VOLUME_MUTE,
+        )
     }
 }

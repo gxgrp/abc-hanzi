@@ -46,7 +46,7 @@ open class LangActivity : Activity() {
 
     override fun onResume() {
         super.onResume()
-        if (zh != createdZh) {
+        if (!isFinishing && zh != createdZh) {
             relaunching = true
             recreate()
         }

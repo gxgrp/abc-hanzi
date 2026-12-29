@@ -28,6 +28,7 @@ class QuizActivity : LangActivity() {
     private lateinit var again: TextView
     private val options = mutableListOf<LinearLayout>()
     private var optionWidth = 0
+    private var optionHeight = 0
     // Play again works once "All done!" has been said, so a held OK doesn't start a new game.
     private var resultReady = false
 
@@ -52,10 +53,14 @@ class QuizActivity : LangActivity() {
             addView(progress, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { rightMargin = dp(10) })
         }
         val dm = resources.displayMetrics
-        optionWidth = (dm.widthPixels - 2 * dp(SAFE_H)) / OPTIONS - dp(28) - dp(16)
-        val optionHeight = minOf(dp(250), dm.heightPixels - 2 * dp(SAFE_V) - dp(80) - dp(30))
-        val row = LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL
+        val portrait = dm.heightPixels > dm.widthPixels
+        val cols = if (portrait) 2 else OPTIONS
+        val vGap = if (portrait) dp(14) else 0
+        optionWidth = (dm.widthPixels - 2 * dp(SAFE_H)) / cols - dp(28) - dp(16)
+        val availH = dm.heightPixels - 2 * dp(SAFE_V) - dp(80) - dp(30)
+        optionHeight = if (portrait) minOf(dp(250), (availH - 4 * vGap) / 2) else minOf(dp(250), availH)
+        val rows = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
             clipChildren = false
         }
         repeat(OPTIONS) { i ->
@@ -69,14 +74,23 @@ class QuizActivity : LangActivity() {
                 setOnClickListener { choose(i) }
             }
             options += option
-            row.addView(option, LinearLayout.LayoutParams(0, optionHeight, 1f).apply { setMargins(dp(14), 0, dp(14), 0) })
+        }
+        options.chunked(cols).forEach { chunk ->
+            val line = LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL
+                clipChildren = false
+            }
+            chunk.forEach { option ->
+                line.addView(option, LinearLayout.LayoutParams(0, optionHeight, 1f).apply { setMargins(dp(14), vGap, dp(14), vGap) })
+            }
+            rows.addView(line, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
         }
         play = LinearLayout(this).apply {
             clipChildren = false
             orientation = LinearLayout.VERTICAL
             addView(top, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
             addView(View(context), LinearLayout.LayoutParams(MATCH_PARENT, 0, 1f))
-            addView(row, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
+            addView(rows, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
             addView(View(context), LinearLayout.LayoutParams(MATCH_PARENT, 0, 1f))
         }
 
@@ -157,11 +171,12 @@ class QuizActivity : LangActivity() {
             if (item.faceIsImage && item.img != null) {
                 // A picture tile is read out as the word the picture shows, as a written tile would be.
                 view.contentDescription = item.text
+                val picSize = minOf(dp(170), optionWidth, optionHeight - dp(16)).coerceAtLeast(dp(48))
                 view.addView(ImageView(this).apply {
                     scaleType = ImageView.ScaleType.FIT_CENTER
                     importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
                     Images.into(this, item.img)
-                }, LinearLayout.LayoutParams(minOf(dp(170), optionWidth), minOf(dp(170), optionWidth)))
+                }, LinearLayout.LayoutParams(picSize, picSize))
             } else {
                 val sp = when {
                     topic.kind == Content.KIND_HANZI -> 110f

@@ -7,6 +7,13 @@
             <stroke android:width="5dp" android:color="@color/focus" />
         </shape>
     </item>
+    <item android:state_pressed="true">
+        <shape>
+            <solid android:color="@color/wrong" />
+            <corners android:radius="16dp" />
+            <stroke android:width="5dp" android:color="@color/focus" />
+        </shape>
+    </item>
     <item>
         <shape>
             <solid android:color="@color/wrong" />

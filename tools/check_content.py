@@ -10,6 +10,7 @@ import argparse
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -28,7 +29,11 @@ class Emoji(str):
 
 class OfflinePictures:
     def is_emoji(self, s):
-        return bool(s) and not s.isalnum()
+        if not s:
+            return False
+        if s.startswith("pic:"):
+            return True
+        return any(unicodedata.category(c) == "So" or ord(c) in (0x20E3, 0xFE0F) or ord(c) >= 0x1F000 for c in s)
 
     def get(self, emoji):
         if not emoji:

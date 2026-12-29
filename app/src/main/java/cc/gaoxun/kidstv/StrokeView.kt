@@ -17,7 +17,10 @@ class StrokeView(ctx: Context) : View(ctx) {
 
     private var strokes = emptyList<Stroke>()
     private var startedAt = 0L
+    private var paused = false
+    private var pausedElapsed = 0L
     private val box = RectF()
+    private val borderBox = RectF()
     private val dash = context.dp(8).toFloat()
     private val tilePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = context.color(R.color.tile) }
     private val borderPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
@@ -50,10 +53,27 @@ class StrokeView(ctx: Context) : View(ctx) {
         return strokes.isNotEmpty()
     }
 
+    private fun elapsed(): Long = if (paused) pausedElapsed else SystemClock.uptimeMillis() - startedAt
+
     // Time left until the last stroke is written.
-    fun remainingMs(): Long = maxOf(0L, (strokes.lastOrNull()?.endMs ?: 0L) - (SystemClock.uptimeMillis() - startedAt))
+    fun remainingMs(): Long = maxOf(0L, (strokes.lastOrNull()?.endMs ?: 0L) - elapsed())
+
+    fun pause() {
+        if (paused) return
+        pausedElapsed = SystemClock.uptimeMillis() - startedAt
+        paused = true
+    }
+
+    fun resume() {
+        if (!paused) return
+        startedAt = SystemClock.uptimeMillis() - pausedElapsed
+        paused = false
+        invalidate()
+    }
 
     fun replay() {
+        paused = false
+        pausedElapsed = 0L
         startedAt = SystemClock.uptimeMillis()
         invalidate()
     }
@@ -90,7 +110,9 @@ class StrokeView(ctx: Context) : View(ctx) {
         val inset = borderPaint.strokeWidth / 2
         canvas.drawLine(box.left + inset, box.centerY(), box.right - inset, box.centerY(), midPaint)
         canvas.drawLine(box.centerX(), box.top + inset, box.centerX(), box.bottom - inset, midPaint)
-        canvas.drawRect(box.left + inset, box.top + inset, box.right - inset, box.bottom - inset, borderPaint)
+        borderBox.set(box)
+        borderBox.inset(inset, inset)
+        canvas.drawRoundRect(borderBox, r, r, borderPaint)
         if (strokes.isEmpty()) return
 
         val pad = side * 0.06f
@@ -98,7 +120,7 @@ class StrokeView(ctx: Context) : View(ctx) {
         canvas.save()
         canvas.translate(box.left + pad, box.top + pad)
         canvas.scale(scale, scale)
-        val now = SystemClock.uptimeMillis() - startedAt
+        val now = elapsed()
         for (s in strokes) {
             when {
                 now >= s.endMs -> canvas.drawPath(s.outline, inkPaint)
@@ -116,7 +138,7 @@ class StrokeView(ctx: Context) : View(ctx) {
             }
         }
         canvas.restore()
-        if (now < strokes.last().endMs) postInvalidateOnAnimation()
+        if (!paused && now < strokes.last().endMs) postInvalidateOnAnimation()
     }
 
     private companion object {

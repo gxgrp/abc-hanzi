@@ -29,8 +29,8 @@ FLESH = (252, 196, 92, 255)
 PLURALS = {
     "coins": ("1FA99", 3), "boots": ("1F462", 2), "hooks": ("1FA9D", 3), "boats": ("1F6A4", 2), "coats": ("1F9E5", 2),
     "teeth": ("1F9B7", 3), "seals": ("1F9AD", 2), "heels": ("1F460", 2), "goats": ("1F410", 3), "roads": ("1F6E3", 2),
-    "seats": ("1F4BA", 2), "jeeps": ("1F699", 2), "pails": ("1FAA3", 2), "bowls": ("1F963", 2), "gowns": ("1F457", 2),
-    "meals": ("1F371", 2), "woods": ("1F332", 3), "cooks": ("1F9D1-200D-1F373", 2), "socks": ("1F9E6", 2), "shoes": ("1F45F", 2),
+    "seats": ("1F4BA", 2), "jeeps": ("1F699", 2), "pails": ("1FAA3", 2), "doors": ("1F6AA", 2), "pears": ("1F350", 2),
+    "meals": ("1F371", 2), "woods": ("1F332", 3), "cooks": ("1F9D1-200D-1F373", 2), "shoes": ("1F45F", 2),
 }
 
 
@@ -128,7 +128,7 @@ def milk_glass():
     d.polygon(glass, fill=BLUE)
     d.polygon(((side(170), 170), (S - side(170), 170), glass[2], glass[3]), fill=WHITE)
     d.line((side(170), 170, S - side(170), 170), fill=BLACK, width=LINE)
-    d.line((*glass, glass[0]), fill=BLACK, width=LINE, joint="curve")
+    d.polygon(glass, outline=BLACK, width=LINE)
     return im
 
 

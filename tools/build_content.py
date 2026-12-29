@@ -29,6 +29,7 @@ KINDS = {"picture", "letter", "sight", "hanzi"}
 HANZI_MODES = {"", "ex"}
 # Words to sound out (named by their letters: fish is CVCC, beach CVVCC); their game shows the written words.
 PHONICS = re.compile(r"cv{1,2}cc?\d*")
+VOWELS = set("aeiou")
 EN_VOICE = "en-US-JennyNeural"
 # Xiaoyi is livelier than Xiaoxiao; Chinese is slowed less, as slowing flattens the tones.
 ZH_VOICE = "zh-CN-XiaoyiNeural"
@@ -96,7 +97,7 @@ class Pictures:
         self.used = {}
 
     def is_emoji(self, s):
-        return bool(s) and strip_vs(s) in self.by_emoji
+        return bool(s) and (s.startswith("pic:") or strip_vs(s) in self.by_emoji)
 
     def get(self, emoji):
         """Returns the asset path for an emoji or a pic:NAME of content/pictures, or None for an empty field."""
@@ -116,11 +117,18 @@ class Pictures:
     def write(self, out_dir):
         from PIL import Image  # only needed to make the pictures, not to check them
 
-        for name, src in sorted(self.used.items()):
+        jobs = sorted(self.used.items())
+        for _, src in jobs:
             if not src.is_file():
                 sys.exit(f"missing picture file {src}")
+
+        def encode(job):
+            name, src = job
             img = Image.open(src).convert("RGBA").resize((IMG_SIZE, IMG_SIZE), Image.LANCZOS)
             img.save(out_dir / name, "WEBP", quality=85, method=6)
+
+        with ThreadPoolExecutor(max_workers=os.cpu_count() or 4) as pool:
+            list(pool.map(encode, jobs))
 
 
 def write_strokes(graphics, chars, out_dir):
@@ -236,6 +244,11 @@ def build(pics, voices):
 
     # The game shows the picture, or the written word in the topics for sounding out.
     for where, (tid, emoji, word) in rows("english.tsv", 3):
+        if is_phonics(tid):
+            want = tid.rstrip("0123456789")
+            pat = "".join("v" if c in VOWELS else "c" for c in word)
+            if not word.isalpha() or not word.islower() or pat != want:
+                sys.exit(f"{where}: {word!r} does not match {want.upper()}")
         say = [voices.get("en", word)]
         face = "text" if is_phonics(tid) else "img"
         add(where, tid, {("english", "picture")},

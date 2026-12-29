@@ -13,6 +13,7 @@ import android.widget.ScrollView
 class TopicActivity : LangActivity() {
     private lateinit var topic: Topic
     private val tiles = mutableListOf<View>()
+    private var pendingFocus = -1
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -40,15 +41,22 @@ class TopicActivity : LangActivity() {
         topic.items.forEachIndexed { index, item ->
             tiles += cardTile(item).apply { setOnClickListener { openCard(index) } }
         }
-        val columns = if (topic.kind == Content.KIND_HANZI) 8 else 6
+        val portrait = resources.displayMetrics.heightPixels > resources.displayMetrics.widthPixels
+        val columns = when {
+            topic.kind == Content.KIND_HANZI -> if (portrait) 4 else 8
+            else -> if (portrait) 3 else 6
+        }
         val body = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
+            clipChildren = false
+            clipToPadding = false
             setPadding(dp(SAFE_H), dp(SAFE_V), dp(SAFE_H), dp(SAFE_V))
             addView(header, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
             addView(grid(tiles, columns, tileHeightDp = if (topic.kind == Content.KIND_HANZI) 110 else 140))
         }
         setContentView(scroller(body))
-        tiles.firstOrNull()?.focusFirst()
+        val focusAt = savedInstanceState?.getInt(KEY_FOCUS_INDEX, -1) ?: -1
+        (tiles.getOrNull(focusAt) ?: tiles.firstOrNull())?.focusFirst()
         if (savedInstanceState == null && intent.getBooleanExtra(EXTRA_PLAY, false)) openCard(0)
     }
 
@@ -81,12 +89,26 @@ class TopicActivity : LangActivity() {
             overridePendingTransition(0, 0)
             finish()
         } else {
-            tiles.getOrNull(data.getIntExtra(MainActivity.EXTRA_INDEX, -1))?.requestFocus()
+            val idx = data.getIntExtra(MainActivity.EXTRA_INDEX, -1)
+            pendingFocus = idx
+            tiles.getOrNull(idx)?.requestFocus()
         }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        if (!relaunching) pendingFocus = -1
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        val focused = tiles.indexOfFirst { it.isFocused }.takeIf { it >= 0 } ?: pendingFocus
+        if (focused >= 0) outState.putInt(KEY_FOCUS_INDEX, focused)
     }
 
     private companion object {
         const val REQUEST_CARD = 1
         const val EXTRA_PLAY = "play"
+        const val KEY_FOCUS_INDEX = "focusIndex"
     }
 }

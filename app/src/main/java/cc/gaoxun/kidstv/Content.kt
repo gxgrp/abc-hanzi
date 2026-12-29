@@ -76,19 +76,21 @@ class Content(val topics: List<Topic>, val quizRounds: Int, val sfx: Map<String,
                         val base = ia.getJSONObject(ii)
                         // An item's own fields are for Chinese; its "en" object replaces some of them for English.
                         val en = if (zh) null else base.optJSONObject("en")
-                        val i = if (en == null) base else JSONObject(base.toString()).apply { en?.keys()?.forEach { k -> put(k, en.get(k)) } }
+                        fun str(k: String): String = if (en != null && en.has(k)) en.getString(k) else base.optString(k)
+                        fun arr(k: String): JSONArray? = if (en != null && en.has(k)) en.optJSONArray(k) else base.optJSONArray(k)
+                        val id = base.getString("id")
                         Item(
-                            id = i.getString("id"),
-                            img = i.optString("img").ifEmpty { null },
-                            text = i.getString("text"),
-                            sub = i.optString("sub"),
-                            note = i.optString("note"),
-                            word = i.optString("word"),
-                            wordSub = i.optString("wordSub"),
-                            faceIsImage = i.optString("face") == "img",
-                            sound = i.optString("sound").ifEmpty { i.getString("id") },
-                            say = strings(i.optJSONArray("say")),
-                            ask = strings(i.optJSONArray("ask")),
+                            id = id,
+                            img = str("img").ifEmpty { null },
+                            text = if (en != null && en.has("text")) en.getString("text") else base.getString("text"),
+                            sub = str("sub"),
+                            note = str("note"),
+                            word = str("word"),
+                            wordSub = str("wordSub"),
+                            faceIsImage = str("face") == "img",
+                            sound = str("sound").ifEmpty { id },
+                            say = strings(arr("say")),
+                            ask = strings(arr("ask")),
                         )
                     }
                     Topic(
