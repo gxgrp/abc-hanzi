@@ -6,10 +6,12 @@ import android.content.Context
 object Settings {
     val PAUSES_S = intArrayOf(2, 4, 8)
     val COUNTDOWNS_S = intArrayOf(5, 10, 20, 0) // 0: the end screen waits for a choice
+    val VOICE_SPEEDS = intArrayOf(100, 125, 75) // percent of the clips' own speed
     private const val KEY_AUTO_SAY = "autoSay"
     private const val KEY_MOVE_ON = "moveOn"
     private const val KEY_PAUSE = "pauseS"
     private const val KEY_COUNTDOWN = "countdownS"
+    private const val KEY_VOICE_SPEED = "voiceSpeed"
 
     private fun prefs(ctx: Context) = ctx.applicationContext.getSharedPreferences(Lang.PREFS, Context.MODE_PRIVATE)
 
@@ -28,6 +30,10 @@ object Settings {
     // Seconds the end screen counts down before the next group.
     fun countdownS(ctx: Context) = prefs(ctx).getInt(KEY_COUNTDOWN, 10)
     fun setCountdownS(ctx: Context, s: Int) = prefs(ctx).edit().putInt(KEY_COUNTDOWN, s).apply()
+
+    // How fast the voice clips play, in percent; needs Android 6.
+    fun voiceSpeed(ctx: Context) = prefs(ctx).getInt(KEY_VOICE_SPEED, 100)
+    fun setVoiceSpeed(ctx: Context, percent: Int) = prefs(ctx).edit().putInt(KEY_VOICE_SPEED, percent).apply()
 
     // The choice after `current`, back to the first after the last or for a value not in the list.
     fun next(values: IntArray, current: Int): Int = values[(values.indexOf(current) + 1) % values.size]

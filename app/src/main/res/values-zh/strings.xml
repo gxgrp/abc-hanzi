@@ -15,6 +15,9 @@
     <string name="settings_button">⚙  设置</string>
     <string name="auto_say_on">🔊  自动朗读：开</string>
     <string name="auto_say_off">🔇  自动朗读：关</string>
+    <string name="voice_slow">🗣  语速：慢</string>
+    <string name="voice_normal">🗣  语速：正常</string>
+    <string name="voice_fast">🗣  语速：快</string>
     <string name="move_on_on">▶  自动翻页：开</string>
     <string name="move_on_off">⏸  自动翻页：关</string>
     <string name="pause_setting">⏱  翻页间隔：%1$d 秒</string>

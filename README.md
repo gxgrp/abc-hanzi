@@ -16,6 +16,7 @@ Remote: arrows move, OK opens or answers. On a card, ◀ ▶ go to the previous 
 Menu on the remote, on any screen, or the ⚙ button on the home screen opens the settings in a panel on the left; Menu again or a tap beside it closes it. All are kept on the device:
 
 - **Auto sound**: whether a card says itself as it appears. Off, cards are silent and OK says them; cards that go on by themselves still do, staying 1.5 seconds longer.
+- **Voice speed**: normal, fast (a quarter faster) or slow (a quarter slower), for both languages at the same pitch. Android 6 and later; not shown on Android 5.
 - **Cards move on**: whether Chinese cards go on by themselves when a group opens (on at first).
 - **Pause between cards**: 2, 4 or 8 seconds after a card's voice and strokes.
 - **Next group in**: the end screen's countdown, 5, 10 or 20 seconds, or none (it waits for a choice).

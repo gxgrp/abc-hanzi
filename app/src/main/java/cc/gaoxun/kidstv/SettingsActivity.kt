@@ -1,5 +1,6 @@
 package cc.gaoxun.kidstv
 
+import android.os.Build
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
@@ -33,6 +34,16 @@ class SettingsActivity : LangActivity() {
         val sound = row({ getString(if (Settings.autoSay(this)) R.string.auto_say_on else R.string.auto_say_off) }) {
             Settings.setAutoSay(this, !Settings.autoSay(this))
         }
+        val speed = row({
+            getString(when (Settings.voiceSpeed(this)) {
+                75 -> R.string.voice_slow
+                125 -> R.string.voice_fast
+                else -> R.string.voice_normal
+            })
+        }) {
+            Settings.setVoiceSpeed(this, Settings.next(Settings.VOICE_SPEEDS, Settings.voiceSpeed(this)))
+        }
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) speed.visibility = View.GONE
         val moveOn = row({ getString(if (Settings.moveOn(this)) R.string.move_on_on else R.string.move_on_off) }) {
             Settings.setMoveOn(this, !Settings.moveOn(this))
         }
@@ -70,7 +81,7 @@ class SettingsActivity : LangActivity() {
             setPadding(dp(SAFE_H), dp(SAFE_V), dp(32), dp(SAFE_V))
             addView(label(getString(R.string.settings), 28f, R.color.on_bg, bold = true).apply { gravity = Gravity.START },
                 LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT).apply { bottomMargin = dp(12) })
-            for (b in listOf(sound, moveOn, pause, countdown, language, reset)) {
+            for (b in listOf(sound, speed, moveOn, pause, countdown, language, reset)) {
                 addView(b, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT).apply { setMargins(0, dp(6), 0, dp(6)) })
             }
         }

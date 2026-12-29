@@ -25,6 +25,9 @@
     <!-- Whether a card says itself when it appears. -->
     <string name="auto_say_on">🔊  Auto sound: on</string>
     <string name="auto_say_off">🔇  Auto sound: off</string>
+    <string name="voice_slow">🗣  Voice speed: slow</string>
+    <string name="voice_normal">🗣  Voice speed: normal</string>
+    <string name="voice_fast">🗣  Voice speed: fast</string>
     <!-- Whether Chinese cards go on to the next card by themselves. -->
     <string name="move_on_on">▶  Cards move on: on</string>
     <string name="move_on_off">⏸  Cards move on: off</string>

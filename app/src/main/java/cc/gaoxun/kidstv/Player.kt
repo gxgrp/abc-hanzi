@@ -3,12 +3,15 @@ package cc.gaoxun.kidstv
 import android.content.Context
 import android.media.AudioAttributes
 import android.media.MediaPlayer
+import android.media.PlaybackParams
+import android.os.Build
 import android.os.Handler
 import android.os.Looper
 
 // Plays asset voice clips one after another; a new play() or stop() cancels the rest.
 class Player(ctx: Context) {
-    private val assets = ctx.applicationContext.assets
+    private val app = ctx.applicationContext
+    private val assets = app.assets
     private val main = Handler(Looper.getMainLooper())
     private var current: MediaPlayer? = null
     private var gen = 0
@@ -59,9 +62,21 @@ class Player(ctx: Context) {
             mp.setOnErrorListener { _, _, _ -> advance(); true }
             mp.prepare()
             current = mp
+            setSpeed(mp)
             mp.start()
         } catch (_: Exception) {
             advance()
+        }
+    }
+
+    // Same pitch at any speed; a device that refuses plays the clip at its own speed.
+    private fun setSpeed(mp: MediaPlayer) {
+        val percent = Settings.voiceSpeed(app)
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M || percent == 100) return
+        try {
+            mp.playbackParams = PlaybackParams().setSpeed(percent / 100f).setPitch(1f)
+        } catch (_: IllegalArgumentException) {
+        } catch (_: IllegalStateException) {
         }
     }
 
