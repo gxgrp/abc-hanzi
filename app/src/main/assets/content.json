@@ -3785,17 +3785,17 @@
      "id": "cvvcc-12"
     },
     {
-     "img": "img/1f319.webp",
-     "text": "moons",
+     "img": "img/1f35e.webp",
+     "text": "toast",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "moons",
+     "sound": "toast",
      "say": [
-      "audio/f2941ad1c32fcd0c.mp3"
+      "audio/fd8ae8272eb7d2dd.mp3"
      ],
      "ask": [
-      "audio/f2941ad1c32fcd0c.mp3"
+      "audio/fd8ae8272eb7d2dd.mp3"
      ],
      "id": "cvvcc-13"
     },
