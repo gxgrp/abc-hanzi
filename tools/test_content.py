@@ -45,11 +45,11 @@ class Lists(unittest.TestCase):
 
     def test_lists_build(self):
         content = self.build()
-        self.assertEqual(766, sum(len(t["items"]) for t in content["topics"]))
+        self.assertEqual(763, sum(len(t["items"]) for t in content["topics"]))
 
     def test_phonics_games_show_written_words_and_others_pictures(self):
         topics = {t["id"]: t for t in self.build()["topics"]}
-        for tid in ("cvc", "cvc2", "cvc3", "cvcc", "cvcc2", "cvcc3", "cvvcc", "cvvcc2"):
+        for tid in ("cvc", "cvc2", "cvc3", "cvcc", "cvcc2", "cvcc3", "cvvcc", "cvvcc2", "little", "nouns"):
             self.assertTrue(all(i["face"] == "text" and i["img"] for i in topics[tid]["items"]), tid)
         for tid in ("body", "clothes", "where", "animals"):
             self.assertTrue(all(i["face"] == "img" for i in topics[tid]["items"]), tid)
@@ -107,6 +107,9 @@ class Lists(unittest.TestCase):
     def test_phonics_word_must_match_topic_letter_pattern(self):
         n = self.append("english.tsv", "cvvcc\t🥣\tbowls")
         self.assertEqual(f"content/english.tsv:{n}: 'bowls' does not match CVVCC", exit_message(self.build))
+        (bc.CONTENT / "english.tsv").write_text((self.saved / "english.tsv").read_text(encoding="utf-8"), encoding="utf-8")
+        n = self.append("english.tsv", "cvvcc\t🧚\tfairy")
+        self.assertEqual(f"content/english.tsv:{n}: 'fairy' does not match CVVCC", exit_message(self.build))
 
     def test_offline_is_emoji_ignores_punctuation_and_spaces_in_icon_text(self):
         pics = cc.OfflinePictures()

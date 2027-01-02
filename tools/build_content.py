@@ -259,7 +259,7 @@ def build(pics, voices):
     for where, (tid, emoji, word) in rows("english.tsv", 3):
         if is_phonics(tid):
             want = tid.rstrip("0123456789")
-            pat = "".join("v" if c in VOWELS else "c" for c in word)
+            pat = "".join("v" if c in VOWELS or (i > 0 and c == "y") else "c" for i, c in enumerate(word))
             if not word.isalpha() or not word.islower() or pat != want:
                 sys.exit(f"{where}: {word!r} does not match {want.upper()}")
         say = [voices.get("en", word)]

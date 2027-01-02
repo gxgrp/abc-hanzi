@@ -43,11 +43,12 @@ family	👩‍🦱	mom	妈妈	māma
 family	🧔	dad	爸爸	bàba
 family	👴	grandpa	爷爷	yéye
 family	👵	grandma	奶奶	nǎinai
-family	👦	big brother	哥哥	gēge
-family	👧	big sister	姐姐	jiějie
+family	pic:brother	big brother	哥哥	gēge
+family	pic:sister	big sister	姐姐	jiějie
+family	pic:little-brother	little brother	弟弟	dìdi
+family	pic:little-sister	little sister	妹妹	mèimei
 family	👶	baby	宝宝	bǎobao
 family	👨‍👩‍👧	family	一家人	yìjiārén
-family	🧑‍🤝‍🧑	friend	朋友	péngyou
 family	🙋	me	我	wǒ
 go	🚗	car	汽车	qìchē
 go	🚌	bus	公交车	gōngjiāochē

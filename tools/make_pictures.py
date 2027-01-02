@@ -28,9 +28,8 @@ FLESH = (252, 196, 92, 255)
 # Plurals OpenMoji draws as one: name -> (hexcode, how many)
 PLURALS = {
     "coins": ("1FA99", 3), "boots": ("1F462", 2), "boats": ("1F6A4", 2), "coats": ("1F9E5", 2),
-    "teeth": ("1F9B7", 3), "seals": ("1F9AD", 2), "heels": ("1F460", 2), "goats": ("1F410", 3),
-    "seats": ("1F4BA", 2),
-    "meals": ("1F371", 2), "woods": ("1F332", 3), "cooks": ("1F9D1-200D-1F373", 2), "shoes": ("1F45F", 2),
+    "teeth": ("1F9B7", 3), "seals": ("1F9AD", 2), "goats": ("1F410", 3),
+    "woods": ("1F332", 3), "shoes": ("1F45F", 2), "hooks": ("1FA9D", 2),
 }
 
 
@@ -141,11 +140,136 @@ def kick(moji):
     return im
 
 
-def sibling(moji, hexcode, other):
-    """A child beside a faded brother or sister."""
+def sibling(moji, hexcode, other, little=False):
+    """A child beside a faded brother or sister; `little` makes the main child the smaller one."""
     im = layer()
-    put(im, faded(moji.get(other, 270)), S - 145, 500)
-    put(im, moji.get(hexcode, 340), 185, 500)
+    if little:
+        put(im, faded(moji.get(other, 370)), 185, 520)
+        put(im, moji.get(hexcode, 240), S - 150, 520)
+    else:
+        put(im, faded(moji.get(other, 270)), S - 145, 500)
+        put(im, moji.get(hexcode, 340), 185, 500)
+    return im
+
+
+def belt():
+    """A brown belt with a gold buckle."""
+    im = layer()
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((40, 235, S - 40, 383), radius=45, fill=BROWN, outline=BLACK, width=LINE)
+    for x in (410, 465, 520):
+        d.ellipse((x - 13, 296, x + 13, 322), fill=BLACK)
+    d.rounded_rectangle((175, 195, 345, 423), radius=34, fill=ORANGE, outline=BLACK, width=LINE)
+    d.rounded_rectangle((220, 242, 300, 376), radius=14, fill=BROWN, outline=BLACK, width=LINE)
+    d.rounded_rectangle((210, 298, 315, 320), radius=8, fill=ORANGE, outline=BLACK, width=12)
+    return im
+
+
+def nails():
+    """Three silver carpenter nails."""
+    im = layer()
+    d = ImageDraw.Draw(im)
+    silver = (208, 207, 206, 255)
+    for cx, top, bottom in ((170, 120, 510), (309, 80, 540), (448, 150, 510)):
+        d.polygon(((cx - 24, top + 45), (cx + 24, top + 45), (cx + 24, bottom - 75), (cx, bottom), (cx - 24, bottom - 75)),
+                  fill=silver, outline=BLACK, width=LINE)
+        d.rounded_rectangle((cx - 56, top, cx + 56, top + 52), radius=16, fill=GREY, outline=BLACK, width=LINE)
+    return im
+
+
+def leash():
+    """A red dog leash with handle loop and metal clasp clipped to a collar."""
+    im = layer()
+    d = ImageDraw.Draw(im)
+    red = (210, 47, 39, 255)
+    # Collar ring at bottom-right
+    d.ellipse((325, 375, 545, 535), fill=ORANGE, outline=BLACK, width=LINE)
+    d.ellipse((375, 415, 495, 495), fill=(0, 0, 0, 0), outline=BLACK, width=LINE)
+    # Handle loop at top-left (outer black, red band, inner black + transparent hole)
+    d.ellipse((65, 65, 255, 255), fill=red, outline=BLACK, width=LINE)
+    d.ellipse((115, 115, 205, 205), fill=(0, 0, 0, 0), outline=BLACK, width=LINE)
+    # Strap from handle down to clasp
+    d.line((215, 215, 375, 395), fill=BLACK, width=54)
+    d.line((215, 215, 375, 395), fill=red, width=22)
+    # Metal clasp
+    d.rounded_rectangle((345, 360, 415, 425), radius=16, fill=GREY, outline=BLACK, width=14)
+    return im
+
+
+def seeds():
+    """Three striped sunflower seeds."""
+    im = layer()
+    d = ImageDraw.Draw(im)
+    for cx, cy in ((309, 175), (185, 425), (433, 425)):
+        # Smooth teardrop outline (triangle top + semicircle bottom)
+        d.ellipse((cx - 64, cy - 28, cx + 64, cy + 100), fill=DARK, outline=BLACK, width=LINE)
+        d.polygon(((cx, cy - 108), (cx + 62, cy + 20), (cx - 62, cy + 20)), fill=DARK, outline=BLACK, width=LINE)
+        d.ellipse((cx - 48, cy - 14, cx + 48, cy + 84), fill=DARK)
+        # Clean inner white stripes staying well inside the outline
+        d.line((cx, cy - 66, cx, cy + 72), fill=WHITE, width=14)
+        d.line((cx - 24, cy - 14, cx - 18, cy + 62), fill=WHITE, width=10)
+        d.line((cx + 24, cy - 14, cx + 18, cy + 62), fill=WHITE, width=10)
+    return im
+
+
+def pails():
+    """Two beach pails with handles."""
+    im = layer()
+    d = ImageDraw.Draw(im)
+    for cx, fill in ((185, (234, 90, 71, 255)), (433, (97, 178, 228, 255))):
+        d.arc((cx - 95, 130, cx + 95, 330), 180, 360, fill=BLACK, width=LINE)
+        d.polygon(((cx - 105, 255), (cx + 105, 255), (cx + 78, 520), (cx - 78, 520)), fill=fill, outline=BLACK, width=LINE)
+        d.rounded_rectangle((cx - 120, 230, cx + 120, 275), radius=14, fill=ORANGE, outline=BLACK, width=LINE)
+    return im
+
+
+def roots(moji):
+    """A plant above ground with branching roots below."""
+    im = layer()
+    d = ImageDraw.Draw(im)
+    d.rectangle((30, 295, S - 30, 575), fill=WOOD, outline=BLACK, width=LINE)
+    d.line((30, 295, S - 30, 295), fill=BLACK, width=LINE)
+    put(im, moji.get("1F331", 260), S / 2, 305)
+    for pts in (
+        ((309, 295), (309, 535)),
+        ((309, 340), (225, 420), (150, 480)),
+        ((309, 340), (395, 420), (470, 480)),
+        ((225, 420), (215, 525)),
+        ((395, 420), (405, 525)),
+        ((309, 430), (255, 540)),
+        ((309, 430), (365, 540)),
+    ):
+        d.line(pts, fill=BLACK, width=26, joint="curve")
+        d.line(pts, fill=BROWN, width=10, joint="curve")
+    return im
+
+
+def day_sky(moji):
+    """A bright daytime blue sky with a sun and a white cloud."""
+    im = layer()
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((45, 55, S - 45, S - 55), radius=65, fill=BLUE, outline=BLACK, width=LINE)
+    put(im, moji.get("2600", 240), 215, 340)
+    put(im, moji.get("2601", 310), 400, 470)
+    return im
+
+
+def head_pic(moji):
+    """A child with a red arrow pointing to the head."""
+    im = layer()
+    child = moji.get("1F9D2", 430)
+    # Fade the shoulders (bottom quarter) so the head stands out
+    cut = round(child.height * 0.72)
+    top = child.crop((0, 0, child.width, cut))
+    bot = faded(child.crop((0, cut, child.width, child.height)), 0.30)
+    x0 = round(370 - child.width / 2)
+    y0 = round(540 - child.height)
+    im.alpha_composite(top, (x0, y0))
+    im.alpha_composite(bot, (x0, y0 + cut))
+    d = ImageDraw.Draw(im)
+    red = (210, 47, 39, 255)
+    d.polygon(((40, 215), (125, 215), (125, 170), (195, 245), (125, 320), (125, 275), (40, 275)),
+              fill=red, outline=BLACK, width=14)
     return im
 
 
@@ -351,6 +475,16 @@ def main():
     pics["pot"] = pot()
     pics["brother"] = sibling(moji, "1F466", "1F467")
     pics["sister"] = sibling(moji, "1F467", "1F466")
+    pics["little-brother"] = sibling(moji, "1F466", "1F467", little=True)
+    pics["little-sister"] = sibling(moji, "1F467", "1F466", little=True)
+    pics["belt"] = belt()
+    pics["nails"] = nails()
+    pics["leash"] = leash()
+    pics["seeds"] = seeds()
+    pics["pails"] = pails()
+    pics["roots"] = roots(moji)
+    pics["day"] = day_sky(moji)
+    pics["head"] = head_pic(moji)
     pics["character"] = character_sheet(moji)
     pics["chinese"] = chinese_bubble()
     for name, (hexcode, n) in PLURALS.items():

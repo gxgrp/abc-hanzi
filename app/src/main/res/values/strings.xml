@@ -23,8 +23,8 @@
     <string name="settings">Settings</string>
     <string name="settings_button">⚙  Settings</string>
     <!-- Whether a card says itself when it appears. -->
-    <string name="auto_say_on">🔊  Auto sound: on</string>
-    <string name="auto_say_off">🔇  Auto sound: off</string>
+    <string name="auto_say_on">🔊  Auto-read: on</string>
+    <string name="auto_say_off">🔇  Auto-read: off</string>
     <string name="voice_slow">🗣  Voice speed: slow</string>
     <string name="voice_normal">🗣  Voice speed: normal</string>
     <string name="voice_fast">🗣  Voice speed: fast</string>
@@ -37,7 +37,7 @@
     <string name="move_on_off">⏸  Auto-advance: off</string>
     <string name="pause_setting">⏱  Pause between cards: %1$d s</string>
     <string name="countdown_setting">⏭  Next group in: %1$d s</string>
-    <string name="countdown_off">⏭  Next group: wait</string>
+    <string name="countdown_off">⏭  Next group: manual</string>
     <string name="reset_scores">🗑  Reset best scores</string>
     <string name="reset_confirm">Press again to reset</string>
     <string name="reset_done">✓  Best scores reset</string>

@@ -4,9 +4,9 @@ An English and Chinese learning app for young children (about age 4), made for A
 
 ## What's in it
 
-- **Words 词语**: 60 picture words in 6 topics (animals, food, colors, numbers, family, things that go). Each card shows the picture and the word, in Chinese with pinyin or in English, and says it.
-- **English 英语**: the letters A–Z with a picture word each; 136 short words to sound out, in three topics each of CVC (cat) and CVCC (fish) words and two of CVVCC (beach) words, named by their letters rather than their sounds (the sh of fish is one sound, the ea of beach one vowel), whose game shows the written words, so the child reads to answer; 124 picture words in 12 topics (body, clothes, toys, at home, weather, feelings, actions, sea animals, bugs, opposites, where words like "on" and "behind", and little words like "yes" and "please"), whose game shows pictures; and 67 picture nouns from the Dolch list.
-- **Chinese characters 汉字**: 353 first characters in 22 groups, including all 300 of the 识字写字教学基本字表. Each card writes the character stroke by stroke in a 田 grid (OK writes it again); beside it are its pinyin and a whole example word in big type with its pinyin (太阳 tài yáng, the card's character in yellow), plus the English meaning in English mode. The voice and the game speak only Chinese here, in either mode: it reads the character and the example word. The voice reads a character on its own from its pinyin, so characters with more than one reading (长 cháng, 地 dì, 谁 shéi) get the one on the card; those with no tone of their own (的 了 么 们 着) are read only inside the example word.
+- **Words 词语**: 61 picture words in 6 topics (animals, food, colors, numbers, family, things that go). Each card shows the picture and the word, in Chinese with pinyin or in English, and says it.
+- **English 英语**: the letters A–Z with a picture word each; 132 short words to sound out, in three topics each of CVC (cat) and CVCC (fish) words and two of CVVCC (beach) words, named by their letters rather than their sounds (the sh of fish is one sound, the ea of beach one vowel), whose game shows the written words, so the child reads to answer; 110 picture words in 11 topics (body, clothes, toys, at home, weather, feelings, actions, sea animals, bugs, opposites, and where words like "on" and "behind"), whose game shows pictures; and 81 sight words in 2 topics (little words like "yes" and "please", and 67 picture nouns from the Dolch list), whose game shows the written words.
+- **Chinese characters 汉字**: 353 first characters in 22 groups, including all 300 of the 识字写字教学基本字表. Each card writes the character stroke by stroke in a 田 grid (OK writes it again); beside it are its pinyin and a whole example word in big type with its pinyin (太阳 tài yáng, the card's character in yellow), plus the English meaning in English mode. The voice and the game speak only Chinese here, in either mode: it reads the character and the example word. The voice reads a character on its own from its pinyin, so characters with more than one reading (长 cháng, 地 dì, 谁 shéi) get the one on the card; those with no tone of their own (的 了 么 们 着) or read only inside their compound here (什) are read only inside the example word.
 - **Play 玩游戏** in every topic: hear a word and pick it from four tiles. Ten rounds, a star for each first-try answer; the best score shows on the topic's tile. A tile counts only once the word has been said, so a held OK can't answer round after round. A game that is interrupted, or whose screen Android restarts, goes on where it was and asks the question again. The best scores of the games of the words to sound out, made with pictures before they showed written words, are cleared once on updating.
 
 The menus and buttons are in English or Chinese, never both: the 🌐 button in the settings switches between them. The first time, the app follows the device language. The words follow the choice too: in Chinese they show and say 猫 māo, in English "cat". The English topics stay English and the characters Chinese, game prompts included.
@@ -15,13 +15,13 @@ Remote: arrows move, OK opens or answers. On a card, ◀ ▶ go to the previous 
 
 Menu on the remote, on any screen, or the ⚙ button on the home screen opens the settings in a panel on the left; Menu again or a tap beside it closes it. All are kept on the device:
 
-- **Auto sound**: whether a card says itself as it appears. Off, cards are silent and OK says them; cards that go on by themselves still do, staying 1.5 seconds longer.
+- **Auto-read**: whether a card says itself as it appears. Off, cards are silent and OK says them; cards that go on by themselves still do, staying 1.5 seconds longer.
 - **Voice speed**: normal, fast (a quarter faster) or slow (a quarter slower), for both languages at the same pitch. Android 6 and later; not shown on Android 5.
 - **Say both languages**: a Words card says its word in the menu language, then in the other (off at first). The card still shows one language, and the game speaks one.
 - **Gap between languages**: about 0.5, 1 or 2 seconds of silence between the two; shown when both are said.
 - **Auto-advance**: whether Chinese cards go on by themselves when a group opens (on at first).
 - **Pause between cards**: 2, 4 or 8 seconds after a card's voice and strokes.
-- **Next group in**: the end screen's countdown, 5, 10 or 20 seconds, or none (it waits for a choice).
+- **Next group in**: the end screen's countdown, 5, 10 or 20 seconds, or manual (it waits for a choice).
 - **🌐**: the language.
 - **Reset best scores**: press it twice within 4 seconds.
 
