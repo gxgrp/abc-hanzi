@@ -83,6 +83,73 @@ def orange_half(img, cx, cy, r, upper):
     d.pieslice(box, start, end, outline=BLACK, width=LINE)
 
 
+def lamp():
+    """A bedside lamp, lit; OpenMoji has only an oil lamp."""
+    im = layer()
+    d = ImageDraw.Draw(im)
+    d.rectangle((S / 2 - 22, 330, S / 2 + 22, 530), fill=GREY, outline=BLACK, width=LINE)
+    d.rounded_rectangle((180, 510, S - 180, 570), radius=20, fill=BROWN, outline=BLACK, width=LINE)
+    d.polygon(((215, 70), (S - 215, 70), (S - 110, 340), (110, 340)), fill=ORANGE, outline=BLACK, width=LINE)
+    return im
+
+
+def farm(moji):
+    """A red barn with a cow and a tractor in front."""
+    im = layer()
+    d = ImageDraw.Draw(im)
+    red = (210, 47, 39, 255)
+    d.polygon(((140, 410), (140, 200), (210, 90), (S / 2, 40), (S - 210, 90), (S - 140, 200), (S - 140, 410)), fill=red, outline=BLACK, width=LINE)
+    d.rectangle((235, 230, S - 235, 410), fill=WHITE, outline=BLACK, width=LINE)
+    d.line((235, 230, S - 235, 410), fill=BLACK, width=LINE)
+    d.line((S - 235, 230, 235, 410), fill=BLACK, width=LINE)
+    d.rectangle((20, 400, S - 20, 590), fill=(177, 204, 51, 255), outline=BLACK, width=LINE)
+    put(im, moji.get("1F404", 250), 165, 560)
+    put(im, moji.get("1F69C", 250), S - 165, 560)
+    return im
+
+
+def feast(moji):
+    """A table full of food."""
+    im = layer()
+    table(im, 30, 330, S - 30, 560)
+    for hexcode, size, cx in (("1F347", 170, 125), ("1F357", 230, S / 2), ("1F370", 170, S - 125)):
+        put(im, moji.get(hexcode, size), cx, 336)
+    return im
+
+
+def sibling(moji, hexcode, other):
+    """A child beside a faded brother or sister."""
+    im = layer()
+    put(im, faded(moji.get(other, 270)), S - 145, 500)
+    put(im, moji.get(hexcode, 340), 185, 500)
+    return im
+
+
+def character_sheet(moji):
+    """A brush on a red 田 grid, as for writing characters."""
+    im = layer()
+    d = ImageDraw.Draw(im)
+    red = (210, 47, 39, 255)
+    d.rectangle((60, 60, S - 60, S - 60), fill=WHITE, outline=red, width=LINE)
+    d.line((S / 2, 60, S / 2, S - 60), fill=red, width=8)
+    d.line((60, S / 2, S - 60, S / 2), fill=red, width=8)
+    put(im, moji.get("1F58C", 380), S / 2, S / 2 + 190)
+    return im
+
+
+def chinese_bubble():
+    """A speech bubble saying 中."""
+    im = layer()
+    d = ImageDraw.Draw(im)
+    d.polygon(((150, 430), (290, 430), (150, 570)), fill=WHITE, outline=BLACK, width=LINE)
+    d.rounded_rectangle((40, 50, S - 40, 450), radius=70, fill=WHITE, outline=BLACK, width=LINE)
+    d.rectangle((162, 420, 262, 440), fill=WHITE)
+    red = (210, 47, 39, 255)
+    d.rectangle((190, 160, S - 190, 300), outline=red, width=32)
+    d.rectangle((S / 2 - 16, 95, S / 2 + 16, 405), fill=red)
+    return im
+
+
 class Moji:
     def __init__(self, folder):
         self.folder = Path(folder)
@@ -253,6 +320,13 @@ def main():
 
     pics["milk"] = milk_glass()
     pics["beijing"] = beijing_gate()
+    pics["lamp"] = lamp()
+    pics["farm"] = farm(moji)
+    pics["feast"] = feast(moji)
+    pics["brother"] = sibling(moji, "1F466", "1F467")
+    pics["sister"] = sibling(moji, "1F467", "1F466")
+    pics["character"] = character_sheet(moji)
+    pics["chinese"] = chinese_bubble()
     for name, (hexcode, n) in PLURALS.items():
         pics[name] = several(moji, hexcode, n)
 

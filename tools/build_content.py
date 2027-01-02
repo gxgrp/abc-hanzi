@@ -203,6 +203,19 @@ def quiz_errors(topics):
     return errors
 
 
+def share_example_sounds(topics):
+    """么 is asked as just 什么, so it gets the sound of 什 and the game never offers the two together."""
+    for t in topics:
+        for i in t["items"]:
+            if "word" not in i or i["sound"] != i["wordSub"]:
+                continue
+            others = [o for o in t["items"] if o is not i and o["text"] in i["word"]]
+            if len(others) > 1:
+                sys.exit(f"topic {t['id']}: {i['text']} is read only in {i['word']}, which has two more of the topic's characters")
+            if others:
+                i["sound"] = others[0]["sound"]
+
+
 def build(pics, voices):
     topics = []
     by_id = {}
@@ -264,11 +277,12 @@ def build(pics, voices):
         if len(ch) != 1:
             sys.exit(f"{where}: {ch!r} is not one character")
         zh = voices.get("zh", ex if mode == "ex" else f"{say_one(ch, py)}，{ex}")
-        # What the game says, as pinyin: 他/她 and 什/么 sound the same and are never offered together.
+        # What the game says, as pinyin: 他/她 sound the same and are never offered together.
         sound = ex_py if mode == "ex" else f"{py}|{ex_py}"
         add(where, tid, {("hanzi", "hanzi")}, {"img": pics.get(emoji), "text": ch, "sub": py, "word": ex, "wordSub": ex_py, "note": "", "face": "text",
                   "sound": sound, "say": [zh], "ask": [zh], "en": {"note": en}})
 
+    share_example_sounds(topics)
     errors = quiz_errors(topics)
     if errors:
         sys.exit(errors[0])

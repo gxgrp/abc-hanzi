@@ -1750,14 +1750,14 @@
      "id": "letters-7"
     },
     {
-     "img": "img/1f366.webp",
+     "img": "img/1fab2.webp",
      "text": "I i",
-     "sub": "ice cream",
+     "sub": "insect",
      "note": "",
      "face": "text",
      "sound": "I",
      "say": [
-      "audio/725879425cc8f35d.mp3"
+      "audio/87725fc475c8beae.mp3"
      ],
      "ask": [
       "audio/85114a7c173acc07.mp3"
@@ -2430,17 +2430,17 @@
      "id": "cvc2-8"
     },
     {
-     "img": "img/1f5d1.webp",
-     "text": "bin",
+     "img": "img/2615.webp",
+     "text": "mug",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "bin",
+     "sound": "mug",
      "say": [
-      "audio/570e39f8e783a314.mp3"
+      "audio/6d25e3407cc2f0a9.mp3"
      ],
      "ask": [
-      "audio/570e39f8e783a314.mp3"
+      "audio/6d25e3407cc2f0a9.mp3"
      ],
      "id": "cvc2-9"
     },
@@ -3370,17 +3370,17 @@
      "id": "cvcc3-1"
     },
     {
-     "img": "img/1f6d7.webp",
-     "text": "lift",
+     "img": "img/lamp.webp",
+     "text": "lamp",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "lift",
+     "sound": "lamp",
      "say": [
-      "audio/c9cf3dea897cb437.mp3"
+      "audio/3c1bbe3e1a1a49fa.mp3"
      ],
      "ask": [
-      "audio/c9cf3dea897cb437.mp3"
+      "audio/3c1bbe3e1a1a49fa.mp3"
      ],
      "id": "cvcc3-2"
     },
@@ -4300,17 +4300,17 @@
      "id": "cvvcc3-11"
     },
     {
-     "img": "img/2764.webp",
-     "text": "heart",
+     "img": "img/feast.webp",
+     "text": "feast",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "heart",
+     "sound": "feast",
      "say": [
-      "audio/79181ac2a6dd6a15.mp3"
+      "audio/ee600dff340603ac.mp3"
      ],
      "ask": [
-      "audio/79181ac2a6dd6a15.mp3"
+      "audio/ee600dff340603ac.mp3"
      ],
      "id": "cvvcc3-12"
     },
@@ -4345,17 +4345,17 @@
      "id": "cvvcc3-14"
     },
     {
-     "img": "img/1f482.webp",
-     "text": "guard",
+     "img": "img/1f68d.webp",
+     "text": "coach",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "guard",
+     "sound": "coach",
      "say": [
-      "audio/aca7a9433c8957a9.mp3"
+      "audio/0224c5f38cc2ffe3.mp3"
      ],
      "ask": [
-      "audio/aca7a9433c8957a9.mp3"
+      "audio/0224c5f38cc2ffe3.mp3"
      ],
      "id": "cvvcc3-15"
     }
@@ -6530,7 +6530,7 @@
      "id": "nouns-11"
     },
     {
-     "img": "img/1f466.webp",
+     "img": "img/brother.webp",
      "text": "brother",
      "sub": "",
      "note": "",
@@ -6755,7 +6755,7 @@
      "id": "nouns-26"
     },
     {
-     "img": "img/1f69c.webp",
+     "img": "img/farm.webp",
      "text": "farm",
      "sub": "",
      "note": "",
@@ -7220,7 +7220,7 @@
      "id": "nouns-57"
     },
     {
-     "img": "img/1f467.webp",
+     "img": "img/sister.webp",
      "text": "sister",
      "sub": "",
      "note": "",
@@ -8218,19 +8218,19 @@
      "img": "img/26a1.webp",
      "text": "电",
      "sub": "diàn",
-     "word": "电视",
-     "wordSub": "diàn shì",
+     "word": "闪电",
+     "wordSub": "shǎn diàn",
      "note": "",
      "face": "text",
-     "sound": "diàn|diàn shì",
+     "sound": "diàn|shǎn diàn",
      "say": [
-      "audio/148960d2cbd19af0.mp3"
+      "audio/3ef3b989a740a99c.mp3"
      ],
      "ask": [
-      "audio/148960d2cbd19af0.mp3"
+      "audio/3ef3b989a740a99c.mp3"
      ],
      "en": {
-      "note": "electricity"
+      "note": "lightning"
      },
      "id": "hz-nature-23"
     },
@@ -8325,6 +8325,26 @@
      "id": "hz-time-0"
     },
     {
+     "img": "img/1f3d6.webp",
+     "text": "夏",
+     "sub": "xià",
+     "word": "夏天",
+     "wordSub": "xià tiān",
+     "note": "",
+     "face": "text",
+     "sound": "xià|xià tiān",
+     "say": [
+      "audio/867f62322bea3608.mp3"
+     ],
+     "ask": [
+      "audio/867f62322bea3608.mp3"
+     ],
+     "en": {
+      "note": "summer"
+     },
+     "id": "hz-time-1"
+    },
+    {
      "img": "img/1f342.webp",
      "text": "秋",
      "sub": "qiū",
@@ -8342,7 +8362,7 @@
      "en": {
       "note": "autumn"
      },
-     "id": "hz-time-1"
+     "id": "hz-time-2"
     },
     {
      "img": "img/26c4.webp",
@@ -8362,7 +8382,7 @@
      "en": {
       "note": "winter"
      },
-     "id": "hz-time-2"
+     "id": "hz-time-3"
     },
     {
      "img": "img/1f31e.webp",
@@ -8382,7 +8402,7 @@
      "en": {
       "note": "sun"
      },
-     "id": "hz-time-3"
+     "id": "hz-time-4"
     },
     {
      "img": "img/2601.webp",
@@ -8402,7 +8422,7 @@
      "en": {
       "note": "cloudy"
      },
-     "id": "hz-time-4"
+     "id": "hz-time-5"
     },
     {
      "img": "img/1f326.webp",
@@ -8422,7 +8442,7 @@
      "en": {
       "note": "weather"
      },
-     "id": "hz-time-5"
+     "id": "hz-time-6"
     },
     {
      "img": "img/23f1.webp",
@@ -8442,7 +8462,7 @@
      "en": {
       "note": "time"
      },
-     "id": "hz-time-6"
+     "id": "hz-time-7"
     },
     {
      "img": "img/1f55b.webp",
@@ -8462,7 +8482,7 @@
      "en": {
       "note": "noon"
      },
-     "id": "hz-time-7"
+     "id": "hz-time-8"
     },
     {
      "img": "img/231a.webp",
@@ -8482,7 +8502,7 @@
      "en": {
       "note": "now"
      },
-     "id": "hz-time-8"
+     "id": "hz-time-9"
     },
     {
      "img": "img/1f4c6.webp",
@@ -8502,7 +8522,7 @@
      "en": {
       "note": "every day"
      },
-     "id": "hz-time-9"
+     "id": "hz-time-10"
     },
     {
      "img": "img/1f973.webp",
@@ -8522,27 +8542,27 @@
      "en": {
       "note": "birthday"
      },
-     "id": "hz-time-10"
+     "id": "hz-time-11"
     },
     {
      "img": "img/1f947.webp",
      "text": "先",
      "sub": "xiān",
-     "word": "先后",
-     "wordSub": "xiān hòu",
+     "word": "首先",
+     "wordSub": "shǒu xiān",
      "note": "",
      "face": "text",
-     "sound": "xiān|xiān hòu",
+     "sound": "xiān|shǒu xiān",
      "say": [
-      "audio/1749097d9793e793.mp3"
+      "audio/b7f00430cfb007b9.mp3"
      ],
      "ask": [
-      "audio/1749097d9793e793.mp3"
+      "audio/b7f00430cfb007b9.mp3"
      ],
      "en": {
       "note": "first"
      },
-     "id": "hz-time-11"
+     "id": "hz-time-12"
     },
     {
      "img": "img/23f3.webp",
@@ -8562,7 +8582,7 @@
      "en": {
       "note": "just now"
      },
-     "id": "hz-time-12"
+     "id": "hz-time-13"
     },
     {
      "img": "img/1f44b.webp",
@@ -8582,7 +8602,7 @@
      "en": {
       "note": "bye"
      },
-     "id": "hz-time-13"
+     "id": "hz-time-14"
     },
     {
      "img": "img/1f501.webp",
@@ -8602,7 +8622,7 @@
      "en": {
       "note": "again"
      },
-     "id": "hz-time-14"
+     "id": "hz-time-15"
     },
     {
      "img": "img/1f502.webp",
@@ -8622,10 +8642,10 @@
      "en": {
       "note": "once"
      },
-     "id": "hz-time-15"
+     "id": "hz-time-16"
     }
    ],
-   "iconText": "春秋冬"
+   "iconText": "春夏秋"
   },
   {
    "id": "hz-body",
@@ -8695,7 +8715,7 @@
      "id": "hz-body-2"
     },
     {
-     "img": "img/1f9b6.webp",
+     "img": "img/26bd.webp",
      "text": "足",
      "sub": "zú",
      "word": "足球",
@@ -8710,7 +8730,7 @@
       "audio/afa9d3daafd9da9c.mp3"
      ],
      "en": {
-      "note": "foot"
+      "note": "football (soccer)"
      },
      "id": "hz-body-3"
     },
@@ -8718,19 +8738,19 @@
      "img": "img/1f441.webp",
      "text": "目",
      "sub": "mù",
-     "word": "目光",
-     "wordSub": "mù guāng",
+     "word": "双目",
+     "wordSub": "shuāng mù",
      "note": "",
      "face": "text",
-     "sound": "mù|mù guāng",
+     "sound": "mù|shuāng mù",
      "say": [
-      "audio/64796d5cbb5433b3.mp3"
+      "audio/b2354f1bf404cd31.mp3"
      ],
      "ask": [
-      "audio/64796d5cbb5433b3.mp3"
+      "audio/b2354f1bf404cd31.mp3"
      ],
      "en": {
-      "note": "eye"
+      "note": "eyes"
      },
      "id": "hz-body-4"
     },
@@ -8778,16 +8798,16 @@
      "img": "img/2764.webp",
      "text": "心",
      "sub": "xīn",
-     "word": "开心",
-     "wordSub": "kāi xīn",
+     "word": "爱心",
+     "wordSub": "ài xīn",
      "note": "",
      "face": "text",
-     "sound": "xīn|kāi xīn",
+     "sound": "xīn|ài xīn",
      "say": [
-      "audio/02902625b3010608.mp3"
+      "audio/5b85f84836ed3244.mp3"
      ],
      "ask": [
-      "audio/02902625b3010608.mp3"
+      "audio/5b85f84836ed3244.mp3"
      ],
      "en": {
       "note": "heart"
@@ -8870,7 +8890,7 @@
       "audio/08000f51313470a8.mp3"
      ],
      "en": {
-      "note": "hair, fur"
+      "note": "feather"
      },
      "id": "hz-body-11"
     },
@@ -9252,7 +9272,7 @@
      "wordSub": "wǒ men",
      "note": "",
      "face": "text",
-     "sound": "wǒ men",
+     "sound": "wǒ|wǒ men",
      "say": [
       "audio/f30584c91bb22176.mp3"
      ],
@@ -9395,6 +9415,26 @@
      "id": "hz-people-1"
     },
     {
+     "img": "img/1f917.webp",
+     "text": "友",
+     "sub": "yǒu",
+     "word": "友好",
+     "wordSub": "yǒu hǎo",
+     "note": "",
+     "face": "text",
+     "sound": "yǒu|yǒu hǎo",
+     "say": [
+      "audio/114f3ccc6e496fd3.mp3"
+     ],
+     "ask": [
+      "audio/114f3ccc6e496fd3.mp3"
+     ],
+     "en": {
+      "note": "friendly"
+     },
+     "id": "hz-people-2"
+    },
+    {
      "img": "img/1f9d1-200d-1f3eb.webp",
      "text": "师",
      "sub": "shī",
@@ -9412,7 +9452,7 @@
      "en": {
       "note": "teacher"
      },
-     "id": "hz-people-2"
+     "id": "hz-people-3"
     },
     {
      "img": "img/1f9d1-200d-2695-fe0f.webp",
@@ -9432,7 +9472,7 @@
      "en": {
       "note": "doctor"
      },
-     "id": "hz-people-3"
+     "id": "hz-people-4"
     },
     {
      "img": "img/1f477.webp",
@@ -9452,7 +9492,7 @@
      "en": {
       "note": "worker"
      },
-     "id": "hz-people-4"
+     "id": "hz-people-5"
     },
     {
      "img": "img/1f9d1-200d-1f33e.webp",
@@ -9472,7 +9512,7 @@
      "en": {
       "note": "farmer"
      },
-     "id": "hz-people-5"
+     "id": "hz-people-6"
     },
     {
      "img": "img/1fa96.webp",
@@ -9492,10 +9532,10 @@
      "en": {
       "note": "soldier"
      },
-     "id": "hz-people-6"
+     "id": "hz-people-7"
     },
     {
-     "img": "img/1f934.webp",
+     "img": "img/1f451.webp",
      "text": "王",
      "sub": "wáng",
      "word": "国王",
@@ -9512,7 +9552,7 @@
      "en": {
       "note": "king"
      },
-     "id": "hz-people-7"
+     "id": "hz-people-8"
     },
     {
      "img": "img/1f465.webp",
@@ -9532,7 +9572,7 @@
      "en": {
       "note": "people"
      },
-     "id": "hz-people-8"
+     "id": "hz-people-9"
     },
     {
      "img": "img/1fa9e.webp",
@@ -9552,7 +9592,7 @@
      "en": {
       "note": "myself"
      },
-     "id": "hz-people-9"
+     "id": "hz-people-10"
     },
     {
      "img": "img/1fa9e.webp",
@@ -9572,7 +9612,7 @@
      "en": {
       "note": "myself"
      },
-     "id": "hz-people-10"
+     "id": "hz-people-11"
     },
     {
      "img": "img/1f478.webp",
@@ -9592,7 +9632,7 @@
      "en": {
       "note": "princess"
      },
-     "id": "hz-people-11"
+     "id": "hz-people-12"
     }
    ],
    "iconText": "师医工"
@@ -9860,7 +9900,7 @@
       "audio/8d23f5ec80e7a8e4.mp3"
      ],
      "en": {
-      "note": "dragon"
+      "note": "dragon boat"
      },
      "id": "hz-animals-12"
     },
@@ -10418,16 +10458,16 @@
      "img": "img/1f41c.webp",
      "text": "小",
      "sub": "xiǎo",
-     "word": "小鸟",
-     "wordSub": "xiǎo niǎo",
+     "word": "小虫",
+     "wordSub": "xiǎo chóng",
      "note": "",
      "face": "text",
-     "sound": "xiǎo|xiǎo niǎo",
+     "sound": "xiǎo|xiǎo chóng",
      "say": [
-      "audio/bb7259bb40a7a187.mp3"
+      "audio/23b13de4b8da1245.mp3"
      ],
      "ask": [
-      "audio/bb7259bb40a7a187.mp3"
+      "audio/23b13de4b8da1245.mp3"
      ],
      "en": {
       "note": "small"
@@ -11335,7 +11375,7 @@
      "id": "hz-things-17"
     },
     {
-     "img": "img/1f004.webp",
+     "img": "img/character.webp",
      "text": "字",
      "sub": "zì",
      "word": "汉字",
@@ -11735,7 +11775,7 @@
      "id": "hz-school-4"
     },
     {
-     "img": "img/1f004.webp",
+     "img": "img/chinese.webp",
      "text": "文",
      "sub": "wén",
      "word": "中文",
@@ -12828,16 +12868,16 @@
      "img": "img/1f3d8.webp",
      "text": "住",
      "sub": "zhù",
-     "word": "住在",
-     "wordSub": "zhù zài",
+     "word": "居住",
+     "wordSub": "jū zhù",
      "note": "",
      "face": "text",
-     "sound": "zhù|zhù zài",
+     "sound": "zhù|jū zhù",
      "say": [
-      "audio/25e6aa47f8b2ca99.mp3"
+      "audio/f25be6ff1c100017.mp3"
      ],
      "ask": [
-      "audio/25e6aa47f8b2ca99.mp3"
+      "audio/f25be6ff1c100017.mp3"
      ],
      "en": {
       "note": "live"
@@ -13525,22 +13565,22 @@
      "id": "hz-describe2-11"
     },
     {
-     "img": "img/1f95e.webp",
+     "img": "img/2696.webp",
      "text": "平",
      "sub": "píng",
-     "word": "平地",
-     "wordSub": "píng dì",
+     "word": "公平",
+     "wordSub": "gōng píng",
      "note": "",
      "face": "text",
-     "sound": "píng|píng dì",
+     "sound": "píng|gōng píng",
      "say": [
-      "audio/1b6b9621ecf57319.mp3"
+      "audio/24189f0810010a15.mp3"
      ],
      "ask": [
-      "audio/1b6b9621ecf57319.mp3"
+      "audio/24189f0810010a15.mp3"
      ],
      "en": {
-      "note": "flat"
+      "note": "fair"
      },
      "id": "hz-describe2-12"
     },
@@ -13902,7 +13942,7 @@
      "wordSub": "shén me",
      "note": "",
      "face": "text",
-     "sound": "shén me",
+     "sound": "shén|shén me",
      "say": [
       "audio/84676c080bc16b69.mp3"
      ],
@@ -13915,22 +13955,22 @@
      "id": "hz-common-15"
     },
     {
-     "img": "img/1f9d2.webp",
+     "img": "img/1f934.webp",
      "text": "子",
      "sub": "zǐ",
-     "word": "孩子",
-     "wordSub": "hái zi",
+     "word": "王子",
+     "wordSub": "wáng zǐ",
      "note": "",
      "face": "text",
-     "sound": "zǐ|hái zi",
+     "sound": "zǐ|wáng zǐ",
      "say": [
-      "audio/d94fd96288114407.mp3"
+      "audio/5f0986fd0d94b23d.mp3"
      ],
      "ask": [
-      "audio/d94fd96288114407.mp3"
+      "audio/5f0986fd0d94b23d.mp3"
      ],
      "en": {
-      "note": "child"
+      "note": "prince"
      },
      "id": "hz-common-16"
     },

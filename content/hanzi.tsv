@@ -41,11 +41,12 @@ hz-nature	树	shù	大树	dà shù	tree	🌳
 hz-nature	叶	yè	树叶	shù yè	leaf	🍃	
 hz-nature	林	lín	树林	shù lín	woods	pic:woods	
 hz-nature	光	guāng	阳光	yáng guāng	light	✨	
-hz-nature	电	diàn	电视	diàn shì	electricity	⚡	
+hz-nature	电	diàn	闪电	shǎn diàn	lightning	⚡	
 hz-nature	海	hǎi	大海	dà hǎi	sea	🌊	
 hz-nature	江	jiāng	长江	cháng jiāng	big river	🏞️	
 hz-nature	竹	zhú	竹子	zhú zi	bamboo	🎋	
 hz-time	春	chūn	春天	chūn tiān	spring	🌸	
+hz-time	夏	xià	夏天	xià tiān	summer	🏖️	
 hz-time	秋	qiū	秋天	qiū tiān	autumn	🍂	
 hz-time	冬	dōng	冬天	dōng tiān	winter	⛄	
 hz-time	阳	yáng	太阳	tài yáng	sun	🌞	
@@ -56,7 +57,7 @@ hz-time	午	wǔ	中午	zhōng wǔ	noon	🕛
 hz-time	现	xiàn	现在	xiàn zài	now	⌚	
 hz-time	每	měi	每天	měi tiān	every day	📆	
 hz-time	生	shēng	生日	shēng rì	birthday	🥳	
-hz-time	先	xiān	先后	xiān hòu	first	🥇	
+hz-time	先	xiān	首先	shǒu xiān	first	🥇	
 hz-time	才	cái	刚才	gāng cái	just now	⏳	
 hz-time	再	zài	再见	zài jiàn	bye	👋	
 hz-time	又	yòu	又来了	yòu lái le	again	🔁	
@@ -64,15 +65,15 @@ hz-time	次	cì	一次	yí cì	once	🔂
 hz-body	人	rén	大人	dà rén	person	🧑	
 hz-body	口	kǒu	张口	zhāng kǒu	mouth	👄	
 hz-body	手	shǒu	小手	xiǎo shǒu	hand	✋	
-hz-body	足	zú	足球	zú qiú	foot	🦶	
-hz-body	目	mù	目光	mù guāng	eye	👁️	
+hz-body	足	zú	足球	zú qiú	football (soccer)	⚽	
+hz-body	目	mù	双目	shuāng mù	eyes	👁️	
 hz-body	耳	ěr	耳朵	ěr duo	ear	👂	
 hz-body	头	tóu	头发	tóu fa	head	😃	
-hz-body	心	xīn	开心	kāi xīn	heart	❤️	
+hz-body	心	xīn	爱心	ài xīn	heart	❤️	
 hz-body	牙	yá	牙齿	yá chǐ	tooth	🦷	
 hz-body	舌	shé	舌头	shé tou	tongue	👅	
 hz-body	鼻	bí	鼻子	bí zi	nose	👃	
-hz-body	毛	máo	羽毛	yǔ máo	hair, fur	🪶	
+hz-body	毛	máo	羽毛	yǔ máo	feather	🪶	
 hz-body	身	shēn	身体	shēn tǐ	body	🧍	
 hz-body	脚	jiǎo	小脚	xiǎo jiǎo	foot	👣	
 hz-body	眼	yǎn	眼睛	yǎn jing	eye	👀	
@@ -98,12 +99,13 @@ hz-family	女	nǚ	女孩	nǚ hái	girl	🚺
 hz-family	儿	ér	儿子	ér zi	son	👦	
 hz-people	孩	hái	女孩	nǚ hái	girl	👧	
 hz-people	朋	péng	朋友	péng you	friend	🤝	
+hz-people	友	yǒu	友好	yǒu hǎo	friendly	🤗	
 hz-people	师	shī	老师	lǎo shī	teacher	🧑‍🏫	
 hz-people	医	yī	医生	yī shēng	doctor	🧑‍⚕️	
 hz-people	工	gōng	工人	gōng rén	worker	👷	
 hz-people	农	nóng	农民	nóng mín	farmer	🧑‍🌾	
 hz-people	军	jūn	军人	jūn rén	soldier	🪖	
-hz-people	王	wáng	国王	guó wáng	king	🤴	
+hz-people	王	wáng	国王	guó wáng	king	👑	
 hz-people	民	mín	人民	rén mín	people	👥	
 hz-people	自	zì	自己	zì jǐ	myself	🪞	
 hz-people	己	jǐ	自己	zì jǐ	myself	🪞	
@@ -120,7 +122,7 @@ hz-animals	鸡	jī	小鸡	xiǎo jī	chicken	🐔
 hz-animals	鸭	yā	小鸭	xiǎo yā	duck	🦆	
 hz-animals	猪	zhū	小猪	xiǎo zhū	pig	🐷	
 hz-animals	兔	tù	兔子	tù zi	rabbit	🐰	
-hz-animals	龙	lóng	龙舟	lóng zhōu	dragon	🐉	
+hz-animals	龙	lóng	龙舟	lóng zhōu	dragon boat	🐉	
 hz-animals	虎	hǔ	老虎	lǎo hǔ	tiger	🐯	
 hz-animals	象	xiàng	大象	dà xiàng	elephant	🐘	
 hz-animals	猴	hóu	猴子	hóu zi	monkey	🐵	
@@ -147,7 +149,7 @@ hz-colors	黑	hēi	黑色	hēi sè	black	🖤
 hz-colors	紫	zǐ	紫色	zǐ sè	purple	💜	
 hz-colors	色	sè	颜色	yán sè	color	🎨	
 hz-place	大	dà	大小	dà xiǎo	big	🐘	
-hz-place	小	xiǎo	小鸟	xiǎo niǎo	small	🐜	
+hz-place	小	xiǎo	小虫	xiǎo chóng	small	🐜	
 hz-place	上	shàng	上面	shàng miàn	up	pic:on	
 hz-place	下	xià	下面	xià miàn	down	pic:under	
 hz-place	中	zhōng	中间	zhōng jiān	middle	pic:between	
@@ -192,7 +194,7 @@ hz-things	碗	wǎn	饭碗	fàn wǎn	bowl	🥣
 hz-things	伞	sǎn	雨伞	yǔ sǎn	umbrella	☂️	
 hz-things	纸	zhǐ	白纸	bái zhǐ	paper	📄	
 hz-things	画	huà	画画	huà huà	picture	🖼️	
-hz-things	字	zì	汉字	hàn zì	character	🀄	
+hz-things	字	zì	汉字	hàn zì	character	pic:character	
 hz-things	本	běn	本子	běn zi	notebook	📓	
 hz-things2	刀	dāo	小刀	xiǎo dāo	knife	🔪	
 hz-things2	巾	jīn	围巾	wéi jīn	scarf	🧣	
@@ -211,7 +213,7 @@ hz-school	班	bān	班级	bān jí	class	🧑‍🤝‍🧑
 hz-school	课	kè	上课	shàng kè	lesson	📚	
 hz-school	习	xí	学习	xué xí	study	📝	
 hz-school	问	wèn	问题	wèn tí	question	❔	
-hz-school	文	wén	中文	zhōng wén	Chinese	🀄	
+hz-school	文	wén	中文	zhōng wén	Chinese	pic:chinese	
 hz-school	语	yǔ	英语	yīng yǔ	English	🔤	
 hz-school	音	yīn	音乐	yīn yuè	music	🎵	
 hz-school	册	cè	画册	huà cè	picture book	📔	
@@ -264,7 +266,7 @@ hz-actions3	用	yòng	用笔	yòng bǐ	use	🖊️
 hz-actions3	找	zhǎo	找到	zhǎo dào	find	🔦	
 hz-actions3	要	yào	我要	wǒ yào	want	🍭	
 hz-actions3	知	zhī	知道	zhī dao	know	🧠	
-hz-actions3	住	zhù	住在	zhù zài	live	🏘️	
+hz-actions3	住	zhù	居住	jū zhù	live	🏘️	
 hz-actions3	立	lì	立正	lì zhèng	stand straight	💂	
 hz-actions3	动	dòng	运动	yùn dòng	exercise	🤸	
 hz-actions3	合	hé	合上	hé shàng	close	📕	
@@ -298,7 +300,7 @@ hz-describe2	奇	qí	奇怪	qí guài	strange	🤨
 hz-describe2	真	zhēn	真棒	zhēn bàng	great	🤩	
 hz-describe2	正	zhèng	正好	zhèng hǎo	just right	👌	
 hz-describe2	直	zhí	一直	yì zhí	straight on	⬆️	
-hz-describe2	平	píng	平地	píng dì	flat	🥞	
+hz-describe2	平	píng	公平	gōng píng	fair	⚖️	
 hz-describe2	全	quán	全部	quán bù	all	💯	
 hz-describe2	卫	wèi	卫生	wèi shēng	clean	🧽	
 hz-common	今	jīn	今天	jīn tiān	today	📅	
@@ -317,7 +319,7 @@ hz-common	谁	shéi	是谁	shì shéi	who	❓
 hz-common	哪	nǎ	哪里	nǎ lǐ	where	🔍	
 hz-common	什	shén	什么	shén me	(what)	🤔	
 hz-common	么	me	什么	shén me	(what)	🤔	ex
-hz-common	子	zǐ	孩子	hái zi	child	🧒	
+hz-common	子	zǐ	王子	wáng zǐ	prince	🤴	
 hz-common	宝	bǎo	宝宝	bǎo bao	baby	👶	
 hz-common2	对	duì	对了	duì le	right	✅	
 hz-common2	别	bié	别动	bié dòng	don't	⛔	

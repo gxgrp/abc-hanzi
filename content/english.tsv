@@ -25,7 +25,7 @@ cvc2	🦵	leg
 cvc2	🔟	ten
 cvc2	🖊️	pen
 cvc2	🧒	kid
-cvc2	🗑️	bin
+cvc2	☕	mug
 cvc2	🌫️	fog
 cvc2	🪵	log
 cvc2	🥜	nut
@@ -85,7 +85,7 @@ cvcc2	🍀	luck
 cvcc2	🥇	best
 cvcc3	🎞️	film
 cvcc3	🔗	link
-cvcc3	🛗	lift
+cvcc3	pic:lamp	lamp
 cvcc3	🌽	corn
 cvcc3	💿	disk
 cvcc3	📋	list
@@ -145,10 +145,10 @@ cvvcc3	👉	point
 cvvcc3	⭕	round
 cvvcc3	🔢	count
 cvvcc3	pic:woods	woods
-cvvcc3	❤️	heart
+cvvcc3	pic:feast	feast
 cvvcc3	pic:cooks	cooks
 cvvcc3	pic:meals	meals
-cvvcc3	💂	guard
+cvvcc3	🚍	coach
 body	👁️	eye
 body	👂	ear
 body	👃	nose

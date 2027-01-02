@@ -45,7 +45,7 @@ class Lists(unittest.TestCase):
 
     def test_lists_build(self):
         content = self.build()
-        self.assertEqual(778, sum(len(t["items"]) for t in content["topics"]))
+        self.assertEqual(780, sum(len(t["items"]) for t in content["topics"]))
 
     def test_phonics_games_show_written_words_and_others_pictures(self):
         topics = {t["id"]: t for t in self.build()["topics"]}
@@ -55,6 +55,12 @@ class Lists(unittest.TestCase):
             self.assertTrue(all(i["face"] == "img" for i in topics[tid]["items"]), tid)
         hat = next(i for i in topics["cvc2"]["items"] if i["text"] == "hat")
         self.assertEqual("cvc2-0", hat["id"])
+
+    def test_a_character_read_only_in_its_example_is_not_offered_with_the_others_in_it(self):
+        sounds = {i["text"]: i["sound"] for t in self.build()["topics"] if t["kind"] == "hanzi" for i in t["items"]}
+        self.assertEqual(sounds["什"], sounds["么"])
+        self.assertEqual(sounds["我"], sounds["们"])
+        self.assertEqual("wǒ de", sounds["的"])
 
     def test_wrong_field_count_names_file_and_line(self):
         n = self.append("english.tsv", "cvc\t🐱")
