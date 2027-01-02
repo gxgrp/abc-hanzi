@@ -45,11 +45,11 @@ class Lists(unittest.TestCase):
 
     def test_lists_build(self):
         content = self.build()
-        self.assertEqual(780, sum(len(t["items"]) for t in content["topics"]))
+        self.assertEqual(766, sum(len(t["items"]) for t in content["topics"]))
 
     def test_phonics_games_show_written_words_and_others_pictures(self):
         topics = {t["id"]: t for t in self.build()["topics"]}
-        for tid in ("cvc", "cvc2", "cvc3", "cvcc", "cvcc2", "cvcc3", "cvvcc", "cvvcc2", "cvvcc3"):
+        for tid in ("cvc", "cvc2", "cvc3", "cvcc", "cvcc2", "cvcc3", "cvvcc", "cvvcc2"):
             self.assertTrue(all(i["face"] == "text" and i["img"] for i in topics[tid]["items"]), tid)
         for tid in ("body", "clothes", "where", "animals"):
             self.assertTrue(all(i["face"] == "img" for i in topics[tid]["items"]), tid)

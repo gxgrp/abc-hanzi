@@ -2560,17 +2560,17 @@
    "titleZh": "CVC 单词三",
    "items": [
     {
-     "img": "img/1f40f.webp",
-     "text": "ram",
+     "img": "img/jam.webp",
+     "text": "jam",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "ram",
+     "sound": "jam",
      "say": [
-      "audio/900234612e602d9d.mp3"
+      "audio/d918357b6e0af35c.mp3"
      ],
      "ask": [
-      "audio/900234612e602d9d.mp3"
+      "audio/d918357b6e0af35c.mp3"
      ],
      "id": "cvc3-0"
     },
@@ -2590,17 +2590,17 @@
      "id": "cvc3-1"
     },
     {
-     "img": "img/1f695.webp",
-     "text": "cab",
+     "img": "img/1f3c3.webp",
+     "text": "run",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "cab",
+     "sound": "run",
      "say": [
-      "audio/b8c5d1cea212e010.mp3"
+      "audio/ec837498bdfc5b80.mp3"
      ],
      "ask": [
-      "audio/b8c5d1cea212e010.mp3"
+      "audio/ec837498bdfc5b80.mp3"
      ],
      "id": "cvc3-2"
     },
@@ -2725,62 +2725,62 @@
      "id": "cvc3-10"
     },
     {
-     "img": "img/1fadb.webp",
-     "text": "pod",
+     "img": "img/1f407.webp",
+     "text": "hop",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "pod",
+     "sound": "hop",
      "say": [
-      "audio/8bf30e7bb7f8ca52.mp3"
+      "audio/7a1d404226d15e35.mp3"
      ],
      "ask": [
-      "audio/8bf30e7bb7f8ca52.mp3"
+      "audio/7a1d404226d15e35.mp3"
      ],
      "id": "cvc3-11"
     },
     {
-     "img": "img/1f417.webp",
-     "text": "hog",
+     "img": "img/1f9d4.webp",
+     "text": "dad",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "hog",
+     "sound": "dad",
      "say": [
-      "audio/2580b7ab5f8a4b89.mp3"
+      "audio/223928ec0d48eb34.mp3"
      ],
      "ask": [
-      "audio/2580b7ab5f8a4b89.mp3"
+      "audio/223928ec0d48eb34.mp3"
      ],
      "id": "cvc3-12"
     },
     {
-     "img": "img/1f46e.webp",
-     "text": "cop",
+     "img": "img/pot.webp",
+     "text": "pot",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "cop",
+     "sound": "pot",
      "say": [
-      "audio/a895ddb310e540c2.mp3"
+      "audio/1010c925fa101ee8.mp3"
      ],
      "ask": [
-      "audio/a895ddb310e540c2.mp3"
+      "audio/1010c925fa101ee8.mp3"
      ],
      "id": "cvc3-13"
     },
     {
-     "img": "img/1f3a3.webp",
-     "text": "rod",
+     "img": "img/1f469-200d-1f9b1.webp",
+     "text": "mom",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "rod",
+     "sound": "mom",
      "say": [
-      "audio/56ddaee39820cdb4.mp3"
+      "audio/679dfbd8e0a72750.mp3"
      ],
      "ask": [
-      "audio/56ddaee39820cdb4.mp3"
+      "audio/679dfbd8e0a72750.mp3"
      ],
      "id": "cvc3-14"
     },
@@ -3105,17 +3105,17 @@
      "id": "cvcc2-1"
     },
     {
-     "img": "img/1f4b5.webp",
-     "text": "cash",
+     "img": "img/1f998.webp",
+     "text": "jump",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "cash",
+     "sound": "jump",
      "say": [
-      "audio/86738d3b901b0640.mp3"
+      "audio/f7b555afc3be408a.mp3"
      ],
      "ask": [
-      "audio/86738d3b901b0640.mp3"
+      "audio/f7b555afc3be408a.mp3"
      ],
      "id": "cvcc2-2"
     },
@@ -3240,17 +3240,17 @@
      "id": "cvcc2-10"
     },
     {
-     "img": "img/1f48a.webp",
-     "text": "pill",
+     "img": "img/26f0.webp",
+     "text": "hill",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "pill",
+     "sound": "hill",
      "say": [
-      "audio/9d7dbb65967a29bf.mp3"
+      "audio/c916917f9bcece41.mp3"
      ],
      "ask": [
-      "audio/9d7dbb65967a29bf.mp3"
+      "audio/c916917f9bcece41.mp3"
      ],
      "id": "cvcc2-11"
     },
@@ -3285,32 +3285,32 @@
      "id": "cvcc2-13"
     },
     {
-     "img": "img/26f3.webp",
-     "text": "golf",
+     "img": "img/1f3b5.webp",
+     "text": "song",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "golf",
+     "sound": "song",
      "say": [
-      "audio/def2aef5abd27162.mp3"
+      "audio/d676f34804f9bd89.mp3"
      ],
      "ask": [
-      "audio/def2aef5abd27162.mp3"
+      "audio/d676f34804f9bd89.mp3"
      ],
      "id": "cvcc2-14"
     },
     {
-     "img": "img/1f340.webp",
-     "text": "luck",
+     "img": "img/1f3a4.webp",
+     "text": "sing",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "luck",
+     "sound": "sing",
      "say": [
-      "audio/2b8a2223ea56abff.mp3"
+      "audio/83de1fc9e76b55c7.mp3"
      ],
      "ask": [
-      "audio/2b8a2223ea56abff.mp3"
+      "audio/83de1fc9e76b55c7.mp3"
      ],
      "id": "cvcc2-15"
     },
@@ -3340,32 +3340,32 @@
    "titleZh": "CVCC 单词三",
    "items": [
     {
-     "img": "img/1f39e.webp",
-     "text": "film",
+     "img": "img/1f407.webp",
+     "text": "fast",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "film",
+     "sound": "fast",
      "say": [
-      "audio/dc344954ba6cf9cd.mp3"
+      "audio/a87b25c7b9c6cbdb.mp3"
      ],
      "ask": [
-      "audio/dc344954ba6cf9cd.mp3"
+      "audio/a87b25c7b9c6cbdb.mp3"
      ],
      "id": "cvcc3-0"
     },
     {
-     "img": "img/1f517.webp",
-     "text": "link",
+     "img": "img/1f92b.webp",
+     "text": "hush",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "link",
+     "sound": "hush",
      "say": [
-      "audio/15e9cde1157ebce9.mp3"
+      "audio/4e0ebfe04dbb4ddf.mp3"
      ],
      "ask": [
-      "audio/15e9cde1157ebce9.mp3"
+      "audio/4e0ebfe04dbb4ddf.mp3"
      ],
      "id": "cvcc3-1"
     },
@@ -3400,32 +3400,32 @@
      "id": "cvcc3-3"
     },
     {
-     "img": "img/1f4bf.webp",
-     "text": "disk",
+     "img": "img/1f37d.webp",
+     "text": "dish",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "disk",
+     "sound": "dish",
      "say": [
-      "audio/26aaa26bede02c0f.mp3"
+      "audio/57b29b6586245bab.mp3"
      ],
      "ask": [
-      "audio/26aaa26bede02c0f.mp3"
+      "audio/57b29b6586245bab.mp3"
      ],
      "id": "cvcc3-4"
     },
     {
-     "img": "img/1f4cb.webp",
-     "text": "list",
+     "img": "img/long.webp",
+     "text": "long",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "list",
+     "sound": "long",
      "say": [
-      "audio/1afb380efa0d07d5.mp3"
+      "audio/d36838b3487db135.mp3"
      ],
      "ask": [
-      "audio/1afb380efa0d07d5.mp3"
+      "audio/d36838b3487db135.mp3"
      ],
      "id": "cvcc3-5"
     },
@@ -3460,62 +3460,62 @@
      "id": "cvcc3-7"
     },
     {
-     "img": "img/1f4b0.webp",
-     "text": "sack",
+     "img": "img/kick.webp",
+     "text": "kick",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "sack",
+     "sound": "kick",
      "say": [
-      "audio/799ecf67deb01722.mp3"
+      "audio/6618fe9cd0fedefa.mp3"
      ],
      "ask": [
-      "audio/799ecf67deb01722.mp3"
+      "audio/6618fe9cd0fedefa.mp3"
      ],
      "id": "cvcc3-8"
     },
     {
-     "img": "img/1f3b7.webp",
-     "text": "jazz",
+     "img": "img/26bd.webp",
+     "text": "ball",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "jazz",
+     "sound": "ball",
      "say": [
-      "audio/c58a91c2a0ecc7b9.mp3"
+      "audio/1f6b1f47b0834b41.mp3"
      ],
      "ask": [
-      "audio/c58a91c2a0ecc7b9.mp3"
+      "audio/1f6b1f47b0834b41.mp3"
      ],
      "id": "cvcc3-9"
     },
     {
-     "img": "img/1f3d2.webp",
-     "text": "puck",
+     "img": "img/1f426.webp",
+     "text": "bird",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "puck",
+     "sound": "bird",
      "say": [
-      "audio/c614cafac2aed043.mp3"
+      "audio/6868e9f9c6d453cc.mp3"
      ],
      "ask": [
-      "audio/c614cafac2aed043.mp3"
+      "audio/6868e9f9c6d453cc.mp3"
      ],
      "id": "cvcc3-10"
     },
     {
-     "img": "img/1f9f6.webp",
-     "text": "yarn",
+     "img": "img/1f9f1.webp",
+     "text": "wall",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "yarn",
+     "sound": "wall",
      "say": [
-      "audio/eee7d2e0594f8396.mp3"
+      "audio/7e67e63842d9230e.mp3"
      ],
      "ask": [
-      "audio/eee7d2e0594f8396.mp3"
+      "audio/7e67e63842d9230e.mp3"
      ],
      "id": "cvcc3-11"
     },
@@ -3535,17 +3535,17 @@
      "id": "cvcc3-12"
     },
     {
-     "img": "img/1f306.webp",
-     "text": "dusk",
+     "img": "img/1f6d2.webp",
+     "text": "cart",
      "sub": "",
      "note": "",
      "face": "text",
-     "sound": "dusk",
+     "sound": "cart",
      "say": [
-      "audio/f027fe5cb78b294e.mp3"
+      "audio/b72893e23ec8a280.mp3"
      ],
      "ask": [
-      "audio/f027fe5cb78b294e.mp3"
+      "audio/b72893e23ec8a280.mp3"
      ],
      "id": "cvcc3-13"
     },
@@ -3770,21 +3770,6 @@
      "id": "cvvcc-11"
     },
     {
-     "img": "img/hooks.webp",
-     "text": "hooks",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "hooks",
-     "say": [
-      "audio/5e93dc5be0ba4cd3.mp3"
-     ],
-     "ask": [
-      "audio/5e93dc5be0ba4cd3.mp3"
-     ],
-     "id": "cvvcc-12"
-    },
-    {
      "img": "img/1f35e.webp",
      "text": "toast",
      "sub": "",
@@ -3797,7 +3782,7 @@
      "ask": [
       "audio/fd8ae8272eb7d2dd.mp3"
      ],
-     "id": "cvvcc-13"
+     "id": "cvvcc-12"
     },
     {
      "img": "img/boats.webp",
@@ -3812,7 +3797,7 @@
      "ask": [
       "audio/c4c5ccc836c72ecf.mp3"
      ],
-     "id": "cvvcc-14"
+     "id": "cvvcc-13"
     },
     {
      "img": "img/coats.webp",
@@ -3827,7 +3812,7 @@
      "ask": [
       "audio/b9cc3bd1f896067f.mp3"
      ],
-     "id": "cvvcc-15"
+     "id": "cvvcc-14"
     },
     {
      "img": "img/1f9ae.webp",
@@ -3842,7 +3827,37 @@
      "ask": [
       "audio/ecbe7ffac6907d22.mp3"
      ],
+     "id": "cvvcc-15"
+    },
+    {
+     "img": "img/pears.webp",
+     "text": "pears",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "sound": "pears",
+     "say": [
+      "audio/e043ab7a54497720.mp3"
+     ],
+     "ask": [
+      "audio/e043ab7a54497720.mp3"
+     ],
      "id": "cvvcc-16"
+    },
+    {
+     "img": "img/1f9d4.webp",
+     "text": "beard",
+     "sub": "",
+     "note": "",
+     "face": "text",
+     "sound": "beard",
+     "say": [
+      "audio/b6cfa2f11f671b13.mp3"
+     ],
+     "ask": [
+      "audio/b6cfa2f11f671b13.mp3"
+     ],
+     "id": "cvvcc-17"
     }
    ],
    "iconText": "beach"
@@ -3870,21 +3885,6 @@
      "id": "cvvcc2-0"
     },
     {
-     "img": "img/1f6e4.webp",
-     "text": "rails",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "rails",
-     "say": [
-      "audio/8dcf8233e2af34ef.mp3"
-     ],
-     "ask": [
-      "audio/8dcf8233e2af34ef.mp3"
-     ],
-     "id": "cvvcc2-1"
-    },
-    {
      "img": "img/seals.webp",
      "text": "seals",
      "sub": "",
@@ -3897,7 +3897,7 @@
      "ask": [
       "audio/9e685377666fb396.mp3"
      ],
-     "id": "cvvcc2-2"
+     "id": "cvvcc2-1"
     },
     {
      "img": "img/1f456.webp",
@@ -3912,7 +3912,7 @@
      "ask": [
       "audio/58e1a84e5ce141a1.mp3"
      ],
-     "id": "cvvcc2-3"
+     "id": "cvvcc2-2"
     },
     {
      "img": "img/heels.webp",
@@ -3927,22 +3927,7 @@
      "ask": [
       "audio/8f7cfea70725d5ec.mp3"
      ],
-     "id": "cvvcc2-4"
-    },
-    {
-     "img": "img/1f3d4.webp",
-     "text": "peaks",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "peaks",
-     "say": [
-      "audio/5e5dab3abdcd5be9.mp3"
-     ],
-     "ask": [
-      "audio/5e5dab3abdcd5be9.mp3"
-     ],
-     "id": "cvvcc2-5"
+     "id": "cvvcc2-3"
     },
     {
      "img": "img/goats.webp",
@@ -3957,7 +3942,7 @@
      "ask": [
       "audio/7ecb2284eb5d698b.mp3"
      ],
-     "id": "cvvcc2-6"
+     "id": "cvvcc2-4"
     },
     {
      "img": "img/roads.webp",
@@ -3972,7 +3957,7 @@
      "ask": [
       "audio/0bdddd6999a66a98.mp3"
      ],
-     "id": "cvvcc2-7"
+     "id": "cvvcc2-5"
     },
     {
      "img": "img/1f9f0.webp",
@@ -3987,22 +3972,7 @@
      "ask": [
       "audio/546e4da7feb42822.mp3"
      ],
-     "id": "cvvcc2-8"
-    },
-    {
-     "img": "img/27bf.webp",
-     "text": "loops",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "loops",
-     "say": [
-      "audio/86c44abafd94a1eb.mp3"
-     ],
-     "ask": [
-      "audio/86c44abafd94a1eb.mp3"
-     ],
-     "id": "cvvcc2-9"
+     "id": "cvvcc2-6"
     },
     {
      "img": "img/1f50a.webp",
@@ -4017,7 +3987,7 @@
      "ask": [
       "audio/3f63b3f2d1f226d8.mp3"
      ],
-     "id": "cvvcc2-10"
+     "id": "cvvcc2-7"
     },
     {
      "img": "img/seats.webp",
@@ -4032,67 +4002,7 @@
      "ask": [
       "audio/ed7d28543a8e65db.mp3"
      ],
-     "id": "cvvcc2-11"
-    },
-    {
-     "img": "img/1f357.webp",
-     "text": "roast",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "roast",
-     "say": [
-      "audio/49389e742d1cecc4.mp3"
-     ],
-     "ask": [
-      "audio/49389e742d1cecc4.mp3"
-     ],
-     "id": "cvvcc2-12"
-    },
-    {
-     "img": "img/jeeps.webp",
-     "text": "jeeps",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "jeeps",
-     "say": [
-      "audio/c9775bd655106ff9.mp3"
-     ],
-     "ask": [
-      "audio/c9775bd655106ff9.mp3"
-     ],
-     "id": "cvvcc2-13"
-    },
-    {
-     "img": "img/pails.webp",
-     "text": "pails",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "pails",
-     "say": [
-      "audio/a6620f0d0cf609a5.mp3"
-     ],
-     "ask": [
-      "audio/a6620f0d0cf609a5.mp3"
-     ],
-     "id": "cvvcc2-14"
-    },
-    {
-     "img": "img/1f3dd.webp",
-     "text": "coast",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "coast",
-     "say": [
-      "audio/601283ea52bc0ac4.mp3"
-     ],
-     "ask": [
-      "audio/601283ea52bc0ac4.mp3"
-     ],
-     "id": "cvvcc2-15"
+     "id": "cvvcc2-8"
     },
     {
      "img": "img/doors.webp",
@@ -4107,47 +4017,7 @@
      "ask": [
       "audio/5ea9048e08b8c3f2.mp3"
      ],
-     "id": "cvvcc2-16"
-    }
-   ],
-   "iconText": "jeans"
-  },
-  {
-   "id": "cvvcc3",
-   "section": "english",
-   "kind": "picture",
-   "title": "CVVCC words 3",
-   "titleZh": "CVVCC 单词三",
-   "items": [
-    {
-     "img": "img/pears.webp",
-     "text": "pears",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "pears",
-     "say": [
-      "audio/e043ab7a54497720.mp3"
-     ],
-     "ask": [
-      "audio/e043ab7a54497720.mp3"
-     ],
-     "id": "cvvcc3-0"
-    },
-    {
-     "img": "img/1f9d4.webp",
-     "text": "beard",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "beard",
-     "say": [
-      "audio/b6cfa2f11f671b13.mp3"
-     ],
-     "ask": [
-      "audio/b6cfa2f11f671b13.mp3"
-     ],
-     "id": "cvvcc3-1"
+     "id": "cvvcc2-9"
     },
     {
      "img": "img/1f9b7.webp",
@@ -4162,52 +4032,7 @@
      "ask": [
       "audio/d0ed4ce541ded744.mp3"
      ],
-     "id": "cvvcc3-2"
-    },
-    {
-     "img": "img/1f415.webp",
-     "text": "hound",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "hound",
-     "say": [
-      "audio/3d3eeac0157d010b.mp3"
-     ],
-     "ask": [
-      "audio/3d3eeac0157d010b.mp3"
-     ],
-     "id": "cvvcc3-3"
-    },
-    {
-     "img": "img/1f45d.webp",
-     "text": "pouch",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "pouch",
-     "say": [
-      "audio/6ef0d7e2b42a8840.mp3"
-     ],
-     "ask": [
-      "audio/6ef0d7e2b42a8840.mp3"
-     ],
-     "id": "cvvcc3-4"
-    },
-    {
-     "img": "img/1fab3.webp",
-     "text": "roach",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "roach",
-     "say": [
-      "audio/6193608a18862a2f.mp3"
-     ],
-     "ask": [
-      "audio/6193608a18862a2f.mp3"
-     ],
-     "id": "cvvcc3-5"
+     "id": "cvvcc2-10"
     },
     {
      "img": "img/1f9d1-200d-1f3eb.webp",
@@ -4222,22 +4047,7 @@
      "ask": [
       "audio/9c912f1c3c2abe0c.mp3"
      ],
-     "id": "cvvcc3-6"
-    },
-    {
-     "img": "img/1f635.webp",
-     "text": "faint",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "faint",
-     "say": [
-      "audio/fbcc455b17335b71.mp3"
-     ],
-     "ask": [
-      "audio/fbcc455b17335b71.mp3"
-     ],
-     "id": "cvvcc3-7"
+     "id": "cvvcc2-11"
     },
     {
      "img": "img/1f449.webp",
@@ -4252,7 +4062,7 @@
      "ask": [
       "audio/beddd02a18667041.mp3"
      ],
-     "id": "cvvcc3-8"
+     "id": "cvvcc2-12"
     },
     {
      "img": "img/2b55.webp",
@@ -4267,7 +4077,7 @@
      "ask": [
       "audio/f75f8e6d4ab434cc.mp3"
      ],
-     "id": "cvvcc3-9"
+     "id": "cvvcc2-13"
     },
     {
      "img": "img/1f522.webp",
@@ -4282,7 +4092,7 @@
      "ask": [
       "audio/caa1440498dee294.mp3"
      ],
-     "id": "cvvcc3-10"
+     "id": "cvvcc2-14"
     },
     {
      "img": "img/woods.webp",
@@ -4297,22 +4107,7 @@
      "ask": [
       "audio/64ef960547221589.mp3"
      ],
-     "id": "cvvcc3-11"
-    },
-    {
-     "img": "img/feast.webp",
-     "text": "feast",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "feast",
-     "say": [
-      "audio/ee600dff340603ac.mp3"
-     ],
-     "ask": [
-      "audio/ee600dff340603ac.mp3"
-     ],
-     "id": "cvvcc3-12"
+     "id": "cvvcc2-15"
     },
     {
      "img": "img/cooks.webp",
@@ -4327,7 +4122,7 @@
      "ask": [
       "audio/2e109cc11c1bc443.mp3"
      ],
-     "id": "cvvcc3-13"
+     "id": "cvvcc2-16"
     },
     {
      "img": "img/meals.webp",
@@ -4342,25 +4137,10 @@
      "ask": [
       "audio/ba95a238857c07ee.mp3"
      ],
-     "id": "cvvcc3-14"
-    },
-    {
-     "img": "img/1f68d.webp",
-     "text": "coach",
-     "sub": "",
-     "note": "",
-     "face": "text",
-     "sound": "coach",
-     "say": [
-      "audio/0224c5f38cc2ffe3.mp3"
-     ],
-     "ask": [
-      "audio/0224c5f38cc2ffe3.mp3"
-     ],
-     "id": "cvvcc3-15"
+     "id": "cvvcc2-17"
     }
    ],
-   "iconText": "woods"
+   "iconText": "jeans"
   },
   {
    "id": "body",

@@ -27,9 +27,9 @@ FLESH = (252, 196, 92, 255)
 
 # Plurals OpenMoji draws as one: name -> (hexcode, how many)
 PLURALS = {
-    "coins": ("1FA99", 3), "boots": ("1F462", 2), "hooks": ("1FA9D", 3), "boats": ("1F6A4", 2), "coats": ("1F9E5", 2),
+    "coins": ("1FA99", 3), "boots": ("1F462", 2), "boats": ("1F6A4", 2), "coats": ("1F9E5", 2),
     "teeth": ("1F9B7", 3), "seals": ("1F9AD", 2), "heels": ("1F460", 2), "goats": ("1F410", 3), "roads": ("1F6E3", 2),
-    "seats": ("1F4BA", 2), "jeeps": ("1F699", 2), "pails": ("1FAA3", 2), "doors": ("1F6AA", 2), "pears": ("1F350", 2),
+    "seats": ("1F4BA", 2), "doors": ("1F6AA", 2), "pears": ("1F350", 2),
     "meals": ("1F371", 2), "woods": ("1F332", 3), "cooks": ("1F9D1-200D-1F373", 2), "shoes": ("1F45F", 2),
 }
 
@@ -108,12 +108,36 @@ def farm(moji):
     return im
 
 
-def feast(moji):
-    """A table full of food."""
+def jam(moji):
+    """A jar of red jam beside a strawberry."""
     im = layer()
-    table(im, 30, 330, S - 30, 560)
-    for hexcode, size, cx in (("1F347", 170, 125), ("1F357", 230, S / 2), ("1F370", 170, S - 125)):
-        put(im, moji.get(hexcode, size), cx, 336)
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((90, 150, 430, 560), radius=60, fill=(210, 47, 39, 255), outline=BLACK, width=LINE)
+    d.rounded_rectangle((110, 60, 410, 160), radius=20, fill=ORANGE, outline=BLACK, width=LINE)
+    d.rounded_rectangle((150, 270, 370, 440), radius=20, fill=WHITE, outline=BLACK, width=LINE)
+    put(im, moji.get("1F353", 130), 260, 420)
+    put(im, moji.get("1F353", 220), 490, 575)
+    return im
+
+
+def pot():
+    """A cooking pot with its lid; OpenMoji's looks like a bowl."""
+    im = layer()
+    d = ImageDraw.Draw(im)
+    for box in ((30, 290, 150, 370), (S - 150, 290, S - 30, 370)):
+        d.rounded_rectangle(box, radius=30, outline=BLACK, width=LINE + 12)
+    d.rounded_rectangle((100, 230, S - 100, 540), radius=60, fill=BLUE, outline=BLACK, width=LINE)
+    d.ellipse((S / 2 - 40, 70, S / 2 + 40, 150), fill=PINK, outline=BLACK, width=LINE)
+    d.pieslice((90, 130, S - 90, 350), 180, 360, fill=GREY, outline=BLACK, width=LINE)
+    d.rounded_rectangle((75, 225, S - 75, 265), radius=14, fill=GREY, outline=BLACK, width=LINE)
+    return im
+
+
+def kick(moji):
+    """A foot and the ball it has kicked."""
+    im = layer()
+    put(im, moji.get("1F9B5", 430).transpose(Image.FLIP_LEFT_RIGHT).rotate(20, expand=True, resample=Image.BICUBIC), 210, 560)
+    put(im, moji.get("26BD", 180), 515, 420)
     return im
 
 
@@ -322,7 +346,9 @@ def main():
     pics["beijing"] = beijing_gate()
     pics["lamp"] = lamp()
     pics["farm"] = farm(moji)
-    pics["feast"] = feast(moji)
+    pics["jam"] = jam(moji)
+    pics["kick"] = kick(moji)
+    pics["pot"] = pot()
     pics["brother"] = sibling(moji, "1F466", "1F467")
     pics["sister"] = sibling(moji, "1F467", "1F466")
     pics["character"] = character_sheet(moji)
