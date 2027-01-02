@@ -57,6 +57,11 @@ kotlin {
     }
 }
 
+// Unit tests read content.json, so they run again when it changes.
+tasks.withType(Test).configureEach {
+    inputs.dir('src/main/assets')
+}
+
 dependencies {
     testImplementation "junit:junit:$junitVersion"
 }

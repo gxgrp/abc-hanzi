@@ -29,8 +29,8 @@ class ScoresTest {
 
     @Test
     fun theDroppedGamesAreTheWrittenWordPhonicsTopics() {
-        // Unit tests run in the app module; the topic ids stay as they were.
+        // Unit tests run in the app module; the topic ids stay as they were, but cvvcc3 was dropped in 1.9.0.
         val json = File("src/main/assets/content.json").readText()
-        for (id in Scores.READING_SINCE_1) assertTrue(id, json.contains("\"id\": \"$id\""))
+        for (id in Scores.READING_SINCE_1 - "cvvcc3") assertTrue(id, json.contains("\"id\": \"$id\""))
     }
 }
