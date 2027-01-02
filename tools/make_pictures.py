@@ -28,8 +28,8 @@ FLESH = (252, 196, 92, 255)
 # Plurals OpenMoji draws as one: name -> (hexcode, how many)
 PLURALS = {
     "coins": ("1FA99", 3), "boots": ("1F462", 2), "boats": ("1F6A4", 2), "coats": ("1F9E5", 2),
-    "teeth": ("1F9B7", 3), "seals": ("1F9AD", 2), "heels": ("1F460", 2), "goats": ("1F410", 3), "roads": ("1F6E3", 2),
-    "seats": ("1F4BA", 2), "doors": ("1F6AA", 2), "pears": ("1F350", 2),
+    "teeth": ("1F9B7", 3), "seals": ("1F9AD", 2), "heels": ("1F460", 2), "goats": ("1F410", 3),
+    "seats": ("1F4BA", 2),
     "meals": ("1F371", 2), "woods": ("1F332", 3), "cooks": ("1F9D1-200D-1F373", 2), "shoes": ("1F45F", 2),
 }
 

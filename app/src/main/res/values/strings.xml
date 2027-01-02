@@ -33,8 +33,8 @@
     <string name="say_both_off">🔤  Say both languages: off</string>
     <string name="word_gap">↔  Gap between languages: %1$s s</string>
     <!-- Whether Chinese cards go on to the next card by themselves. -->
-    <string name="move_on_on">▶  Cards move on: on</string>
-    <string name="move_on_off">⏸  Cards move on: off</string>
+    <string name="move_on_on">▶  Auto-advance: on</string>
+    <string name="move_on_off">⏸  Auto-advance: off</string>
     <string name="pause_setting">⏱  Pause between cards: %1$d s</string>
     <string name="countdown_setting">⏭  Next group in: %1$d s</string>
     <string name="countdown_off">⏭  Next group: wait</string>
